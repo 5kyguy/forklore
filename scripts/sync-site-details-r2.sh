@@ -1,36 +1,36 @@
 #!/usr/bin/env bash
 # Upload site/dist/data/p/*.json to R2 (forklore-data.skyguy.dev/p/{id}.json).
 #
-# Uses the S3-compatible API with credentials derived from CLOUDFLARE_API_TOKEN
-# (Access Key ID = token id from /user/tokens/verify; Secret = SHA-256 of value).
+# Uses wrangler + CLOUDFLARE_API_TOKEN (same secret as other deploy jobs).
 #
-# Requires: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, aws CLI, site/dist/data/p/
+# Usage: scripts/sync-site-details-r2.sh site/dist/data/p
 set -euo pipefail
 
 dir="${1:-site/dist/data/p}"
-[ -d "$dir" ] || { echo "missing $dir — run forklore build --site site/dist first" >&2; exit 1; }
-
+[ -d "$dir" ] || { echo "missing $dir" >&2; exit 1; }
 : "${CLOUDFLARE_API_TOKEN:?CLOUDFLARE_API_TOKEN required}"
 : "${CLOUDFLARE_ACCOUNT_ID:?CLOUDFLARE_ACCOUNT_ID required}"
 
-if ! command -v aws >/dev/null; then
-  echo "aws CLI required for bulk R2 sync (pacman -S aws-cli)" >&2
-  exit 1
-fi
+export CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID
+WRANGLER=(npx -y wrangler@latest)
 
-token_id=$(curl -fsS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
-  https://api.cloudflare.com/client/v4/user/tokens/verify \
-  | python3 -c 'import json,sys; print(json.load(sys.stdin)["result"]["id"])')
-secret_key=$(printf '%s' "$CLOUDFLARE_API_TOKEN" | sha256sum | awk '{print $1}')
+upload_one() {
+  local f="$1"
+  local key="p/$(basename "$f")"
+  "${WRANGLER[@]}" r2 object put "forklore/$key" \
+    --file "$f" \
+    --remote \
+    --content-type application/json \
+    --cache-control "public, max-age=300" \
+    >/dev/null
+  echo "→ $key"
+}
 
-export AWS_ACCESS_KEY_ID=$token_id
-export AWS_SECRET_ACCESS_KEY=$secret_key
-export AWS_DEFAULT_REGION=auto
+export -f upload_one
+export CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID
+export WRANGLER
 
-endpoint="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
-echo "syncing $(find "$dir" -name '*.json' | wc -l) project JSON files → r2://forklore/p/"
-aws s3 sync "$dir" "s3://forklore/p" \
-  --endpoint-url "$endpoint" \
-  --cache-control "public, max-age=300" \
-  --content-type application/json \
-  --only-show-errors
+count=$(find "$dir" -name '*.json' | wc -l)
+echo "uploading $count project JSON files to r2://forklore/p/ (6 workers)"
+find "$dir" -name '*.json' -print0 | xargs -0 -P 6 -I{} bash -c 'upload_one "$1"' _ {}
+echo "done"

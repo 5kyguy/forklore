@@ -183,13 +183,16 @@ pub fn parse_event_page(html: &str, slug: &str) -> Option<Event> {
         .iter()
         .find_map(|c| {
             (c.get("eventSlug").and_then(Value::as_str) == Some(slug))
-                .then(|| c.get("eventName").and_then(Value::as_str).map(str::to_string))
+                .then(|| {
+                    c.get("eventName")
+                        .and_then(Value::as_str)
+                        .map(str::to_string)
+                })
                 .flatten()
         })
         .or_else(|| {
-            capture_one(&RX_EVENT_NAME, window).filter(|n| {
-                !n.starts_with("Next.") && !n.contains("Metadata") && n.len() > 3
-            })
+            capture_one(&RX_EVENT_NAME, window)
+                .filter(|n| !n.starts_with("Next.") && !n.contains("Metadata") && n.len() > 3)
         })?;
     let start = capture_one(&RX_START_TIME, window)?;
     let end = capture_one(&RX_END_TIME, window)?;

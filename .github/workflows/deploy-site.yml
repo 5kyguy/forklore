@@ -76,7 +76,6 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq awscli
           npx -y wrangler@latest r2 bucket cors set forklore --file repo/contrib/r2-cors.json || true
           bash repo/scripts/sync-site-details-r2.sh site/data/p
       - name: Prepare Cloudflare Pages tree (under 20k files)
