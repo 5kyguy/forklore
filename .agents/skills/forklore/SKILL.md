@@ -5,12 +5,12 @@ description: "Research past ETHGlobal hackathons: every project ever submitted (
 
 # ETHGlobal Showcase Research
 
-Query the full ETHGlobal Showcase dataset: 19,002 projects across 79 finished
-hackathons (2019 → Sep 2026), with winners, prize placements, descriptions,
+Query the full ETHGlobal Showcase dataset: ~20,200 projects across 81 finished
+hackathons (2019 → Dec 2026), with winners, prize placements, descriptions,
 how-it's-made writeups, and links. Built for hackathon mentoring: prior-art
 checks, winner deep-dives, and trend questions.
 
-Skill version 1.2.0 (canonical hosts: forklore.skyguy.dev +
+Skill version 1.3.0 (canonical hosts: forklore.skyguy.dev +
 forklore-data.skyguy.dev; GitHub mirrors as fallback). Dataset freshness is in `stats.json` → `as_of` (data
 snapshot) — check it before making claims.
 
@@ -49,9 +49,11 @@ the repo is checked out locally. Full copy-paste recipes with output shapes:
 | 2. SQLite release (FTS5) | download `forklore.db` | ranked full-text search, aggregations |
 | 3. Local API (`forklore serve`) | repo checkout | everything, fastest iteration |
 
-Key facts: `search.json` is one array of 19k compact records with letter keys
-(`h` = pre-lowercased search haystack; legend in data-tiers.md). Detail files
-live at `data/p/{id}.json`. The events chronology is `events.json` — sort by
+Key facts: `search.json` is one array of ~20k compact records with letter keys
+(`h` = pre-lowercased search haystack; legend in data-tiers.md). Detail JSON on
+the canonical site is at `https://forklore-data.skyguy.dev/p/{id}.json` (the
+GitHub mirror still serves `./data/p/{id}.json`). The events chronology is
+`events.json` — sort by
 `start_time`, never trust memory for dates or edition order.
 
 ## How to answer

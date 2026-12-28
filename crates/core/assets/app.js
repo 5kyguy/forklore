@@ -2,6 +2,7 @@
 "use strict";
 
 const $ = (id) => document.getElementById(id);
+const DETAIL_R2 = "https://forklore-data.skyguy.dev/p/";
 let INDEX = [];        // compact records for search/filter
 let EVENTS = new Map(); // slug -> name
 let state = { q: "", event: "", year: "", finalist: false };
@@ -79,8 +80,15 @@ function render() {
 
 async function openDetail(id) {
   let p;
-  try { p = await loadJSON(`./data/p/${encodeURIComponent(id)}.json`); }
-  catch { return; }
+  try {
+    p = await loadJSON(`${DETAIL_R2}${encodeURIComponent(id)}.json`);
+  } catch {
+    try {
+      p = await loadJSON(`./data/p/${encodeURIComponent(id)}.json`);
+    } catch {
+      return;
+    }
+  }
   const links = [];
   if (p.demo_url) links.push(`<a href="${esc(p.demo_url)}" target="_blank" rel="noopener">Live Demo</a>`);
   if (p.source_url) links.push(`<a href="${esc(p.source_url)}" target="_blank" rel="noopener">Source Code</a>`);

@@ -11,6 +11,7 @@ use crate::flight::FlightDoc;
 use crate::http::HttpClient;
 use crate::model::{Event, Project};
 use crate::parse;
+use crate::parse_html;
 
 pub const BASE_URL: &str = "https://ethglobal.com";
 
@@ -74,6 +75,145 @@ impl Scraper {
     }
 
     /// Walk showcase listing pages until they stop yielding projects.
+    async fn event_listing_page(&self, event_slug: &str, page: u32, fresh: bool) -> Result<String> {
+        let key = format!("events-{event_slug}-page-{page}");
+        if !fresh && let Some(html) = self.cache.get(&key) {
+            return Ok(html);
+        }
+        let url = format!("{BASE_URL}/showcase?events={event_slug}&page={page}");
+        let html = self.http.get_text(&url).await?;
+        self.cache.put(&key, &html)?;
+        Ok(html)
+    }
+
+    async fn event_page(&self, event_slug: &str, fresh: bool) -> Result<String> {
+        let key = format!("event-{event_slug}");
+        if !fresh && let Some(html) = self.cache.get(&key) {
+            return Ok(html);
+        }
+        let url = format!("{BASE_URL}/events/{event_slug}");
+        let html = self.http.get_text(&url).await?;
+        self.cache.put(&key, &html)?;
+        Ok(html)
+    }
+
+    /// Scrape one finished hackathon (`?events=<slug>` listing + HTML details).
+    pub async fn scrape_event_update(
+        &self,
+        event_slug: &str,
+        fresh: bool,
+        force_details: bool,
+    ) -> Result<(Vec<Project>, Event)> {
+        let event_html = self.event_page(event_slug, fresh).await?;
+        let mut event_meta =
+            parse_html::parse_event_page(&event_html, event_slug).ok_or_else(|| {
+                crate::error::Error::Flight(format!("no event metadata for {event_slug}"))
+            })?;
+        let start_time = event_meta.start_time.clone();
+
+        let mut projects: HashMap<String, Project> = HashMap::new();
+        let mut page = 1u32;
+        loop {
+            let html = self.event_listing_page(event_slug, page, fresh).await?;
+            let now = chrono::Utc::now().to_rfc3339();
+            let (page_projects, _) = parse::parse_page(&html, &now)?;
+            if page_projects.is_empty() {
+                if page == 1 {
+                    return Err(crate::error::Error::Flight(format!(
+                        "event {event_slug}: listing page 1 returned no projects (parser mismatch?)"
+                    )));
+                }
+                break;
+            }
+            let mut new = 0usize;
+            for mut p in page_projects {
+                if let Some(ev) = &mut p.event {
+                    ev.slug = event_slug.to_string();
+                    if ev.name.is_empty() {
+                        ev.name = event_meta.name.clone();
+                    }
+                    ev.start_time = start_time.clone();
+                }
+                if projects.insert(p.id.clone(), p).is_none() {
+                    new += 1;
+                }
+            }
+            if new == 0 && page > 1 {
+                break;
+            }
+            tracing::info!(
+                event_slug,
+                page,
+                total = projects.len(),
+                new,
+                "event listing page"
+            );
+            page += 1;
+        }
+        let mut list: Vec<Project> = projects.into_values().collect();
+        self.scrape_details_html(&mut list, force_details, fresh)
+            .await?;
+        if event_meta.start_time.is_none() {
+            event_meta.start_time = list
+                .first()
+                .and_then(|p| p.event.as_ref())
+                .and_then(|e| e.start_time.clone());
+        }
+        Ok((list, event_meta))
+    }
+
+    async fn scrape_details_html(
+        &self,
+        projects: &mut [Project],
+        force: bool,
+        fresh: bool,
+    ) -> Result<usize> {
+        let pending: Vec<(usize, String, String)> = projects
+            .iter()
+            .enumerate()
+            .filter(|(_, p)| force || !p.detail_scraped)
+            .map(|(i, p)| (i, p.slug.clone(), p.id.clone()))
+            .collect();
+        if pending.is_empty() {
+            return Ok(0);
+        }
+        let total = pending.len();
+        tracing::info!(total, "fetching HTML detail pages");
+        let now = chrono::Utc::now().to_rfc3339();
+        let results = stream::iter(pending)
+            .map(|(idx, slug, id)| async move {
+                let html = self.project_page(&slug, &id, fresh).await?;
+                Ok::<_, crate::error::Error>((idx, html))
+            })
+            .buffer_unordered(2)
+            .collect::<Vec<_>>()
+            .await;
+
+        let mut fetched = 0usize;
+        for result in results {
+            let (idx, html) = match result {
+                Ok(r) => r,
+                Err(e) => {
+                    tracing::warn!(error = %e, "detail fetch failed");
+                    continue;
+                }
+            };
+            let slug = projects[idx].slug.clone();
+            let id = projects[idx].id.clone();
+            let Some(mut detail) = parse_html::parse_detail_html(&html, &slug, &id, &now) else {
+                tracing::warn!(slug = %slug, "detail parse yielded nothing");
+                continue;
+            };
+            if let Some(ev) = &projects[idx].event {
+                detail.event = Some(ev.clone());
+            }
+            merge_detail(&mut projects[idx], detail);
+            fetched += 1;
+        }
+        tracing::info!(fetched, "HTML detail pass complete");
+        Ok(fetched)
+    }
+
     pub async fn scrape_index(&self, opts: &IndexOptions) -> Result<IndexResult> {
         let mut projects: HashMap<String, Project> = HashMap::new();
         let mut events: HashMap<String, Event> = HashMap::new();
@@ -91,6 +231,11 @@ impl Scraper {
             let (page_projects, page_events) = parse::parse_page(&html, &now)?;
 
             if page_projects.is_empty() {
+                if page == opts.start_page.max(1) {
+                    return Err(crate::error::Error::Flight(
+                        "listing page 1 returned no projects — ETHGlobal markup may have changed; use `update --events` instead of a full re-index".into(),
+                    ));
+                }
                 tracing::info!(page, "no projects on page — index complete");
                 break;
             }
@@ -156,7 +301,7 @@ impl Scraper {
                 let html = self.project_page(&slug, &id, fresh).await?;
                 Ok::<_, crate::error::Error>((idx, html))
             })
-            .buffer_unordered(32)
+            .buffer_unordered(2)
             .collect::<Vec<_>>()
             .await;
 
@@ -212,6 +357,9 @@ pub fn merge_detail(base: &mut Project, detail: Project) {
     }
     if !detail.screenshots.is_empty() {
         base.screenshots = detail.screenshots;
+    }
+    if detail.auto_summary.is_some() {
+        base.auto_summary = detail.auto_summary;
     }
     base.detail_scraped = true;
     base.scraped_at = detail.scraped_at;

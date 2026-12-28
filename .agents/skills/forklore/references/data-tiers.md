@@ -2,11 +2,12 @@
 
 Base URLs (canonical → fallback; the fallbacks stay in sync automatically):
 
-- Site — search/events/stats/detail JSON: `https://forklore.skyguy.dev`
+- Site — search/events/stats JSON: `https://forklore.skyguy.dev`
   (fallback: `https://5kyguy.github.io/forklore`)
-- Dataset files — db / jsonl.gz / events.json:
-  `https://forklore-data.skyguy.dev/latest/…`
-  (fallback: `https://github.com/5kyguy/forklore/releases/latest/download/…`)
+- Dataset — db / jsonl.gz / events.json / per-project detail:
+  `https://forklore-data.skyguy.dev/latest/…` and `…/p/{id}.json`
+  (fallback releases: `https://github.com/5kyguy/forklore/releases/latest/download/…`;
+  GitHub Pages mirror still has `data/p/{id}.json`)
 - Repo: `github.com/5kyguy/forklore` (clone for Tier 3)
 
 Always start a session by checking freshness:
@@ -25,13 +26,14 @@ excluded. Answer-date every claim with `as_of`.
 ## Tier 1 — GitHub Pages JSON + jq (zero install)
 
 Files: `data/search.json` (~8 MB, compact array), `data/events.json`,
-`data/stats.json`, `data/p/{id}.json` (full detail per project).
+`data/stats.json`. Full detail per project: `https://forklore-data.skyguy.dev/p/{id}.json`
+(use `curl -fsSL`; GitHub mirror: `$BASE/data/p/{id}.json`).
 
 ### search.json letter-key legend
 
 | key | field | notes |
 | --- | --- | --- |
-| `i` | id | detail file name: `data/p/{i}.json` |
+| `i` | id | detail: `forklore-data.skyguy.dev/p/{i}.json` |
 | `s` | slug | cite this |
 | `t` | title | |
 | `g` | tagline | may be empty |
@@ -69,7 +71,7 @@ jq -r 'sort_by(.start_time) | .[] | "\(.start_time[:10])  \(.slug)  (\(.name))"'
 jq -r 'group_by(.d) | .[] | "\(.[0].d)  \(length)"' /tmp/search.json
 
 # Full detail for one hit (id from .i).
-curl -s "$BASE/data/p/td1aq.json" | jq '{title, tagline, finalist, prizes, demo_url, source_url, showcase_url, description, how_its_made}'
+curl -fsSL "https://forklore-data.skyguy.dev/p/td1aq.json" | jq '{title, tagline, finalist, prizes, demo_url, source_url, showcase_url, description, how_its_made}'
 ```
 
 Limits: substring only (no ranking/stemming), tagline-length text (full

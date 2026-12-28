@@ -112,6 +112,29 @@ impl HttpClient {
         })
     }
 
+    /// Follow redirects and return the final URL (for ethglob.al / go links).
+    pub async fn resolve_redirect(&self, url: &str) -> Result<Option<String>> {
+        let _permit = self
+            .semaphore
+            .acquire()
+            .await
+            .map_err(|_| Error::Flight("semaphore closed".into()))?;
+        self.pace().await;
+        let resp = self.client.get(url).send().await?;
+        if !resp.status().is_success() && !resp.status().is_redirection() {
+            return Err(Error::Status {
+                status: resp.status().as_u16(),
+                url: url.to_string(),
+            });
+        }
+        let final_url = resp.url().to_string();
+        if final_url == url {
+            Ok(None)
+        } else {
+            Ok(Some(final_url))
+        }
+    }
+
     /// GET a URL, retrying transient failures with exponential backoff.
     pub async fn get_text(&self, url: &str) -> Result<String> {
         let _permit = self

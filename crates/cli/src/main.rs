@@ -99,6 +99,26 @@ enum Command {
         #[arg(long, default_value = "data/forklore.db")]
         db: PathBuf,
     },
+    /// Incrementally add or refresh specific finished hackathons.
+    Update {
+        /// Comma-separated event slugs (e.g. `mumbai,agenticmarkets`).
+        #[arg(long)]
+        events: String,
+        #[arg(long, default_value = "data/projects.jsonl")]
+        projects: PathBuf,
+        #[arg(long, default_value = "data/events.json")]
+        events_out: PathBuf,
+        #[arg(long, default_value_t = 2)]
+        concurrency: usize,
+        #[arg(long, default_value_t = 350)]
+        interval_ms: u64,
+        #[arg(long)]
+        force: bool,
+        #[arg(long)]
+        fresh: bool,
+        #[arg(long, default_value = "data/cache")]
+        cache: PathBuf,
+    },
     /// Debug: parse a saved showcase HTML file and print extracted records.
     Inspect {
         /// Path to a saved HTML file (listing or project page).
@@ -304,13 +324,96 @@ async fn main() -> Result<()> {
                 None => println!("past-only cutoff: none (live events included)"),
             }
         }
+        Command::Update {
+            events,
+            projects,
+            events_out,
+            concurrency,
+            interval_ms,
+            force,
+            fresh,
+            cache,
+        } => {
+            let slugs: Vec<String> = events
+                .split(',')
+                .map(|s| s.trim().to_string())
+                .filter(|s| !s.is_empty())
+                .collect();
+            if slugs.is_empty() {
+                anyhow::bail!("--events must list at least one slug");
+            }
+            let mut all = forklore_core::store::read_jsonl(&projects)
+                .with_context(|| format!("reading {}", projects.display()))?;
+            let mut event_list = forklore_core::store::read_events(&events_out).unwrap_or_default();
+            println!(
+                "loaded {} projects, {} events from disk",
+                all.len(),
+                event_list.len()
+            );
+            let scraper = default_scraper(concurrency, interval_ms, &cache)?;
+            let mut by_id: std::collections::HashMap<String, usize> = all
+                .iter()
+                .enumerate()
+                .map(|(i, p)| (p.id.clone(), i))
+                .collect();
+            for slug in &slugs {
+                let (mut fresh_projects, event_meta) = scraper
+                    .scrape_event_update(slug, fresh, force)
+                    .await
+                    .with_context(|| format!("scraping event {slug}"))?;
+                println!(
+                    "event {slug}: {} projects ({})",
+                    fresh_projects.len(),
+                    event_meta.name
+                );
+                if !event_list.iter().any(|e| e.slug == event_meta.slug) {
+                    event_list.push(event_meta.clone());
+                } else {
+                    for e in &mut event_list {
+                        if e.slug == event_meta.slug {
+                            *e = event_meta.clone();
+                            break;
+                        }
+                    }
+                }
+                for p in fresh_projects.drain(..) {
+                    if let Some(&idx) = by_id.get(&p.id) {
+                        all[idx] = p;
+                    } else {
+                        by_id.insert(p.id.clone(), all.len());
+                        all.push(p);
+                    }
+                }
+                forklore_core::store::write_jsonl(&projects, &all)?;
+                forklore_core::store::write_events(&events_out, &event_list)?;
+                println!(
+                    "checkpoint → {} ({} projects, {} events)",
+                    projects.display(),
+                    all.len(),
+                    event_list.len()
+                );
+            }
+            println!(
+                "updated snapshot → {} ({} projects, {} events)",
+                projects.display(),
+                all.len(),
+                event_list.len()
+            );
+        }
         Command::Inspect { path, json } => {
             let html = std::fs::read_to_string(&path)
                 .with_context(|| format!("reading {}", path.display()))?;
             let doc = forklore_core::flight::parse_html(&html)?;
-            let projects = forklore_core::parse::extract_projects(&doc, "inspect");
+            let mut projects = forklore_core::parse::extract_projects(&doc, "inspect");
             let events = forklore_core::parse::extract_events(&doc);
             let texts = forklore_core::parse::text_rows(&doc);
+            if projects.is_empty()
+                && let Some((slug, id)) = forklore_core::parse_html::detail_ids_from_html(&html)
+                && let Some(p) =
+                    forklore_core::parse_html::parse_detail_html(&html, &slug, &id, "inspect")
+            {
+                projects.push(p);
+            }
             eprintln!(
                 "{} flight rows, {} projects, {} events, {} text rows",
                 doc.rows().len(),

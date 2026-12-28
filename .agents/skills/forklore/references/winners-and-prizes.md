@@ -13,7 +13,8 @@ whose placements read `🏆 <Event> Finalist`:
   `Integrate ENS`) are **participation-scale** — they do NOT set the flag.
 
 So "finalist" ≈ "won a ranked place", the closest public proxy for
-stage finalists. ~1,910 of 19,002 projects qualify (as of 2026-11).
+stage finalists. Check `stats.json` for current finalist count (was ~1,910
+across 19k projects as of 2026-11; grows with new events).
 
 **Never say "X won hackathon Y" because X has pool prizes.** Check the
 placement strings. Rule of thumb:

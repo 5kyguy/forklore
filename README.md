@@ -1,7 +1,7 @@
 # forklore
 
 Scrape, store, and serve the **ETHGlobal Showcase project database** — every
-project from completed hackathons (19,002 projects across 79 events,
+project from completed hackathons (~20,200 projects across 81 events,
 2019–2026) — as a fast, queryable dataset for hackathon participants, plus an
 installable agent skill for researching past hackathons.
 
@@ -14,22 +14,23 @@ Formerly `ethshowcase` — GitHub redirects the old repo and release-asset URLs
 (`5kyguy.github.io/ethshowcase/`) does **not** redirect — everything published
 (skill, README, releases) points at the new URL.
 
-Built in Rust on top of the site's server-rendered flight payload: no browser
-automation, no fragile CSS scraping of the data itself.
+Built in Rust: legacy hackathons parse the RSC flight payload; newer pages use
+compact listing cards plus HTML detail parsing. No browser automation.
 
 ## How it works
 
-ETHGlobal's showcase is a server-rendered Next.js app. Every listing page
-embeds the full structured record of its 33 projects (title, tagline, links,
-media, prizes, event, auto-scores) in the RSC flight payload, and each project
-page adds the long-form `description` / `how it's made` texts. So:
+ETHGlobal's showcase is a Next.js app. Older events embedded full project
+records in the RSC flight stream; newer listings ship compact cards
+(`?events=<slug>&page=N`), with long-form fields on HTML project pages. So:
 
-1. `index` — walk `/showcase?page=N` until it stops yielding projects
-   (~440 requests for ~14,500 projects).
-2. `details` — fetch each project page once for the long texts.
-3. `build` — persist to SQLite with FTS5 full-text search, and/or emit a
+1. `index` — walk `/showcase?page=N` until it stops yielding projects (legacy
+   full index; fails safe if page 1 is empty on the new layout).
+2. `update --events mumbai,agenticmarkets` — incremental per-event scrape +
+   merge into an existing snapshot (preferred for new hackathons).
+3. `details` — fetch project pages for description / how-it's-made (legacy).
+4. `build` — persist to SQLite with FTS5 full-text search, and/or emit a
    zero-dependency static search site.
-4. `serve` — queryable HTTP API over the database.
+5. `serve` — queryable HTTP API over the database.
 
 Every raw HTML response is cached gzipped on disk, so re-parses and interrupted
 runs never re-hit ETHGlobal. Requests are paced (default ~3 req/s ceiling,
@@ -135,6 +136,7 @@ forklore inspect --json saved-page.html   # full resolved records
 | Command | Purpose |
 | --- | --- |
 | `index` | Walk listing pages → `data/projects.index.jsonl` + `data/events.json` |
+| `update` | Scrape specific finished events (`--events`) and merge into `projects.jsonl` |
 | `details` | Fetch project pages, merge descriptions → `data/projects.jsonl` |
 | `build` | JSONL → SQLite (FTS5), optionally `--site <dir>`; past-only by default, `--include-live` keeps current-event data |
 | `serve` | HTTP API over the built DB |
@@ -176,9 +178,12 @@ a VPS, or Tailscale-only during the event) with the `forklore.db` file.
 
 ### Hosting: canonical Cloudflare, GitHub mirror
 
-- **`forklore.skyguy.dev`** (Cloudflare Pages) — canonical site + Tier-1 JSON
+- **`forklore.skyguy.dev`** (Cloudflare Pages) — canonical search UI + Tier-1
+  JSON (`stats.json`, `search.json`, `events.json`). Per-project detail JSON
+  lives on R2 (Pages redirects `/data/p/*` there; the GitHub mirror still
+  ships `data/p/` inline).
 - **`forklore-data.skyguy.dev`** (R2) — canonical dataset downloads
-  (`latest/forklore.db` overwritten per release, `releases/vX.Y/` immutable)
+  (`latest/forklore.db`, `p/{id}.json`, …; `releases/vX.Y/` immutable)
 - `5kyguy.github.io/forklore` + GitHub Releases — automatic mirror/fallback
   (site deploys and releases push to both)
 

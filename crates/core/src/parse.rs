@@ -166,20 +166,12 @@ fn normalize_project(v: &Value, doc: &FlightDoc, now: &str) -> Option<Project> {
     // ETHGlobal's showcase markup has no explicit finalist badge; the closest
     // public signal is a ranked placement (1st/2nd/3rd place) in the prizes
     // list. Pool prizes are participation awards and don't count.
-    let finalist = prizes.iter().any(|p| {
-        p.placement.as_deref().is_some_and(|s| {
-            let s = s.to_lowercase();
-            s.contains("finalist")
-                || s.contains("winner")
-                || s.contains("1st place")
-                || s.contains("2nd place")
-                || s.contains("3rd place")
-        })
-    }) || obj
-        .get("isFinalist")
-        .or_else(|| obj.get("finalist"))
-        .and_then(Value::as_bool)
-        .unwrap_or(false);
+    let finalist = prizes.iter().any(prize_is_finalist)
+        || obj
+            .get("isFinalist")
+            .or_else(|| obj.get("finalist"))
+            .and_then(Value::as_bool)
+            .unwrap_or(false);
 
     let description = robj
         .as_ref()
@@ -307,10 +299,21 @@ pub fn dump_resolved(doc: &FlightDoc) -> Vec<Value> {
         .collect()
 }
 
+/// Whether a normalized prize counts toward the derived `finalist` flag.
+pub fn prize_is_finalist(p: &Prize) -> bool {
+    p.placement.as_deref().is_some_and(|s| {
+        let s = s.to_lowercase();
+        s.contains("finalist")
+            || s.contains("winner")
+            || s.contains("1st place")
+            || s.contains("2nd place")
+            || s.contains("3rd place")
+    })
+}
+
 /// Convenience: parse an HTML file's flight stream and return (projects, events).
 pub fn parse_page(html: &str, now: &str) -> Result<(Vec<Project>, Vec<Event>)> {
-    let doc = FlightDoc::parse(&crate::flight::extract_stream(html))?;
-    Ok((extract_projects(&doc, now), extract_events(&doc)))
+    crate::parse_html::parse_listing_page(html, now)
 }
 
 /// Iterate over text rows (used by `inspect`).

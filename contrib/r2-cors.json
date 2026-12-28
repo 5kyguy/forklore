@@ -1,0 +1,12 @@
+[
+  {
+    "AllowedOrigins": [
+      "https://forklore.skyguy.dev",
+      "https://5kyguy.github.io"
+    ],
+    "AllowedMethods": ["GET", "HEAD"],
+    "AllowedHeaders": ["*"],
+    "ExposeHeaders": ["ETag"],
+    "MaxAgeSeconds": 86400
+  }
+]
