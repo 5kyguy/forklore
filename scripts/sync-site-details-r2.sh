@@ -12,12 +12,11 @@ dir="${1:-site/dist/data/p}"
 : "${CLOUDFLARE_ACCOUNT_ID:?CLOUDFLARE_ACCOUNT_ID required}"
 
 export CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID
-WRANGLER=(npx -y wrangler@latest)
 
 upload_one() {
   local f="$1"
   local key="p/$(basename "$f")"
-  "${WRANGLER[@]}" r2 object put "forklore/$key" \
+  npx -y wrangler@latest r2 object put "forklore/$key" \
     --file "$f" \
     --remote \
     --content-type application/json \
@@ -27,8 +26,6 @@ upload_one() {
 }
 
 export -f upload_one
-export CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID
-export WRANGLER
 
 count=$(find "$dir" -name '*.json' | wc -l)
 echo "uploading $count project JSON files to r2://forklore/p/ (6 workers)"

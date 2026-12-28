@@ -190,10 +190,7 @@ pub fn parse_event_page(html: &str, slug: &str) -> Option<Event> {
                 })
                 .flatten()
         })
-        .or_else(|| {
-            capture_one(&RX_EVENT_NAME, window)
-                .filter(|n| !n.starts_with("Next.") && !n.contains("Metadata") && n.len() > 3)
-        })?;
+        .or_else(|| capture_event_display_name(window))?;
     let start = capture_one(&RX_START_TIME, window)?;
     let end = capture_one(&RX_END_TIME, window)?;
     let status = capture_one(&RX_STATUS, window).unwrap_or_else(|| "finished".into());
@@ -212,6 +209,23 @@ fn capture_one(re: &Regex, s: &str) -> Option<String> {
     re.captures(s)
         .and_then(|c| c.get(1))
         .map(|m| m.as_str().to_string())
+}
+
+fn capture_event_display_name(window: &str) -> Option<String> {
+    let mut at = 0;
+    while let Some(cap) = RX_EVENT_NAME.captures(&window[at..]) {
+        let m = cap.get(1)?.as_str();
+        let end = cap.get(0)?.end();
+        if !m.starts_with("Next.")
+            && !m.contains("Metadata")
+            && m.len() > 3
+            && !matches!(m, "viewport" | "Asia/Kolkata")
+        {
+            return Some(m.to_string());
+        }
+        at += end;
+    }
+    None
 }
 
 static RX_EVENT_NAME: std::sync::LazyLock<Regex> =
@@ -531,6 +545,12 @@ mod tests {
     #[test]
     fn event_mumbai_dates() {
         let html = fixture("event-mumbai.html");
+        let stream = crate::flight::extract_stream(&html);
+        assert!(
+            stream.contains("\"slug\":\"mumbai\""),
+            "stream missing mumbai slug (len {})",
+            stream.len()
+        );
         let e = parse_event_page(&html, "mumbai").unwrap();
         assert_eq!(e.slug, "mumbai");
         assert_eq!(e.start_time.as_deref(), Some("2026-11-05T00:00:00.000Z"));
