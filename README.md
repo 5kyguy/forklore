@@ -70,7 +70,7 @@ forklore serve
 > (whose slugs appear only on project pages) are excluded and stale rows are
 > pruned. The applied rule is recorded in `stats.json` → `cutoff`, and
 > `as_of` carries the data snapshot date.
-
+>
 > **Note on `finalist`:** ETHGlobal's showcase has no finalist badge; the flag
 > marks ranked placement winners (1st/2nd/3rd place in any track, or
 > finalist/winner placements). 1,910 of 19,002 past-only projects qualify. Use
@@ -78,7 +78,7 @@ forklore serve
 
 ### API
 
-```
+```text
 GET /api/projects?q=uniswap&event=ethonline2025&year=2025&finalist=true&prize=1st&limit=50&offset=0
 GET /api/projects/:id            # id or "slug-id"
 GET /api/events
@@ -94,14 +94,17 @@ views). Drop it on GitHub Pages, Cloudflare Pages, or any static host.
 
 ### Agent skill
 
-`.agents/skills/forklore/` packages the dataset as an agent skill (SKILL.md
-+ tested query recipes): any OpenCode / Claude Code / Codex session can then
+`.agents/skills/forklore/` packages the dataset as an agent skill (SKILL.md and tested query recipes): any OpenCode / Claude Code / Codex session can then
 answer "what won at HackFS 2023?", "has X been built before?", or trend
 questions from this dataset — past hackathons only.
 
-Install (cross-platform, via the [skills CLI](https://github.com/vercel-labs/skills);
-run it **inside your hackathon project** so your agent picks it up there — it
-propagates to every agent runtime it finds):
+Run the [installer](scripts/install.sh) **inside your hackathon project**. It uses `npx` to install the agent skill, not the Rust CLI or the dataset.
+
+```bash
+curl -fsSL https://skyguy.dev/forklore/install | bash
+```
+
+Or use the [skills CLI](https://github.com/vercel-labs/skills) directly on any platform:
 
 ```sh
 npx skills add 5kyguy/forklore
