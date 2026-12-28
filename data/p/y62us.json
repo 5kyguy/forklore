@@ -1,0 +1,28 @@
+{
+  "id": "y62us",
+  "slug": "kantora",
+  "title": "Kantora",
+  "tagline": "Three DeFi agents: Research sells signed signals, Trader swaps, Treasury enforces limits.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y62us/banner/default.jpg",
+  "video_url": "https://stream.mux.com/H38JZ1w0102O01Nf28sPFq0000Uzl1D00aYthiFB01Bhh2T7EM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y62us/screenshots/9ne1c/default.jpg",
+    "https://cdn.ethglobal.com/projects/y62us/screenshots/0vj4u/default.jpg",
+    "https://cdn.ethglobal.com/projects/y62us/screenshots/97e9n/default.jpg",
+    "https://cdn.ethglobal.com/projects/y62us/screenshots/0fifw/default.jpg",
+    "https://cdn.ethglobal.com/projects/y62us/screenshots/r0cco/default.jpg",
+    "https://cdn.ethglobal.com/projects/y62us/screenshots/6g30y/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Three DeFi agents: Research sells signed signals, Trader swaps, Treasury enforces limits.",
+  "auto_summary": "Kantora is an autonomous DeFi system where a Research agent sells signed market signals over x402, a Trader pays for and verifies them before swapping, and a Treasury enforces spending limits. It runs on Hedera and Ethereum Sepolia, using ENSv2 discovery and onchain permits for Uniswap v4 trades.",
+  "showcase_url": "https://ethglobal.com/showcase/kantora-y62us",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

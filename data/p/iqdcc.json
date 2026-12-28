@@ -1,0 +1,28 @@
+{
+  "id": "iqdcc",
+  "slug": "docket",
+  "title": "Docket",
+  "tagline": "An AI treasury agent on Hedera that puts every stablecoin trade on trial before it swaps",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/iqdcc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/91FDdz1LyCJW8PNXRIL7TOOjC4qoCIlqbbvOkBZWdnI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/iqdcc/screenshots/x01i4/default.jpg",
+    "https://cdn.ethglobal.com/projects/iqdcc/screenshots/hcni5/default.jpg",
+    "https://cdn.ethglobal.com/projects/iqdcc/screenshots/184kg/default.jpg",
+    "https://cdn.ethglobal.com/projects/iqdcc/screenshots/c4rua/default.jpg",
+    "https://cdn.ethglobal.com/projects/iqdcc/screenshots/mus43/default.jpg",
+    "https://cdn.ethglobal.com/projects/iqdcc/screenshots/130dz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI treasury agent on Hedera that puts every stablecoin trade on trial before it swaps",
+  "auto_summary": "Docket is an AI treasury agent on Hedera that vets stablecoin trades before swapping. Each plan opens as an ENS case with a trial window; paid objections and a judge can only tighten it, then public scheduled checkpoints recheck on-chain state and swap on SaucerSwap only if conditions hold.",
+  "showcase_url": "https://ethglobal.com/showcase/docket-iqdcc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

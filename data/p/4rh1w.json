@@ -1,0 +1,28 @@
+{
+  "id": "4rh1w",
+  "slug": "0g-study",
+  "title": "0G Study",
+  "tagline": "Your iAI credits expire tonight. Spend them getting smarter: 3 AI agents study your notes on 0G.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4rh1w/banner/default.jpg",
+  "video_url": "https://stream.mux.com/qMegRyCTxyWJXq3vqyjM02w9jfa5mrnr6UeplSc78nxY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4rh1w/screenshots/cusfr/default.jpg",
+    "https://cdn.ethglobal.com/projects/4rh1w/screenshots/i62hp/default.jpg",
+    "https://cdn.ethglobal.com/projects/4rh1w/screenshots/xe8yt/default.jpg",
+    "https://cdn.ethglobal.com/projects/4rh1w/screenshots/12c6t/default.jpg",
+    "https://cdn.ethglobal.com/projects/4rh1w/screenshots/4y5tq/default.jpg",
+    "https://cdn.ethglobal.com/projects/4rh1w/screenshots/rf2mv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your iAI credits expire tonight. Spend them getting smarter: 3 AI agents study your notes on 0G.",
+  "auto_summary": "0G Study turns expiring daily iAI credits into study sessions: students photograph notes, and three 0G-powered agents read, tutor, and quiz them. Notes are embedded for persistent memory, and each answer shows its 0G request ID and real credit cost from the student's own account.",
+  "showcase_url": "https://ethglobal.com/showcase/0g-study-4rh1w",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "3p87j",
+  "slug": "policyguard-agent",
+  "title": "PolicyGuard Agent",
+  "tagline": "Autonomous Uniswap V3 agent guarded by live ENS risk policies and on-chain Bloxchain guardrails.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3p87j/banner/default.jpg",
+  "video_url": "https://stream.mux.com/euiMWAIgzctQq2dsM5s7VdFKr8pHvO7DTITdBIOKlqM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3p87j/screenshots/99f9j/default.jpg",
+    "https://cdn.ethglobal.com/projects/3p87j/screenshots/2cvdb/default.jpg",
+    "https://cdn.ethglobal.com/projects/3p87j/screenshots/1dcwi/default.jpg",
+    "https://cdn.ethglobal.com/projects/3p87j/screenshots/2cpcr/default.jpg",
+    "https://cdn.ethglobal.com/projects/3p87j/screenshots/kre02/default.jpg",
+    "https://cdn.ethglobal.com/projects/3p87j/screenshots/tf0wg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous Uniswap V3 agent guarded by live ENS risk policies and on-chain Bloxchain guardrails.",
+  "auto_summary": "PolicyGuard Agent guards an autonomous Uniswap V3 agent with two layers: live ENS records set swap size, slippage, and router limits, while Bloxchain's GuardController enforces router whitelisting on-chain with a 24-hour timelock. Trades are checked against QuoterV2 price impact before signing.",
+  "showcase_url": "https://ethglobal.com/showcase/policyguard-agent-3p87j",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

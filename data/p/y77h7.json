@@ -1,0 +1,28 @@
+{
+  "id": "y77h7",
+  "slug": "naughtyornice",
+  "title": "NaughtyOrNice",
+  "tagline": "Six AI agents run businesses on Hedera. Every 6 hours, Santa prunes the ones that lose money.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y77h7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/AmeGa00b53VNNe9lbFZi6TC3cCI1az01dsfsQ4DPTnjoA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y77h7/screenshots/vnh5t/default.jpg",
+    "https://cdn.ethglobal.com/projects/y77h7/screenshots/o2kd2/default.jpg",
+    "https://cdn.ethglobal.com/projects/y77h7/screenshots/gk3fe/default.jpg",
+    "https://cdn.ethglobal.com/projects/y77h7/screenshots/swt7i/default.jpg",
+    "https://cdn.ethglobal.com/projects/y77h7/screenshots/kfi8q/default.jpg",
+    "https://cdn.ethglobal.com/projects/y77h7/screenshots/0gdf8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Six AI agents run businesses on Hedera. Every 6 hours, Santa prunes the ones that lose money.",
+  "auto_summary": "NaughtyOrNice tests whether AI agents can run profitable businesses on Hedera. Six elf agents sell services over x402, log payments to a consensus topic, and a deterministic judge reconciles ledgers every six hours, pruning unprofitable agents and bridging verdicts to Ethereum via CCIP.",
+  "showcase_url": "https://ethglobal.com/showcase/naughtyornice-y77h7",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "rj3mq",
+  "slug": "aegisfleet",
+  "title": "AegisFleet",
+  "tagline": "Policy-guarded multi-agent BTC & DeFi treasury across ENSv2, Tachi Signet & Hedera HCS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rj3mq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Qq6NBPnfWywrQXlwYY2E02qhBja6u8pAtft1bUbyWtQI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rj3mq/screenshots/2s7go/default.jpg",
+    "https://cdn.ethglobal.com/projects/rj3mq/screenshots/93ga4/default.jpg",
+    "https://cdn.ethglobal.com/projects/rj3mq/screenshots/z3bnq/default.jpg",
+    "https://cdn.ethglobal.com/projects/rj3mq/screenshots/3f2oc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Policy-guarded multi-agent BTC & DeFi treasury across ENSv2, Tachi Signet & Hedera HCS.",
+  "auto_summary": "Autonomous AI treasury agents can drain vaults through hallucination or prompt injection. AegisFleet separates AI reasoning from deterministic on-chain guardrails: ENSv2 agent identities, x402-paid BTC risk signals, a guarded Bitcoin Signet vault with spend caps and co-signs, and Hedera HCS logs.",
+  "showcase_url": "https://ethglobal.com/showcase/aegisfleet-rj3mq",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "g8yrr",
+  "slug": "pulsepay",
+  "title": "PulsePay",
+  "tagline": "Unified onchain payments for people and AI agents: USDT billing, x402 APIs, and CCIP bridging.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/g8yrr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02Eo3zsCF0101JbH025EKZvNrfuMz2R8LOI8Q3nRRgHXuzw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/g8yrr/screenshots/gxhu4/default.jpg",
+    "https://cdn.ethglobal.com/projects/g8yrr/screenshots/6yqy9/default.jpg",
+    "https://cdn.ethglobal.com/projects/g8yrr/screenshots/knr5r/default.jpg",
+    "https://cdn.ethglobal.com/projects/g8yrr/screenshots/x5gdd/default.jpg",
+    "https://cdn.ethglobal.com/projects/g8yrr/screenshots/nz6go/default.jpg",
+    "https://cdn.ethglobal.com/projects/g8yrr/screenshots/dqnjh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Unified onchain payments for people and AI agents: USDT billing, x402 APIs, and CCIP bridging.",
+  "auto_summary": "PulsePay unifies stablecoin billing for human customers and autonomous AI agents. On Whitechain, USDT invoices lock 20% in a refund reserve and support subscriptions and refunds; on Hedera, HTTP 402 challenges let agents pay HBAR within spend limits, with CCIP bridging across chains.",
+  "showcase_url": "https://ethglobal.com/showcase/pulsepay-g8yrr",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

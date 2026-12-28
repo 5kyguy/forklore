@@ -1,0 +1,26 @@
+{
+  "id": "rs87a",
+  "slug": "agent-black-box",
+  "title": "Agent Black Box",
+  "tagline": "A flight recorder for AI trading agents: claims priced twice, anchored on-chain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rs87a/banner/default.jpg",
+  "video_url": "https://stream.mux.com/MJdvPvPotBJnU1LIfuslKdFpNBH3lr2tpfhdpzWgESc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rs87a/screenshots/wqoyv/default.jpg",
+    "https://cdn.ethglobal.com/projects/rs87a/screenshots/quar5/default.jpg",
+    "https://cdn.ethglobal.com/projects/rs87a/screenshots/bte2g/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/youli098/agent-blackbox",
+  "finalist": false,
+  "description": "A flight recorder for AI trading agents: claims priced twice, anchored on-chain.",
+  "auto_summary": "Trading agents self-report performance with no neutral record to check claims. Agent Black Box prices each intent twice from public on-chain state, at chosen and best fee tiers, separating execution drag from real depth cost. Verdicts are hash-chained, Merkle-anchored to Hedera, with ENS identity.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-black-box-rs87a",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

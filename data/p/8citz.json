@@ -1,0 +1,28 @@
+{
+  "id": "8citz",
+  "slug": "paidx",
+  "title": "PaidX",
+  "tagline": "Non-custodial NFC retail POS, ENS P2P payments, and MCP AI-agent wallet on Ethereum & Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8citz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/MfWF1ybRgt8arALssx4H52wLGk01IZB9n01JOaKOC8fLA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8citz/screenshots/ucte1/default.jpg",
+    "https://cdn.ethglobal.com/projects/8citz/screenshots/qvimf/default.jpg",
+    "https://cdn.ethglobal.com/projects/8citz/screenshots/1bfjd/default.jpg",
+    "https://cdn.ethglobal.com/projects/8citz/screenshots/2aiub/default.jpg",
+    "https://cdn.ethglobal.com/projects/8citz/screenshots/rzsu8/default.jpg",
+    "https://cdn.ethglobal.com/projects/8citz/screenshots/0bsv8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Non-custodial NFC retail POS, ENS P2P payments, and MCP AI-agent wallet on Ethereum & Hedera.",
+  "auto_summary": "PaidX links ESP32 NFC retail terminals, ENS peer-to-peer transfers, and an MCP AI-agent wallet. Salted card UIDs are hashed on-chain via CardRegistry, and EIP-7702 accounts with EIP-3009 enable gasless USDC settlement. Agents pay on Hedera via x402 with passkeys, MPC signing, and HCS audit logs.",
+  "showcase_url": "https://ethglobal.com/showcase/paidx-8citz",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

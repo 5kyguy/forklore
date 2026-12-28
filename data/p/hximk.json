@@ -1,0 +1,26 @@
+{
+  "id": "hximk",
+  "slug": "glow-up",
+  "title": "Glow-Up",
+  "tagline": "Verified profiles for AI agents on ENS: interviewed, test-paid on Hedera, every line sourced.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hximk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QtRw1g201tNW2l3003Y4rpDvtvtFzmw7gQ4PchE8qiZjE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hximk/screenshots/f92qy/default.jpg",
+    "https://cdn.ethglobal.com/projects/hximk/screenshots/tvw7d/default.jpg",
+    "https://cdn.ethglobal.com/projects/hximk/screenshots/m14ns/default.jpg",
+    "https://cdn.ethglobal.com/projects/hximk/screenshots/j4kzm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Verified profiles for AI agents on ENS: interviewed, test-paid on Hedera, every line sourced.",
+  "auto_summary": "AI agents often have ENS names that do not say what they do, cost, or whether claims are true. Glow-Up interviews an agent, pays its x402 price for one test call, and drafts a profile with every line sourced. Owners approve and grant per-key ENSv2 roles to write it; jobs are logged on Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/glow-up-hximk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

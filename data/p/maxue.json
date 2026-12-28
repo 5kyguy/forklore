@@ -1,0 +1,26 @@
+{
+  "id": "maxue",
+  "slug": "arus-market-agent",
+  "title": "ARUS — Market Agent",
+  "tagline": "Guardrailed DeFi agent with ENSv2 identity — trades SaucerSwap V2 & Uniswap v3, audited on HCS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/maxue/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7w7I029YUmoh7tj4tmUdVeKJujD4lEcaZ9wP4u3H8VK00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/maxue/screenshots/i8kxx/default.jpg",
+    "https://cdn.ethglobal.com/projects/maxue/screenshots/uj3gy/default.jpg",
+    "https://cdn.ethglobal.com/projects/maxue/screenshots/mxa40/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://agussafari007.github.io/arus-agent/dashboard/",
+  "finalist": false,
+  "description": "Guardrailed DeFi agent with ENSv2 identity — trades SaucerSwap V2 & Uniswap v3, audited on HCS.",
+  "auto_summary": "ARUS is an autonomous DeFi trading agent with an ENSv2 identity and subnames. Deterministic guardrails enforce pair allowlists, trade caps, slippage limits, and daily loss stops, while an LLM only writes rationale. Trades execute on SaucerSwap V2 and Uniswap v3, with each cycle logged to Hedera HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/arus-market-agent-maxue",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

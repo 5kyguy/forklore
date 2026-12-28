@@ -1,0 +1,34 @@
+{
+  "id": "gjfsu",
+  "slug": "pinsbot",
+  "title": "Pinsbot",
+  "tagline": "Democratizing Market Making and Trading The Tweet Via a speed-first X agent for decentralized perps.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gjfsu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XyszKt7cZCOsBzSDtyHCL00E7LQugCeOMh81v01ryRpZk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gjfsu/screenshots/0hwp9/default.jpg",
+    "https://cdn.ethglobal.com/projects/gjfsu/screenshots/ihqwr/default.jpg",
+    "https://cdn.ethglobal.com/projects/gjfsu/screenshots/1v19v/default.jpg",
+    "https://cdn.ethglobal.com/projects/gjfsu/screenshots/u0z0i/default.jpg",
+    "https://cdn.ethglobal.com/projects/gjfsu/screenshots/07voy/default.jpg",
+    "https://cdn.ethglobal.com/projects/gjfsu/screenshots/2yj1f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Democratizing Market Making and Trading The Tweet Via a speed-first X agent for decentralized perps.",
+  "auto_summary": "Pinsbot is an X agent for decentralized perpetual markets: users tag @pinsbot under a tweet to open or close long and short positions via market or limit orders. A Rust engine parses commands and executes through PopDEX, while automated strategies let retail users join market making.",
+  "showcase_url": "https://ethglobal.com/showcase/pinsbot-gjfsu",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

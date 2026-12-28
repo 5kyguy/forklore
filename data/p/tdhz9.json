@@ -1,0 +1,29 @@
+{
+  "id": "tdhz9",
+  "slug": "satya",
+  "title": "Satya",
+  "tagline": "Check if a website or a person is real, with proofs anyone can verify, not a company's word",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tdhz9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/T8EuOjx026zNQuzpCA01qo8Y02eOs5WZR3YFnia602NT6YY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tdhz9/screenshots/qd4yt/default.jpg",
+    "https://cdn.ethglobal.com/projects/tdhz9/screenshots/84kvk/default.jpg",
+    "https://cdn.ethglobal.com/projects/tdhz9/screenshots/b3955/default.jpg",
+    "https://cdn.ethglobal.com/projects/tdhz9/screenshots/z3tp0/default.jpg",
+    "https://cdn.ethglobal.com/projects/tdhz9/screenshots/aiuci/default.jpg",
+    "https://cdn.ethglobal.com/projects/tdhz9/screenshots/hiwao/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/coolcoolercoolestkid/satya",
+  "finalist": false,
+  "description": "Check if a website or a person is real, with proofs anyone can verify, not a company's word",
+  "auto_summary": "Satya and Aletheia replace centralized scam scores with checks anyone can reproduce: a browser extension gathers domain signals, verifies hashed Arkiv blocklists and runs in-browser AI-text detection, while Aletheia uses Groth16 zero-knowledge proofs to verify claims without exposing data.",
+  "showcase_url": "https://ethglobal.com/showcase/satya-tdhz9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

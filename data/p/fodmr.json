@@ -1,0 +1,28 @@
+{
+  "id": "fodmr",
+  "slug": "rover-hire",
+  "title": "Rover Hire",
+  "tagline": "Rover for Hire :Claude can think, but it has no wheels and no eyes. So it rents some.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fodmr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/hCVHf02facZ4PrGO2ydmixBzS02hs7JqwU01oreJ2CSyDY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fodmr/screenshots/hph4t/default.jpg",
+    "https://cdn.ethglobal.com/projects/fodmr/screenshots/yxkdj/default.jpg",
+    "https://cdn.ethglobal.com/projects/fodmr/screenshots/cwg1a/default.jpg",
+    "https://cdn.ethglobal.com/projects/fodmr/screenshots/3ot14/default.jpg",
+    "https://cdn.ethglobal.com/projects/fodmr/screenshots/io0zu/default.jpg",
+    "https://cdn.ethglobal.com/projects/fodmr/screenshots/8a5zc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Rover for Hire :Claude can think, but it has no wheels and no eyes. So it rents some.",
+  "auto_summary": "Claude lacks sensors and mobility, so Rover Hire lets it discover, negotiate with, and pay a camera rover to inspect a parcel. Hedera handles registry, negotiation, and x402 USDC payments, while 0G verifies vision decisions in a TEE and stores mission evidence before each move or photo.",
+  "showcase_url": "https://ethglobal.com/showcase/rover-hire-fodmr",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

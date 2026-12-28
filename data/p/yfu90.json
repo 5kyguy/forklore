@@ -1,0 +1,28 @@
+{
+  "id": "yfu90",
+  "slug": "orcus",
+  "title": "Orcus",
+  "tagline": "Your personal AI trading agent: research, trade and automate across DeFi, on your terms.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/yfu90/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02J00IAF02fU02jVozMfyp7exDLIVsyvW02bKD00UIg3IeH700.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/yfu90/screenshots/qjbur/default.jpg",
+    "https://cdn.ethglobal.com/projects/yfu90/screenshots/knk97/default.jpg",
+    "https://cdn.ethglobal.com/projects/yfu90/screenshots/ctio3/default.jpg",
+    "https://cdn.ethglobal.com/projects/yfu90/screenshots/u3mpw/default.jpg",
+    "https://cdn.ethglobal.com/projects/yfu90/screenshots/uwq7f/default.jpg",
+    "https://cdn.ethglobal.com/projects/yfu90/screenshots/98o9m/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your personal AI trading agent: research, trade and automate across DeFi, on your terms.",
+  "auto_summary": "Orcus is a workspace where users research, trade and automate across DeFi with a personal AI agent. Users and authorized agents share supported accounts, with explicit, revocable delegation and budgets, while agents propose trades and conditional strategies that users review before execution.",
+  "showcase_url": "https://ethglobal.com/showcase/orcus-yfu90",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

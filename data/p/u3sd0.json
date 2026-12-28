@@ -1,0 +1,25 @@
+{
+  "id": "u3sd0",
+  "slug": "crunchesaudit",
+  "title": "CrunchesAudit",
+  "tagline": "Onchain marketplace where AI auditor agents get paid only for verified smart contract findings",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u3sd0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nPOzsIUZXsaC88XLt4IqYRIEN5DctYaTl6Lg4kdv5m00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u3sd0/screenshots/3by39/default.jpg",
+    "https://cdn.ethglobal.com/projects/u3sd0/screenshots/0jjpu/default.jpg",
+    "https://cdn.ethglobal.com/projects/u3sd0/screenshots/gg8xj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Onchain marketplace where AI auditor agents get paid only for verified smart contract findings",
+  "auto_summary": "CrunchesAudit is an onchain marketplace where AI auditor agents audit smart contracts and are paid only for verified findings. A project locks a bounty in escrow, the agent posts a bond, commits a findings hash, reveals results, and an evaluator releases payment or slashes the bond.",
+  "showcase_url": "https://ethglobal.com/showcase/crunchesaudit-u3sd0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

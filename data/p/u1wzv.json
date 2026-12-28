@@ -1,0 +1,27 @@
+{
+  "id": "u1wzv",
+  "slug": "freshmarket",
+  "title": "FreshMarket",
+  "tagline": "Second-hand marketplace: listings owned on Arkiv, USDT checkout on Whitechain, ENS seller names",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u1wzv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01Gh3yTT1EsVKETMc134KKtKkQfgz02KD02WcvZpCyIKys.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u1wzv/screenshots/agpgy/default.jpg",
+    "https://cdn.ethglobal.com/projects/u1wzv/screenshots/ogbmw/default.jpg",
+    "https://cdn.ethglobal.com/projects/u1wzv/screenshots/162pc/default.jpg",
+    "https://cdn.ethglobal.com/projects/u1wzv/screenshots/adq13/default.jpg",
+    "https://cdn.ethglobal.com/projects/u1wzv/screenshots/92p3q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Second-hand marketplace: listings owned on Arkiv, USDT checkout on Whitechain, ENS seller names",
+  "auto_summary": "FreshMarket is a second-hand marketplace where sellers own listings on Arkiv, buyers pay USDT through a Whitechain escrow contract, and ENS subnames identify sellers. Buyer-owned reviews stored on Arkiv count only when tied to a verified FreshPay order, filtering out fake feedback.",
+  "showcase_url": "https://ethglobal.com/showcase/freshmarket-u1wzv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

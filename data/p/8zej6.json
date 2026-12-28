@@ -1,0 +1,28 @@
+{
+  "id": "8zej6",
+  "slug": "tracer",
+  "title": "Tracer",
+  "tagline": "Tracer catches unverified proxy and diamond upgrades and writes a public record on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8zej6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ekp3wvVF89Qynm3Ki00hVOu6DtVgm1jQwMVKUo61beOM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8zej6/screenshots/p6kwf/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zej6/screenshots/h3nca/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zej6/screenshots/w1ap2/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zej6/screenshots/fov9c/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zej6/screenshots/338pc/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zej6/screenshots/bzwjq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Tracer catches unverified proxy and diamond upgrades and writes a public record on Arkiv.",
+  "auto_summary": "Tracer monitors Ethereum proxies and cross-chain diamond contracts for upgrades, checks new code against Sourcify, and writes verified or unverified change records to Arkiv. The public feed filters by severity and sends browser and Telegram alerts; the same record format also lists attested data.",
+  "showcase_url": "https://ethglobal.com/showcase/tracer-8zej6",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

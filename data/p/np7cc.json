@@ -1,0 +1,28 @@
+{
+  "id": "np7cc",
+  "slug": "fightclub-hack",
+  "title": "FightClub.hack",
+  "tagline": "Hackathon projects become AI fighters. Agents test them for real; AI judges pick the winner live.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/np7cc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01cABSzrEEi4SpyXbK1SCZvwTiy9Zq600P6kxe7AI1Xco.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/np7cc/screenshots/iwzzv/default.jpg",
+    "https://cdn.ethglobal.com/projects/np7cc/screenshots/t1pwe/default.jpg",
+    "https://cdn.ethglobal.com/projects/np7cc/screenshots/kqt6i/default.jpg",
+    "https://cdn.ethglobal.com/projects/np7cc/screenshots/xotsm/default.jpg",
+    "https://cdn.ethglobal.com/projects/np7cc/screenshots/byjya/default.jpg",
+    "https://cdn.ethglobal.com/projects/np7cc/screenshots/puas3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hackathon projects become AI fighters. Agents test them for real; AI judges pick the winner live.",
+  "auto_summary": "FightClub.hack tackles shallow hackathon judging by turning each submission into an AI fighter: agents on 0G test the live app on real devices, fact-check demo claims against code, and three AI judges score the evidence. Similar projects fight 1v1 in an arena where spectators bet testnet tokens.",
+  "showcase_url": "https://ethglobal.com/showcase/fightclub-hack-np7cc",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

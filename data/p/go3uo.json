@@ -1,0 +1,25 @@
+{
+  "id": "go3uo",
+  "slug": "teammate-finder",
+  "title": "teammate-finder",
+  "tagline": "Post who you are and who you need. Posts vanish after 24h, so every teammate is still looking.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/go3uo/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/go3uo/screenshots/6ep4j/default.jpg",
+    "https://cdn.ethglobal.com/projects/go3uo/screenshots/2hxae/default.jpg",
+    "https://cdn.ethglobal.com/projects/go3uo/screenshots/uyfhx/default.jpg",
+    "https://cdn.ethglobal.com/projects/go3uo/screenshots/s2a33/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Post who you are and who you need. Posts vanish after 24h, so every teammate is still looking.",
+  "auto_summary": "Teamfinder is a hackathon teammate board where attendees post their role, skills and needed role, then filter or search by skill and copy contact details. Posts expire after 24 hours via MongoDB TTL, and wallet signatures ensure only authors can delete their listings. No signup is needed.",
+  "showcase_url": "https://ethglobal.com/showcase/teammate-finder-go3uo",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

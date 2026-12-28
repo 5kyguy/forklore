@@ -1,0 +1,28 @@
+{
+  "id": "gd9xs",
+  "slug": "crash-test",
+  "title": "Crash Test",
+  "tagline": "Catches AI trades on Hedera that break no rule but were caused by a lie, and pays whoever proves it.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gd9xs/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HooNttCDeKJ2SCqOxrbkvHwzjmKyIYgARD00bNd68Itc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gd9xs/screenshots/2ihka/default.jpg",
+    "https://cdn.ethglobal.com/projects/gd9xs/screenshots/9m12v/default.jpg",
+    "https://cdn.ethglobal.com/projects/gd9xs/screenshots/85562/default.jpg",
+    "https://cdn.ethglobal.com/projects/gd9xs/screenshots/n4m8i/default.jpg",
+    "https://cdn.ethglobal.com/projects/gd9xs/screenshots/gqcki/default.jpg",
+    "https://cdn.ethglobal.com/projects/gd9xs/screenshots/998my/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Catches AI trades on Hedera that break no rule but were caused by a lie, and pays whoever proves it.",
+  "auto_summary": "Crash Test catches AI trading agents on Hedera whose trades follow every rule but were steered by a lie. Trades wait five minutes; anyone can name the suspected message, and a referee replays the decision without it three times. If the trade disappears, the escrow cancels it and pays the challenger.",
+  "showcase_url": "https://ethglobal.com/showcase/crash-test-gd9xs",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

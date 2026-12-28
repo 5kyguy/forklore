@@ -1,0 +1,28 @@
+{
+  "id": "uepfv",
+  "slug": "q-squad",
+  "title": "Q-Squad",
+  "tagline": "A squad of AI agents your agent hires by ENS name for a post-quantum analysis and mitigation plan",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uepfv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02Bt5ZoH8mkJb9EoqRlX5KeisBAjGcqPnnluPeEaa3Yc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uepfv/screenshots/y4whx/default.jpg",
+    "https://cdn.ethglobal.com/projects/uepfv/screenshots/089az/default.jpg",
+    "https://cdn.ethglobal.com/projects/uepfv/screenshots/i089w/default.jpg",
+    "https://cdn.ethglobal.com/projects/uepfv/screenshots/5mdrm/default.jpg",
+    "https://cdn.ethglobal.com/projects/uepfv/screenshots/8f49q/default.jpg",
+    "https://cdn.ethglobal.com/projects/uepfv/screenshots/8ddtk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A squad of AI agents your agent hires by ENS name for a post-quantum analysis and mitigation plan",
+  "auto_summary": "Q-Squad lets an AI agent hire specialist agents by ENS name to assess post-quantum exposure. It resolves q-squad.eth, pays in USDC via x402, and gets a signed analysis and mitigation plan verified against ENS-published keys. The owner controls specialists and treasury payouts via ENS.",
+  "showcase_url": "https://ethglobal.com/showcase/q-squad-uepfv",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

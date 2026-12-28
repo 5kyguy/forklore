@@ -1,0 +1,27 @@
+{
+  "id": "3f3iq",
+  "slug": "binstep",
+  "title": "BinStep",
+  "tagline": "Shaped, auto-managed liquidity bins on Uniswap v4, with private wallet reads through Anon-RPC",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3f3iq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/MaEDOzuQCFT024QAgpM4Iax34TurYElFTPXBpTj3P3EU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3f3iq/screenshots/z53fp/default.jpg",
+    "https://cdn.ethglobal.com/projects/3f3iq/screenshots/un4dq/default.jpg",
+    "https://cdn.ethglobal.com/projects/3f3iq/screenshots/ue2o9/default.jpg",
+    "https://cdn.ethglobal.com/projects/3f3iq/screenshots/t10nn/default.jpg",
+    "https://cdn.ethglobal.com/projects/3f3iq/screenshots/nojwx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Shaped, auto-managed liquidity bins on Uniswap v4, with private wallet reads through Anon-RPC",
+  "auto_summary": "BinStep lets Uniswap v4 LPs spread one deposit across up to 32 narrow bins in Spot, Curve, or Bid-Ask shapes, reducing manual range management. A hook raises swap fees with volatility, and an optional keeper compounds fees and rebalances out-of-range positions; wallet reads use Anon-RPC.",
+  "showcase_url": "https://ethglobal.com/showcase/binstep-3f3iq",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

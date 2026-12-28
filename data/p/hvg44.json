@@ -1,0 +1,28 @@
+{
+  "id": "hvg44",
+  "slug": "agroplaza",
+  "title": "AgroPlaza",
+  "tagline": "AI agent that runs a farm supplier's harvest credit desk on Hedera, within on-chain limits",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hvg44/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BGxL7801f5vdexvUjBOL4JaHKdpX2vVSHlnhaGpAYdPU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hvg44/screenshots/1rss4/default.jpg",
+    "https://cdn.ethglobal.com/projects/hvg44/screenshots/ff9g6/default.jpg",
+    "https://cdn.ethglobal.com/projects/hvg44/screenshots/ryu9b/default.jpg",
+    "https://cdn.ethglobal.com/projects/hvg44/screenshots/s90eo/default.jpg",
+    "https://cdn.ethglobal.com/projects/hvg44/screenshots/ecp8q/default.jpg",
+    "https://cdn.ethglobal.com/projects/hvg44/screenshots/8fudg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agent that runs a farm supplier's harvest credit desk on Hedera, within on-chain limits",
+  "auto_summary": "AgroPlaza gives rural Bolivian farm suppliers an on-chain harvest credit desk on Hedera, replacing informal lending with grain-denominated promises and fixed terms. An AI agent sets credit within contract-enforced caps, logs decisions to HCS, and requires owner approval above limits.",
+  "showcase_url": "https://ethglobal.com/showcase/agroplaza-hvg44",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

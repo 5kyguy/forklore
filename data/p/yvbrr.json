@@ -1,0 +1,35 @@
+{
+  "id": "yvbrr",
+  "slug": "epitropos",
+  "title": "Epitropos",
+  "tagline": "x402 escrow on Hedera: sellers get paid only if the answer holds. Otherwise the refund fires itself.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/yvbrr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/TwHP6400zuFFjhc5YQbAJbFSCpRqWwJHobUoVPz72IyE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/yvbrr/screenshots/hh6e5/default.jpg",
+    "https://cdn.ethglobal.com/projects/yvbrr/screenshots/yn64y/default.jpg",
+    "https://cdn.ethglobal.com/projects/yvbrr/screenshots/8644v/default.jpg",
+    "https://cdn.ethglobal.com/projects/yvbrr/screenshots/7fc1v/default.jpg",
+    "https://cdn.ethglobal.com/projects/yvbrr/screenshots/xytpf/default.jpg",
+    "https://cdn.ethglobal.com/projects/yvbrr/screenshots/zjsgi/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "com Loading demo Epitropos Agentic Markets Hedera",
+      "placement": "2nd place",
+      "title": "Most Profitable Agent Tachi 3rd place — Best Agentic App on Bitcoin with Tachi Dates Dec 3–10, 2026 Format Online Category Payments & Settlement Website epitropos.0xprabal.com Source alienx5499/Epitropos Share More projects Partner with ETHGlobal At a glance x402 payments have no dispute step, so buyers lose funds when a seller returns stale or wrong data. Epitropos holds payment in a Hedera escrow with a scheduled refund, checks the answer against ENS-published terms, then pays the seller on pass or lets the refund execute automatically on fail. Live website Built from scratch MIT open source Project stack Protocols & networks ENS Hedera Tachi Bitcoin Ethereum Hedera Scheduled Transactions Hedera Consensus Service Codebase DNA TypeScript 92% CSS 7% Solidity 1% Contracts & Web3 Foundry x402 Hiero SDK viem Hedera SDK WalletConnect ethers.js Frameworks & UI Next.js React.js ENSv2 Bun Zod Tachi HashPack AI & agents Groq Model Context Protocol Data & cloud PostgreSQL Neon Vercel Testing & tooling GitHub Actions AI tools used Claude Code Groq Description x402 escrow on Hedera: sellers get paid only if the answer holds. Otherwise the refund fires itself. Project overview When an AI agent pays a seller over x402 and gets back stale data, a wrong price or nothing at all, the money is gone. x402 has no dispute step, so the seller is paid whether it answered or not. Epitropos sits between the buyer agent and the seller. The buyer pays the Epitropos escrow on Hedera testnet. In the same moment, Epitropos creates a Hedera scheduled transaction that refunds the full price to the buyer at a fixed time. Then it calls the seller and checks the answer against the promise the seller published in its ENS name: which fields, how fresh, how fast. A pass deletes the scheduled refund and pays the seller, minus a 3% fee. A fail sends nothing: Hedera runs the refund by itself, even if my server is down. An AI judge can also cancel an answer that passes the rules but is clearly wrong, such as a price far off the market, and refund the buyer at once. Every verdict is written to an HCS topic, every finished escrow gets a receipt on Bitcoin Signet through Tachi, and sellers that keep failing are pruned and their record is written back to ENS. Epitropos is an agent with its own Hedera account: it earns its fee on passes and pays its own Hedera fees and AI inference, and its ledger shows both, with outside income counted only from accounts that are not mine. How it’s made TypeScript and Bun in a monorepo. The escrow rules are plain functions with no network code; adapters sit around them for Hedera, ENS, Tachi and Postgres (Neon). The web app and API are Next.js on Vercel. Hedera: buyers pay over x402 (exact scheme, hedera:testnet) through the x402.org facilitator. The escrow account then creates a ScheduleCreate transfer back to the buyer with an admin key, so it can be deleted before a payout. On a pass I delete the schedule first and pay the seller only after the delete succeeds; if the schedule already ran, the seller is not paid. Verdicts go to an HCS topic. A reconcile step reads the mirror node to book refunds Hedera ran on its own, the real fee of every transaction, and to finish payouts or refunds after a crash without paying twice. ENS: each seller publishes its terms as text records on Sepolia (agent-context, agent-endpoint[web] and an eth.epitropos.promise JSON record). Epitropos reads them before taking any payment, and mirrors each seller's reputation to eth.epitropos.reputation. A pruned seller gets a 424 before money moves. Tachi: a small Solidity contract on Bitcoin Signet stores one receipt per finished escrow (digest, verdict, AI decision hash) and reverts with AlreadyRecorded on a second write, so a verdict cannot be rewritten. The AI judge is a Groq model that sees the seller's terms and an independent reference rate and may only cancel while the schedule can still be deleted. Buyers can use the SDK, published on npm as @epitropos/sdk (createProtectedFetch), or a read-only MCP server. About 790 tests run in staged CI, including the Postgres store against a real database. The hacky part: the refund needs no running server at all. Once the schedule exists, Hedera is the one holding the promise. Show more Related projects Browse all showcase projects Receipt A drop-in x402 facilitator that pays the seller only if the response passes the buyer's checks ETHOnline 2026 vet402 Your agent pays once. When the answer goes missing, the seller's deposit on Arc pays it back. ETHGlobal Mumbai Held x402 payments that land in escrow, not the seller, until the buyer has read what they bought. ETHOnline 2026 Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "x402 escrow on Hedera: sellers get paid only if the answer holds. Otherwise the refund fires itself.",
+  "auto_summary": "x402 payments have no dispute step, so buyers lose funds when a seller returns stale or wrong data. Epitropos holds payment in a Hedera escrow with a scheduled refund, checks the answer against ENS-published terms, then pays the seller on pass or lets the refund execute automatically on fail.",
+  "showcase_url": "https://ethglobal.com/showcase/epitropos-yvbrr",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

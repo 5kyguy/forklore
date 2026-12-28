@@ -1,0 +1,28 @@
+{
+  "id": "4o5mr",
+  "slug": "lori",
+  "title": "LORI",
+  "tagline": "A self-hosted AI workspace for teams, powered by 0G Compute.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4o5mr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/3cjBnsXXz7SKOG19TvYDEvt2kmbn01aeP1kXM400Mozqs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4o5mr/screenshots/8s6jk/default.jpg",
+    "https://cdn.ethglobal.com/projects/4o5mr/screenshots/0scfb/default.jpg",
+    "https://cdn.ethglobal.com/projects/4o5mr/screenshots/jpmv3/default.jpg",
+    "https://cdn.ethglobal.com/projects/4o5mr/screenshots/qhqi0/default.jpg",
+    "https://cdn.ethglobal.com/projects/4o5mr/screenshots/ipdvf/default.jpg",
+    "https://cdn.ethglobal.com/projects/4o5mr/screenshots/tjjrk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A self-hosted AI workspace for teams, powered by 0G Compute.",
+  "auto_summary": "Lori is a self-hosted AI workspace for teams that unifies research, document creation, and coding agents. Administrators manage users, teams, models, and tools, while a configurable provider system connects 0G Compute via its OpenAI-compatible inference interface for decentralized AI.",
+  "showcase_url": "https://ethglobal.com/showcase/lori-4o5mr",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

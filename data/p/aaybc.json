@@ -1,0 +1,26 @@
+{
+  "id": "aaybc",
+  "slug": "payper",
+  "title": "Payper",
+  "tagline": "AI usage billing with x402 payments and verified Hedera settlement.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/aaybc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/0201WUi02aTG02MhVgYUUiEMXVJ7SKlOnvZ00Zf4eyYgxzRw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/aaybc/screenshots/py6jr/default.jpg",
+    "https://cdn.ethglobal.com/projects/aaybc/screenshots/evzz2/default.jpg",
+    "https://cdn.ethglobal.com/projects/aaybc/screenshots/yga4v/default.jpg",
+    "https://cdn.ethglobal.com/projects/aaybc/screenshots/s02dy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI usage billing with x402 payments and verified Hedera settlement.",
+  "auto_summary": "Payper is a usage-based payment gateway for AI services. It measures actual input and output tokens via Groq, invoices the exact amount, and keeps each response private until an x402 payment on Hedera is verified and settled, then unlocks it. It also tracks invoices and blocks duplicate payments.",
+  "showcase_url": "https://ethglobal.com/showcase/payper-aaybc",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

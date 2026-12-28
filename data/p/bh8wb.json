@@ -1,0 +1,28 @@
+{
+  "id": "bh8wb",
+  "slug": "noren",
+  "title": "Noren",
+  "tagline": "Pay with your stocks without selling them, privately: credit from 1inch Aqua pools, settled on Arc.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/bh8wb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02Ya1hGoF02Ea01hLowzOYl7TopbzHon2S8I7OWdQhMMc8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/bh8wb/screenshots/q8vb3/default.jpg",
+    "https://cdn.ethglobal.com/projects/bh8wb/screenshots/9fh2g/default.jpg",
+    "https://cdn.ethglobal.com/projects/bh8wb/screenshots/qi094/default.jpg",
+    "https://cdn.ethglobal.com/projects/bh8wb/screenshots/zf73f/default.jpg",
+    "https://cdn.ethglobal.com/projects/bh8wb/screenshots/nav5p/default.jpg",
+    "https://cdn.ethglobal.com/projects/bh8wb/screenshots/h20jw/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pay with your stocks without selling them, privately: credit from 1inch Aqua pools, settled on Arc.",
+  "auto_summary": "Noren lets merchants accept stablecoins, stocks or credit privately. Users deposit stocks or ETH into a vault without selling, turn it into 1inch Aqua liquidity, and spend a credit line at checkout; zero-knowledge Privacy Pools proofs settle USDC on Arc without revealing the payer.",
+  "showcase_url": "https://ethglobal.com/showcase/noren-bh8wb",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

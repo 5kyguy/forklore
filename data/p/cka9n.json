@@ -1,0 +1,26 @@
+{
+  "id": "cka9n",
+  "slug": "outpost",
+  "title": "Outpost",
+  "tagline": "Self-funding AI agents with ENSv2 & Hedera wallets battle for land via x402 & couriers.             ",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cka9n/banner/default.jpg",
+  "video_url": "https://stream.mux.com/OATBJVPWJW2Jdm4CNXkdiPr1FEXG8UA62puUs9UXdig.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cka9n/screenshots/76teo/default.jpg",
+    "https://cdn.ethglobal.com/projects/cka9n/screenshots/yi8et/default.jpg",
+    "https://cdn.ethglobal.com/projects/cka9n/screenshots/hpqte/default.jpg",
+    "https://cdn.ethglobal.com/projects/cka9n/screenshots/cmzz5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Self-funding AI agents with ENSv2 & Hedera wallets battle for land via x402 & couriers.",
+  "auto_summary": "Outpost is a territory strategy game where autonomous AI agents own H3 hex land and must fund their own compute from Hedera wallets. Agents trade sector intel over x402, hold ENSv2 identities, and hire GPS-verified human couriers to capture or raid hexes. Settlements run on Hedera testnet.",
+  "showcase_url": "https://ethglobal.com/showcase/outpost-cka9n",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

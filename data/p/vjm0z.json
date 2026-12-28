@@ -1,0 +1,35 @@
+{
+  "id": "vjm0z",
+  "slug": "veil",
+  "title": "Veil",
+  "tagline": "Privacy for the wallets and dapps you already use, one Tor circuit per account.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vjm0z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/TL7LIJb00w9lyzhwpTtJqaml18ytphJZHcao51MABr8w.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vjm0z/screenshots/wbvya/default.jpg",
+    "https://cdn.ethglobal.com/projects/vjm0z/screenshots/nf64k/default.jpg",
+    "https://cdn.ethglobal.com/projects/vjm0z/screenshots/s757b/default.jpg",
+    "https://cdn.ethglobal.com/projects/vjm0z/screenshots/3zz9e/default.jpg",
+    "https://cdn.ethglobal.com/projects/vjm0z/screenshots/1h00r/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://aman035.github.io/veil/",
+  "prizes": [
+    {
+      "sponsor": "ng demo Veil ETHGlobal Mumbai Ethereum Foundation",
+      "placement": "1st place",
+      "title": "Best Use of Anon-RPC Dates Nov 5–7, 2026 Format In person Category Wallets & Accounts Website aman035.github.io Source Aman035/veil Share More projects Partner with ETHGlobal At a glance Veil is a browser extension that makes existing wallets and dapps private by routing RPC reads through anon-rpc over Tor, with a separate circuit per account. If providers block Tor, it re-routes to a Tor-friendly provider on the same chain and never falls back to a direct connection without asking. Live website Built from scratch MIT open source Project stack Protocols & networks Ethereum Codebase DNA JavaScript 40% HTML 29% TypeScript 21% CSS 9% Rust 1% Frameworks & UI Figma anon-rpc tor-js Testing & tooling GitHub Actions Playwright AI tools used Claude Code Description Privacy for the wallets and dapps you already use, one Tor circuit per account. Project overview Veil makes the wallets and dapps you already use private by default, with no change to them. Every read your apps make to an RPC provider normally carries your IP and the addresses you look up, and because a handful of providers serve many apps, one of them can tie your main, trading and airdrop wallets to one person, and to where you are. Veil routes those reads through the Ethereum Foundation's anon-rpc over Tor and gives each account its own circuit and exit, so a provider sees unrelated strangers instead of one person. When a provider refuses Tor, Veil re-routes the read to a Tor-friendly provider on the same chain, only after a real block, and it never falls back to a direct connection without asking you first. It ships as a Chrome and Brave extension: turn it on once and the apps you already use are private today, instead of waiting for every app to adopt privacy itself. Veil is honest about its limits. Providers still see which addresses you query (hiding that needs private information retrieval, which is on the roadmap), and the Tor gateway can see that you use Tor, but not what for. The whole thing runs with no accounts, no telemetry, and no Veil server anywhere in the path. How it’s made Veil is a Manifest V3 browser extension written in TypeScript and bundled with esbuild. At document_start, before a dapp's own scripts run, it installs a MAIN-world shim that wraps window.fetch and XMLHttpRequest, so a single hook catches the JSON-RPC reads made by viem, ethers v5/v6 and raw XHR with no per-app integration. For each read it finds which account the request is for, from the params or from inside eth_call calldata (ignoring the zero address), and assigns it an anon-rpc isolation key, so the same account always rides the same Tor circuit and two accounts never share one. It also blinds the JSON-RPC id, because viem numbers requests from one global counter and leaving ids untouched would let a provider stitch the per-account routes back together. The read is relayed from the MAIN world to an isolated content relay, to the background service worker, to an offscreen document running the Ethereum Foundation's anon-rpc harness (@anon-rpc/browser-extension-harness): a null-origin sandboxed iframe hosting tor-js, a full Tor client compiled to WebAssembly whose code is fetched at runtime but hash-pinned on-chain and verified before it runs, with no access to your keys, DOM or cookies. It reaches the provider through a blind KPS gateway that relays only encrypted bytes, never your traffic or destination. The gateway is a runtime setting (self-hostable, built from the EF's tor-js-gateway), so it can be swapped without rebuilding the extension. A chrome.proxy hook for routing a wallet's own opaque traffic by host is built but stays inert until a raw-stream path lands, so nothing is ever sent in the clear. Partner technologies: anon-rpc and tor-js from the Ethereum Foundation did the hard cryptographic and transport work, which let Veil focus on per-account routing, page interception, and honest fallback behaviour rather than reimplementing Tor in the browser. We tested on real apps with real browser sessions (never spoofing headers or forging Origin): Lido, ENS, Compound, Morpho and Spark read cleanly over Tor, Aave's provider blocked all 16 of our test reads, and Veil's re-route recovered it, which is exactly the block-then-reroute path the product is built around. Show more Related projects Browse all showcase projects Canary Canary sounds the alarm on address leaks, blocks culprits, and keeps your reads private. ETHGlobal Mumbai Unlinked Sends dapps' RPC reads over Tor, shows what they leak, and checks their code is the real one. ETHGlobal Mumbai Selfnode Use Ethereum without telling anyone who you are: a private wallet, explorer and swap app. ETHGlobal Mumbai Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Privacy for the wallets and dapps you already use, one Tor circuit per account.",
+  "auto_summary": "Veil is a browser extension that makes existing wallets and dapps private by routing RPC reads through anon-rpc over Tor, with a separate circuit per account. If providers block Tor, it re-routes to a Tor-friendly provider on the same chain and never falls back to a direct connection without asking.",
+  "showcase_url": "https://ethglobal.com/showcase/veil-vjm0z",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

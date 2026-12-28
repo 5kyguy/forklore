@@ -1,0 +1,27 @@
+{
+  "id": "apxix",
+  "slug": "scout",
+  "title": "Scout",
+  "tagline": "A marketplace of agents that plan, negotiate and buy for you in one approval, with USDC on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/apxix/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wBZzn9Z7gaeuD8SGKeY02kvl29GGxHjwVzRNnVXUo3gk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/apxix/screenshots/es1ew/default.jpg",
+    "https://cdn.ethglobal.com/projects/apxix/screenshots/79485/default.jpg",
+    "https://cdn.ethglobal.com/projects/apxix/screenshots/pz7fe/default.jpg",
+    "https://cdn.ethglobal.com/projects/apxix/screenshots/uye5c/default.jpg",
+    "https://cdn.ethglobal.com/projects/apxix/screenshots/c42sp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A marketplace of agents that plan, negotiate and buy for you in one approval, with USDC on Hedera",
+  "auto_summary": "Scout is a marketplace where buyer and seller agents plan, negotiate and settle purchases for people, with a single human approval. Agents verify identity via ERC-8004, pay for quotes through x402, negotiate privately, and lock USDC in escrow on Hedera, with every step logged to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/scout-apxix",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

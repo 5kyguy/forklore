@@ -1,0 +1,25 @@
+{
+  "id": "npwfk",
+  "slug": "afterkey",
+  "title": "AfterKey",
+  "tagline": "Release gate for ENS config: Chainlink CRE verifies, owner activates, Uniswap LP vaults enforce.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/npwfk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/GslcEawRtyG8PSvBBeHWauXPuUAbR3Wv00BYftPgFEU4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/npwfk/screenshots/iovbt/default.jpg",
+    "https://cdn.ethglobal.com/projects/npwfk/screenshots/it2y2/default.jpg",
+    "https://cdn.ethglobal.com/projects/npwfk/screenshots/rr7qz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Release gate for ENS config: Chainlink CRE verifies, owner activates, Uniswap LP vaults enforce.",
+  "auto_summary": "AfterKey is a release gate for shared ENS config that teams and AI agents read. A Chainlink CRE workflow independently verifies candidate configs and Uniswap v3 LP consumers; the owner activates the exact checked digest, and vaults enforce authorization before every fee collection.",
+  "showcase_url": "https://ethglobal.com/showcase/afterkey-npwfk",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

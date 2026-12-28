@@ -1,0 +1,25 @@
+{
+  "id": "voqox",
+  "slug": "gridagent",
+  "title": "GridAgent",
+  "tagline": "An energy agent that buys useful data and schedules factory loads within a spending budget.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/voqox/banner/default.jpg",
+  "video_url": "https://stream.mux.com/M9x7EI9kw6YUOiYt5vnxt00YfytxQZjsieSVP6FccU02g.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/voqox/screenshots/3u1af/default.jpg",
+    "https://cdn.ethglobal.com/projects/voqox/screenshots/19btm/default.jpg",
+    "https://cdn.ethglobal.com/projects/voqox/screenshots/6z6fd/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An energy agent that buys useful data and schedules factory loads within a spending budget.",
+  "auto_summary": "GridAgent schedules flexible factory electricity loads within capacity and operating windows while balancing cost and carbon. It compares data-provider quotes, buys only useful feeds under a budget via x402/Hedera, and produces an inspectable schedule and decision trail in a local demo.",
+  "showcase_url": "https://ethglobal.com/showcase/gridagent-voqox",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

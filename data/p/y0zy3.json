@@ -1,0 +1,27 @@
+{
+  "id": "y0zy3",
+  "slug": "vowshift",
+  "title": "Vowshift",
+  "tagline": "Vowshift is a marketplace for compute time! Book time on a provider machine &resell slot when needed",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y0zy3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6YRArrokaAgd36rE02pf2IiL5300Aef2Zl1kYS3YgAf2c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y0zy3/screenshots/v4pdu/default.jpg",
+    "https://cdn.ethglobal.com/projects/y0zy3/screenshots/7dyzu/default.jpg",
+    "https://cdn.ethglobal.com/projects/y0zy3/screenshots/h7y4n/default.jpg",
+    "https://cdn.ethglobal.com/projects/y0zy3/screenshots/914fw/default.jpg",
+    "https://cdn.ethglobal.com/projects/y0zy3/screenshots/jn3a7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Vowshift is a marketplace for compute time! Book time on a provider machine &resell slot when needed",
+  "auto_summary": "Vowshift lets teams resell booked compute time when a job slips. Each reservation is an ERC-721 pass; selling transfers it and pays the seller, while a provider bond compensates the new buyer for missed deadlines. A render worker checks token ownership before each frame, so the old pass is rejected.",
+  "showcase_url": "https://ethglobal.com/showcase/vowshift-y0zy3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "sb7w0",
+  "slug": "anonscope",
+  "title": "AnonScope",
+  "tagline": "A live observatory that measures whether Anon-RPC networks actually hide you from RPC providers.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sb7w0/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sb7w0/screenshots/8sfbd/default.jpg",
+    "https://cdn.ethglobal.com/projects/sb7w0/screenshots/f1vg5/default.jpg",
+    "https://cdn.ethglobal.com/projects/sb7w0/screenshots/grkun/default.jpg",
+    "https://cdn.ethglobal.com/projects/sb7w0/screenshots/e1k2u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A live observatory that measures whether Anon-RPC networks actually hide you from RPC providers.",
+  "auto_summary": "RPC reads expose IP and wallet addresses, while Anon-RPC routes them through anonymity networks whose privacy is unmeasured. AnonScope probes each network hourly against a controlled RPC endpoint, logs what a provider sees, scores leaks, linkability and availability, and publishes scores.json.",
+  "showcase_url": "https://ethglobal.com/showcase/anonscope-sb7w0",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

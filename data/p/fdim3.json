@@ -1,0 +1,26 @@
+{
+  "id": "fdim3",
+  "slug": "myna",
+  "title": "Myna",
+  "tagline": "Discover, evaluate and coordinate AI agents across independent providers",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fdim3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DxRxsQFq1ViaH7lLd5ieRG900ptRiC3OCla02ykvZLBio.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fdim3/screenshots/mr844/default.jpg",
+    "https://cdn.ethglobal.com/projects/fdim3/screenshots/c88x5/default.jpg",
+    "https://cdn.ethglobal.com/projects/fdim3/screenshots/2yk3t/default.jpg",
+    "https://cdn.ethglobal.com/projects/fdim3/screenshots/ovr74/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Discover, evaluate and coordinate AI agents across independent providers",
+  "auto_summary": "Myna helps users and AI agents discover, compare and coordinate specialised agents across independent providers. It indexes registries and ENS, probes live endpoints, ranks by skill proof, price and availability, then coordinates paid calls using Hedera payments and ENS trust checks.",
+  "showcase_url": "https://ethglobal.com/showcase/myna-fdim3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

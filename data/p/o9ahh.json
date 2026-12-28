@@ -1,0 +1,28 @@
+{
+  "id": "o9ahh",
+  "slug": "komikora",
+  "title": "Komikora",
+  "tagline": "Komikora: Create, collect and trade digital comics with private AI review and encrypted reading.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/o9ahh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pam00ht34eVRE4dJD00vCx26W4qx01bSU600whZbfdKzLc8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/o9ahh/screenshots/p8rja/default.jpg",
+    "https://cdn.ethglobal.com/projects/o9ahh/screenshots/qcahg/default.jpg",
+    "https://cdn.ethglobal.com/projects/o9ahh/screenshots/9mfyn/default.jpg",
+    "https://cdn.ethglobal.com/projects/o9ahh/screenshots/4azdz/default.jpg",
+    "https://cdn.ethglobal.com/projects/o9ahh/screenshots/9wfks/default.jpg",
+    "https://cdn.ethglobal.com/projects/o9ahh/screenshots/fmw4m/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Komikora: Create, collect and trade digital comics with private AI review and encrypted reading.",
+  "auto_summary": "Komikora lets comic creators collaborate, publish limited editions and earn through auctions and resale royalties. Pages are encrypted on Arweave and decrypted only for confirmed owners, while private AI review checks artwork before release. Smart contracts handle auctions, payments and royalties.",
+  "showcase_url": "https://ethglobal.com/showcase/komikora-o9ahh",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

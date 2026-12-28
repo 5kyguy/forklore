@@ -1,0 +1,24 @@
+{
+  "id": "no7ej",
+  "slug": "kismet",
+  "title": "Kismet",
+  "tagline": "Artists and collectors converge on kismet to create, collect and curate art",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/no7ej/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/no7ej/screenshots/pfj3i/default.jpg",
+    "https://cdn.ethglobal.com/projects/no7ej/screenshots/u9iq7/default.jpg",
+    "https://cdn.ethglobal.com/projects/no7ej/screenshots/vooy2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Artists and collectors converge on kismet to create, collect and curate art",
+  "auto_summary": "Kismet helps artists mint and earn Ethereum by letting them distribute work through Drops. Artists set an image, claim window and limit, sign once, and store the image on Swarm with the drop as an Arkiv record they own. Collectors claim with one signature, no gas or ETH, and receive an Arkiv record.",
+  "showcase_url": "https://ethglobal.com/showcase/kismet-no7ej",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

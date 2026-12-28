@@ -1,0 +1,25 @@
+{
+  "id": "c4g5a",
+  "slug": "keptly",
+  "title": "Keptly",
+  "tagline": "Keptly helps freelancers and clients agree on what “done” means before work starts.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/c4g5a/banner/default.jpg",
+  "video_url": "https://stream.mux.com/W004q5ShsYquGSPMpuo00B6XVayLrRWbwXHwrBBDX824s.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/c4g5a/screenshots/h7coy/default.jpg",
+    "https://cdn.ethglobal.com/projects/c4g5a/screenshots/k4yw8/default.jpg",
+    "https://cdn.ethglobal.com/projects/c4g5a/screenshots/h87o4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Keptly helps freelancers and clients agree on what “done” means before work starts.",
+  "auto_summary": "Keptly helps freelancers and clients define what “done” means before work begins. An AI agent turns a brief into testable acceptance criteria, both parties approve them, and a SHA-256 hash is timestamped and can be recorded on Ethereum Sepolia as tamper-evident proof while details stay private.",
+  "showcase_url": "https://ethglobal.com/showcase/keptly-c4g5a",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

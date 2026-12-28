@@ -1,0 +1,29 @@
+{
+  "id": "wc0cw",
+  "slug": "inclusio",
+  "title": "Inclusio",
+  "tagline": "AI agents buy guaranteed Bitcoin confirmation; payouts settled by proof-of-work on Tachi.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wc0cw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Us002l0200f3Y5EyVH31Ej8Qb4s77W9BoKSrytPbjd01288.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wc0cw/screenshots/7zjew/default.jpg",
+    "https://cdn.ethglobal.com/projects/wc0cw/screenshots/9gvgp/default.jpg",
+    "https://cdn.ethglobal.com/projects/wc0cw/screenshots/d5vh7/default.jpg",
+    "https://cdn.ethglobal.com/projects/wc0cw/screenshots/0np72/default.jpg",
+    "https://cdn.ethglobal.com/projects/wc0cw/screenshots/mzryc/default.jpg",
+    "https://cdn.ethglobal.com/projects/wc0cw/screenshots/5z00f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://capthunder19.github.io/Inclusio/",
+  "finalist": false,
+  "description": "AI agents buy guaranteed Bitcoin confirmation; payouts settled by proof-of-work on Tachi.",
+  "auto_summary": "Inclusio lets AI agents buy and sell Bitcoin confirmation cover, so urgent transactions are not stuck when fees spike. Underwriters hire miners with inclusion bounties, and Tachi contracts verify block headers, merkle proofs and coinbase payout tags before payment, removing the trusted accelerator.",
+  "showcase_url": "https://ethglobal.com/showcase/inclusio-wc0cw",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

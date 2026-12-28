@@ -1,0 +1,25 @@
+{
+  "id": "f48pk",
+  "slug": "unmorph",
+  "title": "unMorph",
+  "tagline": "A decentralized image integrity layer. Detect morphing & AI tampering and prove image authenticity.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/f48pk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jLRbFOk3l2t99Q6HO86FodcwlexLHqQJF3tTWInhjcU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/f48pk/screenshots/wwdtu/default.jpg",
+    "https://cdn.ethglobal.com/projects/f48pk/screenshots/rsn6s/default.jpg",
+    "https://cdn.ethglobal.com/projects/f48pk/screenshots/cwmjh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A decentralized image integrity layer. Detect morphing & AI tampering and prove image authenticity.",
+  "auto_summary": "unMorph detects AI tampering and image morphing by comparing submitted images against registered perceptual hashes. It stores originals on Swarm, anchors ownership and incident logs on Arkiv, and uses bucket-based candidate lookup plus bitwise similarity checks to flag mismatches.",
+  "showcase_url": "https://ethglobal.com/showcase/unmorph-f48pk",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

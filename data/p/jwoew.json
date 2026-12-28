@@ -1,0 +1,28 @@
+{
+  "id": "jwoew",
+  "slug": "hazard-commons",
+  "title": "Hazard Commons",
+  "tagline": "Rival delivery robots in a 3D Mumbai share one verified hazard map, decided and enforced on 0G.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jwoew/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BkwHxHFthFlXCnikNvqKtBx6Tm47jMwoFzRj3AI9wls.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jwoew/screenshots/epxvg/default.jpg",
+    "https://cdn.ethglobal.com/projects/jwoew/screenshots/7xfhr/default.jpg",
+    "https://cdn.ethglobal.com/projects/jwoew/screenshots/gzwpn/default.jpg",
+    "https://cdn.ethglobal.com/projects/jwoew/screenshots/dy2zg/default.jpg",
+    "https://cdn.ethglobal.com/projects/jwoew/screenshots/6eoe3/default.jpg",
+    "https://cdn.ethglobal.com/projects/jwoew/screenshots/53uui/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Rival delivery robots in a 3D Mumbai share one verified hazard map, decided and enforced on 0G.",
+  "auto_summary": "Hazard Commons lets rival delivery robots in a simulated Mumbai share one hazard map without trusting each other. Reports are staked on 0G Chain, confirmed only by a different operator's robot, and fake ones slashed; 0G Compute decides passability and 0G Storage logs verifiable decisions.",
+  "showcase_url": "https://ethglobal.com/showcase/hazard-commons-jwoew",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

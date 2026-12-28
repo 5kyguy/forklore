@@ -1,0 +1,28 @@
+{
+  "id": "6uoe1",
+  "slug": "little-john-mcp",
+  "title": "Little John MCP",
+  "tagline": "Review onchain actions with interactive cards in your Claude Desktop or Codex conversation.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6uoe1/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XkbdshhyILWw902RL13E9g4kQv016vhZ9Gr911V9248GA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6uoe1/screenshots/beup1/default.jpg",
+    "https://cdn.ethglobal.com/projects/6uoe1/screenshots/619um/default.jpg",
+    "https://cdn.ethglobal.com/projects/6uoe1/screenshots/jgrne/default.jpg",
+    "https://cdn.ethglobal.com/projects/6uoe1/screenshots/2x971/default.jpg",
+    "https://cdn.ethglobal.com/projects/6uoe1/screenshots/uwi8z/default.jpg",
+    "https://cdn.ethglobal.com/projects/6uoe1/screenshots/8z81g/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Review onchain actions with interactive cards in your Claude Desktop or Codex conversation.",
+  "auto_summary": "Little John lets users review onchain actions inside Claude Desktop, Codex, or Antigravity via MCP. A local TypeScript server shows transaction details in interactive cards, verifies the wallet request matches what was confirmed, and sends it to the user's wallet through WalletConnect for approval.",
+  "showcase_url": "https://ethglobal.com/showcase/little-john-mcp-6uoe1",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

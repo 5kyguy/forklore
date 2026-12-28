@@ -1,0 +1,25 @@
+{
+  "id": "ts4db",
+  "slug": "nyayam-si",
+  "title": "Nyayam.si",
+  "tagline": "Privacy-first, enclave-secured legal AI infra aim to slashing India’s 50M+ court backlog using ASR",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ts4db/banner/default.jpg",
+  "video_url": "https://stream.mux.com/djLjV8S00jh00LAHVrb01SKIP2cSLlADwUVhxkncrWD118.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ts4db/screenshots/v2h2o/default.jpg",
+    "https://cdn.ethglobal.com/projects/ts4db/screenshots/h2cxi/default.jpg",
+    "https://cdn.ethglobal.com/projects/ts4db/screenshots/8hh7s/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Privacy-first, enclave-secured legal AI infra aim to slashing India’s 50M+ court backlog using ASR",
+  "auto_summary": "Nyayam.si targets India's 50M+ court cases by running speech-to-text, document vision, and summarisation inside 0G hardware enclaves, so confidential testimony stays private. It auto-redacts sensitive details and binds SHA-256 evidence hashes to TEE attestations for BSA Section 63 admissibility.",
+  "showcase_url": "https://ethglobal.com/showcase/nyayam-si-ts4db",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "k6y5r",
+  "slug": "mohar-pol",
+  "title": "Mohar (PoL)",
+  "tagline": "Teacher eligibility checks a school can prove years later, even after the platform is deleted.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/k6y5r/banner/default.jpg",
+  "video_url": "https://stream.mux.com/NJrPFZc8vQYb3aq1qoOD7rSXeHQfDpkSoSVYOYcxI01s.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/k6y5r/screenshots/xdsrc/default.jpg",
+    "https://cdn.ethglobal.com/projects/k6y5r/screenshots/2hku9/default.jpg",
+    "https://cdn.ethglobal.com/projects/k6y5r/screenshots/z5ra7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/k6y5r/p-k6y5r-side-daae42c26fcdb0a2",
+  "finalist": false,
+  "description": "Teacher eligibility checks a school can prove years later, even after the platform is deleted.",
+  "auto_summary": "Mohar lets schools prove teacher eligibility checks years later, even after platform deletion. Teachers present selectively disclosed SD-JWT credentials with scoped consent; schools sign receipts anchored to Ethereum Sepolia and Bitcoin via OpenTimestamps for offline verification.",
+  "showcase_url": "https://ethglobal.com/showcase/mohar-pol-k6y5r",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

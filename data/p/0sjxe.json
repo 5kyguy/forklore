@@ -1,0 +1,26 @@
+{
+  "id": "0sjxe",
+  "slug": "allowance",
+  "title": "Allowance",
+  "tagline": "Onchain guardrails for AI agents: spend and swap alone, within limits no prompt can change",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0sjxe/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5s024B9w00ljNW3z4l2YJlxCB9yiW4BY02JgrCCC02dL00ns.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0sjxe/screenshots/sozk5/default.jpg",
+    "https://cdn.ethglobal.com/projects/0sjxe/screenshots/5igjv/default.jpg",
+    "https://cdn.ethglobal.com/projects/0sjxe/screenshots/iiq8a/default.jpg",
+    "https://cdn.ethglobal.com/projects/0sjxe/screenshots/y6dje/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Onchain guardrails for AI agents: spend and swap alone, within limits no prompt can change",
+  "auto_summary": "Allowance gives AI agents a smart-contract budget on Ethereum to pay and swap within human-set limits prompts cannot override. Requests under the auto limit execute, higher ones need approval, and those above the ceiling are refused; daily caps, allowlists, swap price floors, pause and revoke apply.",
+  "showcase_url": "https://ethglobal.com/showcase/allowance-0sjxe",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

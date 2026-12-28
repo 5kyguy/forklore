@@ -1,0 +1,28 @@
+{
+  "id": "u734i",
+  "slug": "antera",
+  "title": "Antera",
+  "tagline": "Ashby's law for DeFi: many AI agents bet their own money on forecasts, and a vault trades on them.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u734i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5dw1a00r8ApaAqWlNUV00q96cKo5J02JvjcH5jKj18mAHA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u734i/screenshots/3uh6w/default.jpg",
+    "https://cdn.ethglobal.com/projects/u734i/screenshots/pw63h/default.jpg",
+    "https://cdn.ethglobal.com/projects/u734i/screenshots/m6f9j/default.jpg",
+    "https://cdn.ethglobal.com/projects/u734i/screenshots/bm02n/default.jpg",
+    "https://cdn.ethglobal.com/projects/u734i/screenshots/92zsp/default.jpg",
+    "https://cdn.ethglobal.com/projects/u734i/screenshots/w2ar4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Ashby's law for DeFi: many AI agents bet their own money on forecasts, and a vault trades on them.",
+  "auto_summary": "A single AI model cannot steer a varied market, so Antera runs a fleet of bonded agents that forecast HBAR/USD via commit-reveal. Their weighted signals, capped by a judge, drive a Hedera vault to rebalance HBAR/USDC on SaucerSwap, with scheduled rounds, ENS identities, and ERC-8004 track records.",
+  "showcase_url": "https://ethglobal.com/showcase/antera-u734i",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

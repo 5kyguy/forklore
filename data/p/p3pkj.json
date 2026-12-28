@@ -1,0 +1,28 @@
+{
+  "id": "p3pkj",
+  "slug": "euthyna",
+  "title": "Euthyna",
+  "tagline": "A verifiable record of what AI agents in banks read, wrote and decided, provable without the bank.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p3pkj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/rJPiLZg11ALpSi00mm7Y007od5n2W3fnDk9SNy01BidH7E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p3pkj/screenshots/9fvwv/default.jpg",
+    "https://cdn.ethglobal.com/projects/p3pkj/screenshots/ibm8b/default.jpg",
+    "https://cdn.ethglobal.com/projects/p3pkj/screenshots/hypj3/default.jpg",
+    "https://cdn.ethglobal.com/projects/p3pkj/screenshots/sh848/default.jpg",
+    "https://cdn.ethglobal.com/projects/p3pkj/screenshots/e7ve6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/p3pkj/p-p3pkj-web-cbc09af21fa061e7",
+  "finalist": false,
+  "description": "A verifiable record of what AI agents in banks read, wrote and decided, provable without the bank.",
+  "auto_summary": "Euthyna records what AI agents at banks and fintechs accessed, released and decided as signed, hash-linked steps anchored on Ethereum. A release service enforces a signed mandate and exposes only permitted fields, letting external auditors verify without the institution's systems.",
+  "showcase_url": "https://ethglobal.com/showcase/euthyna-p3pkj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

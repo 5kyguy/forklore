@@ -1,0 +1,28 @@
+{
+  "id": "8ot1t",
+  "slug": "human-club",
+  "title": "Human Club",
+  "tagline": "Petitions and fundraisers only humans can sign: one press on a device you own, no account.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8ot1t/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ciat401o02EymR01aOdYYQxhRzaluFqkAOQRCQohVu00wk8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8ot1t/screenshots/y5hn5/default.jpg",
+    "https://cdn.ethglobal.com/projects/8ot1t/screenshots/atkkb/default.jpg",
+    "https://cdn.ethglobal.com/projects/8ot1t/screenshots/tbg2b/default.jpg",
+    "https://cdn.ethglobal.com/projects/8ot1t/screenshots/1io4y/default.jpg",
+    "https://cdn.ethglobal.com/projects/8ot1t/screenshots/w4unq/default.jpg",
+    "https://cdn.ethglobal.com/projects/8ot1t/screenshots/s8d87/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Petitions and fundraisers only humans can sign: one press on a device you own, no account.",
+  "auto_summary": "Human Club is a social app for petitions and fundraisers where only verified humans can start or sign, and each person counts once. Visitors prove humanity with a Wedgie hardware key press or World ID, both resolving to one nullifier; signatures and fundraiser totals are recorded onchain.",
+  "showcase_url": "https://ethglobal.com/showcase/human-club-8ot1t",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

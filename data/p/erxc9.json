@@ -1,0 +1,35 @@
+{
+  "id": "erxc9",
+  "slug": "axion-wallet",
+  "title": "Axion Wallet",
+  "tagline": "Post-quantum AI trading wallet: no ECDSA, agent permissions in ENSv2, trades on Uniswap v4",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/erxc9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/tGiDeT02NiEmZhU1ZXU6UngjMudg3svnbLRWLS17x36c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/erxc9/screenshots/z615p/default.jpg",
+    "https://cdn.ethglobal.com/projects/erxc9/screenshots/fuxio/default.jpg",
+    "https://cdn.ethglobal.com/projects/erxc9/screenshots/q6ik5/default.jpg",
+    "https://cdn.ethglobal.com/projects/erxc9/screenshots/0z37s/default.jpg",
+    "https://cdn.ethglobal.com/projects/erxc9/screenshots/gq55s/default.jpg",
+    "https://cdn.ethglobal.com/projects/erxc9/screenshots/nt0ag/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/soumikbaksi18/AxionWallet",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Mumbai",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Post-quantum AI trading wallet: no ECDSA, agent permissions in ENSv2, trades on Uniswap v4",
+  "auto_summary": "Axion Wallet is an AI trading wallet that removes ECDSA keys: owners sign with post-quantum SLH-DSA, while agents trade only within ENSv2-recorded mandates checked on-chain before each swap. Trades go directly through Uniswap v4, and a challengeable auditor scores agents to set their fee tier.",
+  "showcase_url": "https://ethglobal.com/showcase/axion-wallet-erxc9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

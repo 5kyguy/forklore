@@ -1,0 +1,28 @@
+{
+  "id": "z9og5",
+  "slug": "kiriko",
+  "title": "Kiriko",
+  "tagline": "Raccoon heist game where your helper agent can never spend past a $5 on-chain limit you set",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/z9og5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ptob9FCAhRhTKRQwfh02rjm6n7bF6WdRyW9r1oXMAgo4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/z9og5/screenshots/ppeho/default.jpg",
+    "https://cdn.ethglobal.com/projects/z9og5/screenshots/onp7u/default.jpg",
+    "https://cdn.ethglobal.com/projects/z9og5/screenshots/v4d1u/default.jpg",
+    "https://cdn.ethglobal.com/projects/z9og5/screenshots/6kqhs/default.jpg",
+    "https://cdn.ethglobal.com/projects/z9og5/screenshots/ge0uv/default.jpg",
+    "https://cdn.ethglobal.com/projects/z9og5/screenshots/tx53k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Raccoon heist game where your helper agent can never spend past a $5 on-chain limit you set",
+  "auto_summary": "Kiriko is a 2D raccoon heist game where an in-game helper agent sells shortcuts and escapes but cannot spend more than a $5 limit set in a Hedera contract. The contract checks each spend, pays only the ENS-linked address, swaps USDC to WETH via Uniswap, and logs every fee or refusal to Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/kiriko-z9og5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

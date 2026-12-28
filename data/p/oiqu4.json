@@ -1,0 +1,26 @@
+{
+  "id": "oiqu4",
+  "slug": "policy-bid",
+  "title": "policy bid",
+  "tagline": "Autonomous Uniswap CCA treasury bidding governed on-chain by Bloxchain and ENSv2",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/oiqu4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/MubRlE2BN802ytPZzPiXXrLOaBgfgyYOdauEDMvWyFho.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/oiqu4/screenshots/7fs0d/default.jpg",
+    "https://cdn.ethglobal.com/projects/oiqu4/screenshots/hdk8y/default.jpg",
+    "https://cdn.ethglobal.com/projects/oiqu4/screenshots/rrz97/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/oiqu4/p-oiqu4-web-93cf9961f1773f5b",
+  "finalist": false,
+  "description": "Autonomous Uniswap CCA treasury bidding governed on-chain by Bloxchain and ENSv2",
+  "auto_summary": "PolicyBid lets autonomous agents bid in Uniswap CCA auctions for a treasury without giving them custody. Bloxchain on-chain policies cap bid prices and allocations, while ENSv2 subnames split hot-key permissions and advertise MCP endpoints. Post-auction v4 liquidity is time-locked for review.",
+  "showcase_url": "https://ethglobal.com/showcase/policy-bid-oiqu4",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

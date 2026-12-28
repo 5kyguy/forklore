@@ -1,0 +1,26 @@
+{
+  "id": "7xcs1",
+  "slug": "0verwatch",
+  "title": "0verwatch",
+  "tagline": "Overwatch: Contextual AI research and continuous monitoring for prediction markets.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7xcs1/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01Ga8SO4aQZ02Kby9IO8i5w2sXRYPObULGnWusPzOh2iU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7xcs1/screenshots/3cceq/default.jpg",
+    "https://cdn.ethglobal.com/projects/7xcs1/screenshots/pntz6/default.jpg",
+    "https://cdn.ethglobal.com/projects/7xcs1/screenshots/71inm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/7xcs1/p-7xcs1-web-504fdeceae0425e0",
+  "finalist": false,
+  "description": "Overwatch: Contextual AI research and continuous monitoring for prediction markets.",
+  "auto_summary": "Overwatch is a Chrome extension and backend that helps prediction-market users research and monitor fast-changing facts. It captures market pages, uses AI agents with live sports data and web search to estimate probabilities, and sends alerts when scores or odds shift, with inference on 0G Compute.",
+  "showcase_url": "https://ethglobal.com/showcase/0verwatch-7xcs1",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

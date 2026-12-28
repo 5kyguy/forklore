@@ -1,0 +1,26 @@
+{
+  "id": "rno3y",
+  "slug": "bell",
+  "title": "Bell",
+  "tagline": "BELL pre-funds tokenized-stock liquidations before the closing bell, even if prices gap overnight.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rno3y/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rno3y/screenshots/5k07a/default.jpg",
+    "https://cdn.ethglobal.com/projects/rno3y/screenshots/j1rc2/default.jpg",
+    "https://cdn.ethglobal.com/projects/rno3y/screenshots/wsj4k/default.jpg",
+    "https://cdn.ethglobal.com/projects/rno3y/screenshots/4stqv/default.jpg",
+    "https://cdn.ethglobal.com/projects/rno3y/screenshots/7goo2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "BELL pre-funds tokenized-stock liquidations before the closing bell, even if prices gap overnight.",
+  "auto_summary": "BELL addresses overnight stock price gaps that leave loans undercollateralized before lenders can sell. Borrowers add optional cover before market close, while buyers lock USDC behind offers; Chainlink CRE verifies session-aware prices on Arc, repaying debt or releasing funds by loan health.",
+  "showcase_url": "https://ethglobal.com/showcase/bell-rno3y",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

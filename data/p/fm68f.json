@@ -1,0 +1,28 @@
+{
+  "id": "fm68f",
+  "slug": "grandline",
+  "title": "Grandline",
+  "tagline": "Two AI crews trade one Uniswap v4 pool. Contracts, not agents, enforce rules. Every claim is linked.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fm68f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/UaRsp5DP4SfgMWvESImutoAMJxHRysIDiWF3h00eGMsQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fm68f/screenshots/tqjn4/default.jpg",
+    "https://cdn.ethglobal.com/projects/fm68f/screenshots/42jbm/default.jpg",
+    "https://cdn.ethglobal.com/projects/fm68f/screenshots/atg39/default.jpg",
+    "https://cdn.ethglobal.com/projects/fm68f/screenshots/31s3e/default.jpg",
+    "https://cdn.ethglobal.com/projects/fm68f/screenshots/iiu3v/default.jpg",
+    "https://cdn.ethglobal.com/projects/fm68f/screenshots/9j22j/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Two AI crews trade one Uniswap v4 pool. Contracts, not agents, enforce rules. Every claim is linked.",
+  "auto_summary": "Grandline runs two AI agent crews trading one Uniswap v4 pool on Base Sepolia, where a custom hook enforces size, slippage and drawdown limits on-chain so agents cannot bypass rules. A FastAPI service reads balances to score crews, while ENS names and a Hedera ledger track each agent.",
+  "showcase_url": "https://ethglobal.com/showcase/grandline-fm68f",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

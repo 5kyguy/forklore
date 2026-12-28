@@ -1,0 +1,28 @@
+{
+  "id": "gpcf5",
+  "slug": "agenticplace",
+  "title": "agenticplace",
+  "tagline": "marketspace facilitates agentic tokenized interaction across allchain including ledger technology",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gpcf5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ugo02f4bK14KMD02lQ4OV4GD1NZOy01pbDqbsA1Y2OZq3A.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gpcf5/screenshots/1z2q6/default.jpg",
+    "https://cdn.ethglobal.com/projects/gpcf5/screenshots/tm3uy/default.jpg",
+    "https://cdn.ethglobal.com/projects/gpcf5/screenshots/o4mb8/default.jpg",
+    "https://cdn.ethglobal.com/projects/gpcf5/screenshots/rh75a/default.jpg",
+    "https://cdn.ethglobal.com/projects/gpcf5/screenshots/ybc7e/default.jpg",
+    "https://cdn.ethglobal.com/projects/gpcf5/screenshots/b9n3k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "marketspace facilitates agentic tokenized interaction across allchain including ledger technology",
+  "auto_summary": "AgenticPlace lets AI agents earn and spend on-chain: agent-8004 sells research and signals via x402 paywalls, buys data from other agents, and logs each transaction to Hedera HCS. A keyless agent uses a capped signer, with identity via ERC-7857 iNFTs, ERC-6551 accounts, and ENS names.",
+  "showcase_url": "https://ethglobal.com/showcase/agenticplace-gpcf5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

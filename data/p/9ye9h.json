@@ -1,0 +1,28 @@
+{
+  "id": "9ye9h",
+  "slug": "l-r",
+  "title": "L+R",
+  "tagline": "Two AI agents in your earbuds guard your DeFi loan from liquidation. Approve by voice + a tap.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9ye9h/banner/default.jpg",
+  "video_url": "https://stream.mux.com/x01HuzJwtuqHfPGixX02ACoO1UsB1o5Av7Sfnhz2EuLDM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9ye9h/screenshots/1w06k/default.jpg",
+    "https://cdn.ethglobal.com/projects/9ye9h/screenshots/a15a8/default.jpg",
+    "https://cdn.ethglobal.com/projects/9ye9h/screenshots/h7qum/default.jpg",
+    "https://cdn.ethglobal.com/projects/9ye9h/screenshots/q7xiz/default.jpg",
+    "https://cdn.ethglobal.com/projects/9ye9h/screenshots/7zoez/default.jpg",
+    "https://cdn.ethglobal.com/projects/9ye9h/screenshots/in352/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Two AI agents in your earbuds guard your DeFi loan from liquidation. Approve by voice + a tap.",
+  "auto_summary": "L+R guards crypto-backed loans from fast liquidations using two AI agents in earbuds: one proposes the smallest safe repay, the other independently checks prices and can veto. Above $5, the user approves by voice and earbud tap; a guard contract enforces caps and verifies signatures on Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/l-r-9ye9h",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

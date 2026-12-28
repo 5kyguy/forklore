@@ -1,0 +1,28 @@
+{
+  "id": "p7x6f",
+  "slug": "khetarai",
+  "title": "KhetarAI",
+  "tagline": "Scan your crop to see what's missing, what to grow next and a health map, then sell by grade.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p7x6f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DMfobzK7I02gKGP4ZRQrvJmdSHygEj9jZ00djQlfCC9CM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p7x6f/screenshots/c7in5/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7x6f/screenshots/des9k/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7x6f/screenshots/d041f/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7x6f/screenshots/yow29/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7x6f/screenshots/qk3ep/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7x6f/screenshots/we9v0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Scan your crop to see what's missing, what to grow next and a health map, then sell by grade.",
+  "auto_summary": "KhetarAI helps farmers interpret field photos from phones, drones or smart glasses. A browser canvas measures green pixels across 108 zones for a repeatable health map, while 0G AI explains possible nutrient or water gaps, next crops, yield and selling windows in the farmer's language.",
+  "showcase_url": "https://ethglobal.com/showcase/khetarai-p7x6f",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

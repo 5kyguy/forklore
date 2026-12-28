@@ -1,0 +1,32 @@
+{
+  "id": "jnof7",
+  "slug": "agentlayer",
+  "title": "AgentLayer+",
+  "tagline": "Your agent swaps on Uniswap; any positive slippage is paid back as tokens for AI inference via x402",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jnof7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02NBiqPwjfg0136kVtkcaaEjANffXcdaCdyp26jL017sPA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jnof7/screenshots/t2gx8/default.jpg",
+    "https://cdn.ethglobal.com/projects/jnof7/screenshots/86o0v/default.jpg",
+    "https://cdn.ethglobal.com/projects/jnof7/screenshots/aey9u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Buenos Aires",
+      "placement": "Winner SpendVeto Governs what your AI agent can spend",
+      "title": "before it pays, not after. Open source, x402-native. ETHOnline 2026 Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Your agent swaps on Uniswap; any positive slippage is paid back as tokens for AI inference via x402",
+  "auto_summary": "AgentLayer+ is a hosted smart wallet and MCP server for AI agents on Base. It routes Uniswap swaps through a collector that pays the quoted amount and converts positive slippage into ALSR tokens, which agents can spend over x402 on prepaid AI inference keys. Users confirm swaps before signing.",
+  "showcase_url": "https://ethglobal.com/showcase/agentlayer-jnof7",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

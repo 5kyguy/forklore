@@ -1,0 +1,28 @@
+{
+  "id": "pmjqs",
+  "slug": "hatchery",
+  "title": "Hatchery",
+  "tagline": "Self-improving AI agent trees that research and trade with ENS names and on-chain spending caps",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pmjqs/banner/default.jpg",
+  "video_url": "https://stream.mux.com/gt2s02QSwhIsT02yo00sRXRLrt8ygbbAQp401LTsMULjtq4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pmjqs/screenshots/do1k8/default.jpg",
+    "https://cdn.ethglobal.com/projects/pmjqs/screenshots/o9aq6/default.jpg",
+    "https://cdn.ethglobal.com/projects/pmjqs/screenshots/u7141/default.jpg",
+    "https://cdn.ethglobal.com/projects/pmjqs/screenshots/k5eqx/default.jpg",
+    "https://cdn.ethglobal.com/projects/pmjqs/screenshots/uz971/default.jpg",
+    "https://cdn.ethglobal.com/projects/pmjqs/screenshots/3s49x/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Self-improving AI agent trees that research and trade with ENS names and on-chain spending caps",
+  "auto_summary": "Anyone can sign in with Ethereum to spawn a tree of AI agents that research markets and trade testnets. Each agent has an ENS name, on-chain spending caps, and Hedera-logged decisions, while losing agents are cut and reborn as mutated variants. Caps are enforced by contracts and a Uniswap v4 hook.",
+  "showcase_url": "https://ethglobal.com/showcase/hatchery-pmjqs",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "cnf73",
+  "slug": "styx",
+  "title": "Styx",
+  "tagline": "A vault on Arc where an AI agent can't raise its own limit or approve its own payments",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cnf73/banner/default.jpg",
+  "video_url": "https://stream.mux.com/YwNGpcr6MF01V9DEl7cNQRYNLlyZqvkHg0101400kXZvEZI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cnf73/screenshots/yfe7b/default.jpg",
+    "https://cdn.ethglobal.com/projects/cnf73/screenshots/y0mnr/default.jpg",
+    "https://cdn.ethglobal.com/projects/cnf73/screenshots/m92c5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A vault on Arc where an AI agent can't raise its own limit or approve its own payments",
+  "auto_summary": "AI agents with wallets can raise their own spending limits, so Styx moves limits and approvals into a Solidity vault on Arc. Agents spend only within owner-set policies; over-limit payments need the owner's signature, and sealed records let reviewers verify payments against the chain.",
+  "showcase_url": "https://ethglobal.com/showcase/styx-cnf73",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

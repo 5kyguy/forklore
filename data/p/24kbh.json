@@ -1,0 +1,28 @@
+{
+  "id": "24kbh",
+  "slug": "dabba",
+  "title": "Dabba",
+  "tagline": "Own a stock basket on Uniswap v4 and earn from every trade, even Monday’s opening gap",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/24kbh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QVe02mAFVMv2ybWUJ6Si9N4PS8XWADp8CrKNuPS1ialw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/24kbh/screenshots/4sxjs/default.jpg",
+    "https://cdn.ethglobal.com/projects/24kbh/screenshots/yv55o/default.jpg",
+    "https://cdn.ethglobal.com/projects/24kbh/screenshots/kavcb/default.jpg",
+    "https://cdn.ethglobal.com/projects/24kbh/screenshots/606wv/default.jpg",
+    "https://cdn.ethglobal.com/projects/24kbh/screenshots/3f0r5/default.jpg",
+    "https://cdn.ethglobal.com/projects/24kbh/screenshots/w198b/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Own a stock basket on Uniswap v4 and earn from every trade, even Monday’s opening gap",
+  "auto_summary": "Dabba is a token holding an equal-weight basket of NVDA, AAPL, MSFT and USDC. A Uniswap v4 hook prices swaps across six pools against one shared reserve, keeps fees in the basket, and uses Chainlink CRE price and NYSE-hours reports to set fees and capture trader edge, with Arc settling in USDC.",
+  "showcase_url": "https://ethglobal.com/showcase/dabba-24kbh",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

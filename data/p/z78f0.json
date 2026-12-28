@@ -1,0 +1,29 @@
+{
+  "id": "z78f0",
+  "slug": "familiar",
+  "title": "Familiar",
+  "tagline": "AI agents manage your Uniswap v4 liquidity. They earn more autonomy only when they beat holding.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/z78f0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nF8IkbQ22u3jjbKx6mdBuRl5F8XD6zY8Fhsp01wPouwY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/z78f0/screenshots/4snmi/default.jpg",
+    "https://cdn.ethglobal.com/projects/z78f0/screenshots/ttk2z/default.jpg",
+    "https://cdn.ethglobal.com/projects/z78f0/screenshots/moynr/default.jpg",
+    "https://cdn.ethglobal.com/projects/z78f0/screenshots/xhhdq/default.jpg",
+    "https://cdn.ethglobal.com/projects/z78f0/screenshots/htz74/default.jpg",
+    "https://cdn.ethglobal.com/projects/z78f0/screenshots/nz5p4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/z78f0/p-z78f0-how-its-made-a71672b684ea583b",
+  "finalist": false,
+  "description": "AI agents manage your Uniswap v4 liquidity. They earn more autonomy only when they beat holding.",
+  "auto_summary": "Familiar lets AI agents manage a Uniswap v4 liquidity position under enforced limits. Agents start with low autonomy, earn higher tiers only by beating holding, and a v4 hook blocks moves beyond their tier, while Hedera logs decisions and ERC-8004 records scores. Anyone can audit the records.",
+  "showcase_url": "https://ethglobal.com/showcase/familiar-z78f0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

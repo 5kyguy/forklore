@@ -1,0 +1,28 @@
+{
+  "id": "qcnd0",
+  "slug": "vero",
+  "title": "Vero",
+  "tagline": "Organizations publish official channels in ENS; Vero checks messages and AI agents against them.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qcnd0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wO8zrMDVH6n4IdDMlsLHd9nOfRSnkdFjviUiX01HkXqE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qcnd0/screenshots/7xfy1/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcnd0/screenshots/80qot/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcnd0/screenshots/ghojg/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcnd0/screenshots/uxge7/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcnd0/screenshots/f0ktr/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcnd0/screenshots/z21xw/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Organizations publish official channels in ENS; Vero checks messages and AI agents against them.",
+  "auto_summary": "Impostor scams make it hard to confirm if a phone, domain, IBAN, or AI agent belongs to an organization. Vero lets organizations publish official channels as ENS records and gives users and agents a deterministic verdict via web or MCP tool, with public history and a 24-hour caution rule.",
+  "showcase_url": "https://ethglobal.com/showcase/vero-qcnd0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

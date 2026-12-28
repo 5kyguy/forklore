@@ -1,0 +1,28 @@
+{
+  "id": "250kf",
+  "slug": "t-rex-capital-market",
+  "title": "T-REX Capital Market",
+  "tagline": "Institutional Grade DeFi Infrastructure, powered by Arc, Whitechain and Hedera",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/250kf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ua4pXUtPjc02CXNJRI017nkSSxID24tI301rOPoqiGxWRQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/250kf/screenshots/c9yg9/default.jpg",
+    "https://cdn.ethglobal.com/projects/250kf/screenshots/68ssn/default.jpg",
+    "https://cdn.ethglobal.com/projects/250kf/screenshots/qjogi/default.jpg",
+    "https://cdn.ethglobal.com/projects/250kf/screenshots/zcaz8/default.jpg",
+    "https://cdn.ethglobal.com/projects/250kf/screenshots/4q1dv/default.jpg",
+    "https://cdn.ethglobal.com/projects/250kf/screenshots/78795/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Institutional Grade DeFi Infrastructure, powered by Arc, Whitechain and Hedera",
+  "auto_summary": "T-REX Capital Market lets institutions tokenize and manage regulated assets onchain via ERC-3643. An automated price reporting module lets managers push valuations from existing systems through a signed API, with EIP-712 authorization and configurable safeguards across Arc, Hedera and Whitechain.",
+  "showcase_url": "https://ethglobal.com/showcase/t-rex-capital-market-250kf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

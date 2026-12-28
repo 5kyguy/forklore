@@ -1,0 +1,28 @@
+{
+  "id": "d4gq7",
+  "slug": "bilty",
+  "title": "Bilty",
+  "tagline": "An AI freight broker that auctions container trucks, escrows USDC on Hedera and pays its own way.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d4gq7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/e101GF00SlHbsMadRm7ApySlYGKf25ADKE7oVJR537avQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d4gq7/screenshots/494b8/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4gq7/screenshots/4ufzf/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4gq7/screenshots/hjns9/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4gq7/screenshots/jkzua/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4gq7/screenshots/fo4eb/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4gq7/screenshots/ydtff/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI freight broker that auctions container trucks, escrows USDC on Hedera and pays its own way.",
+  "auto_summary": "Bilty replaces freight brokers for Indian container trucking with an AI agent that turns plain-English loads into auctions among ENS-registered carriers. It escrows USDC on Hedera, releases funds on signed pickup and delivery proofs, and covers gas and LLM costs via fees and x402 quote sales.",
+  "showcase_url": "https://ethglobal.com/showcase/bilty-d4gq7",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

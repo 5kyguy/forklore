@@ -1,0 +1,32 @@
+{
+  "id": "mzjuz",
+  "slug": "raisinfi",
+  "title": "raisinFi",
+  "tagline": "Cross-Chain Coordination State Engine Layer for Tokenised Markets",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mzjuz/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mzjuz/screenshots/pzsno/default.jpg",
+    "https://cdn.ethglobal.com/projects/mzjuz/screenshots/0yprg/default.jpg",
+    "https://cdn.ethglobal.com/projects/mzjuz/screenshots/149sn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/mzjuz/p-mzjuz-web-abc7aa3e8ed76927",
+  "prizes": [
+    {
+      "sponsor": "ayer for institutional DeFi ETHGlobal Cannes 2026",
+      "placement": "Winner Crownie Turn group meetings into onchain proposals and DeFi actions",
+      "title": "from live voice to order confirmation. Unite Defi EthBus Our platform bridges tokens from Layer 2 to Layer 1 using CCIP, cutting gas fees by 90%. With our ETH bus mechanism, you share costs with others, paying just 1/10th of the typical bridge price. Enjoy affordable, efficient cross-chain transfers! ETHOnline 2024 Winner Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Cross-Chain Coordination State Engine Layer for Tokenised Markets",
+  "auto_summary": "RaisinFi coordinates tokenised trades across chains so participants can reserve assets on native chains without surrendering custody. Shared terms and a write-once COMMIT/ABORT decision on the payment chain are relayed via Chainlink CRE to deliver or release the asset-chain reservation.",
+  "showcase_url": "https://ethglobal.com/showcase/raisinfi-mzjuz",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

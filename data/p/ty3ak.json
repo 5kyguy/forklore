@@ -1,0 +1,27 @@
+{
+  "id": "ty3ak",
+  "slug": "aqra",
+  "title": "Aqra",
+  "tagline": "Prediction-market performance-based lending with verifiable collateral and USDC recovery.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ty3ak/banner/default.jpg",
+  "video_url": "https://stream.mux.com/83GoGI00VfcS4S011eqr89muopwVihy7Ueql6m2vKMZAc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ty3ak/screenshots/rh3s7/default.jpg",
+    "https://cdn.ethglobal.com/projects/ty3ak/screenshots/rvx90/default.jpg",
+    "https://cdn.ethglobal.com/projects/ty3ak/screenshots/ae353/default.jpg",
+    "https://cdn.ethglobal.com/projects/ty3ak/screenshots/hujig/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/ty3ak/p-ty3ak-web-7abd1641f50e62ea",
+  "finalist": false,
+  "description": "Prediction-market performance-based lending with verifiable collateral and USDC recovery.",
+  "auto_summary": "{\"atAGlance\": \"Aqra is a lending protocol for prediction-market traders that pairs trading-performance reports with borrower-posted collateral, letting lenders assess credit and recover USDC onchain. Borrowers load Polymarket history, sign terms, and lock a bond or outcome shares; LTV breaches",
+  "showcase_url": "https://ethglobal.com/showcase/aqra-ty3ak",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

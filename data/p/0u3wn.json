@@ -1,0 +1,27 @@
+{
+  "id": "0u3wn",
+  "slug": "gameon-bot",
+  "title": "Gameon Bot",
+  "tagline": "Conversational trading bot builder for token discovery and onchain strategy launches.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0u3wn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mXCB00MiqbN3tyVV01oHPPZ1dh9niqf02sbWiwbDvrFwm8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0u3wn/screenshots/fa76t/default.jpg",
+    "https://cdn.ethglobal.com/projects/0u3wn/screenshots/vfyjp/default.jpg",
+    "https://cdn.ethglobal.com/projects/0u3wn/screenshots/q7wbn/default.jpg",
+    "https://cdn.ethglobal.com/projects/0u3wn/screenshots/tfade/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/0u3wn/p-0u3wn-web-dcdcdbabfaacd76c",
+  "finalist": false,
+  "description": "Conversational trading bot builder for token discovery and onchain strategy launches.",
+  "auto_summary": "GameOn Bot is a conversational builder for token discovery and onchain trading strategies. Users browse token lists by category and venue, search by name or ID, and insert assets into a prompt composer to start a bot workflow; this Next.js/TypeScript prototype stops before live execution.",
+  "showcase_url": "https://ethglobal.com/showcase/gameon-bot-0u3wn",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

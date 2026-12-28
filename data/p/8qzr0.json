@@ -1,0 +1,27 @@
+{
+  "id": "8qzr0",
+  "slug": "countersign",
+  "title": "CounterSign",
+  "tagline": "Software pays software: one countersignature, escrow until delivery, a slip anyone can verify.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8qzr0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ULvZyakQFRGnL3h3h7PY017fSSeJ1RiMIHPmsxNpLAcM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8qzr0/screenshots/grrb0/default.jpg",
+    "https://cdn.ethglobal.com/projects/8qzr0/screenshots/4cngu/default.jpg",
+    "https://cdn.ethglobal.com/projects/8qzr0/screenshots/ovha9/default.jpg",
+    "https://cdn.ethglobal.com/projects/8qzr0/screenshots/qkwqz/default.jpg",
+    "https://cdn.ethglobal.com/projects/8qzr0/screenshots/7eccu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Software pays software: one countersignature, escrow until delivery, a slip anyone can verify.",
+  "auto_summary": "CounterSign lets software agents pay other software with one countersigned offer: funds sit in escrow until the seller's output passes a check, then release, with a signed slip anyone can verify offline or on chain. An envelope caps spend and requires human approval above a limit.",
+  "showcase_url": "https://ethglobal.com/showcase/countersign-8qzr0",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

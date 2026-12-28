@@ -1,0 +1,27 @@
+{
+  "id": "n26uv",
+  "slug": "rwacomply",
+  "title": "RWAComply",
+  "tagline": "Onchain purchase limits shared across a person's wallets for tokenized asset markets.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/n26uv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/k3yPD802s25Vvk1rvvnMGQBTHms00JgO2OybDsoJ02CFrM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/n26uv/screenshots/w2j39/default.jpg",
+    "https://cdn.ethglobal.com/projects/n26uv/screenshots/zct6z/default.jpg",
+    "https://cdn.ethglobal.com/projects/n26uv/screenshots/t6sfn/default.jpg",
+    "https://cdn.ethglobal.com/projects/n26uv/screenshots/hg1wm/default.jpg",
+    "https://cdn.ethglobal.com/projects/n26uv/screenshots/77m3k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Onchain purchase limits shared across a person's wallets for tokenized asset markets.",
+  "auto_summary": "RWAComply enforces per-investor purchase limits across linked wallets in tokenized real-world asset markets, not per wallet. An issuer sets a max USDC amount; a Uniswap v4 hook and ledger check cumulative spending and reject over-limit purchases, with World ID linking wallets to one allocation.",
+  "showcase_url": "https://ethglobal.com/showcase/rwacomply-n26uv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

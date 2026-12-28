@@ -1,0 +1,27 @@
+{
+  "id": "8dnq7",
+  "slug": "walletcordon",
+  "title": "WalletCordon",
+  "tagline": "WalletCordon gives AI agents wallet access without giving them unrestricted control.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8dnq7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Z2muHUhUOOEP5MIqtay9c2zwbnxBfjTMo99TWye8hpM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8dnq7/screenshots/mtx24/default.jpg",
+    "https://cdn.ethglobal.com/projects/8dnq7/screenshots/zyj5z/default.jpg",
+    "https://cdn.ethglobal.com/projects/8dnq7/screenshots/zf6nh/default.jpg",
+    "https://cdn.ethglobal.com/projects/8dnq7/screenshots/nerjs/default.jpg",
+    "https://cdn.ethglobal.com/projects/8dnq7/screenshots/cbm4p/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "WalletCordon gives AI agents wallet access without giving them unrestricted control.",
+  "auto_summary": "WalletCordon sits between AI agents and a user's wallet, letting agents propose on-chain actions without unrestricted control. Transactions are normalized, checked against user policy, and simulated on two independent nodes; a rule break, hidden call, or simulation disagreement blocks signing.",
+  "showcase_url": "https://ethglobal.com/showcase/walletcordon-8dnq7",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

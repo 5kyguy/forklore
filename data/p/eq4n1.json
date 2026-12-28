@@ -1,0 +1,28 @@
+{
+  "id": "eq4n1",
+  "slug": "credeth",
+  "title": "CredETH",
+  "tagline": "Working capital for AI agents: lenders advance USDC on Hedera against a customer's card hold.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/eq4n1/banner/default.jpg",
+  "video_url": "https://stream.mux.com/rHrpy017yvoqnjNCmBfMX6zrbwzi6vvzMUrjQ2EdNpmY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/eq4n1/screenshots/uz8ah/default.jpg",
+    "https://cdn.ethglobal.com/projects/eq4n1/screenshots/hjbgy/default.jpg",
+    "https://cdn.ethglobal.com/projects/eq4n1/screenshots/j0eav/default.jpg",
+    "https://cdn.ethglobal.com/projects/eq4n1/screenshots/0bxdc/default.jpg",
+    "https://cdn.ethglobal.com/projects/eq4n1/screenshots/2w51r/default.jpg",
+    "https://cdn.ethglobal.com/projects/eq4n1/screenshots/tmeku/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Working capital for AI agents: lenders advance USDC on Hedera against a customer's card hold.",
+  "auto_summary": "CredETH lends AI agents working capital: lenders advance USDC on Hedera against a customer's Stripe card hold. Lenders fund receivables via 1inch Aqua at rates set by on-chain credit scores, repaid first. An LLM credit officer manages lending under deterministic limits and a Bloxchain treasury.",
+  "showcase_url": "https://ethglobal.com/showcase/credeth-eq4n1",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

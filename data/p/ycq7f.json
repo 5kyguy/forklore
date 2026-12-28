@@ -1,0 +1,28 @@
+{
+  "id": "ycq7f",
+  "slug": "clanker-0134987",
+  "title": "clanker-0134987",
+  "tagline": "Uniswap v4 pools with ML-DSA-44 quantum-safe fee and swap authorization on Base Sepolia",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ycq7f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/2eauv5jUPEyQuMfCnktIkedmgNy02uFY8hOxy9NR2Tig.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ycq7f/screenshots/nexa7/default.jpg",
+    "https://cdn.ethglobal.com/projects/ycq7f/screenshots/watwh/default.jpg",
+    "https://cdn.ethglobal.com/projects/ycq7f/screenshots/fxe1m/default.jpg",
+    "https://cdn.ethglobal.com/projects/ycq7f/screenshots/3evhv/default.jpg",
+    "https://cdn.ethglobal.com/projects/ycq7f/screenshots/krjrn/default.jpg",
+    "https://cdn.ethglobal.com/projects/ycq7f/screenshots/wnkyf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Uniswap v4 pools with ML-DSA-44 quantum-safe fee and swap authorization on Base Sepolia",
+  "auto_summary": "Uniswap v4 fee changes and large swaps normally rely on ECDSA signatures that quantum computers could break. A Base Sepolia prototype uses ML-DSA-44: hooks require post-quantum approvals for fee updates and swaps over $10,000, while browser-held keys sign ERC-4337 smart account operations.",
+  "showcase_url": "https://ethglobal.com/showcase/clanker-0134987-ycq7f",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

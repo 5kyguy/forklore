@@ -1,0 +1,25 @@
+{
+  "id": "p047x",
+  "slug": "framelabs",
+  "title": "FrameLabs",
+  "tagline": "FrameLab: replay expected pending-frame behavior twice, shrink mismatches, export CI bundles.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p047x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kkfj4IKf7KKRvO2nmmm5uABV01pyQlDC7envIxHwxuGs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p047x/screenshots/ppwg4/default.jpg",
+    "https://cdn.ethglobal.com/projects/p047x/screenshots/x4g1p/default.jpg",
+    "https://cdn.ethglobal.com/projects/p047x/screenshots/ynks9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "FrameLab: replay expected pending-frame behavior twice, shrink mismatches, export CI bundles.",
+  "auto_summary": "FrameLab is a release-check workbench for EIP-8141 frame-transaction alt-mempool nodes. It replays expected pending-frame behavior twice on a pinned local node, checks each checkpoint, shrinks mismatches to minimal replayable cases, and exports the CI bundles for reruns after fixes.",
+  "showcase_url": "https://ethglobal.com/showcase/framelabs-p047x",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

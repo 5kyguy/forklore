@@ -1,0 +1,25 @@
+{
+  "id": "ecnqk",
+  "slug": "falsify",
+  "title": "Falsify",
+  "tagline": "Backtests that try to prove your trading idea wrong first. Plus mark price and gas fee predictors.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ecnqk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/yTbBi1IWnXwEAk8Nf00NWztgjs3iaKeSucQ00MYtd02FzM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ecnqk/screenshots/ybha1/default.jpg",
+    "https://cdn.ethglobal.com/projects/ecnqk/screenshots/gzvy0/default.jpg",
+    "https://cdn.ethglobal.com/projects/ecnqk/screenshots/ij94d/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Backtests that try to prove your trading idea wrong first. Plus mark price and gas fee predictors.",
+  "auto_summary": "Falsify is a Rust CLI backtester that tries to disprove trading strategies before risking capital: it charges fees and slippage, blocks lookahead, seals a final 20% holdout, and deflates scores for multiple tries. It also predicts futures mark prices and Ethereum gas fees for market makers.",
+  "showcase_url": "https://ethglobal.com/showcase/falsify-ecnqk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

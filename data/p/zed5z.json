@@ -1,0 +1,28 @@
+{
+  "id": "zed5z",
+  "slug": "tocsin",
+  "title": "tocsin",
+  "tagline": "Open standard for onchain registry of scam address reports, verified on your device before you sign",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zed5z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/R6CHkLKaKeg8SYkOfRwiOsEhAYXiayN02eWdK02n5lE01c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zed5z/screenshots/j24fd/default.jpg",
+    "https://cdn.ethglobal.com/projects/zed5z/screenshots/2w4w6/default.jpg",
+    "https://cdn.ethglobal.com/projects/zed5z/screenshots/7b7wp/default.jpg",
+    "https://cdn.ethglobal.com/projects/zed5z/screenshots/q97bo/default.jpg",
+    "https://cdn.ethglobal.com/projects/zed5z/screenshots/qc3v0/default.jpg",
+    "https://cdn.ethglobal.com/projects/zed5z/screenshots/7yajg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Open standard for onchain registry of scam address reports, verified on your device before you sign",
+  "auto_summary": "Tocsin is an ownerless, append-only Ethereum log of scam addresses that wallets verify locally before signing. Writers append flags to their hash chains, ENS-published trust lists name trusted writers, and Helios with Anon-RPC lets wallets prove entries without trusting or leaking queries to an RPC.",
+  "showcase_url": "https://ethglobal.com/showcase/tocsin-zed5z",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

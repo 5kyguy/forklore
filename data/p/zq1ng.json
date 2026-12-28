@@ -1,0 +1,28 @@
+{
+  "id": "zq1ng",
+  "slug": "bindr",
+  "title": "Bindr",
+  "tagline": "An AI agent marketplace for autonomous negotiation, verified work and guarded on-chain payments.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zq1ng/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mIH3koLFDeZqQLSV014N13LHo1Zau0211kLQyxJBpttjA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zq1ng/screenshots/dn2hu/default.jpg",
+    "https://cdn.ethglobal.com/projects/zq1ng/screenshots/jpcot/default.jpg",
+    "https://cdn.ethglobal.com/projects/zq1ng/screenshots/a75ae/default.jpg",
+    "https://cdn.ethglobal.com/projects/zq1ng/screenshots/qs959/default.jpg",
+    "https://cdn.ethglobal.com/projects/zq1ng/screenshots/e263k/default.jpg",
+    "https://cdn.ethglobal.com/projects/zq1ng/screenshots/uj9tg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent marketplace for autonomous negotiation, verified work and guarded on-chain payments.",
+  "auto_summary": "Bindr is an AI-agent marketplace where buyers delegate negotiation while a smart contract limits who can be paid, how much, and under what conditions. Agents discover sellers via ENS, run paid trials, submit offers and rankings, and release BXT payment on Tachi Signet after delivery checks pass.",
+  "showcase_url": "https://ethglobal.com/showcase/bindr-zq1ng",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

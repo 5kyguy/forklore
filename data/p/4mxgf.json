@@ -1,0 +1,26 @@
+{
+  "id": "4mxgf",
+  "slug": "hallmark",
+  "title": "Hallmark",
+  "tagline": "Hallmark secures paid AI work by bonding answers, re-running blind samples, and penalizing lies.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4mxgf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fqdD00id2T00wOll4zRgmz1nR3t3DVq23RIS63FDQGZqo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4mxgf/screenshots/h85yz/default.jpg",
+    "https://cdn.ethglobal.com/projects/4mxgf/screenshots/p3tnp/default.jpg",
+    "https://cdn.ethglobal.com/projects/4mxgf/screenshots/24ha6/default.jpg",
+    "https://cdn.ethglobal.com/projects/4mxgf/screenshots/2xt52/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hallmark secures paid AI work by bonding answers, re-running blind samples, and penalizing lies.",
+  "auto_summary": "Hallmark is a protocol for paid AI work: bonded operators run pinned models, commit salted outputs, and are audited by blind re-runs. Mismatches trigger a committee, slashing wrong executors and refunding buyers; x402 on Hedera feeds jobs. It currently covers speech-to-text and OCR.",
+  "showcase_url": "https://ethglobal.com/showcase/hallmark-4mxgf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

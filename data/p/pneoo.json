@@ -1,0 +1,28 @@
+{
+  "id": "pneoo",
+  "slug": "selfnode",
+  "title": "Selfnode",
+  "tagline": "Use Ethereum without telling anyone who you are: a private wallet, explorer and swap app.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pneoo/banner/default.jpg",
+  "video_url": "https://stream.mux.com/tgNtiHmwT4Vu02s02zGGTSBvbS3dPIEpArNTfBhiSv02Hg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pneoo/screenshots/1jp8d/default.jpg",
+    "https://cdn.ethglobal.com/projects/pneoo/screenshots/vb19m/default.jpg",
+    "https://cdn.ethglobal.com/projects/pneoo/screenshots/uuhap/default.jpg",
+    "https://cdn.ethglobal.com/projects/pneoo/screenshots/mek2x/default.jpg",
+    "https://cdn.ethglobal.com/projects/pneoo/screenshots/81y2f/default.jpg",
+    "https://cdn.ethglobal.com/projects/pneoo/screenshots/dbg4w/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Use Ethereum without telling anyone who you are: a private wallet, explorer and swap app.",
+  "auto_summary": "Wallets, explorers and swap apps leak your IP and queries to RPC providers. Selfnode is a private wallet, explorer and Uniswap v4 swap app that routes every RPC call and broadcast through Anon-RPC over Nox, falling back to Nym or Tor, with optional Helios verification or your own node.",
+  "showcase_url": "https://ethglobal.com/showcase/selfnode-pneoo",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

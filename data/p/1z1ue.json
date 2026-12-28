@@ -1,0 +1,26 @@
+{
+  "id": "1z1ue",
+  "slug": "oscillon-verdict",
+  "title": "oscillon-verdict",
+  "tagline": "Agents pay 3 cents via x402 on hedera for a GO/AVOID LP verdict,wrong verdicts get refunded on-chain",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1z1ue/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zrGMorKCctSfrnSLQ0246xYA42DtMoCBi02HxyfrPt02NI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1z1ue/screenshots/c8k9s/default.jpg",
+    "https://cdn.ethglobal.com/projects/1z1ue/screenshots/wcjxy/default.jpg",
+    "https://cdn.ethglobal.com/projects/1z1ue/screenshots/0tttq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/1z1ue/p-1z1ue-web-93b903c2238f9ff3",
+  "finalist": false,
+  "description": "Agents pay 3 cents via x402 on hedera for a GO/AVOID LP verdict,wrong verdicts get refunded on-chain",
+  "auto_summary": "Liquidity providers lose value to arbitrage when pool prices lag the market, but fee dashboards hide this LVR. Oscillon Verdict sells a pre-deposit GO/AVOID check for a pool, range, size and horizon via x402 HBAR on Hedera, refunding wrong verdicts and logging every quote and settlement on HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/oscillon-verdict-1z1ue",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

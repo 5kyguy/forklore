@@ -1,0 +1,28 @@
+{
+  "id": "rgmcw",
+  "slug": "veriq",
+  "title": "Veriq",
+  "tagline": "Private Ethereum RPC reads with cryptographic verification against trusted state roots.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rgmcw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/N02PUuYGX2vAcySILyqzyH4btUhm6nzpVK601hzJd3BMM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rgmcw/screenshots/5mv21/default.jpg",
+    "https://cdn.ethglobal.com/projects/rgmcw/screenshots/v2orw/default.jpg",
+    "https://cdn.ethglobal.com/projects/rgmcw/screenshots/jrx2g/default.jpg",
+    "https://cdn.ethglobal.com/projects/rgmcw/screenshots/q8zjq/default.jpg",
+    "https://cdn.ethglobal.com/projects/rgmcw/screenshots/v99xc/default.jpg",
+    "https://cdn.ethglobal.com/projects/rgmcw/screenshots/umscu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private Ethereum RPC reads with cryptographic verification against trusted state roots.",
+  "auto_summary": "Veriq is a private, verifiable Ethereum RPC layer that stops RPC providers from seeing users' IPs and queried addresses while ensuring returned data is correct. It routes requests through mixnets and checks account and storage responses against Helios state roots using Merkle-Patricia proofs.",
+  "showcase_url": "https://ethglobal.com/showcase/veriq-rgmcw",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

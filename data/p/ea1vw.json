@@ -1,0 +1,26 @@
+{
+  "id": "ea1vw",
+  "slug": "heartbeat",
+  "title": "Heartbeat",
+  "tagline": "Autonomous AI-powered defense that detects DeFi exploits and coordinates on-chain rescue.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ea1vw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/YwFO8ghDqYssrYkvFyiayqhGsQJwpF7m7QMbHnrZ3Qc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ea1vw/screenshots/yjijf/default.jpg",
+    "https://cdn.ethglobal.com/projects/ea1vw/screenshots/t3ru2/default.jpg",
+    "https://cdn.ethglobal.com/projects/ea1vw/screenshots/086f7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/theaayushpatel/heartbeat",
+  "finalist": false,
+  "description": "Autonomous AI-powered defense that detects DeFi exploits and coordinates on-chain rescue.",
+  "auto_summary": "Heartbeat is an autonomous DeFi security system that monitors blockchain activity for exploit indicators, uses local AI via Ollama to diagnose threats, and coordinates emergency responses through Solidity contracts and Chainlink CRE. It records incidents on-chain and provides a monitoring dashboard.",
+  "showcase_url": "https://ethglobal.com/showcase/heartbeat-ea1vw",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

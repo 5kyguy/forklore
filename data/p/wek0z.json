@@ -1,0 +1,25 @@
+{
+  "id": "wek0z",
+  "slug": "sentineldesk",
+  "title": "SentinelDesk",
+  "tagline": " ENS-governed autonomous trading & x402 paid data desk with Uniswap v4 and Hedera HCS audit trails.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wek0z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/AF6QF01A00fZGHsF009bKUYIQ4gpaRahRTJyRSJSm00ho6Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wek0z/screenshots/pa14y/default.jpg",
+    "https://cdn.ethglobal.com/projects/wek0z/screenshots/ksznw/default.jpg",
+    "https://cdn.ethglobal.com/projects/wek0z/screenshots/0px1i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "ENS-governed autonomous trading & x402 paid data desk with Uniswap v4 and Hedera HCS audit trails.",
+  "auto_summary": "Autonomous trading agents often rely on opaque risk limits, unverified data feeds, and no tamper-proof audit trail. SentinelDesk resolves ENS text-record risk policies, pays for public-domain signals via x402, checks Uniswap v4 contracts, and anchors approved or blocked decisions to Hedera HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/sentineldesk-wek0z",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

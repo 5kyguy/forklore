@@ -1,0 +1,28 @@
+{
+  "id": "8a17i",
+  "slug": "wallet-rush",
+  "title": "Wallet Rush",
+  "tagline": "Wallet Rush: a fast Web3 arcade duel where players collect, bank, and outscore rivals.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8a17i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pqsilQOHEwbAF5IEfHF2wTW87nWsThSB33SSKjqqxD4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8a17i/screenshots/9sp8y/default.jpg",
+    "https://cdn.ethglobal.com/projects/8a17i/screenshots/gf9xj/default.jpg",
+    "https://cdn.ethglobal.com/projects/8a17i/screenshots/w4qfz/default.jpg",
+    "https://cdn.ethglobal.com/projects/8a17i/screenshots/2y6jx/default.jpg",
+    "https://cdn.ethglobal.com/projects/8a17i/screenshots/uf27d/default.jpg",
+    "https://cdn.ethglobal.com/projects/8a17i/screenshots/rqyx8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Wallet Rush: a fast Web3 arcade duel where players collect, bank, and outscore rivals.",
+  "auto_summary": "Wallet Rush is a two-player arcade maze duel where only points banked in a vault count, so players must decide when to cash out before enemies catch them. Prize matches use World ID, Arkiv-verified replays, and an Arc Testnet USDC escrow to settle outcomes. Practice needs no wallet.",
+  "showcase_url": "https://ethglobal.com/showcase/wallet-rush-8a17i",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

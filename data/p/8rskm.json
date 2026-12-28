@@ -1,0 +1,28 @@
+{
+  "id": "8rskm",
+  "slug": "proof402",
+  "title": "Proof402",
+  "tagline": "Escrow for agent payments: x402 payments held until an onchain verifier accepts the proof.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8rskm/banner/default.jpg",
+  "video_url": "https://stream.mux.com/SXZY52YRxR202p4KOXxjOauLX02tcI00Iws02ZKnotm4WEM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8rskm/screenshots/qvwwo/default.jpg",
+    "https://cdn.ethglobal.com/projects/8rskm/screenshots/haqrx/default.jpg",
+    "https://cdn.ethglobal.com/projects/8rskm/screenshots/y60f1/default.jpg",
+    "https://cdn.ethglobal.com/projects/8rskm/screenshots/g99qt/default.jpg",
+    "https://cdn.ethglobal.com/projects/8rskm/screenshots/xdkec/default.jpg",
+    "https://cdn.ethglobal.com/projects/8rskm/screenshots/6sbc7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Escrow for agent payments: x402 payments held until an onchain verifier accepts the proof.",
+  "auto_summary": "x402 settles payments immediately on HTTP response, even if the work is wrong. Proof402 adds an escrow: payment is held onchain, the seller submits machine-checkable evidence, and a deterministic verifier releases funds only on a passing proof; otherwise the buyer reclaims after the deadline.",
+  "showcase_url": "https://ethglobal.com/showcase/proof402-8rskm",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "wa65f",
+  "slug": "inphinity",
+  "title": "Inphinity",
+  "tagline": "Index funds over tokenized stocks on Arc: create your own, earn fees, or just invest in USDC.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wa65f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/vRbvCe02nKLUTdVCD2lLIsZjlRVjmrU5ACI01LzA1Gm004.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wa65f/screenshots/x1kfn/default.jpg",
+    "https://cdn.ethglobal.com/projects/wa65f/screenshots/8ny9v/default.jpg",
+    "https://cdn.ethglobal.com/projects/wa65f/screenshots/3m2ed/default.jpg",
+    "https://cdn.ethglobal.com/projects/wa65f/screenshots/zhgw3/default.jpg",
+    "https://cdn.ethglobal.com/projects/wa65f/screenshots/bffyh/default.jpg",
+    "https://cdn.ethglobal.com/projects/wa65f/screenshots/q15cn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "Built in Arc Studio ENS",
+      "placement": "3rd place",
+      "title": "Best Use of ENSv2 Chainlink Best use of Chainlink CCIP 2.0 Dates Nov 5–7, 2026 Format In person Category Yield & Asset Management Website ethglobal.inphinity.trade Source Ramitphi/inphinity Share More projects Partner with ETHGlobal At a glance Inphinity adds an index-fund layer for tokenized stocks on Arc: investors buy fund shares with USDC at NAV and redeem anytime, while creators build 2-10 stock weighted funds and earn up to a 2% annual fee. Prices come from Chainlink oracles, and each fund gets a verified ENS subname. Live website Built from scratch Project stack Protocols & networks Arc Chainlink ENS Base Ethereum Arc Studio Codebase DNA Solidity 66% TypeScript 31% Python 1% CSS 1% Shell 1% Contracts & Web3 Foundry Hardhat OpenZeppelin SDK Viem OpenZeppelin Wagmi Frameworks & UI React.js ENSv2 Zod Node.js Framer Motion Tailwind CSS Vite Data & cloud Vercel AI tools used Claude Code Description Index funds over tokenized stocks on Arc: create your own, earn fees, or just invest in USDC. Project overview Inphinity lets anyone invest in index funds built from tokenized stocks, and lets anyone create their own index fund and earn a fee from it. Why: in India most people invest through mutual funds and index funds, not single stocks. Tokenized stocks are coming onchain, but there is no fund layer on top of them. Inphinity is that layer, on Arc, in USDC. Investors browse the funds, invest USDC and get fund shares at NAV. Performance is NAV per share since inception (every fund starts at 1.00). Redeem any time for USDC. Creators pick 2 to 10 stocks, set weights and a fee of up to 2% a year, paid to them as fund shares. Every fund gets an ENS name like bchip.inphinity.eth. Stocks: 16 mock US stocks issued on Base and bridged to Arc with Circle CCTP and Bridge Kit (burn and mint, not wrapped). Prices: Chainlink CRE fetches real market prices and writes them onchain every 5 minutes, so funds move with the market. Names: a Chainlink CCIP message names each fund in ENSv2 on Sepolia, and the fund page verifies the name against Arc. Mock tokens priced from real data. US stocks today, Indian stocks next. How it’s made I started by bringing tokenized stocks to Arc. I issued 16 mock US stocks on Base Sepolia as Circle CCTP cross-chain tokens, and moved them to Arc with Circle Bridge Kit. The token is burned on Base and minted on Arc at the same address, so it's bridged, not wrapped, and I didn't have to build my own bridge. Only the issuer does this bridging, from an issuer console in the app. Investors just use USDC. Then I built the index fund contracts on Arc with Arc Studio. It wrote, tested (145 Foundry tests) and deployed them. There's an exchange that holds the stocks and a USDC reserve and trades at the oracle price, so prices follow the real market instead of a thin testnet pool. Anyone can create a fund with 2 to 10 stocks, set the weights and charge up to 2% a year. Each fund is its own token. When you invest, it buys the stocks by weight and gives you shares at NAV. When you redeem, it sells your part and pays you back in USDC. For prices I use Chainlink CRE. A workflow fetches real stock prices from Yahoo Finance, takes the median, caps any jump at 5% and writes them onchain to the exchange every 5 minutes. That's what moves the NAV of every fund. The part I'm most excited about is the ENS side. I made inphinity.eth an ENSv2 registry, and every index created on the app gets its own subname. If someone creates a fund called Indian Stocks, indian-stocks.inphinity.eth gets created. It holds the fund's contract address on Arc, the stocks, their weights, the fee and the creator. The fund's page reads these records and checks them against the contract on Arc, so you get a double verification and a public page for every index. The creator owns the name but can't point it somewhere else, so nobody can use it to phish. The funds are on Arc and ENS is on Sepolia, so I use Chainlink CCIP to connect them. Creating a fund on Arc sends a CCIP message in the same transaction, and my receiver contract on Sepolia writes the name. The frontend is React, Vite, TypeScript and wagmi/viem, hosted on Vercel. The hacky thing I did is pointing every index at its own ENS subname, so ENS becomes the registry and public record for every fund on the app. Show more Related projects Browse all showcase projects zeno On-chain index baskets on Arc: deposit USDC, get basket shares at live NAV, redeem any time. ETHGlobal Mumbai Lattice Credit pool for growing companies funded by their customers using a NAV-based share model ETHGlobal New York 2026 Earlyout Sell your pending fund redemption today for USDC on Arc, at a price that explains its own risks. ETHGlobal Mumbai Winner Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Index funds over tokenized stocks on Arc: create your own, earn fees, or just invest in USDC.",
+  "auto_summary": "Inphinity adds an index-fund layer for tokenized stocks on Arc: investors buy fund shares with USDC at NAV and redeem anytime, while creators build 2-10 stock weighted funds and earn up to a 2% annual fee. Prices come from Chainlink oracles, and each fund gets a verified ENS subname.",
+  "showcase_url": "https://ethglobal.com/showcase/inphinity-wa65f",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

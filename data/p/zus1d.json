@@ -1,0 +1,25 @@
+{
+  "id": "zus1d",
+  "slug": "crosschain-read",
+  "title": "CrossChain Read",
+  "tagline": "Read crosschain states using Chainlink CCIP, similar to LZread on LayerZero",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zus1d/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zus1d/screenshots/7ry6g/default.jpg",
+    "https://cdn.ethglobal.com/projects/zus1d/screenshots/7ecq4/default.jpg",
+    "https://cdn.ethglobal.com/projects/zus1d/screenshots/6t4si/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/zus1d/p-zus1d-web-c13315c80d24d99f",
+  "finalist": false,
+  "description": "Read crosschain states using Chainlink CCIP, similar to LZread on LayerZero",
+  "auto_summary": "CrossChain Read lets a source-chain contract query a view function on another chain without custom cross-chain messaging. A read client sends the request via Chainlink CCIP, a target-chain reader staticcalls the contract, and the result returns in a second CCIP message matched by request ID.",
+  "showcase_url": "https://ethglobal.com/showcase/crosschain-read-zus1d",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

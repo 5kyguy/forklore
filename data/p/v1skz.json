@@ -1,0 +1,25 @@
+{
+  "id": "v1skz",
+  "slug": "frameshrink",
+  "title": "FrameShrink",
+  "tagline": "Shrink failing Ethereum frame transactions into smaller, reproducible tests.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/v1skz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/tqEPl1RWnyeBCgmrEVcmWrwIoN01lQX3uGuXz2L8jIKY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/v1skz/screenshots/m52m7/default.jpg",
+    "https://cdn.ethglobal.com/projects/v1skz/screenshots/9z2sx/default.jpg",
+    "https://cdn.ethglobal.com/projects/v1skz/screenshots/jhm67/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Shrink failing Ethereum frame transactions into smaller, reproducible tests.",
+  "auto_summary": "FrameShrink is a CLI debugger for EIP-8141 frame transactions that reduces a failing transaction to the smallest reproducible test. It captures a devnet rejection, replays it locally, removes unnecessary frames and inputs only when the same failure fingerprint remains, and exports a regression test.",
+  "showcase_url": "https://ethglobal.com/showcase/frameshrink-v1skz",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

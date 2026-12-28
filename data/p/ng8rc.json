@@ -1,0 +1,28 @@
+{
+  "id": "ng8rc",
+  "slug": "frame402",
+  "title": "Frame402",
+  "tagline": "Frame402: agents buy text-to-image/video on Tachi via HTTP 402, with on-chain multi-agent caps.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ng8rc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/N1GHRSrfr7SQuQQB1NlBRiJXSnWPqa71GctdJL7PddQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ng8rc/screenshots/h5h47/default.jpg",
+    "https://cdn.ethglobal.com/projects/ng8rc/screenshots/t6kg7/default.jpg",
+    "https://cdn.ethglobal.com/projects/ng8rc/screenshots/cdtwh/default.jpg",
+    "https://cdn.ethglobal.com/projects/ng8rc/screenshots/944c4/default.jpg",
+    "https://cdn.ethglobal.com/projects/ng8rc/screenshots/161ne/default.jpg",
+    "https://cdn.ethglobal.com/projects/ng8rc/screenshots/2ifpk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Frame402: agents buy text-to-image/video on Tachi via HTTP 402, with on-chain multi-agent caps.",
+  "auto_summary": "Frame402 lets AI agents buy text-to-image or text-to-video outputs on Tachi Bitcoin Signet. An agent compares quotes, receives HTTP 402, and pays on SatVM from its ProductVault balance, while per-buy and daily caps block overspending. Caps are enforced on-chain; only the owner can change them.",
+  "showcase_url": "https://ethglobal.com/showcase/frame402-ng8rc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

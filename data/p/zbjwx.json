@@ -1,0 +1,26 @@
+{
+  "id": "zbjwx",
+  "slug": "sentinel",
+  "title": "Sentinel",
+  "tagline": "A security gate between AI agents and Uniswap, with a public audit trail on ENS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zbjwx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/9R7ViVG018TtH6QQgouJUwz8LV70101qOsYchgrhnykcmM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zbjwx/screenshots/dm7gn/default.jpg",
+    "https://cdn.ethglobal.com/projects/zbjwx/screenshots/iovf1/default.jpg",
+    "https://cdn.ethglobal.com/projects/zbjwx/screenshots/u930k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/zbjwx/p-zbjwx-side-0cbbe19ef329c680",
+  "finalist": false,
+  "description": "A security gate between AI agents and Uniswap, with a public audit trail on ENS.",
+  "auto_summary": "Sentinel is a security gate between AI trading agents and Uniswap, since agents can sign risky approvals like unlimited ERC20 or max Permit2 amounts. Before signing, it scans the token contract, simulates the exact trade, and enforces spending caps, publishing policy and attestations on ENS.",
+  "showcase_url": "https://ethglobal.com/showcase/sentinel-zbjwx",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

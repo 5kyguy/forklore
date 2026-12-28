@@ -1,0 +1,27 @@
+{
+  "id": "gmkhw",
+  "slug": "manifest-hq",
+  "title": "Manifest HQ",
+  "tagline": "On the fly UI generation for analysis of private documents using private computer inference on 0G",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gmkhw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/PaYBtWshydN3sVXxp1Nj3mUd8rM9OOES6i3sb00t2sGE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gmkhw/screenshots/r3bqm/default.jpg",
+    "https://cdn.ethglobal.com/projects/gmkhw/screenshots/cf7hi/default.jpg",
+    "https://cdn.ethglobal.com/projects/gmkhw/screenshots/dg63j/default.jpg",
+    "https://cdn.ethglobal.com/projects/gmkhw/screenshots/9s6ys/default.jpg",
+    "https://cdn.ethglobal.com/projects/gmkhw/screenshots/ozs9m/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "On the fly UI generation for analysis of private documents using private computer inference on 0G",
+  "auto_summary": "Manifest HQ lets users analyze private documents by asking questions in plain language. It sends document context to 0G Private Computer inference, generates React dashboards with charts and tables, and renders the compiled UI in a sandboxed iframe. API credentials remain on the backend.",
+  "showcase_url": "https://ethglobal.com/showcase/manifest-hq-gmkhw",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

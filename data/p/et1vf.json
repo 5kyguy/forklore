@@ -1,0 +1,28 @@
+{
+  "id": "et1vf",
+  "slug": "synapse",
+  "title": "Synapse",
+  "tagline": "An AI agent that optimizes your AI agents, and pays for its own compute on 0G.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/et1vf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/86FATFMNjuVpn1PJ1mlm011b9TGQ65fJHN00BB8DubDpo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/et1vf/screenshots/7974e/default.jpg",
+    "https://cdn.ethglobal.com/projects/et1vf/screenshots/5p5so/default.jpg",
+    "https://cdn.ethglobal.com/projects/et1vf/screenshots/agxn2/default.jpg",
+    "https://cdn.ethglobal.com/projects/et1vf/screenshots/w9aou/default.jpg",
+    "https://cdn.ethglobal.com/projects/et1vf/screenshots/d0wn7/default.jpg",
+    "https://cdn.ethglobal.com/projects/et1vf/screenshots/tmekp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent that optimizes your AI agents, and pays for its own compute on 0G.",
+  "auto_summary": "Synapse is a compiler and optimizer for AI agents that runs as a paid agent on 0G. Developers upload a LangGraph agent, pay via 0G's Payment Layer, and get an optimized agent, measured cost and time, and generated code; unsafe rewrites are blocked by effect checks and the firewall.",
+  "showcase_url": "https://ethglobal.com/showcase/synapse-et1vf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

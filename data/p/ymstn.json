@@ -1,0 +1,25 @@
+{
+  "id": "ymstn",
+  "slug": "looker",
+  "title": "Looker",
+  "tagline": "Looker tracks API demand in real time, revealing call volumes and usage peaks",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ymstn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6nyVvkIX01802Qxwk5NjwxvUI02qVkwWXwKDw01a1jiJB9I.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ymstn/screenshots/zijh9/default.jpg",
+    "https://cdn.ethglobal.com/projects/ymstn/screenshots/aiu0u/default.jpg",
+    "https://cdn.ethglobal.com/projects/ymstn/screenshots/iz2un/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Looker tracks API demand in real time, revealing call volumes and usage peaks",
+  "auto_summary": "Looker lets developers measure real-time API demand and convert existing endpoints into pay-per-call services using x402 on Hedera Testnet. A Rust gateway adds payments to OpenAPI routes, while a signed-in dashboard tracks requests, failures, and response times; agents can try a free sponsored RPC.",
+  "showcase_url": "https://ethglobal.com/showcase/looker-ymstn",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

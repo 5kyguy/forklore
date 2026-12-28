@@ -1,0 +1,26 @@
+{
+  "id": "4ek1p",
+  "slug": "blocktrack",
+  "title": "Blocktrack",
+  "tagline": "Privacy-preserving parcel tracking on a public chain. No backend.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4ek1p/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4ek1p/screenshots/os7ym/default.jpg",
+    "https://cdn.ethglobal.com/projects/4ek1p/screenshots/vpw7c/default.jpg",
+    "https://cdn.ethglobal.com/projects/4ek1p/screenshots/etrt1/default.jpg",
+    "https://cdn.ethglobal.com/projects/4ek1p/screenshots/ks3id/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/4ek1p/p-4ek1p-web-e99567cd5c11d51e",
+  "finalist": false,
+  "description": "Privacy-preserving parcel tracking on a public chain. No backend.",
+  "auto_summary": "Blocktrack is a privacy-preserving parcel tracking prototype on Ethereum with no backend. A static React app writes orders and status history directly to a contract, encrypting names, addresses, contents and notes in the browser so only the customer, admin and assigned courier can decrypt them.",
+  "showcase_url": "https://ethglobal.com/showcase/blocktrack-4ek1p",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

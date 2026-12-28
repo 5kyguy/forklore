@@ -1,0 +1,25 @@
+{
+  "id": "wje8m",
+  "slug": "rangeguard-ai",
+  "title": "RangeGuard AI",
+  "tagline": "RangeGuard AI helps Uniswap v4 LPs compare hold, rebalance, and exit with break-even analysis.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wje8m/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ux00MYlHWqHBMdpmu008IMmUYn7CKIFK4RUcVJ00FXZIDU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wje8m/screenshots/e0qnp/default.jpg",
+    "https://cdn.ethglobal.com/projects/wje8m/screenshots/43aio/default.jpg",
+    "https://cdn.ethglobal.com/projects/wje8m/screenshots/wfaso/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "RangeGuard AI helps Uniswap v4 LPs compare hold, rebalance, and exit with break-even analysis.",
+  "auto_summary": "RangeGuard AI is a read-only decision-support tool for Uniswap v4 liquidity providers on Base. It compares holding, rebalancing, and exiting a position, using deterministic math to find the fee yield rebalancing needs to beat holding. Users can test price, horizon, and cost assumptions.",
+  "showcase_url": "https://ethglobal.com/showcase/rangeguard-ai-wje8m",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

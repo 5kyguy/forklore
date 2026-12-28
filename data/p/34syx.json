@@ -1,0 +1,26 @@
+{
+  "id": "34syx",
+  "slug": "framecap",
+  "title": "FrameCap",
+  "tagline": "Daily quotas for EIP-8141 Frames — canonical reject, staked alt-mempool admit.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/34syx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EOOxYc26Nlc2365hQq8mPvoZowiGCBIhaHauYQ4AzJU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/34syx/screenshots/di209/default.jpg",
+    "https://cdn.ethglobal.com/projects/34syx/screenshots/feyjh/default.jpg",
+    "https://cdn.ethglobal.com/projects/34syx/screenshots/11j03/default.jpg",
+    "https://cdn.ethglobal.com/projects/34syx/screenshots/rzz9n/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Daily quotas for EIP-8141 Frames — canonical reject, staked alt-mempool admit.",
+  "auto_summary": "FrameCap enforces an onchain daily spending quota for wallets, bots, or session keys by checking and updating quota state during EIP-8141 Frame validation. Because the canonical public mempool rejects such flexible state access, transactions are admitted via a staked alternative mempool.",
+  "showcase_url": "https://ethglobal.com/showcase/framecap-34syx",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

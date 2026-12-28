@@ -1,0 +1,28 @@
+{
+  "id": "vmqi3",
+  "slug": "bishii-local",
+  "title": "Bishii Local",
+  "tagline": "Bishii local bidding with strangers, made safe: one seat per human, backed winners, USDC on Arc.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vmqi3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/y2XdZlGikt1KplY2r01P4V3xw6scZJrT1ZW878v2ccWo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vmqi3/screenshots/o0qd5/default.jpg",
+    "https://cdn.ethglobal.com/projects/vmqi3/screenshots/t4au6/default.jpg",
+    "https://cdn.ethglobal.com/projects/vmqi3/screenshots/gq1vf/default.jpg",
+    "https://cdn.ethglobal.com/projects/vmqi3/screenshots/zt93j/default.jpg",
+    "https://cdn.ethglobal.com/projects/vmqi3/screenshots/opbzv/default.jpg",
+    "https://cdn.ethglobal.com/projects/vmqi3/screenshots/1yerq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Bishii local bidding with strangers, made safe: one seat per human, backed winners, USDC on Arc.",
+  "auto_summary": "Bishii Local makes bidding savings circles safe for strangers: members pay USDC on Arc per round, bid a capped discount to take the pot early, and discounts are shared with those who wait. World ID enforces one seat per human, while deposits and guarantors back early winners so defaults are covered.",
+  "showcase_url": "https://ethglobal.com/showcase/bishii-local-vmqi3",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

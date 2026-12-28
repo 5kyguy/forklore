@@ -1,0 +1,27 @@
+{
+  "id": "uizmi",
+  "slug": "chowkidaar",
+  "title": "Chowkidaar",
+  "tagline": "Bond-backed refunds for AI agents paying over x402 on Hedera. Merchant fails, agent gets repaid.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uizmi/banner/default.jpg",
+  "video_url": "https://stream.mux.com/xmOYUMkYZDMCOIkCk00Ac3ZmFii3b8g38bSKuTmdp5W00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uizmi/screenshots/z6bc4/default.jpg",
+    "https://cdn.ethglobal.com/projects/uizmi/screenshots/ar01s/default.jpg",
+    "https://cdn.ethglobal.com/projects/uizmi/screenshots/ejpv4/default.jpg",
+    "https://cdn.ethglobal.com/projects/uizmi/screenshots/4xwnk/default.jpg",
+    "https://cdn.ethglobal.com/projects/uizmi/screenshots/dnrv9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Bond-backed refunds for AI agents paying over x402 on Hedera. Merchant fails, agent gets repaid.",
+  "auto_summary": "Chowkidaar protects AI agents paying merchants over x402 on Hedera: merchants post a USDC bond, and the gateway checks each response objectively, refunding the agent and slashing the bond when a paid call fails. Every outcome is logged as a public receipt on a Hedera Consensus Service topic.",
+  "showcase_url": "https://ethglobal.com/showcase/chowkidaar-uizmi",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

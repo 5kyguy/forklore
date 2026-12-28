@@ -1,0 +1,34 @@
+{
+  "id": "6qg3n",
+  "slug": "qrypt",
+  "title": "Qrypt",
+  "tagline": "Post-quantum Ethereum wallet: Falcon-512 smart account that pays gas in USDC, no ETH needed ",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6qg3n/banner/default.jpg",
+  "video_url": "https://stream.mux.com/s59vZuD8nvuSFb8nLtesvwu7TGitbyQ00SlM5nHHlX004.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6qg3n/screenshots/r4t74/default.jpg",
+    "https://cdn.ethglobal.com/projects/6qg3n/screenshots/4jer8/default.jpg",
+    "https://cdn.ethglobal.com/projects/6qg3n/screenshots/fpo7p/default.jpg",
+    "https://cdn.ethglobal.com/projects/6qg3n/screenshots/4qaoy/default.jpg",
+    "https://cdn.ethglobal.com/projects/6qg3n/screenshots/hdsre/default.jpg",
+    "https://cdn.ethglobal.com/projects/6qg3n/screenshots/uevir/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Mumbai",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Post-quantum Ethereum wallet: Falcon-512 smart account that pays gas in USDC, no ETH needed",
+  "auto_summary": "Qrypt is a post-quantum Ethereum wallet using Falcon-512 signatures instead of ECDSA. It uses EIP-8141 frame transactions, letting a USDC-only account pay gas in USDC with no ETH, bundler, or relayer. A patched ERC-8421 sidecar raises validation budgets so Falcon's high gas cost can land on devnet.",
+  "showcase_url": "https://ethglobal.com/showcase/qrypt-6qg3n",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

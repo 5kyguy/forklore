@@ -1,0 +1,28 @@
+{
+  "id": "zu6wt",
+  "slug": "zoza-family",
+  "title": "zoza family",
+  "tagline": "Decentralised savings application for family for his/her child future with anonrpc and chianlinkCRE",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zu6wt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/rJZ8ub5p72VOMN01401yZhIvI8Jrm358T026NgrTOflDsg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zu6wt/screenshots/s6vg6/default.jpg",
+    "https://cdn.ethglobal.com/projects/zu6wt/screenshots/0a657/default.jpg",
+    "https://cdn.ethglobal.com/projects/zu6wt/screenshots/ax930/default.jpg",
+    "https://cdn.ethglobal.com/projects/zu6wt/screenshots/1jqwr/default.jpg",
+    "https://cdn.ethglobal.com/projects/zu6wt/screenshots/g2dxj/default.jpg",
+    "https://cdn.ethglobal.com/projects/zu6wt/screenshots/x9vi2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Decentralised savings application for family for his/her child future with anonrpc and chianlinkCRE",
+  "auto_summary": "Zoza Family is a decentralised savings wallet for parents to fund a child’s education or wedding, with a will, nominee, monthly contributions, optional interest, and early payout controls. It uses Anon-RPC to hide IP and metadata and Chainlink CRE for scheduled on-chain data reads.",
+  "showcase_url": "https://ethglobal.com/showcase/zoza-family-zu6wt",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

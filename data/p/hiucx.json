@@ -1,0 +1,28 @@
+{
+  "id": "hiucx",
+  "slug": "macaron",
+  "title": "Macaron",
+  "tagline": "Know what your protocol depends on and their Risk Scores propogating through Multi-hop graphs",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hiucx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/tOlYVSAtAwcSHI0200Z8LXZg9IixoktjJ5QYiK6GHIcRw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hiucx/screenshots/dgejd/default.jpg",
+    "https://cdn.ethglobal.com/projects/hiucx/screenshots/evio7/default.jpg",
+    "https://cdn.ethglobal.com/projects/hiucx/screenshots/4qu0x/default.jpg",
+    "https://cdn.ethglobal.com/projects/hiucx/screenshots/13uht/default.jpg",
+    "https://cdn.ethglobal.com/projects/hiucx/screenshots/v38zb/default.jpg",
+    "https://cdn.ethglobal.com/projects/hiucx/screenshots/bmbk0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Know what your protocol depends on and their Risk Scores propogating through Multi-hop graphs",
+  "auto_summary": "DeFi protocols inherit risk from proxies, admins, multisigs, timelocks and oracles across hops, which explorers show one address at a time. Macaron builds a multi-hop dependency graph, scores each contract on seven checks, propagates risk along edges, and stores it on Arkiv with Swarm evidence.",
+  "showcase_url": "https://ethglobal.com/showcase/macaron-hiucx",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

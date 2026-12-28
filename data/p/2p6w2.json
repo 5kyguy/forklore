@@ -1,0 +1,28 @@
+{
+  "id": "2p6w2",
+  "slug": "mohar",
+  "title": "Mohar",
+  "tagline": "Any IoT device signs its own readings, an AI can only add caution, and a chain keeps the record.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2p6w2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01lOPINUObUXpT15onvRisyBNGZ5mkREGP02x7IqTdPDA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2p6w2/screenshots/vrmia/default.jpg",
+    "https://cdn.ethglobal.com/projects/2p6w2/screenshots/xb1ut/default.jpg",
+    "https://cdn.ethglobal.com/projects/2p6w2/screenshots/jfwqk/default.jpg",
+    "https://cdn.ethglobal.com/projects/2p6w2/screenshots/avhrc/default.jpg",
+    "https://cdn.ethglobal.com/projects/2p6w2/screenshots/n3jao/default.jpg",
+    "https://cdn.ethglobal.com/projects/2p6w2/screenshots/9v7i5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Any IoT device signs its own readings, an AI can only add caution, and a chain keeps the record.",
+  "auto_summary": "Mohar makes IoT readings verifiable without a trusted server: each device holds its own ENS name and key, signs its reports, and sends them directly to a public chain via an alternative mempool. A 0G model can only add caution, never clear a hold, and every decision is logged for replay.",
+  "showcase_url": "https://ethglobal.com/showcase/mohar-2p6w2",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

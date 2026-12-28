@@ -1,0 +1,27 @@
+{
+  "id": "uph39",
+  "slug": "knowsta",
+  "title": "Knowsta",
+  "tagline": "Stress-test a DeFi loan against past selloffs and get a live quote to fund a repayment.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uph39/banner/default.jpg",
+  "video_url": "https://stream.mux.com/J01hLKTt01l1OWxPrD9eLILPOIMfUIQ6KwYV881h92jsQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uph39/screenshots/h14aw/default.jpg",
+    "https://cdn.ethglobal.com/projects/uph39/screenshots/80nfq/default.jpg",
+    "https://cdn.ethglobal.com/projects/uph39/screenshots/4bwze/default.jpg",
+    "https://cdn.ethglobal.com/projects/uph39/screenshots/54jb5/default.jpg",
+    "https://cdn.ethglobal.com/projects/uph39/screenshots/f4wek/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Stress-test a DeFi loan against past selloffs and get a live quote to fund a repayment.",
+  "auto_summary": "Knowsta helps DeFi borrowers test whether a repayment plan would keep an Aave V3 loan above liquidation during past selloffs. It replays Coinbase price history across up to two plans, then uses Uniswap v3 QuoterV2 to quote the WETH needed for the selected USDC repayment without a wallet.",
+  "showcase_url": "https://ethglobal.com/showcase/knowsta-uph39",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

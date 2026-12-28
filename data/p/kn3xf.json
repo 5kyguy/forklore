@@ -1,0 +1,29 @@
+{
+  "id": "kn3xf",
+  "slug": "whiskey-vault",
+  "title": "Whiskey Vault",
+  "tagline": "Anti-counterfeit provenance for rare whiskey: certificates on IPFS, notarized on Ethereum.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kn3xf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/v6rEyoqyamszj8yZN7Mbb7nziPfIVwWtzbhL9fK3eoc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kn3xf/screenshots/dw0p2/default.jpg",
+    "https://cdn.ethglobal.com/projects/kn3xf/screenshots/fc8rs/default.jpg",
+    "https://cdn.ethglobal.com/projects/kn3xf/screenshots/axodk/default.jpg",
+    "https://cdn.ethglobal.com/projects/kn3xf/screenshots/bfeuo/default.jpg",
+    "https://cdn.ethglobal.com/projects/kn3xf/screenshots/4tqaf/default.jpg",
+    "https://cdn.ethglobal.com/projects/kn3xf/screenshots/brkks/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/kn3xf/p-kn3xf-web-01d412fb44f87d4f",
+  "finalist": false,
+  "description": "Anti-counterfeit provenance for rare whiskey: certificates on IPFS, notarized on Ethereum.",
+  "auto_summary": "Whiskey Vault tackles counterfeit whiskey by replacing forgeable paper deeds and certificates with a cryptographic chain of custody. Files are pinned to IPFS, hashes and metadata are recorded on an Ethereum smart contract, and users can search and verify provenance by distillery, vintage, or cask.",
+  "showcase_url": "https://ethglobal.com/showcase/whiskey-vault-kn3xf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "i15or",
+  "slug": "stock-hours-hook",
+  "title": "Stock Hours Hook",
+  "tagline": "Uniswap v4 hook pricing tokenized-stock pools by NYSE hours, volatility and oracle freshness",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/i15or/banner/default.jpg",
+  "video_url": "https://stream.mux.com/adMOFIvf02S1IX533o5c9JFsG01fi00qJdIwf6UzGyx77g.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/i15or/screenshots/6ffqu/default.jpg",
+    "https://cdn.ethglobal.com/projects/i15or/screenshots/xr67y/default.jpg",
+    "https://cdn.ethglobal.com/projects/i15or/screenshots/my8tv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/sofinancelab/sofinance-stock-hook/compare/pre-hackathon...main",
+  "finalist": false,
+  "description": "Uniswap v4 hook pricing tokenized-stock pools by NYSE hours, volatility and oracle freshness",
+  "auto_summary": "Tokenized stocks trade 24/7 while their NYSE price only updates during market hours, exposing LPs to stale-price trades. Stock Hours Hook is a Uniswap v4 hook that scales swap fees by session, volatility and oracle freshness, adds session-gated limit orders, and exposes an MCP server for AI agents.",
+  "showcase_url": "https://ethglobal.com/showcase/stock-hours-hook-i15or",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

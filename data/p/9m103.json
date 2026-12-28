@@ -1,0 +1,27 @@
+{
+  "id": "9m103",
+  "slug": "edda",
+  "title": "edda",
+  "tagline": "AI agent that quotes Uniswap v4 pools via a hook, using 98% less gas than moving liquidity",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9m103/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wnawdyIAP8heZ4CFd2aIBGQ8gsBcf22Jw00sHSsZDjnc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9m103/screenshots/9iuhu/default.jpg",
+    "https://cdn.ethglobal.com/projects/9m103/screenshots/zvofy/default.jpg",
+    "https://cdn.ethglobal.com/projects/9m103/screenshots/p02wq/default.jpg",
+    "https://cdn.ethglobal.com/projects/9m103/screenshots/hu477/default.jpg",
+    "https://cdn.ethglobal.com/projects/9m103/screenshots/pidh5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agent that quotes Uniswap v4 pools via a hook, using 98% less gas than moving liquidity",
+  "auto_summary": "edda is a Uniswap v4 hook and AI agent that keeps pool quotes current without moving liquidity. The hook sets a dynamic fee from packed bid/ask quotes, cutting update gas by 98%, while the on-chain agent widens quotes around news and outages and gates restarts with safety checks.",
+  "showcase_url": "https://ethglobal.com/showcase/edda-9m103",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

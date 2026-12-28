@@ -1,0 +1,27 @@
+{
+  "id": "ypb4t",
+  "slug": "aftercheck",
+  "title": "Aftercheck",
+  "tagline": "Aftercheck checks Uniswap swap outcomes against declared rules - with replayable evidence",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ypb4t/banner/default.jpg",
+  "video_url": "https://stream.mux.com/LKRLGVQyTf00fj3veqFFBaniMHRnzTnjCHXacguclEmU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ypb4t/screenshots/u7ucs/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypb4t/screenshots/yosah/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypb4t/screenshots/egu8m/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypb4t/screenshots/xsz3u/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypb4t/screenshots/1u6kg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Aftercheck checks Uniswap swap outcomes against declared rules - with replayable evidence",
+  "auto_summary": "Aftercheck verifies Uniswap v3 swaps against user-declared policies, since a successful transaction may violate spending or recipient rules. It reconciles Swap and Transfer events, reports UNKNOWN when evidence is missing, and exports replayable packages for offline CLI reproduction.",
+  "showcase_url": "https://ethglobal.com/showcase/aftercheck-ypb4t",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

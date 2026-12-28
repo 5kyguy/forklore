@@ -1,0 +1,26 @@
+{
+  "id": "856ps",
+  "slug": "infinite-gambit",
+  "title": "Infinite Gambit",
+  "tagline": "Simultaneous chess on an infinite onchain board. Stake an army, capture kings, betray your allies.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/856ps/banner/default.jpg",
+  "video_url": "https://stream.mux.com/3NCLpFzAsU8WNu43Rgvcx2jAxTKgLPOg007klsxgm4zw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/856ps/screenshots/nce2n/default.jpg",
+    "https://cdn.ethglobal.com/projects/856ps/screenshots/xmt9r/default.jpg",
+    "https://cdn.ethglobal.com/projects/856ps/screenshots/asmst/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/wighawag/template-commit-reveal",
+  "finalist": false,
+  "description": "Simultaneous chess on an infinite onchain board. Stake an army, capture kings, betray your allies.",
+  "auto_summary": "Infinite Gambit is multiplayer chess on an unbounded onchain board: players stake ETH to deploy armies, commit hidden moves each cycle, and all moves resolve simultaneously and order-independently. Capturing a king takes its stake; alliances and betrayals emerge because promises are unenforced.",
+  "showcase_url": "https://ethglobal.com/showcase/infinite-gambit-856ps",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

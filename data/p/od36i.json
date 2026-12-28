@@ -1,0 +1,25 @@
+{
+  "id": "od36i",
+  "slug": "veilproof",
+  "title": "Veilproof",
+  "tagline": "Prove ETH balance + wallet ownership privately via Anon-RPC. No backend, no IP leak, no attestor.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/od36i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fDaPIny2BeXkx8wJ2WeGbrQC01Q3d4E3pVSj5ma114N00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/od36i/screenshots/jiaqu/default.jpg",
+    "https://cdn.ethglobal.com/projects/od36i/screenshots/phukm/default.jpg",
+    "https://cdn.ethglobal.com/projects/od36i/screenshots/gkwor/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Prove ETH balance + wallet ownership privately via Anon-RPC. No backend, no IP leak, no attestor.",
+  "auto_summary": "Veilproof lets someone prove an Ethereum ETH balance and wallet ownership without a backend or attestor. It fetches an EIP-1186 proof via Anon-RPC, verifies the Merkle path locally, and shares the proof plus optional EIP-191 signature in a URL fragment for re-checking against the block state root.",
+  "showcase_url": "https://ethglobal.com/showcase/veilproof-od36i",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

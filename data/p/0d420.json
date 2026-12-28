@@ -1,0 +1,25 @@
+{
+  "id": "0d420",
+  "slug": "seerai",
+  "title": "SeerAI",
+  "tagline": "A collar badge that listens while your phone is away. 0G remembers in a private TEE.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0d420/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0d420/screenshots/o6nk8/default.jpg",
+    "https://cdn.ethglobal.com/projects/0d420/screenshots/nc52i/default.jpg",
+    "https://cdn.ethglobal.com/projects/0d420/screenshots/yvt9u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/0d420/p-0d420-web-5de38028f9d74a1e",
+  "finalist": false,
+  "description": "A collar badge that listens while your phone is away. 0G remembers in a private TEE.",
+  "auto_summary": "SeerAI is a wearable collar badge that captures voice clips when your phone is away, sending audio to a relay that transcribes and processes it through 0G's private TEE compute. Verified utterances are encrypted and stored on 0G Storage, with a phone-readable index of open reminders and list items.",
+  "showcase_url": "https://ethglobal.com/showcase/seerai-0d420",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

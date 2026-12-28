@@ -1,0 +1,28 @@
+{
+  "id": "rqxrd",
+  "slug": "proxima",
+  "title": "Proxima",
+  "tagline": " An agent wallet where AI agents can be tricked but can't move money outside the owner's ENS rules.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rqxrd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HCgfLoRqSM019OqOfL9qWj7kxjdQuEdt7pFJyXOnW2Rs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rqxrd/screenshots/ruy4f/default.jpg",
+    "https://cdn.ethglobal.com/projects/rqxrd/screenshots/96j70/default.jpg",
+    "https://cdn.ethglobal.com/projects/rqxrd/screenshots/750gt/default.jpg",
+    "https://cdn.ethglobal.com/projects/rqxrd/screenshots/ks6qg/default.jpg",
+    "https://cdn.ethglobal.com/projects/rqxrd/screenshots/qk6vf/default.jpg",
+    "https://cdn.ethglobal.com/projects/rqxrd/screenshots/hi0x7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An agent wallet where AI agents can be tricked but can't move money outside the owner's ENS rules.",
+  "auto_summary": "AI agents with wallets can be tricked into sending funds or granting approvals. Proxima lets agents propose actions, simulates each transaction, checks effects against owner-defined ENS rules, and blocks or escalates violations; a Safe module re-enforces those rules on-chain before payment.",
+  "showcase_url": "https://ethglobal.com/showcase/proxima-rqxrd",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

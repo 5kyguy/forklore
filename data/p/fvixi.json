@@ -1,0 +1,28 @@
+{
+  "id": "fvixi",
+  "slug": "iva",
+  "title": "Iva",
+  "tagline": "A Grocery agent on Telegram that finds the cheapest basket across apps, and she pays for her own AI",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fvixi/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ISiJKFPPir00q1Z282Px5OCJP2DE3MM7rJEQB25tjmiA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fvixi/screenshots/82va8/default.jpg",
+    "https://cdn.ethglobal.com/projects/fvixi/screenshots/bcetn/default.jpg",
+    "https://cdn.ethglobal.com/projects/fvixi/screenshots/6acpy/default.jpg",
+    "https://cdn.ethglobal.com/projects/fvixi/screenshots/41rzw/default.jpg",
+    "https://cdn.ethglobal.com/projects/fvixi/screenshots/bqg0a/default.jpg",
+    "https://cdn.ethglobal.com/projects/fvixi/screenshots/rbgcy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A Grocery agent on Telegram that finds the cheapest basket across apps, and she pays for her own AI",
+  "auto_summary": "Iva is a Telegram grocery agent for India that compares Blinkit, Swiggy Instamart and Zepto to find the cheapest basket from text, photo or voice lists. Each hunt pays 0.2 0G into her wallet, which she verifies and deposits to fund her 0G AI compute, so she keeps running without a human topping up.",
+  "showcase_url": "https://ethglobal.com/showcase/iva-fvixi",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

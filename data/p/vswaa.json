@@ -1,0 +1,32 @@
+{
+  "id": "vswaa",
+  "slug": "takarabako",
+  "title": "Takarabako",
+  "tagline": "Takarabako turns the leftover cash from your trips into US-dollar savings that you can grow",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vswaa/banner/default.jpg",
+  "video_url": "https://stream.mux.com/l73kUFGQe01CM1T01MVJsulbG0200q834iCJnxOrpFFqsdI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vswaa/screenshots/48a7n/default.jpg",
+    "https://cdn.ethglobal.com/projects/vswaa/screenshots/pgnmh/default.jpg",
+    "https://cdn.ethglobal.com/projects/vswaa/screenshots/motqr/default.jpg",
+    "https://cdn.ethglobal.com/projects/vswaa/screenshots/bffoh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Tokyo 2026",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Takarabako turns the leftover cash from your trips into US-dollar savings that you can grow",
+  "auto_summary": "Takarabako turns leftover foreign banknotes into on-chain US-dollar savings. A Raspberry Pi kiosk accepts cash, signs each deposit, and mints per-kiosk tkCASH backed by the notes, while users grow balances via 1inch Aqua, send by ENS, or cash out to USDC across Ethereum, Arc and Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/takarabako-vswaa",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

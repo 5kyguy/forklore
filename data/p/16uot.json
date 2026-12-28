@@ -1,0 +1,27 @@
+{
+  "id": "16uot",
+  "slug": "autonomous-forest",
+  "title": "Autonomous Forest",
+  "tagline": "Autonomous Plants that share resources and coordinate onchain",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/16uot/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zsqide00tSur3H7CdDY023VIYwXnBb1UGHh01N5K887aAI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/16uot/screenshots/ro4i4/default.jpg",
+    "https://cdn.ethglobal.com/projects/16uot/screenshots/w9i3b/default.jpg",
+    "https://cdn.ethglobal.com/projects/16uot/screenshots/22utb/default.jpg",
+    "https://cdn.ethglobal.com/projects/16uot/screenshots/1c0p9/default.jpg",
+    "https://cdn.ethglobal.com/projects/16uot/screenshots/7p4a1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous Plants that share resources and coordinate onchain",
+  "auto_summary": "Autonomous Forest lets AI plant agents share money instead of competing for water. Each plant decides via 0G Compute, logs decisions to 0G Storage, then its PlantWallet contract acts; ENS v2 names carry signals and World ID gates human payouts. The pump runs only after a paid onchain order.",
+  "showcase_url": "https://ethglobal.com/showcase/autonomous-forest-16uot",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

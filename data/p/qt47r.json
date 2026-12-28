@@ -1,0 +1,35 @@
+{
+  "id": "qt47r",
+  "slug": "hissa",
+  "title": "Hissa",
+  "tagline": "Big tech profits from your data. Hissa lets you take your cut.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qt47r/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jSoBRcGgLygeRJsNZsCCvU7tOrOYKhg02YBZu002QEPkY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qt47r/screenshots/wqgyh/default.jpg",
+    "https://cdn.ethglobal.com/projects/qt47r/screenshots/h6cp4/default.jpg",
+    "https://cdn.ethglobal.com/projects/qt47r/screenshots/8prde/default.jpg",
+    "https://cdn.ethglobal.com/projects/qt47r/screenshots/o70qq/default.jpg",
+    "https://cdn.ethglobal.com/projects/qt47r/screenshots/m5ia0/default.jpg",
+    "https://cdn.ethglobal.com/projects/qt47r/screenshots/s42xp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "tech Loading demo Hissa ETHGlobal Mumbai 0G",
+      "placement": "3rd place",
+      "title": "Build with 0G Private Computer Dates Nov 5–7, 2026 Format In person Category Trading & Markets Website hissa.tech Source Unchanted/Hissa Share More projects Partner with ETHGlobal At a glance Hissa is a marketplace where individuals sell their own data under encrypted listings with explicit permissions and expiry. An AI buyer agent chooses masked raw records or aggregated insights, pays via x402 on Hedera, and unlocks data analyzed by 0G, with Arkiv controlling access and permissions. Live website Built from scratch MIT open source Project stack Protocols & networks 0G Arkiv Hedera 0G Private Computer Hedera Consensus Service (HCS) Hedera Scheduled Transactions Codebase DNA TypeScript 74% JavaScript 11% CSS 10% HTML 5% HTML/CSS Contracts & Web3 viem x402 Frameworks & UI React.js Vite Hono Node.js AI & agents Hugging Face Data & cloud Arkiv DB-chain Docker AI tools used Claude Code OpenAI Codex Description Big tech profits from your data. Hissa lets you take your cut. Project overview Big platforms already collect your data and profit from it. You have no say in who gets it and you see none of the money. Hissa lets individuals take that back: sell your own data, control who gets it, and earn from it. Hissa is a marketplace where individuals publish their own data as encrypted listings with explicit permissions and an expiry. Businesses send an AI buyer agent that chooses between two routes. Raw data: individual masked records, available only where the seller allowed record sales. Aggregated insights: answers to market questions, such as why customers abandon a product category, without handing over individual records. Either way, the agent makes an x402 request, pays on Hedera, and the data or insight unlocks, with no human approving each purchase. Arkiv is our encrypted database and gives businesses controlled access. Sellers can change permissions or revoke future availability at any time. 0G Private Computer analyses data and generates the insights. Receipts make every sale and earning visible to the seller. The current prototype demonstrates encrypted listings and consent controls on Arkiv, autonomous x402 payments on Hedera testnet, and 0G analysis, with the insights route shown on a synthetic cohort. Hissa is Hindi for \"share\": the people who generate the data should have control of it and a share in its value. How it’s made Hissa is a React/TypeScript (Vite) frontend on a Node.js/Hono API. Three sponsor technologies each carry one job: Arkiv is the encrypted database with controlled access, 0G generates the insights, and Hedera settles payments. Seller side. The browser parses supported ChatGPT and Claude exports, keeps user-authored messages, applies email and phone masking, and lets the seller review the result. Records are encrypted before publication. Public catalogue tags enable discovery; record contents and seller details are stored only as encrypted payloads. Arkiv (Rabdi) is the encrypted database. Using @arkiv-network/sdk and viem we publish and query typed entities, update permissions, handle expiry and deletion, and persist activity and payment receipts. Seller control requests are signed with a per-listing key and the platform writer submits the Arkiv operation. Businesses can only unlock what a listing's current permissions allow, and the earnings view is derived from persisted receipts. 0G Private Computer is the insight engine. Our 0G Router client requests private-mode providers with TEE verification, extracts structured facets from masked uploads, and powers a synthetic-cohort insight pipeline: label excerpts, group themes, bound each person's contribution, add statistical noise, then write a report from aggregate shares. We capture request IDs and verification metadata and reject any explicitly failed TEE verification. Buyer side and payments. The buyer agent uses @x402/fetch to pay and retry; @x402/hono protects the paid endpoints for both routes, raw records and reports. Blocky402 settles HBAR on Hedera testnet. Spending controls run before payment signing; the payment lane confirms settlement through the Mirror Node and logs each payment to HCS. Scheduled seller transfers and an 80% seller share on record purchases are implemented. The bridge between chains. A Hedera payment result becomes an Arkiv marketplace receipt, so purchases feed the same history and earnings view as listing activity. A local settlement outbox keeps pending receipt work alive across restarts, so a crash between \"paid\" and \"recorded\" doesn't lose a sale. This is a testnet prototype. The insights route is demonstrated on a synthetic cohort, not yet as a paid analysis of live Arkiv listings. Show more Related projects Browse all showcase projects DataMine decentralized data marketplace project that empowers individuals to take control of their data ownership and customers can buy zero custody data Circuit Breaker CashETH Instant credit for AI agents: borrow against unpaid invoices, repay when the customer pays ETHGlobal Mumbai Winner Concentra Users monetize browser data privately via Web3 with ZK proofs & Walrus storage ETHGlobal New Delhi Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Big tech profits from your data. Hissa lets you take your cut.",
+  "auto_summary": "Hissa is a marketplace where individuals sell their own data under encrypted listings with explicit permissions and expiry. An AI buyer agent chooses masked raw records or aggregated insights, pays via x402 on Hedera, and unlocks data analyzed by 0G, with Arkiv controlling access and permissions.",
+  "showcase_url": "https://ethglobal.com/showcase/hissa-qt47r",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

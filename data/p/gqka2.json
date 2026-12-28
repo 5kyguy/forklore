@@ -1,0 +1,28 @@
+{
+  "id": "gqka2",
+  "slug": "dallopay",
+  "title": "DalloPay",
+  "tagline": "Agents buy services within a spending policy: cheapest quote, human approval, verifiable USDC.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gqka2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/83XVD8o2frlqscH4qAyBeFY8Wf7T561GXr5dPSrEW4M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gqka2/screenshots/4dbm8/default.jpg",
+    "https://cdn.ethglobal.com/projects/gqka2/screenshots/vdnmf/default.jpg",
+    "https://cdn.ethglobal.com/projects/gqka2/screenshots/txigf/default.jpg",
+    "https://cdn.ethglobal.com/projects/gqka2/screenshots/w4trw/default.jpg",
+    "https://cdn.ethglobal.com/projects/gqka2/screenshots/04zzi/default.jpg",
+    "https://cdn.ethglobal.com/projects/gqka2/screenshots/jb1jm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agents buy services within a spending policy: cheapest quote, human approval, verifiable USDC.",
+  "auto_summary": "DalloPay is a purchase desk for AI agents that compares vendor quotes and enforces spending policy: up to 5 USDC auto-approves, up to 25 USDC needs human sign-off, and higher amounts are blocked. Settlement uses simulated or Hedera testnet USDC with Mirror Node checks, plus an MCP server.",
+  "showcase_url": "https://ethglobal.com/showcase/dallopay-gqka2",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

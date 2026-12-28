@@ -1,0 +1,28 @@
+{
+  "id": "rfys3",
+  "slug": "andthen",
+  "title": "Andthen",
+  "tagline": "Bridge to Arc and then instantly do anything: pay, hold, lend, leverage or LP.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rfys3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/60200NR01B8GyIHhCljl5LDlYl00bGZ8hqzD6I5Jfd2NKgo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rfys3/screenshots/zemxq/default.jpg",
+    "https://cdn.ethglobal.com/projects/rfys3/screenshots/ti53z/default.jpg",
+    "https://cdn.ethglobal.com/projects/rfys3/screenshots/dcpir/default.jpg",
+    "https://cdn.ethglobal.com/projects/rfys3/screenshots/u3mv1/default.jpg",
+    "https://cdn.ethglobal.com/projects/rfys3/screenshots/i8udy/default.jpg",
+    "https://cdn.ethglobal.com/projects/rfys3/screenshots/bmtdx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Bridge to Arc and then instantly do anything: pay, hold, lend, leverage or LP.",
+  "auto_summary": "Bridges stop at funds arrived, leaving users to manually pay, swap, lend or LP. Andthen turns a bridge into one intent: move USDC to Arc and then execute a chosen action, with CCTP v2 carrying funds and instructions, atomic settlement, refunds on failure, and CCIP receipts for pay links.",
+  "showcase_url": "https://ethglobal.com/showcase/andthen-rfys3",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

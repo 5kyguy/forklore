@@ -1,0 +1,25 @@
+{
+  "id": "1zhrd",
+  "slug": "parlaymarket",
+  "title": "ParlayMarket",
+  "tagline": "Build parlays on any prediction markets you’re browsing, priced live and backed by an LP vault.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1zhrd/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1zhrd/screenshots/gxefu/default.jpg",
+    "https://cdn.ethglobal.com/projects/1zhrd/screenshots/hrf48/default.jpg",
+    "https://cdn.ethglobal.com/projects/1zhrd/screenshots/yffve/default.jpg",
+    "https://cdn.ethglobal.com/projects/1zhrd/screenshots/kvhax/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Build parlays on any prediction markets you’re browsing, priced live and backed by an LP vault.",
+  "auto_summary": "ParlayKit is a browser extension that lets users combine bets from any prediction market into one parlay, priced live from venue order books and placed from their wallet in one transaction. ERC-4626 USDC vault backs payouts, and on-chain contracts verify quotes and settle via venue resolution data.",
+  "showcase_url": "https://ethglobal.com/showcase/parlaymarket-1zhrd",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

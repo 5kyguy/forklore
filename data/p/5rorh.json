@@ -1,0 +1,27 @@
+{
+  "id": "5rorh",
+  "slug": "replaypay",
+  "title": "ReplayPay",
+  "tagline": "Stop paying tokens twice: AI agents replay web skills by ENS name and pay per success on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5rorh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/yr7pFShja3d6Mwi02MNBgWivCcpSB01oSq3TFJoDlfU9s.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5rorh/screenshots/uuoer/default.jpg",
+    "https://cdn.ethglobal.com/projects/5rorh/screenshots/7tmxt/default.jpg",
+    "https://cdn.ethglobal.com/projects/5rorh/screenshots/q3kot/default.jpg",
+    "https://cdn.ethglobal.com/projects/5rorh/screenshots/sur9j/default.jpg",
+    "https://cdn.ethglobal.com/projects/5rorh/screenshots/pr1t5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Stop paying tokens twice: AI agents replay web skills by ENS name and pay per success on Hedera.",
+  "auto_summary": "AI agents waste model tokens re-reading unchanged web pages. ReplayPay stores repeated tasks as declarative skills found by ENS name; agents pay per successful run via x402 on Hedera, with failed checks uncharged. Broken skills are repaired by tested LLM fixes and logged to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/replaypay-5rorh",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

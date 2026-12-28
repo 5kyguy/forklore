@@ -1,0 +1,28 @@
+{
+  "id": "4kgxd",
+  "slug": "guard-rail-pay",
+  "title": "Guard-Rail-Pay",
+  "tagline": "GuardRail Pay secures x402 payments through verified merchants and controlled payout rotation.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4kgxd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7UdRmdlPlmxw2rQ3L5Oz7coib2SghOv74MqfgDctsiw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4kgxd/screenshots/zp203/default.jpg",
+    "https://cdn.ethglobal.com/projects/4kgxd/screenshots/2utev/default.jpg",
+    "https://cdn.ethglobal.com/projects/4kgxd/screenshots/whiii/default.jpg",
+    "https://cdn.ethglobal.com/projects/4kgxd/screenshots/7q2g3/default.jpg",
+    "https://cdn.ethglobal.com/projects/4kgxd/screenshots/9rp9y/default.jpg",
+    "https://cdn.ethglobal.com/projects/4kgxd/screenshots/8pyoq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "GuardRail Pay secures x402 payments through verified merchants and controlled payout rotation.",
+  "auto_summary": "GuardRail Pay secures autonomous AI-agent payments against recipient substitution and unauthorized payout changes. Before signing an HTTP 402 request, it checks the payee against the merchant's ENSv2 profile, fails closed on mismatches, and requires timelocked human approval for payout rotations.",
+  "showcase_url": "https://ethglobal.com/showcase/guard-rail-pay-4kgxd",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

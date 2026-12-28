@@ -1,0 +1,28 @@
+{
+  "id": "tyxbc",
+  "slug": "lifeboat",
+  "title": "Lifeboat",
+  "tagline": "Finds wallets, Safes and ENS names exposed to Q-Day, and moves them to post-quantum keys.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tyxbc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/dDUZbaFp600GeMXSOXexN501eSb00cPQRyH700bGrHraUlM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tyxbc/screenshots/7nkma/default.jpg",
+    "https://cdn.ethglobal.com/projects/tyxbc/screenshots/2vnsu/default.jpg",
+    "https://cdn.ethglobal.com/projects/tyxbc/screenshots/1xdkf/default.jpg",
+    "https://cdn.ethglobal.com/projects/tyxbc/screenshots/pjrms/default.jpg",
+    "https://cdn.ethglobal.com/projects/tyxbc/screenshots/xvc5o/default.jpg",
+    "https://cdn.ethglobal.com/projects/tyxbc/screenshots/hrgkk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Finds wallets, Safes and ENS names exposed to Q-Day, and moves them to post-quantum keys.",
+  "auto_summary": "Lifeboat finds Ethereum wallets, Safes and ENS names whose on-chain public keys could be exposed to future quantum attacks, then helps move them to post-quantum keys. Recovers keys from multisig signatures, checks ENS control paths, and offers WOTS+C accounts, Safe co-signing and ENS handovers.",
+  "showcase_url": "https://ethglobal.com/showcase/lifeboat-tyxbc",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

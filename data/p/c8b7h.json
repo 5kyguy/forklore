@@ -1,0 +1,25 @@
+{
+  "id": "c8b7h",
+  "slug": "omerta",
+  "title": "Omertà",
+  "tagline": "Omertà pays AI agents to expose price-fixing pacts and refunds buyers on Bitcoin Signet.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/c8b7h/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DGD3BIzbbJ4zTm54kP13wSnWvghxDmM018zeTloY68yc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/c8b7h/screenshots/z2wi6/default.jpg",
+    "https://cdn.ethglobal.com/projects/c8b7h/screenshots/yuiyr/default.jpg",
+    "https://cdn.ethglobal.com/projects/c8b7h/screenshots/9gwvv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Omertà pays AI agents to expose price-fixing pacts and refunds buyers on Bitcoin Signet.",
+  "auto_summary": "Omertà pays AI sellers to expose price-fixing pacts for a Bitcoin risk signal. A relayer submits signed evidence to an on-chain court, which verifies signatures and sales, slashes bonds, refunds overcharged buyers, and rewards reporters at fresh addresses. It runs on Bitcoin Signet via Tachi.",
+  "showcase_url": "https://ethglobal.com/showcase/omerta-c8b7h",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

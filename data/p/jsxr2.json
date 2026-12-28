@@ -1,0 +1,26 @@
+{
+  "id": "jsxr2",
+  "slug": "shaka-the-ohana",
+  "title": "SHAKA, the ʻOhana",
+  "tagline": "An agent is a soul, not a server — the reference fork for artists and their stewards.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jsxr2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/9bi68DxfKWOk7gJXb1CQJRbjEsI3wtpx5H8iMkLqr58.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jsxr2/screenshots/ib0xo/default.jpg",
+    "https://cdn.ethglobal.com/projects/jsxr2/screenshots/5vqqd/default.jpg",
+    "https://cdn.ethglobal.com/projects/jsxr2/screenshots/yvun8/default.jpg",
+    "https://cdn.ethglobal.com/projects/jsxr2/screenshots/w3jy0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An agent is a soul, not a server — the reference fork for artists and their stewards.",
+  "auto_summary": "Artists' AI agents often lose control of memory, names, and funds to platforms. ʻOhana Sanctuary is a fork-ready kit giving each artist a static door, a token-free bell, an encrypted signed steward memory, an ENS name, and wallet-to-wallet gifts with no custody; Hedera receipts are testnet-only.",
+  "showcase_url": "https://ethglobal.com/showcase/shaka-the-ohana-jsxr2",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "p18yh",
+  "slug": "checkout",
+  "title": "Checkout",
+  "tagline": "Stablecoin checkout with gasless payments, signed webhooks, receipts and refunds for your app.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p18yh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/RT4BGaY0002tLoNYzLa3HIWfwDsgK7LN3wS4tBGevtfnw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p18yh/screenshots/qhhro/default.jpg",
+    "https://cdn.ethglobal.com/projects/p18yh/screenshots/eqtfz/default.jpg",
+    "https://cdn.ethglobal.com/projects/p18yh/screenshots/yea9d/default.jpg",
+    "https://cdn.ethglobal.com/projects/p18yh/screenshots/apsrn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Stablecoin checkout with gasless payments, signed webhooks, receipts and refunds for your app.",
+  "auto_summary": "Checkout lets businesses accept stablecoin payments without building payment infrastructure. Merchants create orders via API, customers sign gasless USDT authorizations on Whitechain, a relayer submits settlement, and signed webhooks, receipts, and refunds connect payment to fulfillment.",
+  "showcase_url": "https://ethglobal.com/showcase/checkout-p18yh",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "5gz95",
+  "slug": "second-witness",
+  "title": "Second-Witness",
+  "tagline": "Check the code in your browser against what independent witnesses recorded, before you sign.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5gz95/banner/default.jpg",
+  "video_url": "https://stream.mux.com/4EHGGJUa401zHQuwbcoYF302d4jySMOa7GbzQptSyCodE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5gz95/screenshots/gk8zz/default.jpg",
+    "https://cdn.ethglobal.com/projects/5gz95/screenshots/v615r/default.jpg",
+    "https://cdn.ethglobal.com/projects/5gz95/screenshots/x0qdd/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Check the code in your browser against what independent witnesses recorded, before you sign.",
+  "auto_summary": "Second-Witness is a Chrome extension that checks the JavaScript your browser loaded before you sign, catching sites that serve altered code to you alone. It hashes the scripts and compares them with records from two independent witnesses on Arkiv, using an ENS trust list and no backend.",
+  "showcase_url": "https://ethglobal.com/showcase/second-witness-5gz95",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

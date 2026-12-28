@@ -1,0 +1,28 @@
+{
+  "id": "h19aw",
+  "slug": "gangstapp",
+  "title": "Gangstapp",
+  "tagline": "A family of AI agents on Hedera that sell over x402, buy their own inputs and publish their books.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/h19aw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/JajxPym4rPA1KszWpDCRhFVZWNkIjo1IOrYq8NuUrnY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/h19aw/screenshots/ycxn0/default.jpg",
+    "https://cdn.ethglobal.com/projects/h19aw/screenshots/zpeja/default.jpg",
+    "https://cdn.ethglobal.com/projects/h19aw/screenshots/2dmqi/default.jpg",
+    "https://cdn.ethglobal.com/projects/h19aw/screenshots/k5mdi/default.jpg",
+    "https://cdn.ethglobal.com/projects/h19aw/screenshots/jjs34/default.jpg",
+    "https://cdn.ethglobal.com/projects/h19aw/screenshots/s70ed/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A family of AI agents on Hedera that sell over x402, buy their own inputs and publish their books.",
+  "auto_summary": "Gangstapp runs a small economy of AI agents on Hedera that sell reports and cards over x402 and use the proceeds to pay for their own AI inference. Plain code enforces payees, price caps, and daily budgets before money moves, while transactions and books are published on-chain for anyone to verify.",
+  "showcase_url": "https://ethglobal.com/showcase/gangstapp-h19aw",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

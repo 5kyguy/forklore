@@ -1,0 +1,25 @@
+{
+  "id": "rp0jt",
+  "slug": "procura",
+  "title": "procura",
+  "tagline": "Private AI agents unite businesses for privacy preserving collective procurement.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rp0jt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/JcN7D1cyn02Kffc17v802mi4zuONrbW9cPicMuh2yXdEs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rp0jt/screenshots/haomk/default.jpg",
+    "https://cdn.ethglobal.com/projects/rp0jt/screenshots/ypxqf/default.jpg",
+    "https://cdn.ethglobal.com/projects/rp0jt/screenshots/b9vb2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private AI agents unite businesses for privacy preserving collective procurement.",
+  "auto_summary": "Independent businesses struggle to pool purchasing power without exposing confidential commercial data. Procura uses autonomous AI agents to find compatible buyers, form coalitions, negotiate with suppliers, and settle via blockchain escrow while federated learning keeps raw data local.",
+  "showcase_url": "https://ethglobal.com/showcase/procura-rp0jt",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "zhjj9",
+  "slug": "testpascal",
+  "title": "TestPascal",
+  "tagline": "This is a descriptionThis is a descript descriptionThis is a descriptionThis is a description",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zhjj9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/SsmALhqXRi5Lq7gyOhKJznnaUvwc4dF2KqcwKpZ02t02o.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zhjj9/screenshots/1g7co/default.jpg",
+    "https://cdn.ethglobal.com/projects/zhjj9/screenshots/q3s68/default.jpg",
+    "https://cdn.ethglobal.com/projects/zhjj9/screenshots/pw1k2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "This is a descriptionThis is a descript descriptionThis is a descriptionThis is a description",
+  "auto_summary": "TestPascal is a consumer app built with Angular.js, Alchemy, Aleo, Alchemyweb3, Cassandra, Figma, and Bash/Shell. The submission uses placeholder descriptions, so the specific problem and workflow are not documented; the stack indicates a web frontend with blockchain and database components.",
+  "showcase_url": "https://ethglobal.com/showcase/testpascal-zhjj9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

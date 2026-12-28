@@ -1,0 +1,29 @@
+{
+  "id": "nzkos",
+  "slug": "canon-wallet",
+  "title": "Canon Wallet",
+  "tagline": "Private Ethereum wallet: RAILGUN balance, Anon-RPC reads, an address per dapp, a DIY hardware signer",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/nzkos/banner/default.jpg",
+  "video_url": "https://stream.mux.com/uLhHORH5mV01MlOI008nvKKgfsNk49F01hsq71j1wjDHX4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/nzkos/screenshots/ky40d/default.jpg",
+    "https://cdn.ethglobal.com/projects/nzkos/screenshots/1aqr6/default.jpg",
+    "https://cdn.ethglobal.com/projects/nzkos/screenshots/w0drh/default.jpg",
+    "https://cdn.ethglobal.com/projects/nzkos/screenshots/1p96s/default.jpg",
+    "https://cdn.ethglobal.com/projects/nzkos/screenshots/azn66/default.jpg",
+    "https://cdn.ethglobal.com/projects/nzkos/screenshots/rv5io/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/harsh132/canon/releases/tag/v0.1.0-alpha",
+  "finalist": false,
+  "description": "Private Ethereum wallet: RAILGUN balance, Anon-RPC reads, an address per dapp, a DIY hardware signer",
+  "auto_summary": "Canon Wallet is an extension Ethereum wallet that keeps usage private: funds sit in RAILGUN's shielded pool, RPC reads route through Anon-RPC's Nox mixnet, and each dapp gets a fresh address. It adds gasless EIP-7702 smart accounts, private Uniswap v4 swaps, ENS names and an ESP32 hardware signer.",
+  "showcase_url": "https://ethglobal.com/showcase/canon-wallet-nzkos",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

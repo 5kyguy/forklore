@@ -1,0 +1,28 @@
+{
+  "id": "bpa0b",
+  "slug": "vault-break",
+  "title": "Vault Break",
+  "tagline": "Live bounties set enforceable spending limits for AI agent wallets.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/bpa0b/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wPjJnC6A7I763E5NrwvRhLNpVXo00papjvamPPFMq47M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/bpa0b/screenshots/ur0vy/default.jpg",
+    "https://cdn.ethglobal.com/projects/bpa0b/screenshots/gxfi3/default.jpg",
+    "https://cdn.ethglobal.com/projects/bpa0b/screenshots/2hksm/default.jpg",
+    "https://cdn.ethglobal.com/projects/bpa0b/screenshots/hcbnb/default.jpg",
+    "https://cdn.ethglobal.com/projects/bpa0b/screenshots/rnwkg/default.jpg",
+    "https://cdn.ethglobal.com/projects/bpa0b/screenshots/3fczd/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Live bounties set enforceable spending limits for AI agent wallets.",
+  "auto_summary": "Vault Break sets enforceable spending limits for AI agent wallets using live bounties escrowed on Hedera. Reviewers challenge agents against published rules, and on-chain verdicts set the limit; wallets and a treasury check ENS allowances and remaining budget before sending funds or swapping.",
+  "showcase_url": "https://ethglobal.com/showcase/vault-break-bpa0b",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

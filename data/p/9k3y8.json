@@ -1,0 +1,25 @@
+{
+  "id": "9k3y8",
+  "slug": "swarmex",
+  "title": "SwarmEx",
+  "tagline": "SWARMEX turns crypto trading into an interactive city powered by AI agents and live market data.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9k3y8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/UETTob69L021w6uD9LueJ02LEzNsuJOjyTYo2CDt8Ekxc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9k3y8/screenshots/y4qr4/default.jpg",
+    "https://cdn.ethglobal.com/projects/9k3y8/screenshots/5suqy/default.jpg",
+    "https://cdn.ethglobal.com/projects/9k3y8/screenshots/t1565/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "SWARMEX turns crypto trading into an interactive city powered by AI agents and live market data.",
+  "auto_summary": "SwarmEx addresses scattered crypto information by turning live CoinGecko prices and news into an explorable pixel-art city. AI agents filter headlines, review market signals, and recommend trades, while users can request and sign SaucerSwap swaps on Hedera testnet under approval rules.",
+  "showcase_url": "https://ethglobal.com/showcase/swarmex-9k3y8",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "mh8p1",
+  "slug": "chargemesh",
+  "title": "ChargeMesh",
+  "tagline": "ChargeMesh: ESP32 energy monitoring, tenant billing & Hedera blockchain payments.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mh8p1/banner/default.jpg",
+  "video_url": "https://stream.mux.com/602vXi901yp02B4KzQsyr6df9Vc35mbOi7Rr6dSOhJzpwc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mh8p1/screenshots/tt6z7/default.jpg",
+    "https://cdn.ethglobal.com/projects/mh8p1/screenshots/bbh8u/default.jpg",
+    "https://cdn.ethglobal.com/projects/mh8p1/screenshots/8d1vo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "ChargeMesh: ESP32 energy monitoring, tenant billing & Hedera blockchain payments.",
+  "auto_summary": "ChargeMesh helps landlords and renters track shared electricity use and settle bills transparently. ESP32 submeters send readings to an Express/PostgreSQL backend, while renters pay via HashPack and payment events are recorded on Hedera Consensus Service (HCS) for immutable audit and verification.",
+  "showcase_url": "https://ethglobal.com/showcase/chargemesh-mh8p1",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

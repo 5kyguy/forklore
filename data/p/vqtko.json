@@ -1,0 +1,28 @@
+{
+  "id": "vqtko",
+  "slug": "clearaudit",
+  "title": "ClearAudit",
+  "tagline": "Evidence-gated USDC settlement on Arc: lock funds, match an Arkiv fingerprint, pay, then forget.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vqtko/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fihsVIt811b1Z8UxoXYTDRn02saKDRnKx01L00d2PoStHM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vqtko/screenshots/bq3s7/default.jpg",
+    "https://cdn.ethglobal.com/projects/vqtko/screenshots/0rpxq/default.jpg",
+    "https://cdn.ethglobal.com/projects/vqtko/screenshots/vhr67/default.jpg",
+    "https://cdn.ethglobal.com/projects/vqtko/screenshots/svi0o/default.jpg",
+    "https://cdn.ethglobal.com/projects/vqtko/screenshots/hwg04/default.jpg",
+    "https://cdn.ethglobal.com/projects/vqtko/screenshots/gvhyz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Evidence-gated USDC settlement on Arc: lock funds, match an Arkiv fingerprint, pay, then forget.",
+  "auto_summary": "ClearAudit is an evidence-gated USDC settlement rail on Arc for payouts where custody and permanent records are both risky. A payer locks USDC in a vault; funds release only when a live Arkiv fingerprint matches on-chain terms, and the fingerprint expires after 30 days. Anyone can verify it.",
+  "showcase_url": "https://ethglobal.com/showcase/clearaudit-vqtko",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

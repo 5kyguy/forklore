@@ -1,0 +1,28 @@
+{
+  "id": "tgbot",
+  "slug": "polystrip",
+  "title": "PolyStrip",
+  "tagline": "AI-audited cash-stripping layer for prediction markets. Up to 22x efficiency, zero liquidation.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tgbot/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ew6fSq00putmHBN02Ign9x0102xSAcgrbGZlNHtKtHlp1fI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tgbot/screenshots/3v3kw/default.jpg",
+    "https://cdn.ethglobal.com/projects/tgbot/screenshots/om7kn/default.jpg",
+    "https://cdn.ethglobal.com/projects/tgbot/screenshots/2auop/default.jpg",
+    "https://cdn.ethglobal.com/projects/tgbot/screenshots/mejr7/default.jpg",
+    "https://cdn.ethglobal.com/projects/tgbot/screenshots/guxs1/default.jpg",
+    "https://cdn.ethglobal.com/projects/tgbot/screenshots/42o2y/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI-audited cash-stripping layer for prediction markets. Up to 22x efficiency, zero liquidation.",
+  "auto_summary": "PolyStrip unlocks cash trapped in logically linked prediction market bets. Traders deposit paired positions and get the discounted $1 floor upfront plus upside tokens, while AI agents audit implication edges first. No price oracle or liquidation; a Uniswap v4 pool supports saver exits.",
+  "showcase_url": "https://ethglobal.com/showcase/polystrip-tgbot",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

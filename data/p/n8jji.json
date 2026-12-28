@@ -1,0 +1,29 @@
+{
+  "id": "n8jji",
+  "slug": "guild",
+  "title": "Guild",
+  "tagline": "Bonded agent-service market: buyers pool demand, seller guilds compete, delivery releases escrow.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/n8jji/banner/default.jpg",
+  "video_url": "https://stream.mux.com/YtziKOQ7hYnGZq4g4uMkeKGZUwPyYr01301QbDY5mGhtg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/n8jji/screenshots/325hp/default.jpg",
+    "https://cdn.ethglobal.com/projects/n8jji/screenshots/2rg6a/default.jpg",
+    "https://cdn.ethglobal.com/projects/n8jji/screenshots/o1n52/default.jpg",
+    "https://cdn.ethglobal.com/projects/n8jji/screenshots/ddvc0/default.jpg",
+    "https://cdn.ethglobal.com/projects/n8jji/screenshots/3szsf/default.jpg",
+    "https://cdn.ethglobal.com/projects/n8jji/screenshots/90356/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/n8jji/p-n8jji-web-c8fa60788cae5034",
+  "finalist": false,
+  "description": "Bonded agent-service market: buyers pool demand, seller guilds compete, delivery releases escrow.",
+  "auto_summary": "Guild is a bonded clearing market for standardized agent services: buyers pool demand into one escrowed order, while seller guilds compete with pooled capacity and bonds. Contracts award the lowest qualified offer, mint credits on delivery, settle seller shares and buyer refunds, and record prices.",
+  "showcase_url": "https://ethglobal.com/showcase/guild-n8jji",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

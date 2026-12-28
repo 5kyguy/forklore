@@ -1,0 +1,32 @@
+{
+  "id": "7cv1z",
+  "slug": "wallet-labeled-tape",
+  "title": "Wallet labeled tape",
+  "tagline": "Live Hyperliquid trade tape that names both wallets on every trade and tags them by 30-day results",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7cv1z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/tOPJqVOabHPb00tDacXBQlzhQ93WUDaVMsMVkYoTFmWY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7cv1z/screenshots/178t1/default.jpg",
+    "https://cdn.ethglobal.com/projects/7cv1z/screenshots/bugu8/default.jpg",
+    "https://cdn.ethglobal.com/projects/7cv1z/screenshots/2t7ft/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Mumbai",
+      "placement": "Winner PerpGlance Liquidation distance on your AR lens",
+      "title": "one number, one word, three actions. Agentic Markets Stream Vaults Stream USDC to a Ledger-signed DCA agent that buys ETH/BTC, bounded to hours of flow, not TVL. ETHGlobal New York 2026 Winner Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Live Hyperliquid trade tape that names both wallets on every trade and tags them by 30-day results",
+  "auto_summary": "Order flow tools show what traded, not who. Wallet-Labeled Tape streams Hyperliquid BTC, ETH and SOL trades, scores both wallets from 30 days of fills, and tags each side by profitability, size and likely bot or market-maker behavior, plus open/add/reduce/close/flip actions, with filters.",
+  "showcase_url": "https://ethglobal.com/showcase/wallet-labeled-tape-7cv1z",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

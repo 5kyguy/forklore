@@ -1,0 +1,25 @@
+{
+  "id": "g7ukx",
+  "slug": "shepherd",
+  "title": "Shepherd",
+  "tagline": "EIP-8141 agent leash: scoped session keys, VERIFY policy, owner co-sign.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/g7ukx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/WRdP8yDnmFUucX3S00zt02vVJ9ZRUfK1ke02dtwjwysh7c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/g7ukx/screenshots/2yfy1/default.jpg",
+    "https://cdn.ethglobal.com/projects/g7ukx/screenshots/rssup/default.jpg",
+    "https://cdn.ethglobal.com/projects/g7ukx/screenshots/0tb8n/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "EIP-8141 agent leash: scoped session keys, VERIFY policy, owner co-sign.",
+  "auto_summary": "AI agents need wallet access to act onchain, but full access grants too much control. Shepherd delegates scoped session keys with onchain VERIFY policies, owner co-sign for high-risk actions, and instant revocation, using EIP-8141 frames and ERC-8421 staked alt-mempool admission.",
+  "showcase_url": "https://ethglobal.com/showcase/shepherd-g7ukx",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

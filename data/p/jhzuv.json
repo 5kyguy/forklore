@@ -1,0 +1,28 @@
+{
+  "id": "jhzuv",
+  "slug": "parity",
+  "title": "Parity",
+  "tagline": "AI risk desk on Hedera: vetoes toxic LP trades, proves each call on HCS, sells its read via x402.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jhzuv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/S74qbMu01rrjpzUpSCFAX01UA00hYLii6cv71vG00U1cVTE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jhzuv/screenshots/kcehg/default.jpg",
+    "https://cdn.ethglobal.com/projects/jhzuv/screenshots/kxghu/default.jpg",
+    "https://cdn.ethglobal.com/projects/jhzuv/screenshots/c6sy6/default.jpg",
+    "https://cdn.ethglobal.com/projects/jhzuv/screenshots/br3b3/default.jpg",
+    "https://cdn.ethglobal.com/projects/jhzuv/screenshots/py1n2/default.jpg",
+    "https://cdn.ethglobal.com/projects/jhzuv/screenshots/efkjx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI risk desk on Hedera: vetoes toxic LP trades, proves each call on HCS, sells its read via x402.",
+  "auto_summary": "Parity is a risk desk for liquidity providers on Hedera that scores trade toxicity, lets an AI propose actions, and runs eight fixed checks before any trade, stamping each verdict on Hedera Consensus Service. It sells its toxicity read to other agents via x402 and drives a Uniswap v4 fee hook.",
+  "showcase_url": "https://ethglobal.com/showcase/parity-jhzuv",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

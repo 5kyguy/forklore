@@ -1,0 +1,28 @@
+{
+  "id": "8jug0",
+  "slug": "ucommerce",
+  "title": "UCOMMERCE",
+  "tagline": "UCOMMERCE is an OTC UCO market on Hedera. Brokered by an agent that pays its own way. ",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8jug0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/qrYeE9a2JUB5FUSCG9D0202kj802RRFr9ibkVIIRx00a5xQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8jug0/screenshots/nixva/default.jpg",
+    "https://cdn.ethglobal.com/projects/8jug0/screenshots/a0fes/default.jpg",
+    "https://cdn.ethglobal.com/projects/8jug0/screenshots/0g6rt/default.jpg",
+    "https://cdn.ethglobal.com/projects/8jug0/screenshots/x1pwh/default.jpg",
+    "https://cdn.ethglobal.com/projects/8jug0/screenshots/srhhb/default.jpg",
+    "https://cdn.ethglobal.com/projects/8jug0/screenshots/w0xms/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "UCOMMERCE is an OTC UCO market on Hedera. Brokered by an agent that pays its own way.",
+  "auto_summary": "UCOMMERCE is an OTC used cooking oil market on Hedera where a self-funding broker agent fractionalises standard lots for smaller buyers. Subscriptions execute automatically or refund in full, while HCS records decisions, fees and price inputs, and fractional units trade on SaucerSwap.",
+  "showcase_url": "https://ethglobal.com/showcase/ucommerce-8jug0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

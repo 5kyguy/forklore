@@ -1,0 +1,28 @@
+{
+  "id": "d5ebh",
+  "slug": "commons",
+  "title": "Commons",
+  "tagline": "A Nostr social app with a built-in multichain wallet: email login, gasless USDC, BTC + Solana.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d5ebh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5fE5nHAUkbOnXUcOry2ta100wU2nZtubkewFi4itrB02E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d5ebh/screenshots/qsmm4/default.jpg",
+    "https://cdn.ethglobal.com/projects/d5ebh/screenshots/j7quv/default.jpg",
+    "https://cdn.ethglobal.com/projects/d5ebh/screenshots/iiqi4/default.jpg",
+    "https://cdn.ethglobal.com/projects/d5ebh/screenshots/r9vjj/default.jpg",
+    "https://cdn.ethglobal.com/projects/d5ebh/screenshots/p34do/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/prasad-kumkar/commons",
+  "finalist": false,
+  "description": "A Nostr social app with a built-in multichain wallet: email login, gasless USDC, BTC + Solana.",
+  "auto_summary": "Commons is a Nostr social app that gives every account a self-custodial multichain wallet without seed phrases or gas. Email or Google login creates embedded EVM, Solana and Bitcoin wallets via Privy, derives a stable npub, and enables gasless USDC tips and a unified balance across seven chains.",
+  "showcase_url": "https://ethglobal.com/showcase/commons-d5ebh",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "6chfr",
+  "slug": "arcusa",
+  "title": "Arcusa",
+  "tagline": "Bringing US tokenized stocks to Arc with Circle's bridge kit, trade in USDC",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6chfr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/oYDmYcXtbm4uSTHIM2vD1Qu4M01ZLLnPDuQTs9EoE00sw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6chfr/screenshots/v1t08/default.jpg",
+    "https://cdn.ethglobal.com/projects/6chfr/screenshots/ed2ri/default.jpg",
+    "https://cdn.ethglobal.com/projects/6chfr/screenshots/j07j0/default.jpg",
+    "https://cdn.ethglobal.com/projects/6chfr/screenshots/pb4di/default.jpg",
+    "https://cdn.ethglobal.com/projects/6chfr/screenshots/8ne10/default.jpg",
+    "https://cdn.ethglobal.com/projects/6chfr/screenshots/b7ztq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Bringing US tokenized stocks to Arc with Circle's bridge kit, trade in USDC",
+  "auto_summary": "Arcusa bridges US tokenized stocks to Arc with Circle's Bridge Kit and CCTP, aggregating them in one terminal where users fund with USDC and trade. It quotes the same stock across providers to show the best price, with live prices, market session, oracle age, and fees shown before confirming.",
+  "showcase_url": "https://ethglobal.com/showcase/arcusa-6chfr",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "93ube",
+  "slug": "presign",
+  "title": "Presign",
+  "tagline": "Plain English for what you sign, evidence for who you trust: a pre-signing checkpoint on Arkiv",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/93ube/banner/default.jpg",
+  "video_url": "https://stream.mux.com/KGuFlVpoVDtgVTGGr1u8jZgemiZK7J01w98OBvp4VCjw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/93ube/screenshots/igq6b/default.jpg",
+    "https://cdn.ethglobal.com/projects/93ube/screenshots/8dggw/default.jpg",
+    "https://cdn.ethglobal.com/projects/93ube/screenshots/orhzx/default.jpg",
+    "https://cdn.ethglobal.com/projects/93ube/screenshots/3kaq3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Plain English for what you sign, evidence for who you trust: a pre-signing checkpoint on Arkiv",
+  "auto_summary": "PreSign is a pre-signing checkpoint for crypto wallets that turns raw calldata into plain English and checks EIP-7702 delegations against on-chain evidence stored publicly on Arkiv. A verdict engine returns verified, caution, or blocked, and a guard refuses to sign anything unverified.",
+  "showcase_url": "https://ethglobal.com/showcase/presign-93ube",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

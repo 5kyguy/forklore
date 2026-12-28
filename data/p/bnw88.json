@@ -1,0 +1,28 @@
+{
+  "id": "bnw88",
+  "slug": "blindfold",
+  "title": "Blindfold",
+  "tagline": "MEV protection without a middleman. Encrypted batch auctions and onchain accountability.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/bnw88/banner/default.jpg",
+  "video_url": "https://stream.mux.com/IEza9rBryZFgM9IcLYLdvvzmaneLx9353j5DE7JjtoU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/bnw88/screenshots/vvcno/default.jpg",
+    "https://cdn.ethglobal.com/projects/bnw88/screenshots/ox0fg/default.jpg",
+    "https://cdn.ethglobal.com/projects/bnw88/screenshots/u0dmr/default.jpg",
+    "https://cdn.ethglobal.com/projects/bnw88/screenshots/v2ipy/default.jpg",
+    "https://cdn.ethglobal.com/projects/bnw88/screenshots/1aarp/default.jpg",
+    "https://cdn.ethglobal.com/projects/bnw88/screenshots/2e8wa/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "MEV protection without a middleman. Encrypted batch auctions and onchain accountability.",
+  "auto_summary": "Blindfold protects traders from MEV by encrypting orders with drand timelock encryption, then settling them in batch auctions at a uniform price, with a Uniswap v4 hook restricting pool access. A Court contract on Base verifies sandwich evidence onchain and penalizes bonded providers.",
+  "showcase_url": "https://ethglobal.com/showcase/blindfold-bnw88",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

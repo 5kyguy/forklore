@@ -1,0 +1,28 @@
+{
+  "id": "zt2w0",
+  "slug": "tare",
+  "title": "Tare",
+  "tagline": "Pay-per-quote Uniswap agent on Hedera: earns HBAR, logs every sale on HCS, auto-refunds bad quotes.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zt2w0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/dBSmnd3pG7jANYJUwFXiC019QHc33chsEprTdWLJqeE4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zt2w0/screenshots/zgv2n/default.jpg",
+    "https://cdn.ethglobal.com/projects/zt2w0/screenshots/ms12v/default.jpg",
+    "https://cdn.ethglobal.com/projects/zt2w0/screenshots/xyy1k/default.jpg",
+    "https://cdn.ethglobal.com/projects/zt2w0/screenshots/iuur5/default.jpg",
+    "https://cdn.ethglobal.com/projects/zt2w0/screenshots/zir80/default.jpg",
+    "https://cdn.ethglobal.com/projects/zt2w0/screenshots/9ice8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pay-per-quote Uniswap agent on Hedera: earns HBAR, logs every sale on HCS, auto-refunds bad quotes.",
+  "auto_summary": "Tare is an autonomous Hedera agent selling Uniswap pre-trade quotes to other agents for 0.01 HBAR via x402, returning routes and ready-to-sign swap calldata without holding funds. Quote terms are committed to HCS, with automatic HBAR refunds if a swap fills below the promised minimum before expiry.",
+  "showcase_url": "https://ethglobal.com/showcase/tare-zt2w0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

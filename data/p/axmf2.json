@@ -1,0 +1,27 @@
+{
+  "id": "axmf2",
+  "slug": "spread",
+  "title": "Spread",
+  "tagline": "Signed, scored, refundable price-gap signals that agents buy per call over x402 on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/axmf2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/gwig8Ogr2AWs1XJPPd81Mo01lAhMYBbI4Dx00NtU5D01tQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/axmf2/screenshots/1auto/default.jpg",
+    "https://cdn.ethglobal.com/projects/axmf2/screenshots/7bbfs/default.jpg",
+    "https://cdn.ethglobal.com/projects/axmf2/screenshots/89bom/default.jpg",
+    "https://cdn.ethglobal.com/projects/axmf2/screenshots/znidv/default.jpg",
+    "https://cdn.ethglobal.com/projects/axmf2/screenshots/iunwa/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Signed, scored, refundable price-gap signals that agents buy per call over x402 on Hedera.",
+  "auto_summary": "Trading agents on Hedera lack a reliable way to know when local prices drift from deeper markets and whether a gap is worth trading. Spread sells signed, scored price-gap signals per call over x402 for 0.01 HBAR, with net edge, hit probability, HCS outcome checks, and refunds on misses.",
+  "showcase_url": "https://ethglobal.com/showcase/spread-axmf2",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

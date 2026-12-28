@@ -1,0 +1,25 @@
+{
+  "id": "uch1i",
+  "slug": "sohen",
+  "title": "Sohen",
+  "tagline": "Sohen turns approved cash exceptions into governed coupon payouts for tokenized notes.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uch1i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/oxP4D3ziQK01g663pRKoiPcViHPUKIR9slTU016H6dFyQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uch1i/screenshots/cioda/default.jpg",
+    "https://cdn.ethglobal.com/projects/uch1i/screenshots/dbik2/default.jpg",
+    "https://cdn.ethglobal.com/projects/uch1i/screenshots/vibqr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Sohen turns approved cash exceptions into governed coupon payouts for tokenized notes.",
+  "auto_summary": "Sohen helps paying agents settle interest on tokenized notes when cash receipts need manual reconciliation. It holds ambiguous payments until an authorized reviewer signs, then a separate operator approves an exact payout from a vault that verifies an EIP-712 signature and pays holders atomically.",
+  "showcase_url": "https://ethglobal.com/showcase/sohen-uch1i",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

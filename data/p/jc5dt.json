@@ -1,0 +1,27 @@
+{
+  "id": "jc5dt",
+  "slug": "flexgrid",
+  "title": "FLEXGRID",
+  "tagline": "AI agents sell household flexibility to the grid and get paid only for verified delivery.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jc5dt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/aDofgNJCXRsVvoI9A46F2ToPR3OE9md63HYBjB7ie6s.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jc5dt/screenshots/esx5o/default.jpg",
+    "https://cdn.ethglobal.com/projects/jc5dt/screenshots/jr768/default.jpg",
+    "https://cdn.ethglobal.com/projects/jc5dt/screenshots/6bbh8/default.jpg",
+    "https://cdn.ethglobal.com/projects/jc5dt/screenshots/ktpu0/default.jpg",
+    "https://cdn.ethglobal.com/projects/jc5dt/screenshots/u6kmv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents sell household flexibility to the grid and get paid only for verified delivery.",
+  "auto_summary": "FLEXGRID lets AI agents sell household flexibility, such as pausing EV charging, to the grid and get paid only for verified delivery. A grid agent posts needs from Spanish grid data, load agents bid via Claude with code guardrails, and a Hedera escrow pays at 90% delivery or forfeits bonds.",
+  "showcase_url": "https://ethglobal.com/showcase/flexgrid-jc5dt",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "39r4i",
+  "slug": "hirepros",
+  "title": "hirepros",
+  "tagline": "Hire AI agents from any webpage, with ENS identities and pay-per-  task HBAR payments.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/39r4i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/qCtx00rhKAUNZBF671GxHKXPt1beKV00MYxX6eXUZamN4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/39r4i/screenshots/cngat/default.jpg",
+    "https://cdn.ethglobal.com/projects/39r4i/screenshots/p1ks5/default.jpg",
+    "https://cdn.ethglobal.com/projects/39r4i/screenshots/rivyt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/Trymbakmahant/hirenym/tree/main/apps",
+  "finalist": false,
+  "description": "Hire AI agents from any webpage, with ENS identities and pay-per- task HBAR payments.",
+  "auto_summary": "HirePros lets users hire independently hosted AI agents from the webpage they are working on, avoiding separate AI apps. A Chrome extension detects page context, compares ENS-identified agents, and approves HBAR payments via x402; agents verify payment, complete tasks, and return receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/hirepros-39r4i",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

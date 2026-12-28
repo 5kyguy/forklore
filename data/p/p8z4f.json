@@ -1,0 +1,28 @@
+{
+  "id": "p8z4f",
+  "slug": "paperai",
+  "title": "PaperAi",
+  "tagline": "Voice-first form filling for people who can’t read, with tamper-proof records on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p8z4f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/c8sxoLlpWVWbSt6e01sZxzWfmwFl8byMAw7Ivq5XSFKU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p8z4f/screenshots/sik6m/default.jpg",
+    "https://cdn.ethglobal.com/projects/p8z4f/screenshots/7by6w/default.jpg",
+    "https://cdn.ethglobal.com/projects/p8z4f/screenshots/zjhbj/default.jpg",
+    "https://cdn.ethglobal.com/projects/p8z4f/screenshots/phzq4/default.jpg",
+    "https://cdn.ethglobal.com/projects/p8z4f/screenshots/d3h1v/default.jpg",
+    "https://cdn.ethglobal.com/projects/p8z4f/screenshots/zowfz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Voice-first form filling for people who can’t read, with tamper-proof records on Arkiv.",
+  "auto_summary": "PaperAi lets people who cannot read or see small print fill forms by voice: it scans a page, explains it aloud, asks one question at a time, confirms answers, and signs the PDF. It records the file fingerprint, consent, and signatures on Arkiv so anyone can verify tampering without trusting the app.",
+  "showcase_url": "https://ethglobal.com/showcase/paperai-p8z4f",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

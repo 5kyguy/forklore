@@ -1,0 +1,32 @@
+{
+  "id": "gou5h",
+  "slug": "markout",
+  "title": "Markout",
+  "tagline": "Autonomous ENS-named, Bloxchain-governed desks trading a live Uniswap v4 Markout hook.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gou5h/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lhtXLTepnkfgxvOSunaSe9seuBo8vE00No9Gh2ESGKoo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gou5h/screenshots/x0kn5/default.jpg",
+    "https://cdn.ethglobal.com/projects/gou5h/screenshots/dw2x2/default.jpg",
+    "https://cdn.ethglobal.com/projects/gou5h/screenshots/47n73/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "HackMoney 2026",
+      "placement": "Winner Branch Zero A walkable 3D bank where every desk is a real smart-account op",
+      "title": "no wallet pop-ups after one consent. ETHOnline 2026 Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Autonomous ENS-named, Bloxchain-governed desks trading a live Uniswap v4 Markout hook.",
+  "auto_summary": "Markout lets autonomous ENS-named desks trade a live Uniswap v4 hook, choosing a spot lane with escrowed premiums or a batch lane that nets opposing orders at the epoch TWAP. A TypeScript SDK quotes both lanes from chain state, and Bloxchain accounts restrict desk keys to allowlisted swap selectors.",
+  "showcase_url": "https://ethglobal.com/showcase/markout-gou5h",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "u9eg6",
+  "slug": "varada",
+  "title": "Varada",
+  "tagline": "We built Varada. A launchpad for tokens supporting charity’s registered onchain via Endaoment.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u9eg6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/YVm7lLMimG6MmD9K01bcuxS9hfp5tsjePneprstH3z18.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u9eg6/screenshots/t0dtb/default.jpg",
+    "https://cdn.ethglobal.com/projects/u9eg6/screenshots/k1ffr/default.jpg",
+    "https://cdn.ethglobal.com/projects/u9eg6/screenshots/7kria/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "We built Varada. A launchpad for tokens supporting charity’s registered onchain via Endaoment.",
+  "auto_summary": "Varada is an Ethereum memecoin launchpad where each token trades in a Uniswap v4 pool with a 1-5% dynamic fee sent to a vault. Fees become USDC, split 90% to the token's cause and 10% to the platform, while holders privately vote weekly via Zama FHE on which Endaoment nonprofit gets the funds.",
+  "showcase_url": "https://ethglobal.com/showcase/varada-u9eg6",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

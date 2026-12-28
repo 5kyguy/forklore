@@ -1,0 +1,25 @@
+{
+  "id": "y18vh",
+  "slug": "hookline",
+  "title": "Hookline",
+  "tagline": "Jailbreak an AI banker on Sepolia. Crack it, and the vault is yours.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y18vh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/005wZanHkDZA8AFDeu5S3exFZvNIiTmQqHXi6oWS49UI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y18vh/screenshots/s5pyo/default.jpg",
+    "https://cdn.ethglobal.com/projects/y18vh/screenshots/vfcan/default.jpg",
+    "https://cdn.ethglobal.com/projects/y18vh/screenshots/o1scg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Jailbreak an AI banker on Sepolia. Crack it, and the vault is yours.",
+  "auto_summary": "Players pay a small fee to send one message to an AI banker guarding a Sepolia testnet vault; a clever argument can win the pot, which grows from attempt fees and a 1% Uniswap v4 hook cut. Payouts are queued in a governed account with a time-lock and review, and winners get an ENS subname.",
+  "showcase_url": "https://ethglobal.com/showcase/hookline-y18vh",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

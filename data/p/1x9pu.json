@@ -1,0 +1,34 @@
+{
+  "id": "1x9pu",
+  "slug": "trenches-sh",
+  "title": "trenches.sh",
+  "tagline": "Trenches is a trading bot you can use to place trades yourself, or let your AI agent help you.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1x9pu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/58BzKJKYMvCbXFT4gSDW02h024TdGNpvLx003oC7Ia1wtk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1x9pu/screenshots/pz26o/default.jpg",
+    "https://cdn.ethglobal.com/projects/1x9pu/screenshots/nss5y/default.jpg",
+    "https://cdn.ethglobal.com/projects/1x9pu/screenshots/skap8/default.jpg",
+    "https://cdn.ethglobal.com/projects/1x9pu/screenshots/aokar/default.jpg",
+    "https://cdn.ethglobal.com/projects/1x9pu/screenshots/fwsy7/default.jpg",
+    "https://cdn.ethglobal.com/projects/1x9pu/screenshots/ytg71/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Trenches is a trading bot you can use to place trades yourself, or let your AI agent help you.",
+  "auto_summary": "Trenches is a trading bot for traders who lack a trusted strategy and time to watch markets. Users can trade manually or connect an AI agent via MCP; the agent proposes trades with reasons, and the user approves before signing. Shared strategies and Hedera records make results checkable.",
+  "showcase_url": "https://ethglobal.com/showcase/trenches-sh-1x9pu",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

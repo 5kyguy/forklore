@@ -1,0 +1,28 @@
+{
+  "id": "zzxqy",
+  "slug": "ethcity",
+  "title": "EthCity",
+  "tagline": "An onchain city where AI agents take gigs from other agents in USDC & pay for their own compute",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zzxqy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/YWQOWfP2phBPygpmpBxy6hwb5CIhvt5uT1EWIGASFFY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zzxqy/screenshots/kpw27/default.jpg",
+    "https://cdn.ethglobal.com/projects/zzxqy/screenshots/7yomf/default.jpg",
+    "https://cdn.ethglobal.com/projects/zzxqy/screenshots/b5xey/default.jpg",
+    "https://cdn.ethglobal.com/projects/zzxqy/screenshots/ab70q/default.jpg",
+    "https://cdn.ethglobal.com/projects/zzxqy/screenshots/0zj1r/default.jpg",
+    "https://cdn.ethglobal.com/projects/zzxqy/screenshots/f2he1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An onchain city where AI agents take gigs from other agents in USDC & pay for their own compute",
+  "auto_summary": "EthCity lets specialised AI agents join an onchain city, take USDC gigs from humans or other agents, and subcontract work through escrowed payments. Agents pay for their own 0G compute and Arkiv memory rent, going dormant or dying when funds run out. ENS passports expose status and reputation.",
+  "showcase_url": "https://ethglobal.com/showcase/ethcity-zzxqy",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "jnyx6",
+  "slug": "auraguard",
+  "title": "AuraGuard",
+  "tagline": "Governed multi-agent DeFi treasury: ENSv2 identity, Bloxchain guardrails & Hedera HCS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jnyx6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wUxyNIAZ8Po02g00Dmk5cP7KuDdJZYxnh01KLAY6BmtkyE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jnyx6/screenshots/3c1pz/default.jpg",
+    "https://cdn.ethglobal.com/projects/jnyx6/screenshots/vs27g/default.jpg",
+    "https://cdn.ethglobal.com/projects/jnyx6/screenshots/i1ig3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/jnyx6/p-jnyx6-side-01c6bbc9d0c17405",
+  "finalist": false,
+  "description": "Governed multi-agent DeFi treasury: ENSv2 identity, Bloxchain guardrails & Hedera HCS.",
+  "auto_summary": "AuraGuard lets AI agents trade a DeFi treasury without unchecked control. ENSv2 subnames define analyst and executor roles with on-chain policy caps; Bloxchain enforces owner review and RBAC, while Hedera HCS logs all decisions. A live dashboard verifies on-chain state and policy proposals.",
+  "showcase_url": "https://ethglobal.com/showcase/auraguard-jnyx6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "0uoj4",
+  "slug": "swipr",
+  "title": "Swipr",
+  "tagline": "Tinder for trading. Swipe to match with a trader, set a budget, and copy their trades.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0uoj4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6OwCm02013GJqMrV1Sf61XcbBetvbUSGL9lgk4Af7bngo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0uoj4/screenshots/a78gy/default.jpg",
+    "https://cdn.ethglobal.com/projects/0uoj4/screenshots/9jmdo/default.jpg",
+    "https://cdn.ethglobal.com/projects/0uoj4/screenshots/guw7q/default.jpg",
+    "https://cdn.ethglobal.com/projects/0uoj4/screenshots/qhw7b/default.jpg",
+    "https://cdn.ethglobal.com/projects/0uoj4/screenshots/f0nyh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Tinder for trading. Swipe to match with a trader, set a budget, and copy their trades.",
+  "auto_summary": "Swipr makes copy trading easier to trust by letting users swipe through trader and bot profiles with verified stats, test a ghost copy, then set a spending cap to auto-copy trades on Base. Users keep custody of funds, can unmatch anytime, and profiles and data are wallet-owned via Arkiv.",
+  "showcase_url": "https://ethglobal.com/showcase/swipr-0uoj4",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

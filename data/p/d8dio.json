@@ -1,0 +1,28 @@
+{
+  "id": "d8dio",
+  "slug": "hunch-on-hedera",
+  "title": "Hunch on Hedera",
+  "tagline": "Hunch converts your market takes into a basket of positions, rules enforced by smart contracts.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d8dio/banner/default.jpg",
+  "video_url": "https://stream.mux.com/CVlt4w9UXQ8n01oLglhR2Q02rG83y8JgCxqf01glDpD4gk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d8dio/screenshots/cfent/default.jpg",
+    "https://cdn.ethglobal.com/projects/d8dio/screenshots/cmrcz/default.jpg",
+    "https://cdn.ethglobal.com/projects/d8dio/screenshots/piicm/default.jpg",
+    "https://cdn.ethglobal.com/projects/d8dio/screenshots/n17qp/default.jpg",
+    "https://cdn.ethglobal.com/projects/d8dio/screenshots/d47f8/default.jpg",
+    "https://cdn.ethglobal.com/projects/d8dio/screenshots/zaxxn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hunch converts your market takes into a basket of positions, rules enforced by smart contracts.",
+  "auto_summary": "Hunch on Hedera turns a market opinion into a basket of positions across Hedera venues, after an agent researches a falsifiable thesis and exit conditions. A Skeptic reviews each plan, and per-hunch smart-contract rule modules enforce kill conditions on-chain so exits run without a server.",
+  "showcase_url": "https://ethglobal.com/showcase/hunch-on-hedera-d8dio",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

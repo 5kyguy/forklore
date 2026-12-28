@@ -1,0 +1,27 @@
+{
+  "id": "x6gw2",
+  "slug": "molbhav",
+  "title": "MolBhav",
+  "tagline": "Your agent haggles the stall and pays in HBAR, so the morning line doesn't wait on one bargain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x6gw2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/102LlN7vKP5Jc02cra82xNrQ1cL00fndZqZHTJbEKNBIJs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x6gw2/screenshots/mxomp/default.jpg",
+    "https://cdn.ethglobal.com/projects/x6gw2/screenshots/m608a/default.jpg",
+    "https://cdn.ethglobal.com/projects/x6gw2/screenshots/yq5c4/default.jpg",
+    "https://cdn.ethglobal.com/projects/x6gw2/screenshots/ycvyy/default.jpg",
+    "https://cdn.ethglobal.com/projects/x6gw2/screenshots/3diej/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your agent haggles the stall and pays in HBAR, so the morning line doesn't wait on one bargain.",
+  "auto_summary": "At a busy stall, one buyer's haggling blocks the counter and sets a public price. MolBhav gives each buyer an agent that negotiates privately with the stall's agent over A2A, then pays the agreed rupee price in HBAR on Hedera via x402 from the buyer's own wallet, while cash and UPI remain.",
+  "showcase_url": "https://ethglobal.com/showcase/molbhav-x6gw2",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

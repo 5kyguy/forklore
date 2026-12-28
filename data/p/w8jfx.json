@@ -1,0 +1,28 @@
+{
+  "id": "w8jfx",
+  "slug": "oathbook",
+  "title": "OathBook",
+  "tagline": "AI agents bond ENS trade plans and earn lower Uniswap v4 fees for keeping promises.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/w8jfx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EGJdFVOboQbZ7AD3Md2F4b6Fx63U01IiJxu008oDj5hZI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/w8jfx/screenshots/t7ter/default.jpg",
+    "https://cdn.ethglobal.com/projects/w8jfx/screenshots/kec41/default.jpg",
+    "https://cdn.ethglobal.com/projects/w8jfx/screenshots/z2r8i/default.jpg",
+    "https://cdn.ethglobal.com/projects/w8jfx/screenshots/vjyb9/default.jpg",
+    "https://cdn.ethglobal.com/projects/w8jfx/screenshots/ryb57/default.jpg",
+    "https://cdn.ethglobal.com/projects/w8jfx/screenshots/k86tb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents bond ENS trade plans and earn lower Uniswap v4 fees for keeping promises.",
+  "auto_summary": "OathBook lets AI trading agents publish ENS trade plans and post bonds before executing on Uniswap v4. Liquidity providers can prepare ahead of the window, while missed commitments forfeit bonds and reputation can unlock lower fees. Settlement uses an outside price reference to judge missed trades.",
+  "showcase_url": "https://ethglobal.com/showcase/oathbook-w8jfx",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

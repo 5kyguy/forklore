@@ -1,0 +1,28 @@
+{
+  "id": "vmvx2",
+  "slug": "hab-1",
+  "title": "HAB-1",
+  "tagline": "A high-altitude balloon whose data, AI decisions and sales anyone can verify",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vmvx2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/eC00VAyl900yJ9ei02es01uNiO2TrGyQ02tqviNulhZ00TSK8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vmvx2/screenshots/hescz/default.jpg",
+    "https://cdn.ethglobal.com/projects/vmvx2/screenshots/yz6tn/default.jpg",
+    "https://cdn.ethglobal.com/projects/vmvx2/screenshots/w23jf/default.jpg",
+    "https://cdn.ethglobal.com/projects/vmvx2/screenshots/dzfy5/default.jpg",
+    "https://cdn.ethglobal.com/projects/vmvx2/screenshots/4mefj/default.jpg",
+    "https://cdn.ethglobal.com/projects/vmvx2/screenshots/q6z7o/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A high-altitude balloon whose data, AI decisions and sales anyone can verify",
+  "auto_summary": "HAB-1 is a high-altitude balloon that must decide onboard because radio links carry only a tiny fraction of its sensor data. It signs every frame, records verified readings and AI checkpoint decisions on Arkiv and 0G for public audit by anyone, and sells measured data via x402 on Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/hab-1-vmvx2",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

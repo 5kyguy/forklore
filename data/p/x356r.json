@@ -1,0 +1,28 @@
+{
+  "id": "x356r",
+  "slug": "jarx",
+  "title": "jarX",
+  "tagline": "JarX agents manage Uniswap TJARs to turn scattered app fees into one claimable USDC payout.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x356r/banner/default.jpg",
+  "video_url": "https://stream.mux.com/xRdWMfZjQfhCGRiKAxbVeTpkzEqsPAhMYti6gMPkQjU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x356r/screenshots/ry5ak/default.jpg",
+    "https://cdn.ethglobal.com/projects/x356r/screenshots/prhop/default.jpg",
+    "https://cdn.ethglobal.com/projects/x356r/screenshots/edd2k/default.jpg",
+    "https://cdn.ethglobal.com/projects/x356r/screenshots/oz4rv/default.jpg",
+    "https://cdn.ethglobal.com/projects/x356r/screenshots/5i3ub/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/x356r/p-x356r-related-928f384071a3db8c-9ht2n",
+  "finalist": false,
+  "description": "JarX agents manage Uniswap TJARs to turn scattered app fees into one claimable USDC payout.",
+  "auto_summary": "Swap apps collect fees in tokens and chains, making settlement costly to track and time. JarX gives operators a treasury workspace to trace fee receipts, review basket sales, and hold tokens. On Base Sepolia, signed 1Shot rules let a worker auto-settle eligible USDC to an owner payout vault.",
+  "showcase_url": "https://ethglobal.com/showcase/jarx-x356r",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

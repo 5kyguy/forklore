@@ -1,0 +1,27 @@
+{
+  "id": "obchf",
+  "slug": "settle",
+  "title": "Settle",
+  "tagline": "The USDT payment gateway: add it in 20 lines, and customers pay with just an email, no gas.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/obchf/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/obchf/screenshots/h0amb/default.jpg",
+    "https://cdn.ethglobal.com/projects/obchf/screenshots/k12d4/default.jpg",
+    "https://cdn.ethglobal.com/projects/obchf/screenshots/6hnte/default.jpg",
+    "https://cdn.ethglobal.com/projects/obchf/screenshots/hw1mk/default.jpg",
+    "https://cdn.ethglobal.com/projects/obchf/screenshots/3gkty/default.jpg",
+    "https://cdn.ethglobal.com/projects/obchf/screenshots/9yvjv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The USDT payment gateway: add it in 20 lines, and customers pay with just an email, no gas.",
+  "auto_summary": "Settle is a USDT payment gateway on Whitechain where customers pay with just an email and no gas. They sign one message; a relayer submits the EIP-3009 transaction and is repaid from the merchant's share. Merchants integrate via an npm package, payment links, or standard x402 for AI agents.",
+  "showcase_url": "https://ethglobal.com/showcase/settle-obchf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

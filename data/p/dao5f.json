@@ -1,0 +1,25 @@
+{
+  "id": "dao5f",
+  "slug": "kalypso",
+  "title": "Kalypso",
+  "tagline": "Private data on Arkiv: encrypt on device, prove facts in zero knowledge, and delete for real.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dao5f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kS1qD00u1aJFkBMmxPzMgFwsNo6wTIrtVNnYnkwoBYDs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dao5f/screenshots/d0vwi/default.jpg",
+    "https://cdn.ethglobal.com/projects/dao5f/screenshots/psi2x/default.jpg",
+    "https://cdn.ethglobal.com/projects/dao5f/screenshots/qw9f3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private data on Arkiv: encrypt on device, prove facts in zero knowledge, and delete for real.",
+  "auto_summary": "Arkiv is a public DB-chain where data and archived calldata remain readable, and deletes only clear current state. Kalypso encrypts records in-browser, stores ciphertext and commitments, supports encrypted search and ZK proofs, and shreds keys via guardians so archived data is unreadable.",
+  "showcase_url": "https://ethglobal.com/showcase/kalypso-dao5f",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

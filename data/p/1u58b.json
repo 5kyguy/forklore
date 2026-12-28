@@ -1,0 +1,27 @@
+{
+  "id": "1u58b",
+  "slug": "custos-finance",
+  "title": "Custos Finance",
+  "tagline": "Reality Launchpad on Giwa Sepolia — create a token around something real, Proof of Reality verified.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1u58b/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ve2DwfF9nJ00xP69ufQXnVAtpEQcF5RiqHe00D8bHPXp4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1u58b/screenshots/9895w/default.jpg",
+    "https://cdn.ethglobal.com/projects/1u58b/screenshots/un0kb/default.jpg",
+    "https://cdn.ethglobal.com/projects/1u58b/screenshots/uz1ph/default.jpg",
+    "https://cdn.ethglobal.com/projects/1u58b/screenshots/gywao/default.jpg",
+    "https://cdn.ethglobal.com/projects/1u58b/screenshots/bc91u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Reality Launchpad on Giwa Sepolia — create a token around something real, Proof of Reality verified.",
+  "auto_summary": "Custos Finance is a Reality Launchpad on GIWA Sepolia where anyone can issue a fixed-supply token for a real-world item and trade it on an ETH bonding curve. Proof of Reality adds human-reviewed evidence, audit records and a Blue V badge, with no creator reserve or privileged minting.",
+  "showcase_url": "https://ethglobal.com/showcase/custos-finance-1u58b",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

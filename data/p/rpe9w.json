@@ -1,0 +1,28 @@
+{
+  "id": "rpe9w",
+  "slug": "dataleases",
+  "title": "DataLeases",
+  "tagline": "Data Leases lets AI agents discover data providers, negotiate prices, and request checkable answers.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rpe9w/banner/default.jpg",
+  "video_url": "https://stream.mux.com/yc9m5DcaCPkLC7sEh01W4KGLMDXMaMaDdbrGxF72IUq00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rpe9w/screenshots/0oc48/default.jpg",
+    "https://cdn.ethglobal.com/projects/rpe9w/screenshots/u63yc/default.jpg",
+    "https://cdn.ethglobal.com/projects/rpe9w/screenshots/ihay3/default.jpg",
+    "https://cdn.ethglobal.com/projects/rpe9w/screenshots/o7uyt/default.jpg",
+    "https://cdn.ethglobal.com/projects/rpe9w/screenshots/ygw7w/default.jpg",
+    "https://cdn.ethglobal.com/projects/rpe9w/screenshots/d8eie/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Data Leases lets AI agents discover data providers, negotiate prices, and request checkable answers.",
+  "auto_summary": "Data Leases lets users create leases for recurring questions; an autonomous buyer agent discovers providers, negotiates terms via A2A, and requests evidence-backed answers within budget. Payments and verification stay separate, with Chainlink CRE checking measurements and Arkiv storing receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/dataleases-rpe9w",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

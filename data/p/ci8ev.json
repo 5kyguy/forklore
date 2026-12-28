@@ -1,0 +1,25 @@
+{
+  "id": "ci8ev",
+  "slug": "vet402-on-hedera",
+  "title": "vet402 on Hedera",
+  "tagline": "vet402 buys a trial from an x402 seller. A Hedera agent pays only after delivery proof is on HCS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ci8ev/banner/default.jpg",
+  "video_url": "https://stream.mux.com/P02XrC1JHiG6zN1HKgRJIsibnvuz5oeMHh6brBIGSPmo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ci8ev/screenshots/mzvs2/default.jpg",
+    "https://cdn.ethglobal.com/projects/ci8ev/screenshots/s7jmf/default.jpg",
+    "https://cdn.ethglobal.com/projects/ci8ev/screenshots/d925u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "vet402 buys a trial from an x402 seller. A Hedera agent pays only after delivery proof is on HCS.",
+  "auto_summary": "x402 sellers can take an agent's payment without a delivery record. vet402 buys one trial from its own account, writes the delivery verdict to a Hedera HCS topic, and lets the agent pay only after an ALLOW verdict, enforced by a Hedera Agent Kit policy and an optional Uniswap swap path.",
+  "showcase_url": "https://ethglobal.com/showcase/vet402-on-hedera-ci8ev",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

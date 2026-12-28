@@ -1,0 +1,27 @@
+{
+  "id": "e6oa6",
+  "slug": "merc",
+  "title": "merc",
+  "tagline": "An agentic market maker for Hedera's Liquid Staking Token, that performs lean-verified trades",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/e6oa6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8RhlCeM61f8oE747XwIrTeeVQOvjh80201wndmMO6kOyo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/e6oa6/screenshots/fr127/default.jpg",
+    "https://cdn.ethglobal.com/projects/e6oa6/screenshots/egva6/default.jpg",
+    "https://cdn.ethglobal.com/projects/e6oa6/screenshots/u4d44/default.jpg",
+    "https://cdn.ethglobal.com/projects/e6oa6/screenshots/uzge3/default.jpg",
+    "https://cdn.ethglobal.com/projects/e6oa6/screenshots/xyeeb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An agentic market maker for Hedera's Liquid Staking Token, that performs lean-verified trades",
+  "auto_summary": "Merc is an AI market maker on Hedera that decides whether discounted HBARX on SaucerSwap is arbitrage or a sign Stader's redemption rate may break. It reads on-chain evidence, gates trades on a calibrated probability, proves safety in Lean 4, logs decisions to HCS, and executes via a vault.",
+  "showcase_url": "https://ethglobal.com/showcase/merc-e6oa6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

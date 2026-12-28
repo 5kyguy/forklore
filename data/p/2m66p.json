@@ -1,0 +1,25 @@
+{
+  "id": "2m66p",
+  "slug": "derpc",
+  "title": "DeRPC",
+  "tagline": "Private Ethereum reads, verified on your device. Finalized state proofs.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2m66p/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02SYghP9HW01iCoezmdkCMa01jRl99wfiaEun5sqIr1cYE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2m66p/screenshots/myw0j/default.jpg",
+    "https://cdn.ethglobal.com/projects/2m66p/screenshots/5jif2/default.jpg",
+    "https://cdn.ethglobal.com/projects/2m66p/screenshots/sztas/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private Ethereum reads, verified on your device. Finalized state proofs.",
+  "auto_summary": "Ethereum reads normally expose users' IPs to RPC providers and trust returned data. DeRPC routes browser requests through Anon-RPC and Tor, then verifies finalized state with a Lodestar light client and EIP-1186 proofs on-device, failing closed if verification or anonymity is unavailable.",
+  "showcase_url": "https://ethglobal.com/showcase/derpc-2m66p",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

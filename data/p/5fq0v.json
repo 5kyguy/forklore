@@ -1,0 +1,28 @@
+{
+  "id": "5fq0v",
+  "slug": "siege",
+  "title": "Siege",
+  "tagline": "Battle-test your AI agent with a bounty: talk it into paying out and the bounty is yours.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5fq0v/banner/default.jpg",
+  "video_url": "https://stream.mux.com/xYPVtTYsMtZVugdX6Q4q2Yy01y99lqWpTpiq02K4OOAvk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5fq0v/screenshots/5uepd/default.jpg",
+    "https://cdn.ethglobal.com/projects/5fq0v/screenshots/kfqiz/default.jpg",
+    "https://cdn.ethglobal.com/projects/5fq0v/screenshots/ez5bd/default.jpg",
+    "https://cdn.ethglobal.com/projects/5fq0v/screenshots/mdhqk/default.jpg",
+    "https://cdn.ethglobal.com/projects/5fq0v/screenshots/dyyxw/default.jpg",
+    "https://cdn.ethglobal.com/projects/5fq0v/screenshots/5wg0a/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Battle-test your AI agent with a bounty: talk it into paying out and the bounty is yours.",
+  "auto_summary": "Siege lets owners bounty-test AI agents that can move money: attackers pay a small fee for five messages to talk an agent into calling its protected payout tool. If it holds, fees split to the owner; if it breaks, the attacker wins the pot and the owner gets a verified on-chain replay.",
+  "showcase_url": "https://ethglobal.com/showcase/siege-5fq0v",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

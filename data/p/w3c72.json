@@ -1,0 +1,29 @@
+{
+  "id": "w3c72",
+  "slug": "e-mpiya-p2p-crypto-x",
+  "title": "e-Mpiya P2P Crypto X",
+  "tagline": "e-Mpiya: Agents prepare USDT ↔ African mobile-money trades. A person approves before money moves.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/w3c72/banner/default.jpg",
+  "video_url": "https://stream.mux.com/oRjkRtYL9U9CGOimUxZixD9yddOipy294ll42XGlKNE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/w3c72/screenshots/45e5f/default.jpg",
+    "https://cdn.ethglobal.com/projects/w3c72/screenshots/oyg2r/default.jpg",
+    "https://cdn.ethglobal.com/projects/w3c72/screenshots/3bge8/default.jpg",
+    "https://cdn.ethglobal.com/projects/w3c72/screenshots/5fu4j/default.jpg",
+    "https://cdn.ethglobal.com/projects/w3c72/screenshots/5pajx/default.jpg",
+    "https://cdn.ethglobal.com/projects/w3c72/screenshots/ekcgx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/w3c72/p-w3c72-how-its-made-283701e67bf941ee",
+  "finalist": false,
+  "description": "e-Mpiya: Agents prepare USDT ↔ African mobile-money trades. A person approves before money moves.",
+  "auto_summary": "e-Mpiya lets people trade USDT against African mobile money. USDT is held in Ethereum escrow contracts while PawaPay handles the mobile-money leg; a server operator releases funds only after payment succeeds. AI agents can propose trades, but a person must approve before anything moves.",
+  "showcase_url": "https://ethglobal.com/showcase/e-mpiya-p2p-crypto-x-w3c72",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

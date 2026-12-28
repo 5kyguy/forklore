@@ -1,0 +1,26 @@
+{
+  "id": "5cb7c",
+  "slug": "erodoro",
+  "title": "Erodoro",
+  "tagline": "Buy the upside of a stock in $1 slices. One allowance per human, settled at Chainlink's price.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5cb7c/banner/default.jpg",
+  "video_url": "https://stream.mux.com/xKckaa1HNQOFr8qQUt02jLMLzDIRxa8ry01lcGEasqX5U.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5cb7c/screenshots/xp6gr/default.jpg",
+    "https://cdn.ethglobal.com/projects/5cb7c/screenshots/ptx0h/default.jpg",
+    "https://cdn.ethglobal.com/projects/5cb7c/screenshots/wigno/default.jpg",
+    "https://cdn.ethglobal.com/projects/5cb7c/screenshots/r2p1o/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Buy the upside of a stock in $1 slices. One allowance per human, settled at Chainlink's price.",
+  "auto_summary": "Erodoro lets stock holders split tokenized stock into a capped claim and an upside slice above today's price plus 5%, sold in $1 units. World ID limits each person to one allowance per batch, Chainlink CRE settles at stock price, and Uniswap v4 pools let verified buyers resell before expiry.",
+  "showcase_url": "https://ethglobal.com/showcase/erodoro-5cb7c",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

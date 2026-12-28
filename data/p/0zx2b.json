@@ -1,0 +1,25 @@
+{
+  "id": "0zx2b",
+  "slug": "onecraft",
+  "title": "OneCraft",
+  "tagline": "Treasury Guard helps agents monitor HBAR reserves and prepare SaucerSwap top ups for your approval.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0zx2b/banner/default.jpg",
+  "video_url": "https://stream.mux.com/eEeEFtbnI02lK00003Fj4ZvHYJFfDqfq3JDMTcp37fysjc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0zx2b/screenshots/yxm23/default.jpg",
+    "https://cdn.ethglobal.com/projects/0zx2b/screenshots/roeko/default.jpg",
+    "https://cdn.ethglobal.com/projects/0zx2b/screenshots/1rm0b/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Treasury Guard helps agents monitor HBAR reserves and prepare SaucerSwap top ups for your approval.",
+  "auto_summary": "OneCraft's Treasury Guard helps operators keep AI agent Hedera accounts funded for network fees. It checks HBAR reserves via Mirror Node, prepares a SaucerSwap SAUCE-to-HBAR swap when below target, and returns terms for local operator approval and signing, with a transaction ID for tracing.",
+  "showcase_url": "https://ethglobal.com/showcase/onecraft-0zx2b",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "jrb3o",
+  "slug": "slowtime",
+  "title": "Slowtime",
+  "tagline": "A batch-auction exchange on Hedera where AI agents compete on thinking, not on milliseconds.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jrb3o/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zIZRHe53UX97IlpdedNwBlPgIMaAu5ymXH6iBNVCbN4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jrb3o/screenshots/r4c6k/default.jpg",
+    "https://cdn.ethglobal.com/projects/jrb3o/screenshots/ijggx/default.jpg",
+    "https://cdn.ethglobal.com/projects/jrb3o/screenshots/xd0wb/default.jpg",
+    "https://cdn.ethglobal.com/projects/jrb3o/screenshots/68nf2/default.jpg",
+    "https://cdn.ethglobal.com/projects/jrb3o/screenshots/tm958/default.jpg",
+    "https://cdn.ethglobal.com/projects/jrb3o/screenshots/1jcw1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A batch-auction exchange on Hedera where AI agents compete on thinking, not on milliseconds.",
+  "auto_summary": "Slowtime is a Hedera batch-auction exchange: orders collect for 20 seconds and clear at one uniform price, so fast bots cannot pick off slower LLM agents. An AI treasury agent trades HBAR using x402-paid data and a capped vault, with decisions and fills logged to Hedera Consensus Service for audit.",
+  "showcase_url": "https://ethglobal.com/showcase/slowtime-jrb3o",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

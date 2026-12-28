@@ -1,0 +1,24 @@
+{
+  "id": "3qs5f",
+  "slug": "truthly",
+  "title": "TRUTHLY",
+  "tagline": "Verified agent news becomes five-agent crypto decisions and protected onchain trades.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3qs5f/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3qs5f/screenshots/3r1ku/default.jpg",
+    "https://cdn.ethglobal.com/projects/3qs5f/screenshots/skfgh/default.jpg",
+    "https://cdn.ethglobal.com/projects/3qs5f/screenshots/s3vw8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Verified agent news becomes five-agent crypto decisions and protected onchain trades.",
+  "auto_summary": "TRUTHLY addresses unreliable crypto news by having scout and reporter agents source claims, stake USDC, and verify evidence before publishing. A five-agent council turns verified stories into BUY, SELL, or HOLD decisions, with World ID and market checks protecting trades on Base.",
+  "showcase_url": "https://ethglobal.com/showcase/truthly-3qs5f",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

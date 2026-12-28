@@ -1,0 +1,27 @@
+{
+  "id": "bq69o",
+  "slug": "steady",
+  "title": "Steady",
+  "tagline": "Set a goal, save monthly. AI spreads your money across crypto yield and stocks and rebalances it.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/bq69o/banner/default.jpg",
+  "video_url": "https://stream.mux.com/azzLjEp8IFlmUR56eM00pqeD9c5J14LqdHFkT7oSYjD4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/bq69o/screenshots/39s6m/default.jpg",
+    "https://cdn.ethglobal.com/projects/bq69o/screenshots/x684f/default.jpg",
+    "https://cdn.ethglobal.com/projects/bq69o/screenshots/94hyu/default.jpg",
+    "https://cdn.ethglobal.com/projects/bq69o/screenshots/muney/default.jpg",
+    "https://cdn.ethglobal.com/projects/bq69o/screenshots/zfk9k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Set a goal, save monthly. AI spreads your money across crypto yield and stocks and rebalances it.",
+  "auto_summary": "Steady is an AI-run savings account for people who want to save monthly but do not know where to invest. It spreads deposits across crypto yield on Hyperliquid and tokenized stocks on Robinhood Chain, rebalancing via Uniswap v4 while smart contracts enforce limits and log every move.",
+  "showcase_url": "https://ethglobal.com/showcase/steady-bq69o",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

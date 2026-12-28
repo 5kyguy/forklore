@@ -1,0 +1,27 @@
+{
+  "id": "x93zn",
+  "slug": "jasmine",
+  "title": "jasmine",
+  "tagline": "A whatsApp agent that manages tokens across chains and remembers unfinished work.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x93zn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/i4c1XQ6QSLmUOGfQpmwGhz601qPJA89QG8jFqJpB77fA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x93zn/screenshots/8f2jn/default.jpg",
+    "https://cdn.ethglobal.com/projects/x93zn/screenshots/a3bt6/default.jpg",
+    "https://cdn.ethglobal.com/projects/x93zn/screenshots/465nd/default.jpg",
+    "https://cdn.ethglobal.com/projects/x93zn/screenshots/tr548/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/x93zn/p-x93zn-side-34bcfb5d0178a3ee",
+  "finalist": false,
+  "description": "A whatsApp agent that manages tokens across chains and remembers unfinished work.",
+  "auto_summary": "A WhatsApp agent lets users check balances, send tokens across chains, and manage lending positions after approving a plan. It monitors pool rates against fees and time left, enforces limits onchain, and stores encrypted checkpoints on Arkiv so interrupted work can resume safely.",
+  "showcase_url": "https://ethglobal.com/showcase/jasmine-x93zn",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

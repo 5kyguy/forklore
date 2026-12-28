@@ -1,0 +1,28 @@
+{
+  "id": "qipyh",
+  "slug": "taksh",
+  "title": "Taksh",
+  "tagline": "Stay active between your prompts, type a vibe and 0G turns it into a game you play with your body",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qipyh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jLo4zaGrlq5wxoq8sryW012pCCCTkRoktUUDVqleFTh00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qipyh/screenshots/p7g4p/default.jpg",
+    "https://cdn.ethglobal.com/projects/qipyh/screenshots/w59yx/default.jpg",
+    "https://cdn.ethglobal.com/projects/qipyh/screenshots/m3hou/default.jpg",
+    "https://cdn.ethglobal.com/projects/qipyh/screenshots/pw13h/default.jpg",
+    "https://cdn.ethglobal.com/projects/qipyh/screenshots/k5d33/default.jpg",
+    "https://cdn.ethglobal.com/projects/qipyh/screenshots/wr009/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Stay active between your prompts, type a vibe and 0G turns it into a game you play with your body",
+  "auto_summary": "Taksh turns a typed or spoken game idea into a body-controlled webcam game, using 21 templates so no controller or install is needed. An LLM on 0G picks the template and world, while MediaPipe tracks moves; scores and games live on Arkiv and ENSv2. Rival shots are chosen live by 0G.",
+  "showcase_url": "https://ethglobal.com/showcase/taksh-qipyh",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "wa6ng",
+  "slug": "facepay",
+  "title": "FacePay",
+  "tagline": "Face-based USDT payments on Whitechain for merchants, invoices and everyday purchases.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wa6ng/banner/default.jpg",
+  "video_url": "https://stream.mux.com/hkPInxh3TPAzQp2JQtXWRfiBSIeBmdArpx02nH6I7oyM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wa6ng/screenshots/ipib8/default.jpg",
+    "https://cdn.ethglobal.com/projects/wa6ng/screenshots/jvb0i/default.jpg",
+    "https://cdn.ethglobal.com/projects/wa6ng/screenshots/4zc43/default.jpg",
+    "https://cdn.ethglobal.com/projects/wa6ng/screenshots/yhsnm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Face-based USDT payments on Whitechain for merchants, invoices and everyday purchases.",
+  "auto_summary": "FacePay lets customers pay USDT on Whitechain using facial recognition instead of opening a wallet or entering addresses. A relayer covers gas, while merchants create payment links and invoices, process refunds, track transactions via a dashboard, SDK, and APIs, with onchain payment records.",
+  "showcase_url": "https://ethglobal.com/showcase/facepay-wa6ng",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

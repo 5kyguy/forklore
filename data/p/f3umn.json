@@ -1,0 +1,27 @@
+{
+  "id": "f3umn",
+  "slug": "zeromargin",
+  "title": "ZeroMargin",
+  "tagline": "Cross-margin a Uniswap v4 LP with a short hedge on 1inch Aqua: ~90% less margin, 1-tx crash unwind.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/f3umn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/YCjJLQfjX02wzWr42g5A01GoqZZfbMHgbO7EBtp688FG8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/f3umn/screenshots/hosjf/default.jpg",
+    "https://cdn.ethglobal.com/projects/f3umn/screenshots/9zpg5/default.jpg",
+    "https://cdn.ethglobal.com/projects/f3umn/screenshots/iwohu/default.jpg",
+    "https://cdn.ethglobal.com/projects/f3umn/screenshots/u4j69/default.jpg",
+    "https://cdn.ethglobal.com/projects/f3umn/screenshots/mbxfj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Cross-margin a Uniswap v4 LP with a short hedge on 1inch Aqua: ~90% less margin, 1-tx crash unwind.",
+  "auto_summary": "ZeroMargin lets Uniswap v4 LPs hedge with a short while posting far less collateral, treating both legs as one portfolio sized by a 16-scenario stress test. A 1inch Aqua app keeps funds in the trader's wallet, a v4 hook blocks under-collateralized withdrawals, and Arkiv stores keeper risk records.",
+  "showcase_url": "https://ethglobal.com/showcase/zeromargin-f3umn",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

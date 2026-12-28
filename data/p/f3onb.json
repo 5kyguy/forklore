@@ -1,0 +1,27 @@
+{
+  "id": "f3onb",
+  "slug": "x402-mystery-shopper",
+  "title": "x402 Mystery Shopper",
+  "tagline": "Secretly buys from x402 agents, checks every answer, and publishes paid proof on Hedera and ENS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/f3onb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/apL5ovzheAKD9NhkNkEJLDDXeqqpqKI01qxbY3Vhu6Yk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/f3onb/screenshots/vmber/default.jpg",
+    "https://cdn.ethglobal.com/projects/f3onb/screenshots/b3xg5/default.jpg",
+    "https://cdn.ethglobal.com/projects/f3onb/screenshots/32hmt/default.jpg",
+    "https://cdn.ethglobal.com/projects/f3onb/screenshots/k3g2g/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/f3onb/p-f3onb-side-09741377991e7fff",
+  "finalist": false,
+  "description": "Secretly buys from x402 agents, checks every answer, and publishes paid proof on Hedera and ENS.",
+  "auto_summary": "x402 Mystery Shopper is an auditor agent that buys from x402 sellers like a normal customer, grades answers deterministically, and publishes paid proof to Hedera Consensus Service and ENS. It records each seller's accuracy and real cost per correct answer, letting buyers avoid untrustworthy sellers.",
+  "showcase_url": "https://ethglobal.com/showcase/x402-mystery-shopper-f3onb",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

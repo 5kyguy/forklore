@@ -1,0 +1,28 @@
+{
+  "id": "w3hpe",
+  "slug": "predictx",
+  "title": "PredictX",
+  "tagline": "Trade and bet on crypto prices inside X: Flash swap quotes, pools settled onchain by Chainlink CRE",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/w3hpe/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sKqyhFCH6yIDzPHpBWleEnx00rsdGP01018M9gJkQVNHRk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/w3hpe/screenshots/mqt9d/default.jpg",
+    "https://cdn.ethglobal.com/projects/w3hpe/screenshots/18up9/default.jpg",
+    "https://cdn.ethglobal.com/projects/w3hpe/screenshots/7qwyd/default.jpg",
+    "https://cdn.ethglobal.com/projects/w3hpe/screenshots/o8t0q/default.jpg",
+    "https://cdn.ethglobal.com/projects/w3hpe/screenshots/avkmx/default.jpg",
+    "https://cdn.ethglobal.com/projects/w3hpe/screenshots/zxw1r/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Trade and bet on crypto prices inside X: Flash swap quotes, pools settled onchain by Chainlink CRE",
+  "auto_summary": "PredictX turns posts on X into trades and prediction bets. A Chrome extension adds live price, chart, AI tip and Definitive Flash swap quotes to cashtags, while users create YES/NO pools with test USDC. Chainlink CRE reads CoinGecko prices and settles outcomes onchain through an ownerless contract.",
+  "showcase_url": "https://ethglobal.com/showcase/predictx-w3hpe",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

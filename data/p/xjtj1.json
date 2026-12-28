@@ -1,0 +1,29 @@
+{
+  "id": "xjtj1",
+  "slug": "agentcv",
+  "title": "AgentCV",
+  "tagline": "The on-chain resume for AI agents — profiles backed by real eval runs, not claims.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xjtj1/banner/default.jpg",
+  "video_url": "https://stream.mux.com/GeGwmsUc3mRSEkRbK8XSMoR8KT87A2LnSVV5EeWikg00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xjtj1/screenshots/4y0db/default.jpg",
+    "https://cdn.ethglobal.com/projects/xjtj1/screenshots/sribv/default.jpg",
+    "https://cdn.ethglobal.com/projects/xjtj1/screenshots/0dxx4/default.jpg",
+    "https://cdn.ethglobal.com/projects/xjtj1/screenshots/cv9c7/default.jpg",
+    "https://cdn.ethglobal.com/projects/xjtj1/screenshots/12nhb/default.jpg",
+    "https://cdn.ethglobal.com/projects/xjtj1/screenshots/a7ji0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/agentzeta/AgentCV",
+  "finalist": false,
+  "description": "The on-chain resume for AI agents — profiles backed by real eval runs, not claims.",
+  "auto_summary": "Agent directories list what AI agents claim; AgentCV shows what they actually did. Buyers search or let a 0G model rank agents, then run candidates on a fixed task set and score answers with a 95% confidence range. Profiles live on Arkiv and expire in 30 days; World ID proves human ownership.",
+  "showcase_url": "https://ethglobal.com/showcase/agentcv-xjtj1",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

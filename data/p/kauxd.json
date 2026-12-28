@@ -1,0 +1,28 @@
+{
+  "id": "kauxd",
+  "slug": "lint",
+  "title": "Lint",
+  "tagline": "Your wallet's pocket lint, bought by an agent that sells it on Uniswap and pays you in AI.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kauxd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/LDPSHzJGT2tP301IzIPek8QwCuOYIWOCx9kIEDsqWCpc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kauxd/screenshots/1y9tk/default.jpg",
+    "https://cdn.ethglobal.com/projects/kauxd/screenshots/mjxu5/default.jpg",
+    "https://cdn.ethglobal.com/projects/kauxd/screenshots/34ypr/default.jpg",
+    "https://cdn.ethglobal.com/projects/kauxd/screenshots/tycv2/default.jpg",
+    "https://cdn.ethglobal.com/projects/kauxd/screenshots/wpb61/default.jpg",
+    "https://cdn.ethglobal.com/projects/kauxd/screenshots/50ik4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your wallet's pocket lint, bought by an agent that sells it on Uniswap and pays you in AI.",
+  "auto_summary": "Lint addresses small leftover token and ETH balances that are too costly to move. It scans wallets across five chains, prices leftovers via Uniswap, accepts plain transfers, and credits users with AI API access on Groq. Its agent later sells pooled tokens for USDC through the Uniswap API.",
+  "showcase_url": "https://ethglobal.com/showcase/lint-kauxd",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

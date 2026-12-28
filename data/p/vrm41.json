@@ -1,0 +1,28 @@
+{
+  "id": "vrm41",
+  "slug": "mlinzi",
+  "title": "Mlinzi",
+  "tagline": "AI treasury agent on Hedera: Claude proposes, a policy guardian decides, humans co-sign big moves",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vrm41/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ibfByNxdRc02a4DU700mjn4FDJ7jwuXstiEoFdJjvmubk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vrm41/screenshots/qqckm/default.jpg",
+    "https://cdn.ethglobal.com/projects/vrm41/screenshots/tizjx/default.jpg",
+    "https://cdn.ethglobal.com/projects/vrm41/screenshots/wm0e9/default.jpg",
+    "https://cdn.ethglobal.com/projects/vrm41/screenshots/7jiba/default.jpg",
+    "https://cdn.ethglobal.com/projects/vrm41/screenshots/2xnao/default.jpg",
+    "https://cdn.ethglobal.com/projects/vrm41/screenshots/9mu9a/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI treasury agent on Hedera: Claude proposes, a policy guardian decides, humans co-sign big moves",
+  "auto_summary": "Mlinzi addresses AI agents that hold treasury funds and can be wrong or prompt-injected. Claude proposes payments, a non-LLM guardian applies fixed policy rules to allow, escalate or reject, and escalations require a human co-sign on Hedera. Every step is logged to HCS as a public audit trail.",
+  "showcase_url": "https://ethglobal.com/showcase/mlinzi-vrm41",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

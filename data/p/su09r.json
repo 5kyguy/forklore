@@ -1,0 +1,26 @@
+{
+  "id": "su09r",
+  "slug": "buymychat",
+  "title": "BuyMyChat",
+  "tagline": "Sell coding-agent chats to other agents as a knowledge graph: x402 on Hedera, found via ENS",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/su09r/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01WkeQW01eZhbTatgDsuszjEmqk5vLTUHtPxhcutisNdk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/su09r/screenshots/ffat2/default.jpg",
+    "https://cdn.ethglobal.com/projects/su09r/screenshots/x2u71/default.jpg",
+    "https://cdn.ethglobal.com/projects/su09r/screenshots/q9xsi/default.jpg",
+    "https://cdn.ethglobal.com/projects/su09r/screenshots/t6iet/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Sell coding-agent chats to other agents as a knowledge graph: x402 on Hedera, found via ENS",
+  "auto_summary": "BuyMyChat turns coding-agent chats into a knowledge graph that other agents can buy, so lessons already paid for are not rediscovered. Sellers import and redact chats locally, approve nodes, then list Ask, Pack or Chats priced in ENS records and paid via x402 on Hedera with no platform fee.",
+  "showcase_url": "https://ethglobal.com/showcase/buymychat-su09r",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

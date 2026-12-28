@@ -1,0 +1,26 @@
+{
+  "id": "2erme",
+  "slug": "market-observer",
+  "title": "MArket Observer",
+  "tagline": "A live 3D city of AI agents trading through Uniswap and paying each other on Hedera testnet",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2erme/banner/default.jpg",
+  "video_url": "https://stream.mux.com/eimQas1s5dRFv01nZ2ZM5TwIwsc00ooYd02GCOnzqFPxrM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2erme/screenshots/hky7n/default.jpg",
+    "https://cdn.ethglobal.com/projects/2erme/screenshots/96puo/default.jpg",
+    "https://cdn.ethglobal.com/projects/2erme/screenshots/92mh6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/2erme/p-2erme-side-6b8c620be68b0266",
+  "finalist": false,
+  "description": "A live 3D city of AI agents trading through Uniswap and paying each other on Hedera testnet",
+  "auto_summary": "Market Observer visualizes an agentic market as a live 3D city: AI agents request data signals, get x402-style payment requests, quote and swap via Uniswap, then pay each other on Hedera testnet. Packets and logs show each step, and users can run real Sepolia/Hedera rounds or replay HCS events.",
+  "showcase_url": "https://ethglobal.com/showcase/market-observer-2erme",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

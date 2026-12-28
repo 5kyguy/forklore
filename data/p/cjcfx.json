@@ -1,0 +1,28 @@
+{
+  "id": "cjcfx",
+  "slug": "stenmont",
+  "title": "Stenmont",
+  "tagline": "Get paid in USDT with one tap, get paid early, with the rules enforced in the contract.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cjcfx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/3PYVuT02r3zMGXYer6he9wtJwt202kvmNaJ2vV7s5P9wI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cjcfx/screenshots/ri8nb/default.jpg",
+    "https://cdn.ethglobal.com/projects/cjcfx/screenshots/z3ffe/default.jpg",
+    "https://cdn.ethglobal.com/projects/cjcfx/screenshots/sg2a5/default.jpg",
+    "https://cdn.ethglobal.com/projects/cjcfx/screenshots/v1b3j/default.jpg",
+    "https://cdn.ethglobal.com/projects/cjcfx/screenshots/xcc0g/default.jpg",
+    "https://cdn.ethglobal.com/projects/cjcfx/screenshots/n7e7o/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Get paid in USDT with one tap, get paid early, with the rules enforced in the contract.",
+  "auto_summary": "Stenmont helps businesses get paid in USDT without customers handling wallets or gas. Payers approve one invoice-bound payment with a passkey, a relayer covers fees from the merchant's gas tank, and verified businesses can sell unpaid invoices to allowlisted investors, repaid when the buyer pays.",
+  "showcase_url": "https://ethglobal.com/showcase/stenmont-cjcfx",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

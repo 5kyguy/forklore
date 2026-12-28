@@ -1,0 +1,28 @@
+{
+  "id": "hjd6a",
+  "slug": "familiar",
+  "title": "Familiar",
+  "tagline": "A private AI pet you talk to for 60 seconds each night. It remembers, grows, and lives onchain",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hjd6a/banner/default.jpg",
+  "video_url": "https://stream.mux.com/dDEtJsP01b7NvQARUAtkoPtLmY00OjscP2SmdNC82z7Ko.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hjd6a/screenshots/2n995/default.jpg",
+    "https://cdn.ethglobal.com/projects/hjd6a/screenshots/eoani/default.jpg",
+    "https://cdn.ethglobal.com/projects/hjd6a/screenshots/m8v1a/default.jpg",
+    "https://cdn.ethglobal.com/projects/hjd6a/screenshots/5mnb1/default.jpg",
+    "https://cdn.ethglobal.com/projects/hjd6a/screenshots/xcwsx/default.jpg",
+    "https://cdn.ethglobal.com/projects/hjd6a/screenshots/58z4x/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A private AI pet you talk to for 60 seconds each night. It remembers, grows, and lives onchain",
+  "auto_summary": "Familiar is a private AI pet you talk to for 60 seconds each night; it remembers, grows, and paints new portraits while keeping transcripts unstored. AI runs through 0G Private Computer, encrypted memory persists, and an ENSv2 name with expiry enforces dormancy, paid via 0G credits or USDC on Base.",
+  "showcase_url": "https://ethglobal.com/showcase/familiar-hjd6a",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

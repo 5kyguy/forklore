@@ -1,0 +1,28 @@
+{
+  "id": "gcya6",
+  "slug": "pinky-swear",
+  "title": "pinky-swear",
+  "tagline": "Short-term credit for AI agents: the borrower's own Bloxchain account enforces the loan rules.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gcya6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pQmv9g16c3XJY773JbmsZ1dw4KSW5Ehgjhp1oqLP9KU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gcya6/screenshots/r6aha/default.jpg",
+    "https://cdn.ethglobal.com/projects/gcya6/screenshots/uutww/default.jpg",
+    "https://cdn.ethglobal.com/projects/gcya6/screenshots/9q3ww/default.jpg",
+    "https://cdn.ethglobal.com/projects/gcya6/screenshots/zmwai/default.jpg",
+    "https://cdn.ethglobal.com/projects/gcya6/screenshots/8bmta/default.jpg",
+    "https://cdn.ethglobal.com/projects/gcya6/screenshots/e8e10/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Short-term credit for AI agents: the borrower's own Bloxchain account enforces the loan rules.",
+  "auto_summary": "Pinky Swear lets AI agents borrow short-term credit by enforcing loan rules on the borrower's own Bloxchain account, so lenders can fund otherwise risky bots. A Controller checks supplier allowlists, caps and reserves; time-locked requests let lenders approve new vendors and collect on default.",
+  "showcase_url": "https://ethglobal.com/showcase/pinky-swear-gcya6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

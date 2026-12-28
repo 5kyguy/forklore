@@ -1,0 +1,26 @@
+{
+  "id": "h4bhb",
+  "slug": "newsalpha",
+  "title": "NewsAlpha",
+  "tagline": "News-driven DeFi trading agent with on-chain risk limits and an HCS audit trail.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/h4bhb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ycGzMhjrvHrq3MbbyiVEKhsbuyjFK7HxamzNuWh1giQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/h4bhb/screenshots/avufs/default.jpg",
+    "https://cdn.ethglobal.com/projects/h4bhb/screenshots/b7ax5/default.jpg",
+    "https://cdn.ethglobal.com/projects/h4bhb/screenshots/4bfr3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/coffiasd/NewsAlpha",
+  "finalist": false,
+  "description": "News-driven DeFi trading agent with on-chain risk limits and an HCS audit trail.",
+  "auto_summary": "NewsAlpha is a DeFi trading agent that turns news, price, liquidity and Hedera flow data into BUY, SELL or HOLD decisions every five minutes. A Solidity vault enforces per-trade and daily limits on-chain before SaucerSwap V2 executes, and each fill is logged to Hedera Consensus Service for audit.",
+  "showcase_url": "https://ethglobal.com/showcase/newsalpha-h4bhb",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

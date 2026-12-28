@@ -1,0 +1,28 @@
+{
+  "id": "j1chu",
+  "slug": "netpositive",
+  "title": "NetPositive",
+  "tagline": "A buyer-first crypto platform using eligible card rewards to reduce effective buying costs.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/j1chu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BKC1iItzTtv3Gi8PjU2D4hHNZFE02M4WRCnK5Kdu01Yy8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/j1chu/screenshots/zad8x/default.jpg",
+    "https://cdn.ethglobal.com/projects/j1chu/screenshots/fb3mq/default.jpg",
+    "https://cdn.ethglobal.com/projects/j1chu/screenshots/dxuq7/default.jpg",
+    "https://cdn.ethglobal.com/projects/j1chu/screenshots/wt5hy/default.jpg",
+    "https://cdn.ethglobal.com/projects/j1chu/screenshots/my0cy/default.jpg",
+    "https://cdn.ethglobal.com/projects/j1chu/screenshots/t75uf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A buyer-first crypto platform using eligible card rewards to reduce effective buying costs.",
+  "auto_summary": "NetPositive helps crypto buyers reduce USDC purchase costs by using eligible card rewards to buy merchant vouchers for sellers who want them. Sellers escrow USDC; after voucher delivery and acceptance, the buyer receives USDC and the seller the voucher, with recommendation and dispute controls.",
+  "showcase_url": "https://ethglobal.com/showcase/netpositive-j1chu",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

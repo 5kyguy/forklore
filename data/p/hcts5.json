@@ -1,0 +1,28 @@
+{
+  "id": "hcts5",
+  "slug": "sealededge",
+  "title": "SealedEdge",
+  "tagline": "Commit-before-trade verification on Hedera HCS & ENSv2 risk mandates for autonomous trading agents.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hcts5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DBAtMXLBeUaw14e75IcOHoed1TsH1TouafXIBxTgyOQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hcts5/screenshots/kwk09/default.jpg",
+    "https://cdn.ethglobal.com/projects/hcts5/screenshots/bdhj4/default.jpg",
+    "https://cdn.ethglobal.com/projects/hcts5/screenshots/q77j5/default.jpg",
+    "https://cdn.ethglobal.com/projects/hcts5/screenshots/sjgi6/default.jpg",
+    "https://cdn.ethglobal.com/projects/hcts5/screenshots/8q9s5/default.jpg",
+    "https://cdn.ethglobal.com/projects/hcts5/screenshots/fncxw/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Commit-before-trade verification on Hedera HCS & ENSv2 risk mandates for autonomous trading agents.",
+  "auto_summary": "SealedEdge lets trading agents prove decisions preceded execution by committing hashed decisions to Hedera Consensus Service before swapping on SaucerSwap. ENSv2 subnames store seller rules and risk mandates, and a buyer agent verifies timestamps, hashes, and balance deltas before paying via HBAR.",
+  "showcase_url": "https://ethglobal.com/showcase/sealededge-hcts5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

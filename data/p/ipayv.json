@@ -1,0 +1,28 @@
+{
+  "id": "ipayv",
+  "slug": "photeon-retina",
+  "title": "Photeon Retina",
+  "tagline": "DePIN Oracle using YOLOv8 to audit solar energy and mint verified Carbon Credit RWAs on Whitechain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ipayv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/TfhDrU1uBJKo2k02TT5zr57I4Xx7QXFASkSBc44DdGp4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ipayv/screenshots/ng5pm/default.jpg",
+    "https://cdn.ethglobal.com/projects/ipayv/screenshots/v1nm0/default.jpg",
+    "https://cdn.ethglobal.com/projects/ipayv/screenshots/ztx49/default.jpg",
+    "https://cdn.ethglobal.com/projects/ipayv/screenshots/8u427/default.jpg",
+    "https://cdn.ethglobal.com/projects/ipayv/screenshots/16n6x/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/ipayv/p-ipayv-web-8cedf83f34f343cd",
+  "finalist": false,
+  "description": "DePIN Oracle using YOLOv8 to audit solar energy and mint verified Carbon Credit RWAs on Whitechain.",
+  "auto_summary": "Photeon Retina addresses undetected thermal defects that waste solar farm energy. A FastAPI oracle runs YOLOv8 on panel video to detect anomalies and estimate savings, then triggers a Whitechain smart contract to mint ERC-20 carbon credit RWAs, with a MetaMask dashboard simulating the DePIN loop.",
+  "showcase_url": "https://ethglobal.com/showcase/photeon-retina-ipayv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

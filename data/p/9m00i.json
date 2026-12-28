@@ -1,0 +1,27 @@
+{
+  "id": "9m00i",
+  "slug": "pramaan",
+  "title": "Pramaan",
+  "tagline": "Pramaan is a physical-to-onchain trust and provenance platform built for high-value luxury good",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9m00i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EFqFMMSk7GcIwfsrWrgzqTUz9ND401f02WUlmmp2u9mXE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9m00i/screenshots/s3420/default.jpg",
+    "https://cdn.ethglobal.com/projects/9m00i/screenshots/fxb3b/default.jpg",
+    "https://cdn.ethglobal.com/projects/9m00i/screenshots/1894x/default.jpg",
+    "https://cdn.ethglobal.com/projects/9m00i/screenshots/ju7hj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/9m00i/p-9m00i-web-2b10993e82c31f75",
+  "finalist": false,
+  "description": "Pramaan is a physical-to-onchain trust and provenance platform built for high-value luxury good",
+  "auto_summary": "Pramaan links luxury goods to on-chain identities via secure NFC tags, recording manufacturing, custody, ownership, and resale provenance. Supply-chain telemetry and deterministic rules flag anomalies, letting an AI agent explain risks and trigger on-chain Uniswap v4 settlement freezes.",
+  "showcase_url": "https://ethglobal.com/showcase/pramaan-9m00i",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "g5bkx",
+  "slug": "agenttrust",
+  "title": "AgentTrust",
+  "tagline": "Three agents review Uniswap trades. TradeVault enforces your limits on-chain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/g5bkx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ZdzUTZlkgQzbHCRljMonDxN1o006MyqOzkVEvxHgklZI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/g5bkx/screenshots/c68ix/default.jpg",
+    "https://cdn.ethglobal.com/projects/g5bkx/screenshots/f83kx/default.jpg",
+    "https://cdn.ethglobal.com/projects/g5bkx/screenshots/0m2nj/default.jpg",
+    "https://cdn.ethglobal.com/projects/g5bkx/screenshots/ug1fk/default.jpg",
+    "https://cdn.ethglobal.com/projects/g5bkx/screenshots/as49r/default.jpg",
+    "https://cdn.ethglobal.com/projects/g5bkx/screenshots/iomd6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Three agents review Uniswap trades. TradeVault enforces your limits on-chain.",
+  "auto_summary": "AgentTrust lets users buy WETH with USDC on Sepolia while deciding how much to trust an autonomous agent. Three agents review each trade, and TradeVault enforces per-trade, daily, price, slippage and expiry limits on-chain, sending WETH directly to the user. ENS verifies the agent's identity.",
+  "showcase_url": "https://ethglobal.com/showcase/agenttrust-g5bkx",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

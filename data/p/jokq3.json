@@ -1,0 +1,27 @@
+{
+  "id": "jokq3",
+  "slug": "pennyagent",
+  "title": "PennyAgent",
+  "tagline": "AI agent with its Hedera wallet and a hard budget that pays for data over x402, no human in loop.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jokq3/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jokq3/screenshots/a4puk/default.jpg",
+    "https://cdn.ethglobal.com/projects/jokq3/screenshots/2pqas/default.jpg",
+    "https://cdn.ethglobal.com/projects/jokq3/screenshots/wbtgh/default.jpg",
+    "https://cdn.ethglobal.com/projects/jokq3/screenshots/ax8jy/default.jpg",
+    "https://cdn.ethglobal.com/projects/jokq3/screenshots/2ck2p/default.jpg",
+    "https://cdn.ethglobal.com/projects/jokq3/screenshots/jkxue/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agent with its Hedera wallet and a hard budget that pays for data over x402, no human in loop.",
+  "auto_summary": "PennyAgent gives an AI agent its own Hedera wallet so it can buy paid data over x402 without a human. Code-enforced budgets, per-purchase caps, payee allowlists and atomic spending reservations guard every signed payment, with receipts and HCS audit logs. MCP clients can use the same guarded wallet.",
+  "showcase_url": "https://ethglobal.com/showcase/pennyagent-jokq3",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

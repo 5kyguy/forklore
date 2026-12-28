@@ -1,0 +1,25 @@
+{
+  "id": "kw7ok",
+  "slug": "x402-api-marketplace",
+  "title": "X402 API Marketplace",
+  "tagline": "A decentralized API marketplace enabling instant, subscription-free USDC micropayments.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kw7ok/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kw7ok/screenshots/jnu42/default.jpg",
+    "https://cdn.ethglobal.com/projects/kw7ok/screenshots/s8yzh/default.jpg",
+    "https://cdn.ethglobal.com/projects/kw7ok/screenshots/wns9w/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/kw7ok/p-kw7ok-web-399e20def2d98ba3",
+  "finalist": false,
+  "description": "A decentralized API marketplace enabling instant, subscription-free USDC micropayments.",
+  "auto_summary": "X402 API Marketplace lets developers monetize APIs with instant USDC micropayments instead of subscriptions or centralized gateways. Providers register endpoints and set prices; consumers call them via x402 middleware, which handles HTTP 402 payment verification and retries access on-chain.",
+  "showcase_url": "https://ethglobal.com/showcase/x402-api-marketplace-kw7ok",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

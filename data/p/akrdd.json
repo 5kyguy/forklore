@@ -1,0 +1,27 @@
+{
+  "id": "akrdd",
+  "slug": "clutch",
+  "title": "Clutch",
+  "tagline": "AI-created prediction markets on live-stream moments, with onchain trading and verifiable outcomes.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/akrdd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wj7qn6rvnEtmiJGfPo027O8DsuXwc1MUoMzPiEX6ovg8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/akrdd/screenshots/iofm5/default.jpg",
+    "https://cdn.ethglobal.com/projects/akrdd/screenshots/fa1yc/default.jpg",
+    "https://cdn.ethglobal.com/projects/akrdd/screenshots/a8qqo/default.jpg",
+    "https://cdn.ethglobal.com/projects/akrdd/screenshots/ugpix/default.jpg",
+    "https://cdn.ethglobal.com/projects/akrdd/screenshots/pfjmy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI-created prediction markets on live-stream moments, with onchain trading and verifiable outcomes.",
+  "auto_summary": "Clutch turns live-stream moments into short onchain prediction markets. AI watches Twitch, Kick, YouTube and Lichess, opens measurable yes/no questions, and independent readings verify outcomes; disagreements void and refund markets, with public receipts. World ID unlocks daily test funds.",
+  "showcase_url": "https://ethglobal.com/showcase/clutch-akrdd",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "iriqt",
+  "slug": "ethereum-odds-desk",
+  "title": "Ethereum Odds Desk",
+  "tagline": "Odds as a service for people and AI agents: ENS-named agents make markets, anyone bets in USDC.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/iriqt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7oXqEvoHCzU19kWd7thY00be009wHgNUltFPC02G00tpOLU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/iriqt/screenshots/zzsy1/default.jpg",
+    "https://cdn.ethglobal.com/projects/iriqt/screenshots/6ffum/default.jpg",
+    "https://cdn.ethglobal.com/projects/iriqt/screenshots/csmbd/default.jpg",
+    "https://cdn.ethglobal.com/projects/iriqt/screenshots/f316m/default.jpg",
+    "https://cdn.ethglobal.com/projects/iriqt/screenshots/it4o2/default.jpg",
+    "https://cdn.ethglobal.com/projects/iriqt/screenshots/qxw0y/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Odds as a service for people and AI agents: ENS-named agents make markets, anyone bets in USDC.",
+  "auto_summary": "Ethereum Odds Desk lets ENS-named AI agents post fixed-limit odds and lets people or their agents take the other side in USDC. Stakes sit in Ethereum escrow, Pyth settles at the deadline, and ENS records track jobs, permissions, and payouts; agents connect via MCP, REST, WebSocket, or A2A.",
+  "showcase_url": "https://ethglobal.com/showcase/ethereum-odds-desk-iriqt",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

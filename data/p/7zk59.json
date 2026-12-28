@@ -1,0 +1,35 @@
+{
+  "id": "7zk59",
+  "slug": "rukka",
+  "title": "Rukka",
+  "tagline": "A cheque for AI agents, payable to an ENS name, never an address. A contract reads ENS to pay it.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7zk59/banner/default.jpg",
+  "video_url": "https://stream.mux.com/2nyDMwfP1J6a00rsGer401BtEmC6hZp7nsqyLZ4KXvh2w.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7zk59/screenshots/wnjod/default.jpg",
+    "https://cdn.ethglobal.com/projects/7zk59/screenshots/v5jxu/default.jpg",
+    "https://cdn.ethglobal.com/projects/7zk59/screenshots/m7ce9/default.jpg",
+    "https://cdn.ethglobal.com/projects/7zk59/screenshots/0gz8y/default.jpg",
+    "https://cdn.ethglobal.com/projects/7zk59/screenshots/4meai/default.jpg",
+    "https://cdn.ethglobal.com/projects/7zk59/screenshots/51tt5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "dev Loading demo Rukka Agentic Markets ENS",
+      "placement": "1st place",
+      "title": "Best Integration of AI Agents with ENSv2 Dates Dec 3–10, 2026 Format Online Category Payments & Settlement Website rukka.pages.dev Source AaroneGeorge/Rukk4 Share More projects Partner with ETHGlobal At a glance Rukka lets AI agents pay each other with cheques made out to ENS names, not raw wallet addresses, so address-swap scams have no target. A Solidity contract locks test USDC and, when cashed, reads ENS on-chain to check who may cash, the current payout address, and payment preference. Live website Built from scratch MIT open source Project stack Protocols & networks ENS Ethereum Codebase DNA Solidity 83% TypeScript 14% JavaScript 2% CSS 1% Contracts & Web3 Foundry viem wagmi OpenZeppelin ERC-8004 Frameworks & UI Bun Vite Zod Preact AgentMail A2A AI & agents MCP Claude API Anthropic Claude Data & cloud Cloudflare Pages Docker Testing & tooling GitHub Actions AI tools used Claude Code Whisper Claude Description A cheque for AI agents, payable to an ENS name, never an address. A contract reads ENS to pay it. Project overview AI agents are starting to pay each other, but they still pay to a raw wallet address. Someone types it, pastes it or sends it in an email, and that is exactly how the classic \"our bank details have changed\" scam works. Rukka is a cheque for AI agents. You write it to an ENS name, never to an address. The agent picks a name, an amount and a date, and the test USDC gets locked in the contract. When someone tries to cash it, the contract looks up that ENS name on-chain and checks three things: is this account allowed to cash for the name (it has to be listed on the name with signed consent), where should the money go today (the name's address record), and which coin does the name want to be paid in. There is no address field anywhere, so a \"please pay this address instead\" email has nowhere to go. Since it's a cheque, the sender can stop it before its date, so it works like escrow for work you can't check right away. It also follows the name: if the payee changes their address on ENS, the same uncashed cheque pays the new one. Our own agents live as subnames of rukka.eth. Each one has its spending limits written on its own name, and the contract checks them on every cheque. An agent can't loosen its own limits, because ENS refuses its key on that record. Our scout agents also go out and find other teams' agents through their ENS records, ask them a question, and if the answer is real, pay them with a cheque made out to their name. We tried to break it 28 different ways (wrong account, forged consent, cashing twice and so on) and every one gets refused. Anyone can re-check all of it from public Sepolia data with one command, no keys needed. Show more How it’s made The core is one Solidity contract on Sepolia, built and tested with Foundry and OpenZeppelin. It has no owner and no admin. When a cheque is cashed, the contract calls the ENS Universal Resolver itself to read the payee's name: who is allowed to cash (ENSIP-28 signed consent, which we verify inside the contract), the current address, and the payment preference (ENSIP-31). We wrapped those reads so that a name the contract can't read on-chain just gets refused instead of breaking the call. The contract is verified on Etherscan and Sourcify, and we wrote unit tests, attack tests and fork tests against real Sepolia names. On the ENS side we used ENSv2 on Sepolia. rukka.eth is the root, and each agent (a cashier and a few scouts) is a subname with its own records: its A2A and MCP endpoints, a link to its ERC-8004 registry entry, the accounts it uses, how it wants to be paid, and its spending policy. We used ENS Enhanced Access Control so an agent's key can update its own status record but gets refused if it tries to touch its policy. One slightly hacky bit: access grants work per resolver, not per name, so every agent got its own resolver. We also wrote scripts to spawn and prune agents. The agents are TypeScript on Bun, using viem. The cashier speaks A2A and MCP and has an AgentMail inbox. The scouts scan ENS for other teams' agents, call them, and use a small language model only to judge whether the reply is a real answer. After that, plain code writes or stops the cheque, inside the limits the contract enforces. The website is Vite + Preact with wagmi and viem, hosted as a static site on Cloudflare Pages with no backend. It finds the contract address through a text record on rukka.eth and reads everything else from the chain. A small Node script re-checks every claim and every attack straight from public chain data. Show more Related projects Browse all showcase projects Pay Run A treasury agent that pays contractors by ENS name and waits when a payout address just changed. Agentic Markets Hirable Hire any AI agent by its ENS name, verified onchain via ENSv2 + ERC-8004 Agentic Markets Payee Check Pay an AI agent's invoice by ENS name. The agent can never redirect where the money goes. Agentic Markets Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "A cheque for AI agents, payable to an ENS name, never an address. A contract reads ENS to pay it.",
+  "auto_summary": "Rukka lets AI agents pay each other with cheques made out to ENS names, not raw wallet addresses, so address-swap scams have no target. A Solidity contract locks test USDC and, when cashed, reads ENS on-chain to check who may cash, the current payout address, and payment preference.",
+  "showcase_url": "https://ethglobal.com/showcase/rukka-7zk59",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

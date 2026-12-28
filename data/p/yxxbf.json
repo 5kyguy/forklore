@@ -1,0 +1,26 @@
+{
+  "id": "yxxbf",
+  "slug": "recharge",
+  "title": "Recharge",
+  "tagline": "Devcon or ETHGlobal? A sponsor gifts you an eSIM pack; your agent tops up your own plan via x402.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/yxxbf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/CKhH9q9Zzbm9OmmeBYcknkYWxQ2dMPmSpWyA6dQKIvI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/yxxbf/screenshots/h12qh/default.jpg",
+    "https://cdn.ethglobal.com/projects/yxxbf/screenshots/ohker/default.jpg",
+    "https://cdn.ethglobal.com/projects/yxxbf/screenshots/n3fpt/default.jpg",
+    "https://cdn.ethglobal.com/projects/yxxbf/screenshots/33fdz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Devcon or ETHGlobal? A sponsor gifts you an eSIM pack; your agent tops up your own plan via x402.",
+  "auto_summary": "Recharge lets event sponsors, organizers or friends gift eSIM packs to travelers who claim them via World ID, ENS or scratch card, with sponsor USDC paid on Hedera EVM. Users or a policy-constrained agent top up paid plans via x402 USDC on Hedera or Base, with Arkiv entitlements and HCS receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/recharge-yxxbf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

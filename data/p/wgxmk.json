@@ -1,0 +1,27 @@
+{
+  "id": "wgxmk",
+  "slug": "agent402-hiero",
+  "title": "Agent402-Hiero",
+  "tagline": " Agent402-Hiero is an autonomous DeFi treasury and x402 market-risk intelligence agent",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wgxmk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EWn7rl01yOPUv4fxOOOzz8JZZanYAeTzfzPLInpvJGMw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wgxmk/screenshots/xwb4s/default.jpg",
+    "https://cdn.ethglobal.com/projects/wgxmk/screenshots/32ge7/default.jpg",
+    "https://cdn.ethglobal.com/projects/wgxmk/screenshots/r1rb6/default.jpg",
+    "https://cdn.ethglobal.com/projects/wgxmk/screenshots/k4yzb/default.jpg",
+    "https://cdn.ethglobal.com/projects/wgxmk/screenshots/9y7ud/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agent402-Hiero is an autonomous DeFi treasury and x402 market-risk intelligence agent",
+  "auto_summary": "Agent402-Hiero is an autonomous HBAR treasury agent on Hedera that executes user-defined trading rules behind a risk guardian and logs decisions to HCS. It sells pay-per-query risk checks and slippage simulations via x402 payments, tracking external sales apart from internal transfers.",
+  "showcase_url": "https://ethglobal.com/showcase/agent402-hiero-wgxmk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

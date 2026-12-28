@@ -1,0 +1,28 @@
+{
+  "id": "dv52t",
+  "slug": "axion402",
+  "title": "Axion402",
+  "tagline": "ENS-guarded USDC escrow & Web3-to-Web2 bridge letting AI agents shop anywhere via Visa & gift cards.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dv52t/banner/default.jpg",
+  "video_url": "https://stream.mux.com/cxNtT81sLRQUZwuHCvg00msYmjvqZ00sNQgAbjT3lrtfo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dv52t/screenshots/ff5jk/default.jpg",
+    "https://cdn.ethglobal.com/projects/dv52t/screenshots/uxib5/default.jpg",
+    "https://cdn.ethglobal.com/projects/dv52t/screenshots/c56gr/default.jpg",
+    "https://cdn.ethglobal.com/projects/dv52t/screenshots/ro27k/default.jpg",
+    "https://cdn.ethglobal.com/projects/dv52t/screenshots/so7ve/default.jpg",
+    "https://cdn.ethglobal.com/projects/dv52t/screenshots/itomn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "ENS-guarded USDC escrow & Web3-to-Web2 bridge letting AI agents shop anywhere via Visa & gift cards.",
+  "auto_summary": "Axion402 lets AI agents pay for Web2 purchases with USDC while owners set per-order and daily caps plus approved merchants in ENS text records. Agents deposit USDC into a Sepolia escrow, which re-checks live ENS rules before issuing a virtual card or gift card, or auto-refunding on failure.",
+  "showcase_url": "https://ethglobal.com/showcase/axion402-dv52t",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

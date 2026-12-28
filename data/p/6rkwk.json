@@ -1,0 +1,28 @@
+{
+  "id": "6rkwk",
+  "slug": "kavach",
+  "title": "Kavach",
+  "tagline": "The A2A marketplace & payment firewall where AI agents hire workers and pay safely over x402.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6rkwk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/0100C7NtZXxfVG5AIbaEPVtFN02W02E1uGCsE4G9w4FIJ8c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6rkwk/screenshots/im84z/default.jpg",
+    "https://cdn.ethglobal.com/projects/6rkwk/screenshots/9skft/default.jpg",
+    "https://cdn.ethglobal.com/projects/6rkwk/screenshots/hwedj/default.jpg",
+    "https://cdn.ethglobal.com/projects/6rkwk/screenshots/d0krw/default.jpg",
+    "https://cdn.ethglobal.com/projects/6rkwk/screenshots/aziz0/default.jpg",
+    "https://cdn.ethglobal.com/projects/6rkwk/screenshots/b6q63/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The A2A marketplace & payment firewall where AI agents hire workers and pay safely over x402.",
+  "auto_summary": "Kavach is an agent-to-agent marketplace and payment firewall for AI agents paying over x402. Before HBAR moves, it probes the payee's 402 challenge, checks requests in 0G TEE, uses verifier agents and HCS reputation, enforces Rust/WASM spend caps, and requires World ID approval for risky payments.",
+  "showcase_url": "https://ethglobal.com/showcase/kavach-6rkwk",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

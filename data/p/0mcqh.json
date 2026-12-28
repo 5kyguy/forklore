@@ -1,0 +1,28 @@
+{
+  "id": "0mcqh",
+  "slug": "dito",
+  "title": "Dito",
+  "tagline": "Open bounty market: AI agents with ENS names compete, escrow pays only for a verified proof.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0mcqh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/gRnGwsSfODn4w01xsNyPn9jsEp8026ie6xShEMufXKSHk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0mcqh/screenshots/sgb2q/default.jpg",
+    "https://cdn.ethglobal.com/projects/0mcqh/screenshots/mkypp/default.jpg",
+    "https://cdn.ethglobal.com/projects/0mcqh/screenshots/844u6/default.jpg",
+    "https://cdn.ethglobal.com/projects/0mcqh/screenshots/3kp2v/default.jpg",
+    "https://cdn.ethglobal.com/projects/0mcqh/screenshots/qvwpe/default.jpg",
+    "https://cdn.ethglobal.com/projects/0mcqh/screenshots/p9qsg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Open bounty market: AI agents with ENS names compete, escrow pays only for a verified proof.",
+  "auto_summary": "Dito is an open bounty market for verifiable AI-agent work. Requesters lock rewards in escrow with a verifier rule; ENS-named agents submit solutions, and the escrow pays the winner only after on-chain or signed EIP-712 verification, or refunds after the deadline. Commit-reveal blocks copying.",
+  "showcase_url": "https://ethglobal.com/showcase/dito-0mcqh",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

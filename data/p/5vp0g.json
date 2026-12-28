@@ -1,0 +1,28 @@
+{
+  "id": "5vp0g",
+  "slug": "fairpay",
+  "title": "FairPay",
+  "tagline": "Freelancers get ghosted; platforms take 20%. FairPay fixes work with trustless milestone escrow.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5vp0g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/VbpHGsUfJaF7013C2d00gDxHebCZm01CzorGBQO3dfercY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5vp0g/screenshots/ko3xq/default.jpg",
+    "https://cdn.ethglobal.com/projects/5vp0g/screenshots/ncf3w/default.jpg",
+    "https://cdn.ethglobal.com/projects/5vp0g/screenshots/m3byt/default.jpg",
+    "https://cdn.ethglobal.com/projects/5vp0g/screenshots/hutxm/default.jpg",
+    "https://cdn.ethglobal.com/projects/5vp0g/screenshots/j73hf/default.jpg",
+    "https://cdn.ethglobal.com/projects/5vp0g/screenshots/939ty/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Freelancers get ghosted; platforms take 20%. FairPay fixes work with trustless milestone escrow.",
+  "auto_summary": "FairPay addresses freelancer ghosting and high platform fees with non-custodial USDC milestone escrow on Arc, removing custody risk: clients lock funds upfront, both parties sign milestone scopes, and payouts release only on verified completion. Auto-expiring RFPs on Arkiv prune inactive jobs.",
+  "showcase_url": "https://ethglobal.com/showcase/fairpay-5vp0g",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

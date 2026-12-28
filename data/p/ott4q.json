@@ -1,0 +1,27 @@
+{
+  "id": "ott4q",
+  "slug": "vestige",
+  "title": "Vestige",
+  "tagline": "Verified founder teams from day zero: two real humans, signed terms, a 2-of-2 USDT treasury.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ott4q/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pXYlcZTNEj6xIyMcQSntE4IwIL50252HhYeYthEyRhjE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ott4q/screenshots/ttabn/default.jpg",
+    "https://cdn.ethglobal.com/projects/ott4q/screenshots/1fouk/default.jpg",
+    "https://cdn.ethglobal.com/projects/ott4q/screenshots/atpb6/default.jpg",
+    "https://cdn.ethglobal.com/projects/ott4q/screenshots/7pvq9/default.jpg",
+    "https://cdn.ethglobal.com/projects/ott4q/screenshots/byjt7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Verified founder teams from day zero: two real humans, signed terms, a 2-of-2 USDT treasury.",
+  "auto_summary": "Vestige prevents one person from controlling both keys of a 2-of-2 founder treasury. Founders verify as unique humans via World ID scoped per venture, sign terms hashed to an ENS subname, and hold test USDT in a Safe on Whitechain Sepolia whose Guard locks ownership to those two verified seats.",
+  "showcase_url": "https://ethglobal.com/showcase/vestige-ott4q",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

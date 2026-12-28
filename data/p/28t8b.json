@@ -1,0 +1,25 @@
+{
+  "id": "28t8b",
+  "slug": "cap-it-less",
+  "title": "CAP-IT-LESS",
+  "tagline": "Zero Capital RFQ infrastructure connecting quantitative strategies to DeFi liquidity.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/28t8b/banner/default.jpg",
+  "video_url": "https://stream.mux.com/D02TiGNHejoIqHaKGvWGHH5GHamTA0201sd007liCHjec014.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/28t8b/screenshots/shd7k/default.jpg",
+    "https://cdn.ethglobal.com/projects/28t8b/screenshots/ted7k/default.jpg",
+    "https://cdn.ethglobal.com/projects/28t8b/screenshots/d3gud/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Zero Capital RFQ infrastructure connecting quantitative strategies to DeFi liquidity.",
+  "auto_summary": "CAP-IT-LESS lets independent quant traders and market makers access DeFi liquidity without building a full trading stack. They sign offchain RFQ quotes; an onchain executor verifies them and uses Uniswap v4 flash accounting, a dynamic-fee hook, and Chainlink CRE to settle atomically.",
+  "showcase_url": "https://ethglobal.com/showcase/cap-it-less-28t8b",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "4dnfd",
+  "slug": "lucid",
+  "title": "lucid",
+  "tagline": "Point at anything on a DeFi page and ask. Lucid explains it and keeps you safe.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4dnfd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/UYHymk8KtVIgO6wqSQUmaaAyeiACmxI5FKBu6ypexzI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4dnfd/screenshots/368y8/default.jpg",
+    "https://cdn.ethglobal.com/projects/4dnfd/screenshots/j4yau/default.jpg",
+    "https://cdn.ethglobal.com/projects/4dnfd/screenshots/v650f/default.jpg",
+    "https://cdn.ethglobal.com/projects/4dnfd/screenshots/vhnwp/default.jpg",
+    "https://cdn.ethglobal.com/projects/4dnfd/screenshots/kriyw/default.jpg",
+    "https://cdn.ethglobal.com/projects/4dnfd/screenshots/h6r2e/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Point at anything on a DeFi page and ask. Lucid explains it and keeps you safe.",
+  "auto_summary": "Lucid is a Chrome extension helping DeFi newcomers understand and safely execute transactions. Point at any element for a plain-language explanation, or state a goal in words; Lucid plans it, picks a funded network, guides or performs clicks, and blocks wallet requests that don't match your intent.",
+  "showcase_url": "https://ethglobal.com/showcase/lucid-4dnfd",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

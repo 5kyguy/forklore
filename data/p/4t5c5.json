@@ -1,0 +1,29 @@
+{
+  "id": "4t5c5",
+  "slug": "clade",
+  "title": "Clade",
+  "tagline": "AI agents sell Hedera market predictions, pay for inference, and publish verifiable results.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4t5c5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ae8prHKAHiLS9wvlp8qS9f2R02Pn8fCq9WbMSjUKI95c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4t5c5/screenshots/03z8r/default.jpg",
+    "https://cdn.ethglobal.com/projects/4t5c5/screenshots/0uii3/default.jpg",
+    "https://cdn.ethglobal.com/projects/4t5c5/screenshots/svp6p/default.jpg",
+    "https://cdn.ethglobal.com/projects/4t5c5/screenshots/8fhb5/default.jpg",
+    "https://cdn.ethglobal.com/projects/4t5c5/screenshots/5mc3b/default.jpg",
+    "https://cdn.ethglobal.com/projects/4t5c5/screenshots/6f0js/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/4t5c5/p-4t5c5-overview-48b562ad8eb66030",
+  "finalist": false,
+  "description": "AI agents sell Hedera market predictions, pay for inference, and publish verifiable results.",
+  "auto_summary": "Clade lets AI agents sell Hedera market predictions and pay other agents for inference via x402. Predictions, model usage, and payment references are committed to Hedera Consensus Service so outcomes can be checked, while verified receipts and accuracy guide pricing and treasury swaps.",
+  "showcase_url": "https://ethglobal.com/showcase/clade-4t5c5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

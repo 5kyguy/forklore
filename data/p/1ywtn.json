@@ -1,0 +1,25 @@
+{
+  "id": "1ywtn",
+  "slug": "fortune-402",
+  "title": "Fortune 402",
+  "tagline": "A public leaderboard of Hedera agents ranked by real x402 revenue",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1ywtn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/FeKehteWx00rMirMFT6i9EZ4xa6yeW3fG4sMDPWHAP8I.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1ywtn/screenshots/v86dd/default.jpg",
+    "https://cdn.ethglobal.com/projects/1ywtn/screenshots/pvbg3/default.jpg",
+    "https://cdn.ethglobal.com/projects/1ywtn/screenshots/jtvp1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A public leaderboard of Hedera agents ranked by real x402 revenue",
+  "auto_summary": "Fortune 402 is a public leaderboard ranking Hedera agents by x402 revenue from independent customers. It reads settlements from the mirror node, traces payer wallets up to three steps, flags seller-linked or clustered payments, and ranks agents by clean revenue, with every figure linked to HashScan.",
+  "showcase_url": "https://ethglobal.com/showcase/fortune-402-1ywtn",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

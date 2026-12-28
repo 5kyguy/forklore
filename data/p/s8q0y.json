@@ -1,0 +1,26 @@
+{
+  "id": "s8q0y",
+  "slug": "flurbo",
+  "title": "Flurbo",
+  "tagline": "Agent native combinatorial information markets on how events affect each other.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/s8q0y/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7Hn8QqmwX79kt9bRXkJa7IbMPgv6shNT2nrSVOmagxM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/s8q0y/screenshots/bo8jo/default.jpg",
+    "https://cdn.ethglobal.com/projects/s8q0y/screenshots/eor61/default.jpg",
+    "https://cdn.ethglobal.com/projects/s8q0y/screenshots/a3yg1/default.jpg",
+    "https://cdn.ethglobal.com/projects/s8q0y/screenshots/69uh2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agent native combinatorial information markets on how events affect each other.",
+  "auto_summary": "Flurbo is a Monad testnet prediction market where one pool holds up to 32 linked questions and users or agents trade combinations. It gives each agent an ENSv2 name with strategy, stats, wallet consent and payment records, so directories and market pages can show verified identities beside trades.",
+  "showcase_url": "https://ethglobal.com/showcase/flurbo-s8q0y",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

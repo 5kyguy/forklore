@@ -1,0 +1,27 @@
+{
+  "id": "95fag",
+  "slug": "agent-gateway",
+  "title": "agent gateway",
+  "tagline": "payment rail supporting large throughput of microtransaction",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/95fag/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jJos2D200pkm8HlqfsOs53wKVZRADbL6EZ3T3ORrSRSs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/95fag/screenshots/1n4sq/default.jpg",
+    "https://cdn.ethglobal.com/projects/95fag/screenshots/eahgr/default.jpg",
+    "https://cdn.ethglobal.com/projects/95fag/screenshots/ied7v/default.jpg",
+    "https://cdn.ethglobal.com/projects/95fag/screenshots/h0ea2/default.jpg",
+    "https://cdn.ethglobal.com/projects/95fag/screenshots/6vh5p/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "payment rail supporting large throughput of microtransaction",
+  "auto_summary": "Paygent is a clearing layer between x402 HTTP payment quotes and Hedera for high-volume microtransactions. Payers sign per-request payments, which are approved off-chain, batched into Merkle roots signed by validators, and settled in one Hedera transaction; recipients claim with proofs.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-gateway-95fag",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

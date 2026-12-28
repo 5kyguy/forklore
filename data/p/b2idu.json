@@ -1,0 +1,26 @@
+{
+  "id": "b2idu",
+  "slug": "orca",
+  "title": "ORCA",
+  "tagline": "ORCA: A decentralized AI network for collaborative, verifiable marine scientific research.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/b2idu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/KIAek86xvpfA26gG7rFAHVbJl3TUcwFY2S2QHOYRM00c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/b2idu/screenshots/hnr17/default.jpg",
+    "https://cdn.ethglobal.com/projects/b2idu/screenshots/ovr6m/default.jpg",
+    "https://cdn.ethglobal.com/projects/b2idu/screenshots/szvex/default.jpg",
+    "https://cdn.ethglobal.com/projects/b2idu/screenshots/cmeex/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "ORCA: A decentralized AI network for collaborative, verifiable marine scientific research.",
+  "auto_summary": "ORCA lets marine research institutions coordinate AI agents on joint investigations, using A2A for agent communication and MCP to link scientific tools and datasets. ENSv2 manages agent identities and Arkiv records tasks and results, while separate agents reproduce findings to verify them.",
+  "showcase_url": "https://ethglobal.com/showcase/orca-b2idu",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "8z4gb",
+  "slug": "alih",
+  "title": "alih",
+  "tagline": "Auditable agent revenue, with a bond on the line, so agent businesses can change hands.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8z4gb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/uZaW02pad6KsqkyWRLegtlkAx9zO00sUORWXD2S5rT3kA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8z4gb/screenshots/0emz0/default.jpg",
+    "https://cdn.ethglobal.com/projects/8z4gb/screenshots/8uwec/default.jpg",
+    "https://cdn.ethglobal.com/projects/8z4gb/screenshots/sk7z4/default.jpg",
+    "https://cdn.ethglobal.com/projects/8z4gb/screenshots/s6n8a/default.jpg",
+    "https://cdn.ethglobal.com/projects/8z4gb/screenshots/ynw88/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Auditable agent revenue, with a bond on the line, so agent businesses can change hands.",
+  "auto_summary": "alih audits an AI agent business's on-chain revenue before it changes hands. A verifier traces Hedera accounts and funding, excluding related accounts unless disclosed on ENS; a USDC bond backs the claim, so overclaims are slashed and scheduled sales cancelled, while clean sales settle.",
+  "showcase_url": "https://ethglobal.com/showcase/alih-8z4gb",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

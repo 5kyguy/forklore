@@ -1,0 +1,28 @@
+{
+  "id": "kz3i8",
+  "slug": "pact-agent",
+  "title": "Pact Agent",
+  "tagline": "Get paid in USDT on Whitechain. Your client signs once. We pay the gas. So do agents.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kz3i8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/3qzYgCtBBV3xiXFs1oLjy6OeSaF7VkX37WGhgtxCkPI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kz3i8/screenshots/tui78/default.jpg",
+    "https://cdn.ethglobal.com/projects/kz3i8/screenshots/iwyou/default.jpg",
+    "https://cdn.ethglobal.com/projects/kz3i8/screenshots/06hbm/default.jpg",
+    "https://cdn.ethglobal.com/projects/kz3i8/screenshots/co9xh/default.jpg",
+    "https://cdn.ethglobal.com/projects/kz3i8/screenshots/a72p4/default.jpg",
+    "https://cdn.ethglobal.com/projects/kz3i8/screenshots/jtuh3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Get paid in USDT on Whitechain. Your client signs once. We pay the gas. So do agents.",
+  "auto_summary": "Pact Agent lets merchants invoice clients in USDT on Whitechain without wallets or gas: the client signs once, a relayer pays gas, and onchain contracts enforce fee terms, refunds, capped renewals, and x402 agent payments with spending limits. Testnet only on Whitechain Sepolia (chain 1874).",
+  "showcase_url": "https://ethglobal.com/showcase/pact-agent-kz3i8",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

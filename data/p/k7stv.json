@@ -1,0 +1,31 @@
+{
+  "id": "k7stv",
+  "slug": "q-day-wallet",
+  "title": "Q-Day Wallet",
+  "tagline": "Q-Day Wallet is a quantum-safe smart wallet using NIST ML-DSA-44 signatures to protect wallet ",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/k7stv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jAn3u2oD63JXRkJp3eVGGjEtKL01uzAJMGGRwKHEesXk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/k7stv/screenshots/snu5j/default.jpg",
+    "https://cdn.ethglobal.com/projects/k7stv/screenshots/povaf/default.jpg",
+    "https://cdn.ethglobal.com/projects/k7stv/screenshots/j6qdq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Mumbai",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Q-Day Wallet is a quantum-safe smart wallet using NIST ML-DSA-44 signatures to protect wallet",
+  "auto_summary": "Q-Day Wallet is a quantum-safe smart wallet using NIST ML-DSA-44 signatures. It uses an EIP-8141 VERIFY frame flow to show why costly post-quantum verification needs an alternative mempool admission path, with a Solidity wallet, verifier, gas data, ENS identity, and Arkiv migration records.",
+  "showcase_url": "https://ethglobal.com/showcase/q-day-wallet-k7stv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

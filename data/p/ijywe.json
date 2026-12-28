@@ -1,0 +1,26 @@
+{
+  "id": "ijywe",
+  "slug": "aegisnet",
+  "title": "AEGISNET",
+  "tagline": "Guardrailed AI agent execution matrix on ENSv2, 0G Private Compute & Uniswap V3.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ijywe/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XfvaGK6YSk1EU2aWNuPCRtyyLaXzDEoDA600nY9TwFDQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ijywe/screenshots/bj1r9/default.jpg",
+    "https://cdn.ethglobal.com/projects/ijywe/screenshots/cwh9w/default.jpg",
+    "https://cdn.ethglobal.com/projects/ijywe/screenshots/3y9p7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/ijywe/p-ijywe-overview-7e594fc9f438af74",
+  "finalist": false,
+  "description": "Guardrailed AI agent execution matrix on ENSv2, 0G Private Compute & Uniswap V3.",
+  "auto_summary": "AegisNet lets autonomous AI agents trade DeFi safely by binding each agent to an ENSv2 subname that whitelists contracts and daily spend limits. Trades are proposed via 0G Private Compute, executed on Uniswap V3 below $1,000, paused for EIP-712 human approval above it, and logged to 0G Storage.",
+  "showcase_url": "https://ethglobal.com/showcase/aegisnet-ijywe",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

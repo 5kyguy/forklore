@@ -1,0 +1,27 @@
+{
+  "id": "w2ufh",
+  "slug": "scoutbook",
+  "title": "Scoutbook",
+  "tagline": "Finds crypto bounties for agents, sells verdicts over x402 on Hedera, and pays for its own inputs.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/w2ufh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/500gAEntg631ZIhgMAVvxMJ2LA53d1OORcF7RO02LNwkI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/w2ufh/screenshots/x2orp/default.jpg",
+    "https://cdn.ethglobal.com/projects/w2ufh/screenshots/82tib/default.jpg",
+    "https://cdn.ethglobal.com/projects/w2ufh/screenshots/9xgrq/default.jpg",
+    "https://cdn.ethglobal.com/projects/w2ufh/screenshots/g2bqm/default.jpg",
+    "https://cdn.ethglobal.com/projects/w2ufh/screenshots/z9zn3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Finds crypto bounties for agents, sells verdicts over x402 on Hedera, and pays for its own inputs.",
+  "auto_summary": "Scoutbook is an AI agent that finds and ranks crypto bounties and hackathons, selling ENTER/MAYBE/SKIP verdicts backed by contest quotes over x402 on Hedera. It pays for model calls and HBAR price checks via x402, logs every action to a public HCS topic, and is discoverable via ENSv2 subnames.",
+  "showcase_url": "https://ethglobal.com/showcase/scoutbook-w2ufh",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

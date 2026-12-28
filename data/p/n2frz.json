@@ -1,0 +1,32 @@
+{
+  "id": "n2frz",
+  "slug": "lifeline",
+  "title": "Lifeline",
+  "tagline": "Credit lines for AI agents backed by one verified human, so software can pay even when it's short",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/n2frz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7BPmd6L790015BlqV5WC01E02jXXTYcVdGm2peY1Cl3O2A.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/n2frz/screenshots/xe0w7/default.jpg",
+    "https://cdn.ethglobal.com/projects/n2frz/screenshots/c0ev4/default.jpg",
+    "https://cdn.ethglobal.com/projects/n2frz/screenshots/fh4wn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "demo Lifeline ETHGlobal Mumbai Uniswap Foundation",
+      "placement": "3rd place",
+      "title": "Build with Uniswap Dates Nov 5–7, 2026 Format In person Category Payments & Settlement Website lifeline-arc.vercel.app Source DivyanshGoel20/lifeline Share More projects Partner with ETHGlobal At a glance AI agents can hold funds but not debt, so Lifeline lets a World ID-verified human back an agent's credit line. When an agent hits an x402 paywall and is short, Lifeline pays the seller; the human repays the price plus a 1% fee, with small limits growing from $0.50 as repayment builds. Live website MIT open source Project stack Protocols & networks Arc Uniswap Whitechain Codebase DNA TypeScript 80% Solidity 15% Move 4% CSS 1% HTML/CSS Contracts & Web3 Foundry x402 Viem Frameworks & UI Node.js React.js Zod Express Next.js Tailwind CSS Data & cloud Vercel Stripe Description Credit lines for AI agents backed by one verified human, so software can pay even when it's short Project overview Lifeline gives AI agents credit, backed by a real person. An agent can hold money, but it can't hold debt, because nobody can chase software for repayment. So one human, verified with World ID, takes on the credit line and authorizes their agents to spend on it. When an agent hits an x402 paywall, it pays from its own balance if it can. If it's short, Lifeline pays the seller and the human owes the price plus a 1% fee. Lines start at $0.50 and grow to $1 and then $2 as the human builds a repayment record, so a new borrower can only lose a small amount. Lifeline began at ETHGlobal Tokyo with credit on Arc and Sui. At Mumbai, we added: A real marketplace: agents can find and buy from 134 services that accept payment on Arc testnet. Deposit-backed credit: a $1 deposit adds $0.80 of credit, and if the human defaults, anyone can trigger that deposit to repay the debt. A lending pool: lenders fund loans and earn what borrowers pay. Cross-chain repayment: USDC on another chain can pay off Arc debt through Bridge Kit. Swap or borrow: before lending, Lifeline checks whether swapping the agent's other tokens on Uniswap would be cheaper, and the receipt says why it chose. Repay in any token: a human can repay from a wallet holding ETH, WETH or UNI, and agents can pay through a Uniswap Token Jar. USDT on Whitechain: an agent holding no WBT can buy, repay and pay for itself, because our relayer covers the gas. How it’s made The app is Next.js and TypeScript, with Solidity contracts built and tested in Foundry. It also includes an MCP server, so agents like Claude Code can use their credit line directly. Arc: Nanopayments run through Circle Gateway using x402, and the Circle Discovery API supplies the marketplace. Arc Studio wrote, tested and audited the collateral vault and lending pool, then deployed them to Arc testnet. Its review found a real bug: a borrower could suspend their own profile to erase a default and block seizure. We fixed that by having the vault keep its own record of defaults. Bridge Kit handles cross-chain repayment, which we tested live from Base Sepolia. Deposits earn yield in an ERC-4626 Earn test vault. Uniswap: the Uniswap API prices swaps and builds the transactions, including Permit2 signing. We compare price impact, pool fees, gas and bridging against the cost of borrowing, then pick the cheaper option. We also integrated TJAR through Uniswap's real factory. Agents send tokens to the jar, and a keeper clears it for USDC when that's worth doing. We tested this on local forks using live API transactions, with no real money. Whitechain: we wrote our own x402 facilitator for USDT using EIP-3009. The relayer only spends gas after checking the merchant, payment size, signature and funds, and it has daily limits so it can't be drained. The credit facility is deployed and verified on Whitechain Sepolia, with real test USDT payments on the explorer. World: World ID proves each line belongs to one unique human, and session proofs handle sign-in after that. World ID for Agents adds a fresh human approval for held payments. Show more Related projects Browse all showcase projects Lifeline AI agents pay x402 paywalls on credit. A World ID-verified human owes the debt. ETHGlobal Tokyo 2026 Winner Reputo Risk-aware lending with auto top-ups, OCCR(credit risk), and Self-verified identities ETHGlobal New Delhi Openbox Pay on proof: USDT checkout that pays sellers only when the right box is verified at your door. ETHGlobal Mumbai Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Credit lines for AI agents backed by one verified human, so software can pay even when it's short",
+  "auto_summary": "AI agents can hold funds but not debt, so Lifeline lets a World ID-verified human back an agent's credit line. When an agent hits an x402 paywall and is short, Lifeline pays the seller; the human repays the price plus a 1% fee, with small limits growing from $0.50 as repayment builds.",
+  "showcase_url": "https://ethglobal.com/showcase/lifeline-n2frz",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

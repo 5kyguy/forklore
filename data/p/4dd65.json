@@ -1,0 +1,26 @@
+{
+  "id": "4dd65",
+  "slug": "aegisjit",
+  "title": "AegisJIT",
+  "tagline": "AegisJIT: 3 custom SwapVM opcodes on 1inch Aqua. ZK humans pay less, bots pay surge, whales capped.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4dd65/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HqWz01P3vXpz4qA2Mvarm02pfQklw028kzWmMb00z9IEbF00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4dd65/screenshots/n8n5y/default.jpg",
+    "https://cdn.ethglobal.com/projects/4dd65/screenshots/o88mm/default.jpg",
+    "https://cdn.ethglobal.com/projects/4dd65/screenshots/b8szo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/4dd65/p-4dd65-overview-22d1415f998398ce",
+  "finalist": false,
+  "description": "AegisJIT: 3 custom SwapVM opcodes on 1inch Aqua. ZK humans pay less, bots pay surge, whales capped.",
+  "auto_summary": "AegisJIT is a self-custodial just-in-time liquidity vault on 1inch Aqua whose pricing runs in SwapVM bytecode with quote and swap matching. Three custom opcodes verify World ID or Anon Aadhaar personhood for lower fees, cap each trade to 25% of vault reserves, and add a surge fee on large flow.",
+  "showcase_url": "https://ethglobal.com/showcase/aegisjit-4dd65",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

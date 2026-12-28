@@ -1,0 +1,39 @@
+{
+  "id": "304uw",
+  "slug": "agentflare",
+  "title": "AgentFlare",
+  "tagline": "Cloudflare for agents, built on ENS: identity, inbox, MCP logins and a capped wallet in one name.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/304uw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/J3Brtc02wlpuK02l3vaXkAVJXs2008qi9NS8pEN00rGY454.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/304uw/screenshots/oyw13/default.jpg",
+    "https://cdn.ethglobal.com/projects/304uw/screenshots/kacac/default.jpg",
+    "https://cdn.ethglobal.com/projects/304uw/screenshots/b5zsg/default.jpg",
+    "https://cdn.ethglobal.com/projects/304uw/screenshots/5pbha/default.jpg",
+    "https://cdn.ethglobal.com/projects/304uw/screenshots/kwrvb/default.jpg",
+    "https://cdn.ethglobal.com/projects/304uw/screenshots/wtt4t/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "Loading demo AgentFlare Agentic Markets ETHGlobal",
+      "placement": "Finalist ENS 2nd place",
+      "title": "Best Integration of AI Agents with ENSv2 Dates Dec 3–10, 2026 Format Online Category Payments & Settlement Website agentflare.leofranklin.me Source LeoFranklin015/AgentFlare Share More projects Partner with ETHGlobal At a glance AI agents stall at logins, one-time codes and checkout, forcing users to share inboxes, passwords and cards. AgentFlare gives each agent an ENS subname with its own inbox, MCP endpoint and capped smart wallet; permissions are stored in ENS and enforced by a Cloudflare Worker on every request. Live website Built from scratch Project stack Protocols & networks ENS Ethereum Codebase DNA TypeScript 85% Solidity 8% HTML 6% CSS 1% SQL Contracts & Web3 Alchemy Foundry Reown Viem ethers.js Frameworks & UI Next.js Hono Node.js React Tailwind CSS Email Routing Workers Shopify AI & agents MCP Data & cloud SQLite Cloudflare Workers Testing & tooling Vitest AI tools used Devin Description Cloudflare for agents, built on ENS: identity, inbox, MCP logins and a capped wallet in one name. Project overview Agentflare is the network layer for AI agents, like Cloudflare for agents, built on ENS. AI agents get stuck at every login, one-time code and checkout, so you end up handing over your inbox, passwords and card. Agentflare gives each agent its own identity instead. Sign in with a passkey, bring an ENS name you own, and create an agent under it, like shopper.agentmania.eth. That name gets its own inbox, an MCP endpoint, and a JAW smart wallet with daily spending caps. Any AI app can connect over MCP with the scopes and cap you choose. Those permissions are written to ENS as a subname, like grok.shopper.agentmania.eth, and enforced on every request. In our demo, the agent signs into a Shopify store with a code from its own inbox and pays 0.01 USDC within its cap. A dashboard shows every call and what each app spent, and you can revoke an app or pause the agent in one click. How it’s made Agentflare has three parts: ENSv2 contracts on Sepolia, a Cloudflare Worker that enforces them, and a Next.js console. ENS is the source of truth; the edge only reads it. ENS : each agent is an ENSv2 name with its own PermissionedResolver holding its MCP endpoint, email, key and agent-status. Our AgentflareRegistrar.sol issues leased, soulbound names, and each agent gets its own registry, so app logins are real subnames. Roles are scoped tightly: the agent key may set only agent-status; guardians can switch off, never on. Foundry fork tests check every role. Cloudflare: a Hono Worker serves every agent's MCP endpoint and gates each call with one multicall against ENS (resolver, role, app scope). Email Routing delivers mail to the same Worker, which gates it, extracts one-time codes and stores it in D1. MCP + OAuth 2.1 with dynamic client registration, so ChatGPT, Claude and Grok connect with just a URL. Wallets: JAW passkey smart accounts. Each app gets its own session key with daily ETH/USDC caps enforced on-chain. Console: Next.js and shadcn/ui, with Reown AppKit and EIP-5792 to import a name in one batched transaction. ENSIPs supported: ENSIP-1 (namehash), ENSIP-5 (text records), ENSIP-9 (address records), ENSIP-10 (wildcard resolution via the Universal Resolver), ENSIP-15 (normalization), ENSIP-24 (data records) and ENSIP-28 draft (verified accounts with EIP-712 consent proofs). Related projects Browse all showcase projects Selfie A social network to meet real people - verified live, no fakes, no slops! ETHGlobal Lisbon 2026 StableCoinManager Pragmatic stablecoin payments for AI agents: x402, MCP wallet with code-enforced limits, receipts. ETHGlobal Tokyo 2026 PennyAgent AI agent with its Hedera wallet and a hard budget that pays for data over x402, no human in loop. ETHGlobal Mumbai Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    },
+    {
+      "sponsor": "ETHGlobal",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Cloudflare for agents, built on ENS: identity, inbox, MCP logins and a capped wallet in one name.",
+  "auto_summary": "AI agents stall at logins, one-time codes and checkout, forcing users to share inboxes, passwords and cards. AgentFlare gives each agent an ENS subname with its own inbox, MCP endpoint and capped smart wallet; permissions are stored in ENS and enforced by a Cloudflare Worker on every request.",
+  "showcase_url": "https://ethglobal.com/showcase/agentflare-304uw",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

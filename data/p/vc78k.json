@@ -1,0 +1,24 @@
+{
+  "id": "vc78k",
+  "slug": "stillworks",
+  "title": "StillWorks",
+  "tagline": "The sovereign CROPS storefront with automated escrow rails, 0G Private Computer TEE audits",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vc78k/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vc78k/screenshots/etvqy/default.jpg",
+    "https://cdn.ethglobal.com/projects/vc78k/screenshots/pwbvw/default.jpg",
+    "https://cdn.ethglobal.com/projects/vc78k/screenshots/8fgj5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The sovereign CROPS storefront with automated escrow rails, 0G Private Computer TEE audits",
+  "auto_summary": "StillWorks lets users subscribe to open tools whose liveness is proven by heartbeats, with payments held in non-custodial escrow on 0G Galileo. If a tool dies or misses a heartbeat, subscribers claim pro-rata refunds and download an encrypted walkaway bundle from 0G Storage Turbo to run locally.",
+  "showcase_url": "https://ethglobal.com/showcase/stillworks-vc78k",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

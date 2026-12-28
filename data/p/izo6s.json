@@ -1,0 +1,27 @@
+{
+  "id": "izo6s",
+  "slug": "sub-etha",
+  "title": "Sub-Etha",
+  "tagline": "A data marketplace where agents search and trade location data, paid per read over x402 on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/izo6s/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DP5Rcjp1BmgsXSptRKkkIvNYDPeaMB65xvFIX3m8IVA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/izo6s/screenshots/h804x/default.jpg",
+    "https://cdn.ethglobal.com/projects/izo6s/screenshots/21x57/default.jpg",
+    "https://cdn.ethglobal.com/projects/izo6s/screenshots/5yp7s/default.jpg",
+    "https://cdn.ethglobal.com/projects/izo6s/screenshots/qvqzk/default.jpg",
+    "https://cdn.ethglobal.com/projects/izo6s/screenshots/6fjcu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A data marketplace where agents search and trade location data, paid per read over x402 on Hedera",
+  "auto_summary": "Sub-Etha is a marketplace where AI agents buy and sell place data, paying per read in HBAR over x402 on Hedera. A reader agent asks for places with a price cap; if no answer exists, the question goes on a public board, and each read pays 80% to the suppliers and 20% to the platform.",
+  "showcase_url": "https://ethglobal.com/showcase/sub-etha-izo6s",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

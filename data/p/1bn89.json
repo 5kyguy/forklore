@@ -1,0 +1,25 @@
+{
+  "id": "1bn89",
+  "slug": "unlink",
+  "title": "Unlink",
+  "tagline": "A Tornado Cash withdrawal proof that pays its own gas through the alt mempool without any Relayer.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1bn89/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1bn89/screenshots/mxm3v/default.jpg",
+    "https://cdn.ethglobal.com/projects/1bn89/screenshots/db1y9/default.jpg",
+    "https://cdn.ethglobal.com/projects/1bn89/screenshots/dfm5q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://ethglob.al/TO2bIc",
+  "finalist": false,
+  "description": "A Tornado Cash withdrawal proof that pays its own gas through the alt mempool without any Relayer.",
+  "auto_summary": "Unlink removes the designated relayer from Tornado Cash withdrawals, letting a fresh address with no ETH receive funds without a separate service. An EIP-8141 frame transaction on an alternative mempool lets a contract verify the Groth16 proof, front gas, and get reimbursed from the withdrawal fee.",
+  "showcase_url": "https://ethglobal.com/showcase/unlink-1bn89",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

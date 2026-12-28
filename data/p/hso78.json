@@ -1,0 +1,36 @@
+{
+  "id": "hso78",
+  "slug": "charter",
+  "title": "Charter",
+  "tagline": "Git hosting on Arkiv where each repo's own on-chain rules decide merges, CI, bounties and releases.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hso78/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lk3swRDu0201NiK00WsjXkC4SY6UJYmwKNeprMZdpFAVEg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hso78/screenshots/0hgm1/default.jpg",
+    "https://cdn.ethglobal.com/projects/hso78/screenshots/6zao7/default.jpg",
+    "https://cdn.ethglobal.com/projects/hso78/screenshots/um97r/default.jpg",
+    "https://cdn.ethglobal.com/projects/hso78/screenshots/koo3j/default.jpg",
+    "https://cdn.ethglobal.com/projects/hso78/screenshots/ke7up/default.jpg",
+    "https://cdn.ethglobal.com/projects/hso78/screenshots/n6v2q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/hso78/p-hso78-web-1766033a2f4804db",
+  "prizes": [
+    {
+      "sponsor": "arter Loading demo Charter ETHGlobal Mumbai Arkiv",
+      "placement": "1st place",
+      "title": "Build on Arkiv (from scratch) Dates Nov 5–7, 2026 Format In person Category Infrastructure Website chayan-bit/charter Source chayan-bit/charter Share More projects Partner with ETHGlobal At a glance Charter provides decentralized Git hosting on Arkiv: standard git push and clone work via a remote helper, storing refs, patches, reviews and releases as signed on-chain entities. Each repo pins a Rhai program for merge, CI, bounty and release rules; clients verify signatures and fail closed. Live website Built from scratch Apache-2.0 open source Project stack Protocols & networks Arkiv Ethereum Codebase DNA Rust 89% HTML 3% JavaScript 2% CSS 2% Python 2% Other 2% Frameworks & UI Figma RISC Zero drand alloy Rhai OpenMLS ML-DSA-65 AI & agents MCP (rmcp) Data & cloud Arkiv Testing & tooling GitHub Actions AI tools used Claude Code Description Git hosting on Arkiv where each repo's own on-chain rules decide merges, CI, bounties and releases. Project overview Charter is decentralized git hosting on Arkiv. A stock git push arkiv:: and git clone arkiv:: work end to end on the Arkiv Rabdi testnet with no server of ours in between. It is a redesign of the Radicle protocol in which Arkiv replaces gossip and seed nodes: every ref, patch, review and release is a signed entity on Arkiv, and every client verifies every signature and fails closed on rollback, expiry or missing data. What makes it more than \"git on a chain\" is repo programs. A repo's identity document pins a small deterministic Rhai program by hash, and every client enforces it on every push and fetch. A program can require a 2-of-3 delegate quorum on main, protect branches, require a passing CI attestation before a merge, pay an escrow bounty when a patch lands, or demand a zero-knowledge proof that a sealed patch meets a spec. The rules travel with the repo and nobody can quietly change them: re-pinning is itself a signed identity revision. Also live on Rabdi: Post-quantum signatures from day one: composite ML-DSA-65 + Ed25519 on identities, refs, anchors and ops. Private repos: MLS groups with X-Wing, ciphertext-only entities with blinded attributes, roles and member removal. AI agents as first-class contributors: scoped, revocable agent grants plus an MCP server (chart-mcp). A real headless Codex agent claimed a ZK-gated bounty through it and the escrow paid it on-chain. Arkiv-native CI and releases: a CI runner posts signed attestations to Arkiv, main only moves when the pinned program sees them, and release binaries carry signed, CI-attested release records that anyone can verify with chart release verify. Charter hosts its own source on Arkiv. Every change to main since the CI system landed went through an Arkiv patch, a CI attestation and the pinned program. GitHub is only a read-only mirror and the host of the release tarballs. Show more How it’s made Rust workspace, about a dozen crates. git-remote-arkiv is a git remote helper, so plain git talks to Arkiv. It packs objects, splits them into chunks under Arkiv's op body cap, writes them as entities with indexed ag.* attributes (repo id, kind, sequence, hash), and anchors each push with a signed, hash-linked head. Clones read entities back by attribute query and verify every signature and chain link. A local high-water mark plus Arkiv's entityNonce gives rollback and stale-view protection, because Rabdi has no historical reads. Arkiv access: the published Rust SDK targets the retired GolemDB ABI, so we wrote our own JSON-RPC client on alloy plus arkiv-bindings from the Arkiv node repo, pinned by commit. Rate limits, the 100-row query cap, the lack of NOT and no queryable $createdAt all shaped the schema (append-only signed chains, our own ag.at, key-ordered paging). The full friction log is in arkiv/friction.md. Crypto: composite ML-DSA-65 + Ed25519 signatures (both halves must verify), OpenMLS with X-Wing for private repos, RISC Zero receipts for ZK sealed patches, drand quicknet timelock. Repo programs run in Rhai, which is deterministic and sandboxed, with an op and time budget. The escrow agent pays program obligations on-chain and publishes an audit trail. Agents: chart-mcp is an MCP server (rmcp) exposing clone, patch, review, push and bounty tools, scoped by an on-chain agent grant that the repo can revoke. We tested it with a real Codex CLI agent, live. Hacky bits worth mentioning: Charter develops itself on Arkiv. Shell CI scripts run patch, runner, attestation, merge, then fast-forward a GitHub mirror. Release records are validated by the same pinned program as merges. The rename from arkiv-git to Charter shipped through that pipeline as v0.2.0 without touching the wire format. Show more Related projects Browse all showcase projects Cold Chain Git Just use git to permanently and seamlessly push major releases of your codebase on Filecoin. ETHGlobal New Delhi DGIT Serverless zero-registration git forge! pull, push, clone and collaborate without any servers! Open Agents Nanite Email for AI agents: ENS identity + rules, signed mail, encrypted on Arkiv, owned by your wallet ETHGlobal Mumbai Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Git hosting on Arkiv where each repo's own on-chain rules decide merges, CI, bounties and releases.",
+  "auto_summary": "Charter provides decentralized Git hosting on Arkiv: standard git push and clone work via a remote helper, storing refs, patches, reviews and releases as signed on-chain entities. Each repo pins a Rhai program for merge, CI, bounty and release rules; clients verify signatures and fail closed.",
+  "showcase_url": "https://ethglobal.com/showcase/charter-hso78",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

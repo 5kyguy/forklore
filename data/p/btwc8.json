@@ -1,0 +1,28 @@
+{
+  "id": "btwc8",
+  "slug": "kredo",
+  "title": "Kredo",
+  "tagline": "The unified payment layer for AI apps. One balance. One network. One interface. ",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/btwc8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HEkpWQuGcQivlKcMch4F1fknS300jUHGs5uxO1R00em1M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/btwc8/screenshots/ssk8a/default.jpg",
+    "https://cdn.ethglobal.com/projects/btwc8/screenshots/y6i0s/default.jpg",
+    "https://cdn.ethglobal.com/projects/btwc8/screenshots/kkxgs/default.jpg",
+    "https://cdn.ethglobal.com/projects/btwc8/screenshots/j8r1m/default.jpg",
+    "https://cdn.ethglobal.com/projects/btwc8/screenshots/ooou5/default.jpg",
+    "https://cdn.ethglobal.com/projects/btwc8/screenshots/pvr3j/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The unified payment layer for AI apps. One balance. One network. One interface.",
+  "auto_summary": "AI apps each sell separate credits, stranding user balances and forcing new card entry per app. Kredo is a unified payment layer: users sign in with email, top up once, and spend across any connected app, with signed spending limits enforced by an on-chain USDT-backed vault on Whitechain.",
+  "showcase_url": "https://ethglobal.com/showcase/kredo-btwc8",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "6s5d9",
+  "slug": "proof-of-edge",
+  "title": "Proof of Edge",
+  "tagline": "A prediction agent that fires only when fresh evidence and a wrong market price agree.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6s5d9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ULLk02gjxiz02ijJVmlJ15ShRKJzZ724XgX2oI01JEp6Cc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6s5d9/screenshots/qxuwa/default.jpg",
+    "https://cdn.ethglobal.com/projects/6s5d9/screenshots/ex4pc/default.jpg",
+    "https://cdn.ethglobal.com/projects/6s5d9/screenshots/1atjg/default.jpg",
+    "https://cdn.ethglobal.com/projects/6s5d9/screenshots/r17pq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/6s5d9/p-6s5d9-side-7a9545c5b02b964e",
+  "prizes": [
+    {
+      "sponsor": "chain Hyperlane entropy ETHGlobal Buenos Aires",
+      "placement": "Winner veritas Veritas: The trust layer for AI agents",
+      "title": "ranked by verifiable, on-chain prediction performance ETHGlobal Cannes 2026 Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "A prediction agent that fires only when fresh evidence and a wrong market price agree.",
+  "auto_summary": "Proof of Edge is a prediction agent that calls a market wrong only when fresh evidence implies at least 70% probability and the live price is 25+ points away. It cross-checks Polymarket and Manifold, logs calls to a public paper ledger with kill conditions, and publishes Brier calibration scores.",
+  "showcase_url": "https://ethglobal.com/showcase/proof-of-edge-6s5d9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

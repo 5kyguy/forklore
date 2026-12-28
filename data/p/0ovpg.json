@@ -1,0 +1,27 @@
+{
+  "id": "0ovpg",
+  "slug": "assetro",
+  "title": "Assetro",
+  "tagline": "Assetro: real-world asset tokenization with investor onboarding and on-chain compliance.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0ovpg/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0ovpg/screenshots/xs2q5/default.jpg",
+    "https://cdn.ethglobal.com/projects/0ovpg/screenshots/e8ypf/default.jpg",
+    "https://cdn.ethglobal.com/projects/0ovpg/screenshots/yceo6/default.jpg",
+    "https://cdn.ethglobal.com/projects/0ovpg/screenshots/xzo30/default.jpg",
+    "https://cdn.ethglobal.com/projects/0ovpg/screenshots/2n9ft/default.jpg",
+    "https://cdn.ethglobal.com/projects/0ovpg/screenshots/sxxq1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Assetro: real-world asset tokenization with investor onboarding and on-chain compliance.",
+  "auto_summary": "Assetro is a platform for issuing and managing tokenized real-world assets with investor onboarding and on-chain compliance. Issuers create ERC-3643 tokens, review KYC, manage whitelists and transfer restrictions, and track cap tables, while investors register, connect wallets, and buy tokens.",
+  "showcase_url": "https://ethglobal.com/showcase/assetro-0ovpg",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

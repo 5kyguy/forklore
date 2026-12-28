@@ -1,0 +1,26 @@
+{
+  "id": "jz0k4",
+  "slug": "perpglance",
+  "title": "PerpGlance",
+  "tagline": "Liquidation distance on your AR lens — one number, one word, three actions.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jz0k4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/b173iF4m4brunRUlJ83MFOe02oZAAXKPeMHk00ymHFTOg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jz0k4/screenshots/6y1rj/default.jpg",
+    "https://cdn.ethglobal.com/projects/jz0k4/screenshots/cz2ou/default.jpg",
+    "https://cdn.ethglobal.com/projects/jz0k4/screenshots/f4r41/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/jz0k4/p-jz0k4-web-d8df6698e1dc65a8",
+  "finalist": false,
+  "description": "Liquidation distance on your AR lens — one number, one word, three actions.",
+  "auto_summary": "PerpGlance is a web app for Even Realities G2 AR glasses that shows a Hyperliquid trader's liquidation distance as one number, status word, and three actions, staying quiet when safe. It reads positions from Hyperliquid's public API and adds a two-step close-from-lens flow with an on-chain receipt.",
+  "showcase_url": "https://ethglobal.com/showcase/perpglance-jz0k4",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

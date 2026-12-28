@@ -1,0 +1,28 @@
+{
+  "id": "4fq2i",
+  "slug": "scout-bar",
+  "title": "Scout Bar",
+  "tagline": "Pay for the signups, not for the followers: Creator brand promos with cost-per-signup, paid in USDC",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4fq2i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6601pm214xy3tTVLNGBIx1ICYX00F02BDezed4jM1aV8kM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4fq2i/screenshots/aecq6/default.jpg",
+    "https://cdn.ethglobal.com/projects/4fq2i/screenshots/1gn1m/default.jpg",
+    "https://cdn.ethglobal.com/projects/4fq2i/screenshots/8qvv6/default.jpg",
+    "https://cdn.ethglobal.com/projects/4fq2i/screenshots/vagu1/default.jpg",
+    "https://cdn.ethglobal.com/projects/4fq2i/screenshots/iqi5p/default.jpg",
+    "https://cdn.ethglobal.com/projects/4fq2i/screenshots/vt4ij/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pay for the signups, not for the followers: Creator brand promos with cost-per-signup, paid in USDC",
+  "auto_summary": "Scout Bar lets businesses pay creators per signup instead of upfront for followers. AI agents find and score Bluesky creators, negotiate promo prices capped by deterministic arithmetic, and require business approval before USDC escrow on Hedera pays on verified delivery or refunds.",
+  "showcase_url": "https://ethglobal.com/showcase/scout-bar-4fq2i",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

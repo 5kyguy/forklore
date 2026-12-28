@@ -1,0 +1,28 @@
+{
+  "id": "gu95i",
+  "slug": "regx",
+  "title": "RegX",
+  "tagline": "Compliant invoice financing: ERC-3643 notes on Whitechain, settled in USDT, order book on Arkiv",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gu95i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/KktLeS1S7VwQpr4t2RDXr1hdjmRQLVSm6XIvJijPbtM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gu95i/screenshots/id1t7/default.jpg",
+    "https://cdn.ethglobal.com/projects/gu95i/screenshots/k3tk5/default.jpg",
+    "https://cdn.ethglobal.com/projects/gu95i/screenshots/id756/default.jpg",
+    "https://cdn.ethglobal.com/projects/gu95i/screenshots/fdizg/default.jpg",
+    "https://cdn.ethglobal.com/projects/gu95i/screenshots/jz3vy/default.jpg",
+    "https://cdn.ethglobal.com/projects/gu95i/screenshots/ewjbd/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Compliant invoice financing: ERC-3643 notes on Whitechain, settled in USDT, order book on Arkiv",
+  "auto_summary": "RegX is a compliant invoice-financing market where MSMEs tokenize receivables as ERC-3643 notes on Whitechain and verified investors fund them in USDT. KYC-gated subscriptions, atomic DvP trades via an Arkiv order book, and permissionless coupon and maturity settlement make payments auditable.",
+  "showcase_url": "https://ethglobal.com/showcase/regx-gu95i",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "oxz6z",
+  "slug": "proofwork",
+  "title": "ProofWork",
+  "tagline": "ProofWork: verified KRA reviews and USDC bonuses, anchored on Arc testnet.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/oxz6z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/OgOIz008T5CgR9T01eEkuhZcHf5Y01yPYma01FUNz7T02yPY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/oxz6z/screenshots/3zzok/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxz6z/screenshots/cjjji/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxz6z/screenshots/ndzj1/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxz6z/screenshots/cdiq0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "ProofWork: verified KRA reviews and USDC bonuses, anchored on Arc testnet.",
+  "auto_summary": "ProofWork makes appraisals auditable: an AI agent gathers evidence from git, tickets, CRM and HRIS, hashes it, and a deterministic engine scores staff only against same-role peers. HR reviews reasoning, World ID binds each decision once, and Arc anchors scores while USDC bonuses use a holdback.",
+  "showcase_url": "https://ethglobal.com/showcase/proofwork-oxz6z",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

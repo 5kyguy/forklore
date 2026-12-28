@@ -1,0 +1,35 @@
+{
+  "id": "v33a2",
+  "slug": "agent-budget-account",
+  "title": "Agent Budget Account",
+  "tagline": "An AI agent pays from an on-chain budget: small payments settle, big ones wait for a human.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/v33a2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/4a2MPYIrcuVOPKF4dEyIWoOLtLBeOCaBZfU7fPMRF7M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/v33a2/screenshots/e94rc/default.jpg",
+    "https://cdn.ethglobal.com/projects/v33a2/screenshots/gd974/default.jpg",
+    "https://cdn.ethglobal.com/projects/v33a2/screenshots/takph/default.jpg",
+    "https://cdn.ethglobal.com/projects/v33a2/screenshots/xwvoh/default.jpg",
+    "https://cdn.ethglobal.com/projects/v33a2/screenshots/9rv49/default.jpg",
+    "https://cdn.ethglobal.com/projects/v33a2/screenshots/be5mc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/v33a2/p-v33a2-side-4ca012d32932883c",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Tokyo 2026",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "An AI agent pays from an on-chain budget: small payments settle, big ones wait for a human.",
+  "auto_summary": "Agent Budget Account lets an AI agent pay from a budget instead of holding a wallet key. Small payments to whitelisted merchants settle on the agent's signature, larger ones wait for a human approver, and unlisted merchants are rejected on chain. Built with Bloxchain roles on Base Sepolia.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-budget-account-v33a2",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

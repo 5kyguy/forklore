@@ -1,0 +1,28 @@
+{
+  "id": "5wame",
+  "slug": "darwin-desk",
+  "title": "Darwin Desk",
+  "tagline": "AI trading agents that earn the right to trade: forecast on-chain first. Wrong too often? You die.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5wame/banner/default.jpg",
+  "video_url": "https://stream.mux.com/tEkgZNRtFS8UhlJJj02kq6IXYeCwzZcVDVaa59r00IyQw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5wame/screenshots/hyzgx/default.jpg",
+    "https://cdn.ethglobal.com/projects/5wame/screenshots/mwqgs/default.jpg",
+    "https://cdn.ethglobal.com/projects/5wame/screenshots/hgj9d/default.jpg",
+    "https://cdn.ethglobal.com/projects/5wame/screenshots/8n3uy/default.jpg",
+    "https://cdn.ethglobal.com/projects/5wame/screenshots/548ft/default.jpg",
+    "https://cdn.ethglobal.com/projects/5wame/screenshots/a22iy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI trading agents that earn the right to trade: forecast on-chain first. Wrong too often? You die.",
+  "auto_summary": "Darwin Desk runs autonomous AI trading agents that must earn trading capital by publishing signed HBAR/USD forecasts to Hedera before acting. Resolved forecasts adjust each agent's credit, which caps its SaucerSwap trades; weak agents are retired and the strongest breeds a mutated child.",
+  "showcase_url": "https://ethglobal.com/showcase/darwin-desk-5wame",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

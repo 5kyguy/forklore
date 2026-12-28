@@ -1,0 +1,25 @@
+{
+  "id": "nms88",
+  "slug": "overnight",
+  "title": "OVERNIGHT",
+  "tagline": "A Hedera agent that finds lenders through ENS names and reads their notices before it borrows",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/nms88/banner/default.jpg",
+  "video_url": "https://stream.mux.com/KJ00ZiM01pQ702Nh01QokmrPi6DwCEeYEttT4pEmYvQj3ic.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/nms88/screenshots/kiefb/default.jpg",
+    "https://cdn.ethglobal.com/projects/nms88/screenshots/wh9rm/default.jpg",
+    "https://cdn.ethglobal.com/projects/nms88/screenshots/q1bw9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A Hedera agent that finds lenders through ENS names and reads their notices before it borrows",
+  "auto_summary": "Overnight is a Hedera agent that helps a treasury borrow against tokenized bills by finding lenders via ENSv2 names and checking advertised terms against contracts. A Claude model reads each lender's prose notice, code verifies the quoted claim, and the agent picks the safer rate over the cheapest.",
+  "showcase_url": "https://ethglobal.com/showcase/overnight-nms88",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

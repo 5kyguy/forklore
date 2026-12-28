@@ -1,0 +1,29 @@
+{
+  "id": "sxvhb",
+  "slug": "uropay",
+  "title": "UroPay",
+  "tagline": "Voice DeFi agent for macOS: speak a payment or Uniswap swap, confirm with Touch ID, done on Sepolia.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sxvhb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bR4k1Je00YCXHYlx0102uO3C5bm1xSTZUZEHqAnby9lJ9Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sxvhb/screenshots/bbwzb/default.jpg",
+    "https://cdn.ethglobal.com/projects/sxvhb/screenshots/z62gb/default.jpg",
+    "https://cdn.ethglobal.com/projects/sxvhb/screenshots/akzku/default.jpg",
+    "https://cdn.ethglobal.com/projects/sxvhb/screenshots/y8tzk/default.jpg",
+    "https://cdn.ethglobal.com/projects/sxvhb/screenshots/ob4xa/default.jpg",
+    "https://cdn.ethglobal.com/projects/sxvhb/screenshots/z6wvo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/sxvhb/p-sxvhb-web-a53e563e62487fd8",
+  "finalist": false,
+  "description": "Voice DeFi agent for macOS: speak a payment or Uniswap swap, confirm with Touch ID, done on Sepolia.",
+  "auto_summary": "UroPay is a local macOS voice agent that turns spoken commands like \"send Vitalik 10 dollars\" or \"swap 5 USDC to ether\" into Sepolia transactions. Gemini only parses speech into strict JSON intent, Rust validates limits, allowlists and balances, and Touch ID signs with a Keychain key.",
+  "showcase_url": "https://ethglobal.com/showcase/uropay-sxvhb",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

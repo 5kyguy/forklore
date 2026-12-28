@@ -1,0 +1,29 @@
+{
+  "id": "z3fei",
+  "slug": "milkchain",
+  "title": "Milkchain",
+  "tagline": "Verify every milk pack, trace its journey and turn suspicious scans into investigation leads.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/z3fei/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ll1QbQ900tAOcaztVi02Y01ke3Ogymifr01VJzZihkSjz1Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/z3fei/screenshots/nmj6z/default.jpg",
+    "https://cdn.ethglobal.com/projects/z3fei/screenshots/rcx29/default.jpg",
+    "https://cdn.ethglobal.com/projects/z3fei/screenshots/98k54/default.jpg",
+    "https://cdn.ethglobal.com/projects/z3fei/screenshots/ppft0/default.jpg",
+    "https://cdn.ethglobal.com/projects/z3fei/screenshots/6477a/default.jpg",
+    "https://cdn.ethglobal.com/projects/z3fei/screenshots/20apn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/z3fei/p-z3fei-related-854cfb00ff1c396f-k6oco",
+  "finalist": false,
+  "description": "Verify every milk pack, trace its journey and turn suspicious scans into investigation leads.",
+  "auto_summary": "Milkchain lets consumers and food-safety officers verify dairy authenticity and trace packages from batch to retailer. QR scans check identity against Merkle roots on Ethereum Sepolia, flag duplicate scans over 5 km apart, and feed an AI agent that drafts evidence-backed investigation reports.",
+  "showcase_url": "https://ethglobal.com/showcase/milkchain-z3fei",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

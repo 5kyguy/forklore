@@ -1,0 +1,26 @@
+{
+  "id": "78n1g",
+  "slug": "verdict",
+  "title": "Verdict",
+  "tagline": "USDC escrow on Arc that pays out only when two AI judges agree, verified on-chain byte for byte.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/78n1g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Qc2ycujxtbLVzcidifjIaFZbpp4ieOVb2Dp02bJYAD3A.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/78n1g/screenshots/1t9so/default.jpg",
+    "https://cdn.ethglobal.com/projects/78n1g/screenshots/abpuy/default.jpg",
+    "https://cdn.ethglobal.com/projects/78n1g/screenshots/0d6g6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/78n1g/p-78n1g-side-f0e3efc40b38f2ed",
+  "finalist": false,
+  "description": "USDC escrow on Arc that pays out only when two AI judges agree, verified on-chain byte for byte.",
+  "auto_summary": "Verdict is a USDC escrow on Arc for work that is hard to judge automatically. Payers lock funds with a written rubric; two independent AI judges assess submitted evidence, and the contract releases or refunds only after verifying signed verdict bytes on-chain, with an arbiter for disagreements.",
+  "showcase_url": "https://ethglobal.com/showcase/verdict-78n1g",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

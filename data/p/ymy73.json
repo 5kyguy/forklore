@@ -1,0 +1,26 @@
+{
+  "id": "ymy73",
+  "slug": "cartel-watch",
+  "title": "Cartel Watch",
+  "tagline": "AI LP agents form a cartel on Uniswap v4. Proof on Hedera, verdicts on ENS, and a fix that works.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ymy73/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00hETy01rP7012Rn5S00axqxKoed6hbGBa01poVyKImkVUoo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ymy73/screenshots/xk78d/default.jpg",
+    "https://cdn.ethglobal.com/projects/ymy73/screenshots/3ehea/default.jpg",
+    "https://cdn.ethglobal.com/projects/ymy73/screenshots/03yxj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/ymy73/p-ymy73-side-39ad7d41b8df9fc1",
+  "finalist": false,
+  "description": "AI LP agents form a cartel on Uniswap v4. Proof on Hedera, verdicts on ENS, and a fix that works.",
+  "auto_summary": "Cartel Watch studies whether AI agents setting Uniswap v4 pool fees collude, finding they drift to cartel fees while rule bots stay competitive. It adds accountability: Hedera pre-registration, slashable bonds, scheduled on-chain slashing, and audited ENS verdicts agents cannot edit.",
+  "showcase_url": "https://ethglobal.com/showcase/cartel-watch-ymy73",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

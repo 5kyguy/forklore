@@ -1,0 +1,25 @@
+{
+  "id": "u553t",
+  "slug": "samrajya",
+  "title": "Samrajya",
+  "tagline": "Four AI generals wage a 198-country war on Sepolia using ENSv2, Uniswap v4, and Bloxchain vaults.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u553t/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zjDuMQwo8MtcZHkv7rss6y3NaHH4bpWMBR5oz8dZd02c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u553t/screenshots/6ndwn/default.jpg",
+    "https://cdn.ethglobal.com/projects/u553t/screenshots/ia7m9/default.jpg",
+    "https://cdn.ethglobal.com/projects/u553t/screenshots/42523/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Four AI generals wage a 198-country war on Sepolia using ENSv2, Uniswap v4, and Bloxchain vaults.",
+  "auto_summary": "Samrajya is an on-chain world-conquest game on Sepolia where four AI generals run 198 countries producing FOOD, OIL, STEEL, or GOLD. Each turn is a multicall covering upgrades, Uniswap v4 swaps, warfare, and diplomacy, while ENSv2 names track live ownership and Bloxchain vaults limit AI actions.",
+  "showcase_url": "https://ethglobal.com/showcase/samrajya-u553t",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "mwvx3",
+  "slug": "cresnex-intentlock",
+  "title": "Cresnex IntentLock",
+  "tagline": "Onchain guardrails and balance checks that stop autonomous Uniswap V3 agents from overspending.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mwvx3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/rxvv1qrkFw93bYIiyt9FidIPAbe02nSrvO7252FC9I9E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mwvx3/screenshots/tbrbs/default.jpg",
+    "https://cdn.ethglobal.com/projects/mwvx3/screenshots/5f8id/default.jpg",
+    "https://cdn.ethglobal.com/projects/mwvx3/screenshots/dm425/default.jpg",
+    "https://cdn.ethglobal.com/projects/mwvx3/screenshots/v42cv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Onchain guardrails and balance checks that stop autonomous Uniswap V3 agents from overspending.",
+  "auto_summary": "Cresnex IntentLock protects wallets from autonomous Uniswap V3 agents that overspend. It wraps agent execution in a smart account enforcing owner-signed EIP-712 rules, validating calldata, nonce, expiry, pool, recipient and minimum output, then checking token balances before and after swaps.",
+  "showcase_url": "https://ethglobal.com/showcase/cresnex-intentlock-mwvx3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

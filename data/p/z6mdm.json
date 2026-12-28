@@ -1,0 +1,25 @@
+{
+  "id": "z6mdm",
+  "slug": "four-eyes",
+  "title": "Four Eyes",
+  "tagline": "An AI trading agent that can't move money alone: Hedera blocks trades a risk agent won't sign",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/z6mdm/banner/default.jpg",
+  "video_url": "https://stream.mux.com/M2zUalLouDi8eTJzDBJ02XsEpoki1itHCgtWZdLQzeOM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/z6mdm/screenshots/rwzot/default.jpg",
+    "https://cdn.ethglobal.com/projects/z6mdm/screenshots/o9gff/default.jpg",
+    "https://cdn.ethglobal.com/projects/z6mdm/screenshots/egyra/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI trading agent that can't move money alone: Hedera blocks trades a risk agent won't sign",
+  "auto_summary": "Four Eyes lets an AI trading agent propose trades but not execute them alone. Each trade is a Hedera scheduled transaction from a 2-of-3 treasury; a separate risk agent checks the on-chain details, oracle price, and ENS-published policy before signing, while every verdict is logged.",
+  "showcase_url": "https://ethglobal.com/showcase/four-eyes-z6mdm",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "n6wo7",
+  "slug": "ponos",
+  "title": "Ponos",
+  "tagline": "Escrowed stablecoin payroll for AI trainers on Hedera: pay is locked first, and silence pays.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/n6wo7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7JENiCJ21500MOwMoWHp5etydQyn2c5c8VS00BCzS8Rek.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/n6wo7/screenshots/6bfkm/default.jpg",
+    "https://cdn.ethglobal.com/projects/n6wo7/screenshots/og3ya/default.jpg",
+    "https://cdn.ethglobal.com/projects/n6wo7/screenshots/cbud1/default.jpg",
+    "https://cdn.ethglobal.com/projects/n6wo7/screenshots/ubxuq/default.jpg",
+    "https://cdn.ethglobal.com/projects/n6wo7/screenshots/4hr5k/default.jpg",
+    "https://cdn.ethglobal.com/projects/n6wo7/screenshots/09kk1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Escrowed stablecoin payroll for AI trainers on Hedera: pay is locked first, and silence pays.",
+  "auto_summary": "Ponos is escrowed stablecoin payroll for AI data workers on Hedera: pay is locked before work starts, and a scheduled transaction auto-pays the worker at the deadline if no reviewer acts. World ID enforces one human per account, while HCS logs every task and x402 sells escrow data to agents.",
+  "showcase_url": "https://ethglobal.com/showcase/ponos-n6wo7",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

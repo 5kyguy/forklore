@@ -1,0 +1,27 @@
+{
+  "id": "5rrt9",
+  "slug": "litmus-protocol",
+  "title": "Litmus Protocol",
+  "tagline": "Trustless validation for AI agents, turning adversarial testing into verifiable on-chain reputation.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5rrt9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5015kgLf00X01nd1PNm7wCCeGeVR8j02FJ8o02aJi8MCvuA4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5rrt9/screenshots/op594/default.jpg",
+    "https://cdn.ethglobal.com/projects/5rrt9/screenshots/965u4/default.jpg",
+    "https://cdn.ethglobal.com/projects/5rrt9/screenshots/apz89/default.jpg",
+    "https://cdn.ethglobal.com/projects/5rrt9/screenshots/c1sbh/default.jpg",
+    "https://cdn.ethglobal.com/projects/5rrt9/screenshots/1szec/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Trustless validation for AI agents, turning adversarial testing into verifiable on-chain reputation.",
+  "auto_summary": "Litmus Protocol lets builders stake USDC behind rules their AI agents promise to follow, while challengers earn rewards for proving violations through adversarial prompts. Breaches pay out on-chain, and results attach to the agent’s ERC-8004 identity; contests settle on Hedera with 0G inference.",
+  "showcase_url": "https://ethglobal.com/showcase/litmus-protocol-5rrt9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

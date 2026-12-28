@@ -1,0 +1,27 @@
+{
+  "id": "quphx",
+  "slug": "brood",
+  "title": "Brood",
+  "tagline": "Anyone can sell an agent an API. Brood guarantees it — on-chain vault pays when it breaks.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/quphx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/U3rAvnEujz3963p4xfFqXzrPq2vXMDiIyXD01SgdDws8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/quphx/screenshots/pch1x/default.jpg",
+    "https://cdn.ethglobal.com/projects/quphx/screenshots/m6487/default.jpg",
+    "https://cdn.ethglobal.com/projects/quphx/screenshots/pr7km/default.jpg",
+    "https://cdn.ethglobal.com/projects/quphx/screenshots/u5xmz/default.jpg",
+    "https://cdn.ethglobal.com/projects/quphx/screenshots/f042w/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Anyone can sell an agent an API. Brood guarantees it — on-chain vault pays when it breaks.",
+  "auto_summary": "Brood lets anyone sell an AI-built data service to agents with an on-chain warranty. A Foundry agent builds, red-teams, and tests services sold per-call via x402 on Hedera; an Underwriter prices warranties, holds HBAR collateral in a WarrantyVault, and pays buyers when retests confirm a breach.",
+  "showcase_url": "https://ethglobal.com/showcase/brood-quphx",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "0xkxr",
+  "slug": "sealy",
+  "title": "Sealy",
+  "tagline": "Private AI for Claude Code and OpenCode: every prompt sealed for a machine admitted on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0xkxr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7cRlnCk8p4MR5M2GXSIRhAdCh5jn5kWznvQu9VZiqTw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0xkxr/screenshots/w6nz1/default.jpg",
+    "https://cdn.ethglobal.com/projects/0xkxr/screenshots/pnnr5/default.jpg",
+    "https://cdn.ethglobal.com/projects/0xkxr/screenshots/m1488/default.jpg",
+    "https://cdn.ethglobal.com/projects/0xkxr/screenshots/a5cye/default.jpg",
+    "https://cdn.ethglobal.com/projects/0xkxr/screenshots/1t56v/default.jpg",
+    "https://cdn.ethglobal.com/projects/0xkxr/screenshots/kjkra/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private AI for Claude Code and OpenCode: every prompt sealed for a machine admitted on Hedera.",
+  "auto_summary": "Sealy keeps coding-agent prompts private by sealing each request on the developer's machine for an Intel TDX enclave admitted on Hedera. The local bridge encrypts prompts, pays per call in USDC over x402, and relays only ciphertext to an attested model provider, returning signed receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/sealy-0xkxr",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

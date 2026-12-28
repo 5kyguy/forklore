@@ -1,0 +1,29 @@
+{
+  "id": "axa03",
+  "slug": "preflight-capline",
+  "title": "Preflight capline",
+  "tagline": "Your AI agent gets an allowance, not your wallet. Refills need Face ID over receipts read onchain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/axa03/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fvV8jeGRjgbI4IjV61DtOUQwmftgN3AXZkRwgJtUH4E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/axa03/screenshots/30xou/default.jpg",
+    "https://cdn.ethglobal.com/projects/axa03/screenshots/nr100/default.jpg",
+    "https://cdn.ethglobal.com/projects/axa03/screenshots/oyypq/default.jpg",
+    "https://cdn.ethglobal.com/projects/axa03/screenshots/7gspg/default.jpg",
+    "https://cdn.ethglobal.com/projects/axa03/screenshots/6fg14/default.jpg",
+    "https://cdn.ethglobal.com/projects/axa03/screenshots/71n1v/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://ritiklakhwani.github.io/preflight/",
+  "finalist": false,
+  "description": "Your AI agent gets an allowance, not your wallet. Refills need Face ID over receipts read onchain.",
+  "auto_summary": "AI agents with wallets can overspend or pay unsafe counterparties, and spend caps don't show owners what was bought. Preflight Capline keeps most funds in a vault unlocked by the owner's passkey; refills need Face ID over onchain receipts with counterparty risk scores, enforced by contract.",
+  "showcase_url": "https://ethglobal.com/showcase/preflight-capline-axa03",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

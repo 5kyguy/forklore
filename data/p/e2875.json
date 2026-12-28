@@ -1,0 +1,27 @@
+{
+  "id": "e2875",
+  "slug": "sentinel-desk",
+  "title": "Sentinel-Desk",
+  "tagline": "An AI trading desk on Hedera: the model proposes, code decides, a second key approves big trades.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/e2875/banner/default.jpg",
+  "video_url": "https://stream.mux.com/OPm8BEfizUTzdGWcp7ezrqOZ02zohtvTMlIBGf18MTS00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/e2875/screenshots/czjra/default.jpg",
+    "https://cdn.ethglobal.com/projects/e2875/screenshots/7v0i6/default.jpg",
+    "https://cdn.ethglobal.com/projects/e2875/screenshots/rak81/default.jpg",
+    "https://cdn.ethglobal.com/projects/e2875/screenshots/9j1sc/default.jpg",
+    "https://cdn.ethglobal.com/projects/e2875/screenshots/17vj8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI trading desk on Hedera: the model proposes, code decides, a second key approves big trades.",
+  "auto_summary": "SentinelDesk is a Hedera trading desk where an AI strategist proposes trades but cannot hold keys or execute them. Deterministic guardrails check mandate, balances, slippage and spend caps, while large trades require a second Guardian key via a scheduled transaction; decisions are logged to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/sentinel-desk-e2875",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

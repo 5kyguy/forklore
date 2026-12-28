@@ -1,0 +1,26 @@
+{
+  "id": "2itv9",
+  "slug": "token-radar",
+  "title": "token-radar",
+  "tagline": "Autonomous agent re-pricing DeFi protocols from live DefiLlama data.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2itv9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/h5CWQEhp01CsEHUr7UbLrKj96tYE8Aql02jQzUsjnLmE8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2itv9/screenshots/mxkr3/default.jpg",
+    "https://cdn.ethglobal.com/projects/2itv9/screenshots/wepje/default.jpg",
+    "https://cdn.ethglobal.com/projects/2itv9/screenshots/y11jj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://136551109.github.io/token-radar/",
+  "finalist": false,
+  "description": "Autonomous agent re-pricing DeFi protocols from live DefiLlama data.",
+  "auto_summary": "token-radar is an agent that re-prices a watchlist of DeFi protocols using live DefiLlama data and a peer-multiple valuation model with leave-one-out checks and confidence labels. Each run logs watch, farm, or skip decisions with reasons, and Uniswap pool-price cross-check flags deviations over 30%.",
+  "showcase_url": "https://ethglobal.com/showcase/token-radar-2itv9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

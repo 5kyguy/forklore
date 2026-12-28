@@ -1,0 +1,27 @@
+{
+  "id": "ypafa",
+  "slug": "naysayer",
+  "title": "NAYSAYER",
+  "tagline": "The agent paid to say no: 1-cent rulings on a public ledger that a vault enforces before a trade.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ypafa/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8B9sruUTuKnJ1clBIqJ94JhS3o3cD019I00OiUbcf7aX00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ypafa/screenshots/9393v/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypafa/screenshots/ia00r/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypafa/screenshots/cj23m/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypafa/screenshots/c24de/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypafa/screenshots/qp65u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The agent paid to say no: 1-cent rulings on a public ledger that a vault enforces before a trade.",
+  "auto_summary": "Naysayer is a paid guard agent for trading agents: for $0.01 over x402 it returns a signed ruling on whether a trade should proceed. Deterministic checks and a stricter-only critic produce the verdict, which is written to Hedera Consensus Service and enforced by a vault before execution.",
+  "showcase_url": "https://ethglobal.com/showcase/naysayer-ypafa",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

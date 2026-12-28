@@ -1,0 +1,25 @@
+{
+  "id": "7whhc",
+  "slug": "ausspice",
+  "title": "Ausspice",
+  "tagline": "An autonomous agent that negotiates recurring SaaS renewals.and gets measurably better at it",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7whhc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/64DzpGuw02gyMakSfQWVjUejQU5WfSsw1hqVBZeUJSSg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7whhc/screenshots/tbqwc/default.jpg",
+    "https://cdn.ethglobal.com/projects/7whhc/screenshots/8rscs/default.jpg",
+    "https://cdn.ethglobal.com/projects/7whhc/screenshots/811js/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An autonomous agent that negotiates recurring SaaS renewals.and gets measurably better at it",
+  "auto_summary": "Recurring SaaS contracts renew at whatever price the vendor sets. Ausspice runs an autonomous agent that haggles each renewal and stores how vendors behaved, so later negotiations improve; the agreed deal is settled through an ACP escrow job, with a direct USDC transfer on Base Sepolia as fallback.",
+  "showcase_url": "https://ethglobal.com/showcase/ausspice-7whhc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

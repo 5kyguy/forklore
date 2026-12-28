@@ -1,0 +1,25 @@
+{
+  "id": "3j9ni",
+  "slug": "headroom",
+  "title": "Headroom",
+  "tagline": "Long-context LLM inference on cheap memory, sold per token to AI agents over x402 on Hedera",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3j9ni/banner/default.jpg",
+  "video_url": "https://stream.mux.com/vZBdkodR28Ugw6JEyvf802vOfZ901a46Plt1vSPBEhlCY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3j9ni/screenshots/u7o3t/default.jpg",
+    "https://cdn.ethglobal.com/projects/3j9ni/screenshots/b98wx/default.jpg",
+    "https://cdn.ethglobal.com/projects/3j9ni/screenshots/i025t/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Long-context LLM inference on cheap memory, sold per token to AI agents over x402 on Hedera",
+  "auto_summary": "Headroom sells long-context inference to AI agents by keeping hot KV cache in GPU memory and offloading the rest to CPU DRAM and NVMe, so cheaper H100s serve more sessions. Agents use OpenAI-compatible endpoint and pay per request in USDC via x402 on Hedera, with spend caps and an audit log.",
+  "showcase_url": "https://ethglobal.com/showcase/headroom-3j9ni",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

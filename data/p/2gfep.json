@@ -1,0 +1,27 @@
+{
+  "id": "2gfep",
+  "slug": "stabrix",
+  "title": "Stabrix",
+  "tagline": "One curve, 8 stablecoins, zero deposits: idle wallets on 1inch Aqua that catch depegs via Chainlink.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2gfep/banner/default.jpg",
+  "video_url": "https://stream.mux.com/S8rc9eDqK02k4004dyO0201hwXrmGyWOoESAyCQpYdwTM0000.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2gfep/screenshots/6ae5w/default.jpg",
+    "https://cdn.ethglobal.com/projects/2gfep/screenshots/9ztd5/default.jpg",
+    "https://cdn.ethglobal.com/projects/2gfep/screenshots/djyfo/default.jpg",
+    "https://cdn.ethglobal.com/projects/2gfep/screenshots/75p6v/default.jpg",
+    "https://cdn.ethglobal.com/projects/2gfep/screenshots/z6z8q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "One curve, 8 stablecoins, zero deposits: idle wallets on 1inch Aqua that catch depegs via Chainlink.",
+  "auto_summary": "Stabrix lets idle stablecoin wallets on 1inch Aqua earn FX swap fees across eight coins on one curve while also acting as a depeg backstop. Chainlink CRE detects depegs, halts the broken coin in the curve, and lets the same wallet balance on 1inch Aqua buy it at a discount without any deposits.",
+  "showcase_url": "https://ethglobal.com/showcase/stabrix-2gfep",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

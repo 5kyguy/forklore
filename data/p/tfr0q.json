@@ -1,0 +1,26 @@
+{
+  "id": "tfr0q",
+  "slug": "rail-guard",
+  "title": "Rail Guard",
+  "tagline": "An AI agent wallet with on-chain safety rails: simulate-before-sign, caps & allowlists",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tfr0q/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QqiQ4hHgskk6lau9IBcHjOv94aLmUnHTmxtAcXIKHTs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tfr0q/screenshots/mpd5o/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfr0q/screenshots/7qj4g/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfr0q/screenshots/kc1u3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/tfr0q/p-tfr0q-overview-9c9ac2bbdb77a1ff",
+  "finalist": false,
+  "description": "An AI agent wallet with on-chain safety rails: simulate-before-sign, caps & allowlists",
+  "auto_summary": "RailGuard is an AI agent wallet that swaps via the Uniswap Trading API only after transactions pass safety checks. A policy engine enforces allowlists, $50 per-tx and $200 daily caps, exact approvals, and slippage limits, then dry-runs with eth_call before signing. Policy lives in ENS text records.",
+  "showcase_url": "https://ethglobal.com/showcase/rail-guard-tfr0q",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

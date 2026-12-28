@@ -1,0 +1,28 @@
+{
+  "id": "4gy4e",
+  "slug": "secondthought",
+  "title": "SecondThought",
+  "tagline": "An AI companion that makes you rethink impulsive purchases and trades, turning them into savings.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4gy4e/banner/default.jpg",
+  "video_url": "https://stream.mux.com/AcvPHWOuVQsPAWLt58xwNob6ueFkAfA9Nh02zM5O4GC8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4gy4e/screenshots/d07hh/default.jpg",
+    "https://cdn.ethglobal.com/projects/4gy4e/screenshots/nu7jo/default.jpg",
+    "https://cdn.ethglobal.com/projects/4gy4e/screenshots/jevkb/default.jpg",
+    "https://cdn.ethglobal.com/projects/4gy4e/screenshots/j21w1/default.jpg",
+    "https://cdn.ethglobal.com/projects/4gy4e/screenshots/rjgqa/default.jpg",
+    "https://cdn.ethglobal.com/projects/4gy4e/screenshots/91b0u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI companion that makes you rethink impulsive purchases and trades, turning them into savings.",
+  "auto_summary": "SecondThought is an AI financial agent that intervenes before impulsive purchases or trades. It checks user-defined rules, then Claude, executing approved payments on Hedera; blocked spending is swapped to USDC savings via SaucerSwap, with Telegram human approval and cooling-off periods.",
+  "showcase_url": "https://ethglobal.com/showcase/secondthought-4gy4e",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

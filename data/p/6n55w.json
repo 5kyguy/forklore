@@ -1,0 +1,26 @@
+{
+  "id": "6n55w",
+  "slug": "whitefinance",
+  "title": "WhiteFinance",
+  "tagline": "WhiteFinance: prize-USDT checkout, invoice financing & gasless payments on Whitechain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6n55w/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6n55w/screenshots/s9o9k/default.jpg",
+    "https://cdn.ethglobal.com/projects/6n55w/screenshots/scnb7/default.jpg",
+    "https://cdn.ethglobal.com/projects/6n55w/screenshots/7ih0n/default.jpg",
+    "https://cdn.ethglobal.com/projects/6n55w/screenshots/o3vte/default.jpg",
+    "https://cdn.ethglobal.com/projects/6n55w/screenshots/w2uti/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "WhiteFinance: prize-USDT checkout, invoice financing & gasless payments on Whitechain.",
+  "auto_summary": "WhiteFinance gives merchants on Whitechain onchain USDT checkout, invoice financing, and gasless payments. Merchants create payment intents, customers pay directly or sign EIP-3009 authorizations for a relayer, and sellers or buyers finance invoices with settlement verified onchain.",
+  "showcase_url": "https://ethglobal.com/showcase/whitefinance-6n55w",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

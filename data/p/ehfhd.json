@@ -1,0 +1,25 @@
+{
+  "id": "ehfhd",
+  "slug": "bidpilot",
+  "title": "BidPilot",
+  "tagline": " AI agent matching freelancers with tasks and negotiating fair project payments.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ehfhd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/LVVGnvShK9EQPcx01uwIlsbZQvWKmr2D796aW5LyG5Zs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ehfhd/screenshots/njk1k/default.jpg",
+    "https://cdn.ethglobal.com/projects/ehfhd/screenshots/29307/default.jpg",
+    "https://cdn.ethglobal.com/projects/ehfhd/screenshots/mbc2r/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agent matching freelancers with tasks and negotiating fair project payments.",
+  "auto_summary": "BidPilot helps clients and freelancers agree on project work and pay by combining an AI negotiation agent with on-chain escrow. Clients set tasks, budgets, and acceptance checks; a Gemini agent matches freelancers, negotiates offers within a coded budget cap, and records hashed agreements.",
+  "showcase_url": "https://ethglobal.com/showcase/bidpilot-ehfhd",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "st7st",
+  "slug": "post-quantum-markets",
+  "title": "Post-Quantum Markets",
+  "tagline": "Self-funding Hedera market-making agent whose money and identity are secured by post-quantum keys",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/st7st/banner/default.jpg",
+  "video_url": "https://stream.mux.com/4SULSbXq4f6BFbFZmBJzWYMu51sz5h1JZ1mkZcOZziI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/st7st/screenshots/3ex68/default.jpg",
+    "https://cdn.ethglobal.com/projects/st7st/screenshots/utfd6/default.jpg",
+    "https://cdn.ethglobal.com/projects/st7st/screenshots/1vy2s/default.jpg",
+    "https://cdn.ethglobal.com/projects/st7st/screenshots/mh16f/default.jpg",
+    "https://cdn.ethglobal.com/projects/st7st/screenshots/hfmcy/default.jpg",
+    "https://cdn.ethglobal.com/projects/st7st/screenshots/0quu3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Self-funding Hedera market-making agent whose money and identity are secured by post-quantum keys",
+  "auto_summary": "AI agents move money using elliptic-curve keys and names that quantum computers could break. Post-Quantum Markets is a Hedera market-making agent that trades HBAR/USDC, pays for inference via x402, logs decisions and costs on HCS, and secures treasury and ENS identity with Falcon and ML-DSA keys.",
+  "showcase_url": "https://ethglobal.com/showcase/post-quantum-markets-st7st",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

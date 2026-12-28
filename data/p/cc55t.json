@@ -1,0 +1,26 @@
+{
+  "id": "cc55t",
+  "slug": "vouchpay",
+  "title": "VouchPay",
+  "tagline": "A safe wallet for AI agents: pays trusted vendors, holds new ones for you, refuses fakes on-chain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cc55t/banner/default.jpg",
+  "video_url": "https://stream.mux.com/VJozNIWgy4M4hwwTS01wGpusXyDvTwqYlqsTfrmgzTE4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cc55t/screenshots/umm77/default.jpg",
+    "https://cdn.ethglobal.com/projects/cc55t/screenshots/09dy2/default.jpg",
+    "https://cdn.ethglobal.com/projects/cc55t/screenshots/p1djv/default.jpg",
+    "https://cdn.ethglobal.com/projects/cc55t/screenshots/4dg88/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A safe wallet for AI agents: pays trusted vendors, holds new ones for you, refuses fakes on-chain.",
+  "auto_summary": "VouchPay is a wallet for AI agents that checks payee credit before payments: trusted vendors under a limit are paid, uncertain ones wait for owner approval, and suspicious ones are refused on-chain. Credit weighs real independent payments over reviews; agents use MCP to compare and pay.",
+  "showcase_url": "https://ethglobal.com/showcase/vouchpay-cc55t",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

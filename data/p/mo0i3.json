@@ -1,0 +1,27 @@
+{
+  "id": "mo0i3",
+  "slug": "binonce",
+  "title": "Binonce",
+  "tagline": "Binonce: stopping the EIP-7702 \"one blind signature\" wallet drain with on-chain policy vaults.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mo0i3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bZBhgtEyHnhLMOKGK9Ff8ZyW9fawWnT9GA67autUNLg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mo0i3/screenshots/zksjb/default.jpg",
+    "https://cdn.ethglobal.com/projects/mo0i3/screenshots/7qybu/default.jpg",
+    "https://cdn.ethglobal.com/projects/mo0i3/screenshots/6bb8a/default.jpg",
+    "https://cdn.ethglobal.com/projects/mo0i3/screenshots/83ozk/default.jpg",
+    "https://cdn.ethglobal.com/projects/mo0i3/screenshots/qioc6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Binonce: stopping the EIP-7702 \"one blind signature\" wallet drain with on-chain policy vaults.",
+  "auto_summary": "EIP-7702 lets one leaked signature hand an attacker a whole hot wallet. Binonce puts funds behind on-chain policy vaults: a payout only executes if the actor, operation, approvers and amount limit all check out, so a hijacked key is refused and funds stay put until the key is rotated.",
+  "showcase_url": "https://ethglobal.com/showcase/binonce-mo0i3",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

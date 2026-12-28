@@ -1,0 +1,32 @@
+{
+  "id": "fc6x2",
+  "slug": "ardorware-3000",
+  "title": "ARDORWARE 3000",
+  "tagline": "Add a x402 surface to any api with inbuilt incentive mechanisms",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fc6x2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ITz2iwPnJ02DpaVZ2E6IbFLRqlnqzkH00y7ZBQBwsC87I.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fc6x2/screenshots/tzgo9/default.jpg",
+    "https://cdn.ethglobal.com/projects/fc6x2/screenshots/yr1aq/default.jpg",
+    "https://cdn.ethglobal.com/projects/fc6x2/screenshots/d9ryk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://thisispalash.github.io/agentic-markets-2026/",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Lisbon 2026",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Add a x402 surface to any api with inbuilt incentive mechanisms",
+  "auto_summary": "Ardorware 3000 is a Go proxy that turns an existing API into an x402 paid API without changing the upstream. Callers pay USDC on Ethereum Sepolia, and a rebate is minted as expiring points they can later burn to pay for calls or trade via a Uniswap v4 pool with a hook enforcing the pot's rate.",
+  "showcase_url": "https://ethglobal.com/showcase/ardorware-3000-fc6x2",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

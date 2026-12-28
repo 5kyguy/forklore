@@ -1,0 +1,25 @@
+{
+  "id": "4zomj",
+  "slug": "pay-run",
+  "title": "Pay Run",
+  "tagline": "A treasury agent that pays contractors by ENS name and waits when a payout address just changed.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4zomj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/oFbutkOWD2HTip6j0032djtNu02noPM59VZo2nEYu87Nc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4zomj/screenshots/o4pvf/default.jpg",
+    "https://cdn.ethglobal.com/projects/4zomj/screenshots/x0vva/default.jpg",
+    "https://cdn.ethglobal.com/projects/4zomj/screenshots/efp1u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A treasury agent that pays contractors by ENS name and waits when a payout address just changed.",
+  "auto_summary": "Pay Run is a treasury agent that pays contractors by ENS name and pauses payouts when a payout address changes. It checks which key made the change and the receiving account's payment history, holding agent-signed changes to new accounts for owner approval and enforcing allowances on Hedera testnet.",
+  "showcase_url": "https://ethglobal.com/showcase/pay-run-4zomj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

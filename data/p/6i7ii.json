@@ -1,0 +1,25 @@
+{
+  "id": "6i7ii",
+  "slug": "praeco",
+  "title": "praeco",
+  "tagline": "Official data sealed on Hedera within seconds (BLS: 41 s), sold per call over x402 in HBAR.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6i7ii/banner/default.jpg",
+  "video_url": "https://stream.mux.com/X2g02i5bZULJFvGcL1nBHzjZdAYXuwTpgWXPp0001270268.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6i7ii/screenshots/jm8ey/default.jpg",
+    "https://cdn.ethglobal.com/projects/6i7ii/screenshots/zvakf/default.jpg",
+    "https://cdn.ethglobal.com/projects/6i7ii/screenshots/18m8p/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Official data sealed on Hedera within seconds (BLS: 41 s), sold per call over x402 in HBAR.",
+  "auto_summary": "praeco seals official data on Hedera Consensus Service within seconds of release, recording source URL and sha256, then sells each fact per call over x402 in HBAR, priced by age. Agents buy via x402 or an MCP server, while every sale, cost and treasury swap decision is recorded on ledger topics.",
+  "showcase_url": "https://ethglobal.com/showcase/praeco-6i7ii",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "4kee2",
+  "slug": "foolproof",
+  "title": "FoolProof",
+  "tagline": "Pay-per-message arena to trick AI wallet agents: Hedera pays, Bloxchain guards, ENS proves trust",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4kee2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/U2BS6ieRQHze9UVNzf1tUK00xuKfeVCYHPgCs4i19N9w.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4kee2/screenshots/uz6kf/default.jpg",
+    "https://cdn.ethglobal.com/projects/4kee2/screenshots/ezf8z/default.jpg",
+    "https://cdn.ethglobal.com/projects/4kee2/screenshots/9k1vs/default.jpg",
+    "https://cdn.ethglobal.com/projects/4kee2/screenshots/ii1r7/default.jpg",
+    "https://cdn.ethglobal.com/projects/4kee2/screenshots/6az8c/default.jpg",
+    "https://cdn.ethglobal.com/projects/4kee2/screenshots/ourm6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/Lakshmikanth-3/FoolProof",
+  "finalist": false,
+  "description": "Pay-per-message arena to trick AI wallet agents: Hedera pays, Bloxchain guards, ENS proves trust",
+  "auto_summary": "AI wallet agents can be talked into sending funds away. FoolProof is an open pay-per-message arena where players pay HBAR via x402 to try breaking an agent's rules; a Bloxchain governed account with allowlist and time lock blocks unauthorized payments, and ENS records a public trust score.",
+  "showcase_url": "https://ethglobal.com/showcase/foolproof-4kee2",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

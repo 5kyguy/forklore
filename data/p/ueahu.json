@@ -1,0 +1,28 @@
+{
+  "id": "ueahu",
+  "slug": "huma",
+  "title": "Huma",
+  "tagline": "AI detectors guess. Huma shows: a ZK proof of how you typed, backed by World ID and stored on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ueahu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EWe9mIeT9QxVf6vsNZR2s2jeT027Sgw6NXOFNRAK23sM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ueahu/screenshots/5uspy/default.jpg",
+    "https://cdn.ethglobal.com/projects/ueahu/screenshots/kxvxv/default.jpg",
+    "https://cdn.ethglobal.com/projects/ueahu/screenshots/6yazj/default.jpg",
+    "https://cdn.ethglobal.com/projects/ueahu/screenshots/77e21/default.jpg",
+    "https://cdn.ethglobal.com/projects/ueahu/screenshots/kewi1/default.jpg",
+    "https://cdn.ethglobal.com/projects/ueahu/screenshots/995j5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI detectors guess. Huma shows: a ZK proof of how you typed, backed by World ID and stored on Arkiv.",
+  "auto_summary": "Huma addresses false AI-writing accusations by recording how text is typed, not guessing from final wording. It turns keystroke timing, pauses, edits and check-ins into a local zero-knowledge proof, bound to World ID and stored on Arkiv for public verification. Anyone can re-verify it in a browser.",
+  "showcase_url": "https://ethglobal.com/showcase/huma-ueahu",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

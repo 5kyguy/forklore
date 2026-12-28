@@ -1,0 +1,26 @@
+{
+  "id": "j51de",
+  "slug": "names-as-keys",
+  "title": "Names as keys",
+  "tagline": "Turn ENS names into temporary, revocable digital keys for physical doors using ENSv2.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/j51de/banner/default.jpg",
+  "video_url": "https://stream.mux.com/83fwtCvxhJ5SylFyqpkKBsrfdOFBOl02GRqGOjhmj01u4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/j51de/screenshots/x6qe9/default.jpg",
+    "https://cdn.ethglobal.com/projects/j51de/screenshots/6qrt8/default.jpg",
+    "https://cdn.ethglobal.com/projects/j51de/screenshots/2zuzx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/Lokesh0224/names-as-keys",
+  "finalist": false,
+  "description": "Turn ENS names into temporary, revocable digital keys for physical doors using ENSv2.",
+  "auto_summary": "Names as Keys replaces centralized door access lists with ENSv2 names: an owner controls a root, each door is a subregistry, and guests get temporary, revocable credentials tied to wallets. Solidity contracts validate registry relationships and expiration before emitting a DoorUnlocked event.",
+  "showcase_url": "https://ethglobal.com/showcase/names-as-keys-j51de",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "u7e19",
+  "slug": "splitspend",
+  "title": "SplitSpend",
+  "tagline": "Shared budgets and per-person approval for AI agent payments.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u7e19/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01J82ZLSFAJCBvL37U1vkkNmTTp6O6k6028udetUrFKSs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u7e19/screenshots/6jdqf/default.jpg",
+    "https://cdn.ethglobal.com/projects/u7e19/screenshots/sipeu/default.jpg",
+    "https://cdn.ethglobal.com/projects/u7e19/screenshots/5dnpg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Shared budgets and per-person approval for AI agent payments.",
+  "auto_summary": "SplitSpend lets teammates share the cost of tools an AI agent requests, with each person approving their own share before payment. A Node API and SQLite reserve both shares only after both approvals, block requests when one teammate cannot cover their share, and prevent duplicate payments.",
+  "showcase_url": "https://ethglobal.com/showcase/splitspend-u7e19",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

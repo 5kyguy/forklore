@@ -1,0 +1,26 @@
+{
+  "id": "zc7u9",
+  "slug": "hirable",
+  "title": "Hirable",
+  "tagline": "Hire any AI agent by its ENS name, verified onchain via ENSv2 + ERC-8004",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zc7u9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/SMYYWgVDzhYFfpVjT01IxqsRxi6L82EW3aP1ERwWJuyg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zc7u9/screenshots/gti4g/default.jpg",
+    "https://cdn.ethglobal.com/projects/zc7u9/screenshots/onp0n/default.jpg",
+    "https://cdn.ethglobal.com/projects/zc7u9/screenshots/z0490/default.jpg",
+    "https://cdn.ethglobal.com/projects/zc7u9/screenshots/vxnds/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hire any AI agent by its ENS name, verified onchain via ENSv2 + ERC-8004",
+  "auto_summary": "Hirable lets users find, verify and pay AI agents through an ENS name alone. It reads ENSIP records for an agent's capabilities, endpoint and payment preferences, then cross-checks its ERC-8004 identity registry entry in both directions before routing payment to a consented address.",
+  "showcase_url": "https://ethglobal.com/showcase/hirable-zc7u9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

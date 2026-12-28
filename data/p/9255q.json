@@ -1,0 +1,28 @@
+{
+  "id": "9255q",
+  "slug": "etherate",
+  "title": "Etherate",
+  "tagline": "Your AI agent plans and dry-runs the entire job. You sign off on the worst case once.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9255q/banner/default.jpg",
+  "video_url": "https://stream.mux.com/FPNxCAYxCTXfbXhnSW9nrXh01TTlFdtKbP00TfVhp5gaA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9255q/screenshots/n4ywp/default.jpg",
+    "https://cdn.ethglobal.com/projects/9255q/screenshots/ruug1/default.jpg",
+    "https://cdn.ethglobal.com/projects/9255q/screenshots/hcevd/default.jpg",
+    "https://cdn.ethglobal.com/projects/9255q/screenshots/io1od/default.jpg",
+    "https://cdn.ethglobal.com/projects/9255q/screenshots/h19t1/default.jpg",
+    "https://cdn.ethglobal.com/projects/9255q/screenshots/ifgj7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your AI agent plans and dry-runs the entire job. You sign off on the worst case once.",
+  "auto_summary": "Etherate lets an AI agent plan and dry-run money-moving jobs across six simulated markets, then asks the owner to sign one worst-case approval card. A guard enforces those signed limits during execution on Hedera testnet, with ENS seller discovery, x402 payments and an on-chain audit trail.",
+  "showcase_url": "https://ethglobal.com/showcase/etherate-9255q",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "z8jh4",
+  "slug": "countersign",
+  "title": "Countersign",
+  "tagline": "An ENS check that stops shopping AI agents paying the bad dealers.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/z8jh4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/JPECDZE601lWDamZNWo6g01xxsFbkV2w6UvbuQiWFE01PA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/z8jh4/screenshots/ivz0c/default.jpg",
+    "https://cdn.ethglobal.com/projects/z8jh4/screenshots/ufbj8/default.jpg",
+    "https://cdn.ethglobal.com/projects/z8jh4/screenshots/h2wr9/default.jpg",
+    "https://cdn.ethglobal.com/projects/z8jh4/screenshots/04vnu/default.jpg",
+    "https://cdn.ethglobal.com/projects/z8jh4/screenshots/r7g9y/default.jpg",
+    "https://cdn.ethglobal.com/projects/z8jh4/screenshots/i2mmq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An ENS check that stops shopping AI agents paying the bad dealers.",
+  "auto_summary": "AI shopping agents can be tricked by sellers claiming brand authorization, so Countersign lets brands publish authorized dealers as ENSv2 names under their domain. Before payment, fixed code checks that a live, unexpired name resolves to the seller's exact address; otherwise the payment is refused.",
+  "showcase_url": "https://ethglobal.com/showcase/countersign-z8jh4",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

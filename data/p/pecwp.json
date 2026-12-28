@@ -1,0 +1,25 @@
+{
+  "id": "pecwp",
+  "slug": "sentinel-hcs",
+  "title": "Sentinel HCS",
+  "tagline": "An auditable trading agent: every decision is logged to Hedera HCS before it executes.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pecwp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00vyUsVIrVVyFZQO02b02BeK6hAvRSIXSgalLqU60001DA01A.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pecwp/screenshots/ac2wu/default.jpg",
+    "https://cdn.ethglobal.com/projects/pecwp/screenshots/ft801/default.jpg",
+    "https://cdn.ethglobal.com/projects/pecwp/screenshots/nq4my/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An auditable trading agent: every decision is logged to Hedera HCS before it executes.",
+  "auto_summary": "Sentinel HCS makes a trading agent auditable by writing each decision to a Hedera Consensus Service topic before execution. It polls mirror-node prices, applies momentum and drawdown rules, logs inputs and reasons, then executes a testnet transfer and links the transaction ID to the log sequence.",
+  "showcase_url": "https://ethglobal.com/showcase/sentinel-hcs-pecwp",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

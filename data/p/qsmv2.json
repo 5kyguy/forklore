@@ -1,0 +1,28 @@
+{
+  "id": "qsmv2",
+  "slug": "carnival-security",
+  "title": "Carnival Security",
+  "tagline": "Let an AI agent trade on Hedera with limits it can't break, even when the news turns bad",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qsmv2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7TjV8keS2Du21nBVO3lTwxpNncy500dYn02lSw002p2UFM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qsmv2/screenshots/boxdy/default.jpg",
+    "https://cdn.ethglobal.com/projects/qsmv2/screenshots/ugcsw/default.jpg",
+    "https://cdn.ethglobal.com/projects/qsmv2/screenshots/0o2ct/default.jpg",
+    "https://cdn.ethglobal.com/projects/qsmv2/screenshots/de10k/default.jpg",
+    "https://cdn.ethglobal.com/projects/qsmv2/screenshots/apy3u/default.jpg",
+    "https://cdn.ethglobal.com/projects/qsmv2/screenshots/0jnhy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Let an AI agent trade on Hedera with limits it can't break, even when the news turns bad",
+  "auto_summary": "Carnival Security lets an AI agent trade HBAR and USDC on Hedera without full control of funds. A smart-contract vault enforces owner-set limits, while an MCP risk layer cuts or blocks trades on news, volatility and liquidity; an MPC co-signer and ENS kill switch guard signing, and HCS logs actions.",
+  "showcase_url": "https://ethglobal.com/showcase/carnival-security-qsmv2",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

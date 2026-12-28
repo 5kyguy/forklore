@@ -1,0 +1,27 @@
+{
+  "id": "8kz5m",
+  "slug": "tenbin",
+  "title": "Tenbin",
+  "tagline": "Self-custodial index wallet that Uniswap v4 and 1inch Aqua trade at one price and nobody's watching",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8kz5m/banner/default.jpg",
+  "video_url": "https://stream.mux.com/NVSB5kG2XI6kg7utekG4v01vkjhrxUKxVZyR01Tn02nApc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8kz5m/screenshots/8pcme/default.jpg",
+    "https://cdn.ethglobal.com/projects/8kz5m/screenshots/jjf3e/default.jpg",
+    "https://cdn.ethglobal.com/projects/8kz5m/screenshots/wdpob/default.jpg",
+    "https://cdn.ethglobal.com/projects/8kz5m/screenshots/t1qqa/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/8kz5m/p-8kz5m-side-ab82f5b7c6bf7010",
+  "finalist": false,
+  "description": "Self-custodial index wallet that Uniswap v4 and 1inch Aqua trade at one price and nobody's watching",
+  "auto_summary": "Tenbin is a self-custodial index wallet that lets Uniswap v4 and 1inch Aqua trade against one inventory at the same price. A shared hook prices trades from the wallet's real balances, so fills update both venues without syncing or an oracle; app reads use Anon-RPC. The app runs on Base Sepolia.",
+  "showcase_url": "https://ethglobal.com/showcase/tenbin-8kz5m",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

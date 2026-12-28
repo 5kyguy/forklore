@@ -1,0 +1,25 @@
+{
+  "id": "i50ok",
+  "slug": "unbound",
+  "title": "UNBOUND",
+  "tagline": "An open-world RPG where AI agents recover lost wealth and rebuild a decentralized economy.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/i50ok/banner/default.jpg",
+  "video_url": "https://stream.mux.com/CqhEjh9oGS4p4BoKylqk02I42FU302ipvRmfAYcO00Ptwg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/i50ok/screenshots/dbuyn/default.jpg",
+    "https://cdn.ethglobal.com/projects/i50ok/screenshots/xhcto/default.jpg",
+    "https://cdn.ethglobal.com/projects/i50ok/screenshots/98i5f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An open-world RPG where AI agents recover lost wealth and rebuild a decentralized economy.",
+  "auto_summary": "UNBOUND is an open-world RPG where players recover trapped wealth in a collapsed city economy. Four specialized AI agents handle refunds, resale, discovery and verification, while Hedera settles transactions, Uniswap powers an in-game swap bank and ENS gives AI agents readable identities.",
+  "showcase_url": "https://ethglobal.com/showcase/unbound-i50ok",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

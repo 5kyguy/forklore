@@ -1,0 +1,28 @@
+{
+  "id": "k8cgk",
+  "slug": "vesta",
+  "title": "Vesta",
+  "tagline": "Vesta: AI trading agents that protect principal and earn their own compute costs.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/k8cgk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6OoK02zuaNP9xrEZi3xoRqBnYdYLiKusMFqFdd4ylCto.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/k8cgk/screenshots/r227p/default.jpg",
+    "https://cdn.ethglobal.com/projects/k8cgk/screenshots/isjpv/default.jpg",
+    "https://cdn.ethglobal.com/projects/k8cgk/screenshots/hi9m2/default.jpg",
+    "https://cdn.ethglobal.com/projects/k8cgk/screenshots/prjjb/default.jpg",
+    "https://cdn.ethglobal.com/projects/k8cgk/screenshots/2yxxc/default.jpg",
+    "https://cdn.ethglobal.com/projects/k8cgk/screenshots/8p542/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Vesta: AI trading agents that protect principal and earn their own compute costs.",
+  "auto_summary": "Vesta lets AI trading agents run vaults that protect deposited principal while earning enough to cover their compute costs. Agents propose trades, but an on-chain RiskGate checks each order against a protected floor and trading cushion; compute runway controls model switching and pausing.",
+  "showcase_url": "https://ethglobal.com/showcase/vesta-k8cgk",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "9k31o",
+  "slug": "regimetreasuryagent",
+  "title": "RegimeTreasuryAgent",
+  "tagline": "An AI DeFi agent on Hedera that knows when not to trade, and logs every decision on HCS",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9k31o/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wn6oxvmslZ3BnS6mwQLba902BTx6pKiGcOsDsoVP15u4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9k31o/screenshots/cr0q5/default.jpg",
+    "https://cdn.ethglobal.com/projects/9k31o/screenshots/pyfea/default.jpg",
+    "https://cdn.ethglobal.com/projects/9k31o/screenshots/0rbqz/default.jpg",
+    "https://cdn.ethglobal.com/projects/9k31o/screenshots/18y65/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://ethglob.al/by8RUg",
+  "finalist": false,
+  "description": "An AI DeFi agent on Hedera that knows when not to trade, and logs every decision on HCS",
+  "auto_summary": "RegimeTreasuryAgent manages an HBAR/USDC treasury on Hedera, using a BTC regime rule to set exposure and Claude to propose cautious adjustments within code-enforced limits. Trades rebalance on SaucerSwap, large buys need human approval, and every decision is logged to a public HCS topic.",
+  "showcase_url": "https://ethglobal.com/showcase/regimetreasuryagent-9k31o",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

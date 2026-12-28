@@ -1,0 +1,28 @@
+{
+  "id": "tfk20",
+  "slug": "vestor",
+  "title": "vestor",
+  "tagline": "VESTOR: RWA inventory financing with tokenized collateral and automated USDT credit distributions.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tfk20/banner/default.jpg",
+  "video_url": "https://stream.mux.com/j7vOvv4ip6xxHQXjN2IfOLExilGNg3mfZ7k2lGj01mmk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tfk20/screenshots/tbazm/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfk20/screenshots/64hug/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfk20/screenshots/kz6n6/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfk20/screenshots/j76ju/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfk20/screenshots/m1uuc/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfk20/screenshots/3p964/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "VESTOR: RWA inventory financing with tokenized collateral and automated USDT credit distributions.",
+  "auto_summary": "VESTOR turns verified warehouse inventory into tokenized collateral so commodity firms can borrow USDT against illiquid stock. It records receipts on Whitechain, enforces EIP-712 off-take attestations and lockups, and routes sales through a five-tier waterfall for automated investor yield.",
+  "showcase_url": "https://ethglobal.com/showcase/vestor-tfk20",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

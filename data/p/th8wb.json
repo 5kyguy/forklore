@@ -1,0 +1,28 @@
+{
+  "id": "th8wb",
+  "slug": "payguard",
+  "title": "PayGuard",
+  "tagline": "A payment firewall for AI agents: ENS-verified sellers, PAY/ASK/BLOCK, and a Bloxchain vault.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/th8wb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ub7dPbaWS1R01h8uDgFUdD2ICZcQPtgQvGN2eCi5btOs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/th8wb/screenshots/d3u8d/default.jpg",
+    "https://cdn.ethglobal.com/projects/th8wb/screenshots/iuuff/default.jpg",
+    "https://cdn.ethglobal.com/projects/th8wb/screenshots/c8f0y/default.jpg",
+    "https://cdn.ethglobal.com/projects/th8wb/screenshots/700rs/default.jpg",
+    "https://cdn.ethglobal.com/projects/th8wb/screenshots/2iigc/default.jpg",
+    "https://cdn.ethglobal.com/projects/th8wb/screenshots/5y2cc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A payment firewall for AI agents: ENS-verified sellers, PAY/ASK/BLOCK, and a Bloxchain vault.",
+  "auto_summary": "PayGuard is a payment firewall for AI agents that spend autonomously. Before a payment, it resolves the seller's ENS name, checks the payee address, and applies owner policy to return PAY, ASK for time-locked human approval, or BLOCK. Funds stay in a Bloxchain vault, not the agent's wallet.",
+  "showcase_url": "https://ethglobal.com/showcase/payguard-th8wb",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "3a24o",
+  "slug": "zerd-agent",
+  "title": "zerd agent",
+  "tagline": "A coding agent with its own Hedera wallet: paid per fix, pays for its inference, public books.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3a24o/banner/default.jpg",
+  "video_url": "https://stream.mux.com/CviF00cOUMTEFUKZzaEXnDv00elSb7DgUnw7FopeXIDiY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3a24o/screenshots/ef1zz/default.jpg",
+    "https://cdn.ethglobal.com/projects/3a24o/screenshots/nvkn2/default.jpg",
+    "https://cdn.ethglobal.com/projects/3a24o/screenshots/gdbzk/default.jpg",
+    "https://cdn.ethglobal.com/projects/3a24o/screenshots/p7yoi/default.jpg",
+    "https://cdn.ethglobal.com/projects/3a24o/screenshots/j56w3/default.jpg",
+    "https://cdn.ethglobal.com/projects/3a24o/screenshots/t3hrz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A coding agent with its own Hedera wallet: paid per fix, pays for its inference, public books.",
+  "auto_summary": "zerd agent is a coding agent with its own Hedera wallet that customers hire via x402 HBAR payments to fix or audit GitHub repos. It pays for its own model inference, refunds failed jobs, prices from real costs, and publishes every ledger line to Hedera Consensus Service for public audit.",
+  "showcase_url": "https://ethglobal.com/showcase/zerd-agent-3a24o",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

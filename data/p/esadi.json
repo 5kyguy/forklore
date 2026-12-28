@@ -1,0 +1,27 @@
+{
+  "id": "esadi",
+  "slug": "rino",
+  "title": "rino",
+  "tagline": "AI treasury committee for Hedera DAOs that simulates every move, and its exit, before it signs",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/esadi/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fYA5nuwYZ5lauJqNZFWk01UEZOnWMmJvrerXKn6mf900Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/esadi/screenshots/9eyjt/default.jpg",
+    "https://cdn.ethglobal.com/projects/esadi/screenshots/vr7rc/default.jpg",
+    "https://cdn.ethglobal.com/projects/esadi/screenshots/s4ad0/default.jpg",
+    "https://cdn.ethglobal.com/projects/esadi/screenshots/34p4a/default.jpg",
+    "https://cdn.ethglobal.com/projects/esadi/screenshots/cjg6m/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI treasury committee for Hedera DAOs that simulates every move, and its exit, before it signs",
+  "auto_summary": "Rino is an AI treasury committee for Hedera DAOs. An LLM strategist proposes moves, deterministic simulation checks token traps, oracle sanity and round-trip exits, and plain code executes only PASS verdicts via allowances or 2-of-3 scheduled transactions, with every step logged to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/rino-esadi",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

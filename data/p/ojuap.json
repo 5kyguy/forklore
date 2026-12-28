@@ -1,0 +1,28 @@
+{
+  "id": "ojuap",
+  "slug": "argos",
+  "title": "Argos",
+  "tagline": "Detects when the code behind a clear-signing descriptor changes, and explains what changed",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ojuap/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kAzqMu2rn8JTpiIuQPsPeyn00QNo3QGg1uxA29W57glk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ojuap/screenshots/p88yj/default.jpg",
+    "https://cdn.ethglobal.com/projects/ojuap/screenshots/5nf3w/default.jpg",
+    "https://cdn.ethglobal.com/projects/ojuap/screenshots/dsi1v/default.jpg",
+    "https://cdn.ethglobal.com/projects/ojuap/screenshots/evw9y/default.jpg",
+    "https://cdn.ethglobal.com/projects/ojuap/screenshots/j2oa2/default.jpg",
+    "https://cdn.ethglobal.com/projects/ojuap/screenshots/q4by4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Detects when the code behind a clear-signing descriptor changes, and explains what changed",
+  "auto_summary": "Argos monitors upgradeable contracts behind ERC-7730 clear-signing descriptors, flagging when proxy implementations change so wallets don't show stale data. It checks proxy slots and upgrade events every 60 seconds, diffs function selectors to explain changes, and pins descriptor hashes on Arkiv.",
+  "showcase_url": "https://ethglobal.com/showcase/argos-ojuap",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

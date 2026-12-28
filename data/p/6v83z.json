@@ -1,0 +1,27 @@
+{
+  "id": "6v83z",
+  "slug": "tollgate",
+  "title": "Tollgate",
+  "tagline": "x402 gateway on Hedera that sets its own price, and a buyer agent that checks every move",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6v83z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Pd8TuWq7qr02Sk021bALViF02mI97o6aV2JuNMYbe3dLu00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6v83z/screenshots/9buf5/default.jpg",
+    "https://cdn.ethglobal.com/projects/6v83z/screenshots/qvzpf/default.jpg",
+    "https://cdn.ethglobal.com/projects/6v83z/screenshots/gy926/default.jpg",
+    "https://cdn.ethglobal.com/projects/6v83z/screenshots/b9i6o/default.jpg",
+    "https://cdn.ethglobal.com/projects/6v83z/screenshots/p7cdr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "x402 gateway on Hedera that sets its own price, and a buyer agent that checks every move",
+  "auto_summary": "Tollgate is a pay-per-call API gateway for AI agents on Hedera using x402, where a pricing agent adjusts each call's price from demand within owner-set limits. Changes are announced on Hedera Consensus Service before taking effect, and a buyer agent checks quotes and settlements on the mirror node.",
+  "showcase_url": "https://ethglobal.com/showcase/tollgate-6v83z",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

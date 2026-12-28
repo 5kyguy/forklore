@@ -1,0 +1,35 @@
+{
+  "id": "660y7",
+  "slug": "gpu-pool",
+  "title": "GPU Pool",
+  "tagline": "Pool everyday computers for AI inference, with human-verified credits and onchain payments.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/660y7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7Sr3sP2dEugqhwls00wJp02mHY5UcZV0102uylxXJSec00oc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/660y7/screenshots/7vxnh/default.jpg",
+    "https://cdn.ethglobal.com/projects/660y7/screenshots/x5uxz/default.jpg",
+    "https://cdn.ethglobal.com/projects/660y7/screenshots/wajhc/default.jpg",
+    "https://cdn.ethglobal.com/projects/660y7/screenshots/g159z/default.jpg",
+    "https://cdn.ethglobal.com/projects/660y7/screenshots/18v78/default.jpg",
+    "https://cdn.ethglobal.com/projects/660y7/screenshots/8zfmn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "app Loading demo GPU Pool ETHGlobal Mumbai Hedera",
+      "placement": "2nd place",
+      "title": "AI Agents That Pay: x402 on Hedera Arkiv 2nd place — Build on Arkiv (from scratch) Dates Nov 5–7, 2026 Format In person Category Yield & Asset Management Website gpupool-ethglobal.vercel.app Source agrawalx/Ethglobal-mumbai Share More projects Partner with ETHGlobal At a glance GPU Pool pools everyday computers into AI inference networks, letting requesters use models via chat or an OpenAI-compatible API while contributors earn credits. World ID limits starter grants, Arkiv lists nodes and models, and Hedera handles x402 payments, ledger events, and contract payouts. Live website Built from scratch Project stack Protocols & networks Arkiv ENS Hedera World Hedera Consensus Service Codebase DNA TypeScript 57% JavaScript 27% Python 8% CSS 5% Solidity 2% Other 1% Contracts & Web3 Foundry x402 Hiero SDK Viem Wagmi Frameworks & UI React.js World IDKit Hono Vite Zod OpenCode Framer Motion Three.js Node.js Parallax MLX Data & cloud SQLite Arkiv SDK Vercel PostgreSQL Testing & tooling pnpm AI tools used Claude Code OpenAI Codex Claude Description Pool everyday computers for AI inference, with human-verified credits and onchain payments. Project overview GPU Pool turns everyday computers into a shared AI inference network. People connect their machines into pools that distribute a model across available memory and compute, making it possible to serve models that a single participating machine cannot hold. Requesters access models through a chat interface or an OpenAI-compatible API. Contributors supply compute capacity and earn credits. World IDKit protects the starter-credit allocation: the backend verifies the result before granting credits, and a repeated verified nullifier cannot receive another starter grant. Arkiv provides discoverable listings of nodes, pools, and models. Hedera supports x402 payments, a public ledger of signed accounting events, and contract-based provider payouts. The website connects these services through account balances, network status, inference receipts, and payout views. The project explores a practical question: can people share the computers they already own while making access, contribution, and payment transparent? Blockchain payment demonstrations use testnet assets. How it’s made The frontend uses React, TypeScript, and Vite. A Hono gateway running on Node.js provides authentication, an OpenAI-compatible inference API, routing, credit accounting, and receipts. Shared Zod schemas define the interfaces between components, while SQLite transactions protect balance updates and prevent duplicate starter grants. Parallax supplies distributed inference across Apple Silicon and NVIDIA machines. We integrate it as a dependency, using launch scripts and runtime hooks for coordinated startup, telemetry, and layer reporting. One practical challenge was memory pressure on smaller Macs: reducing the KV-cache allocation helped stabilize distributed generation. World IDKit handles human verification. The gateway signs verification requests, validates results through World’s verification service, and associates normalized nullifiers with accounts. Its signing credentials remain on the server. Arkiv stores expiring discovery records, allowing routing to consider fresh pool and node information. Hedera provides HBAR payments through x402, asynchronous publication of signed ledger events through HCS, and Merkle-based provider claims through Solidity payout contracts. Automated tests cover identity outcomes, duplicate grants, accounting, and settlement behavior. Staging verification and full live-demo acceptance are documented separately from fixture-based tests. Related projects Browse all showcase projects meridian.trade Meridian — an exchange for LLM inference. built for ETHGlobal Mumbai 2026. ETHGlobal Mumbai Opti-om A Web3 marketplace for community-verified GPU optimizations that make local AI faster. ETHGlobal Tokyo 2026 Veil402 Private payment and inference rails for AI agents — a VPN for AI inference and payments. ETHGlobal Mumbai Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Pool everyday computers for AI inference, with human-verified credits and onchain payments.",
+  "auto_summary": "GPU Pool pools everyday computers into AI inference networks, letting requesters use models via chat or an OpenAI-compatible API while contributors earn credits. World ID limits starter grants, Arkiv lists nodes and models, and Hedera handles x402 payments, ledger events, and contract payouts.",
+  "showcase_url": "https://ethglobal.com/showcase/gpu-pool-660y7",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

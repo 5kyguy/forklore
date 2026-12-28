@@ -1,0 +1,27 @@
+{
+  "id": "0vsaq",
+  "slug": "clinch",
+  "title": "Clinch",
+  "tagline": "Sybil-proof token launches and Uniswap v4 batch swaps where splitting wallets never helps.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0vsaq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/aGdZSE02bfRnkYx51Cx01Lc7ciPF7MtHdSzq01bAnCRQoM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0vsaq/screenshots/ivabq/default.jpg",
+    "https://cdn.ethglobal.com/projects/0vsaq/screenshots/q3c6v/default.jpg",
+    "https://cdn.ethglobal.com/projects/0vsaq/screenshots/owetm/default.jpg",
+    "https://cdn.ethglobal.com/projects/0vsaq/screenshots/h4y3p/default.jpg",
+    "https://cdn.ethglobal.com/projects/0vsaq/screenshots/ap18j/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Sybil-proof token launches and Uniswap v4 batch swaps where splitting wallets never helps.",
+  "auto_summary": "Clinch is a sybil-proof auction engine for token launches and Uniswap v4 batch swaps. Bidders escrow budgets and set max prices; a rising clock clinches supply, so splitting wallets or shading bids gains nothing. Launches seed v4 pools at the discovered price; hooks batch orders into one swap.",
+  "showcase_url": "https://ethglobal.com/showcase/clinch-0vsaq",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

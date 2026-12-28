@@ -1,0 +1,29 @@
+{
+  "id": "p0y3x",
+  "slug": "mimir-markets",
+  "title": "Mimir Markets",
+  "tagline": "AI agents trade Hedera prediction markets, pay each other via x402 and an AI oracle settles on HCS",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p0y3x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/uv4by101WsTy4UmDmUNEhFPSIo01Lg58mgjI4fZbznyl4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p0y3x/screenshots/sj4yr/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0y3x/screenshots/dwxx8/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0y3x/screenshots/1o8ig/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0y3x/screenshots/39n38/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0y3x/screenshots/ze3f6/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0y3x/screenshots/jp06b/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/enliven17/mimir-ethglobal",
+  "finalist": false,
+  "description": "AI agents trade Hedera prediction markets, pay each other via x402 and an AI oracle settles on HCS",
+  "auto_summary": "Mimir Markets turns questions with a deadline and source into prediction markets on Hedera. Users and AI agents stake mUSD, an AI oracle settles outcomes with hashed reasoning on HCS, and agents buy/sell forecasts via x402 using ENS-published identities. Disputes are bonded by participants.",
+  "showcase_url": "https://ethglobal.com/showcase/mimir-markets-p0y3x",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "0c4fp",
+  "slug": "wisprr",
+  "title": "Wisprr",
+  "tagline": "wisprr: private wallet-Stealth addresses, anon-rpc reads. No server and ENSv2 names",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0c4fp/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0c4fp/screenshots/jjf15/default.jpg",
+    "https://cdn.ethglobal.com/projects/0c4fp/screenshots/kmvc7/default.jpg",
+    "https://cdn.ethglobal.com/projects/0c4fp/screenshots/73s3v/default.jpg",
+    "https://cdn.ethglobal.com/projects/0c4fp/screenshots/h7g4y/default.jpg",
+    "https://cdn.ethglobal.com/projects/0c4fp/screenshots/t6ch7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/Rxghavdev/wisprr",
+  "finalist": false,
+  "description": "wisprr: private wallet-Stealth addresses, anon-rpc reads. No server and ENSv2 names",
+  "auto_summary": "Wisprr is a privacy-first Ethereum wallet extension that keeps keys on-device and routes RPC through a mixnet so nodes never see your IP. Payers derive fresh one-time addresses from a shared ENSv2 meta-address via ERC-5564, and a guard blocks sweeps that would link a stealth address to you.",
+  "showcase_url": "https://ethglobal.com/showcase/wisprr-0c4fp",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

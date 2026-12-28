@@ -1,0 +1,26 @@
+{
+  "id": "ban6j",
+  "slug": "dissent",
+  "title": "Dissent",
+  "tagline": "Three AI jurors must agree before a trading agent can move money out of a Hedera vault.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ban6j/banner/default.jpg",
+  "video_url": "https://stream.mux.com/t7Y29FLEV00JRPGjVsdffQfsRw6wJpPOZ00C00mBLZY5Fw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ban6j/screenshots/dx0zt/default.jpg",
+    "https://cdn.ethglobal.com/projects/ban6j/screenshots/0de5h/default.jpg",
+    "https://cdn.ethglobal.com/projects/ban6j/screenshots/utkts/default.jpg",
+    "https://cdn.ethglobal.com/projects/ban6j/screenshots/ipa54/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Three AI jurors must agree before a trading agent can move money out of a Hedera vault.",
+  "auto_summary": "AI trading agents can hold and spend funds, so one tricked agent can drain a wallet. Dissent places three independent AI jurors between the agent and a Hedera vault: payments and swaps need two juror signatures, votes are sealed on HCS, and rules are read from ENS. Decisions can be replayed.",
+  "showcase_url": "https://ethglobal.com/showcase/dissent-ban6j",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

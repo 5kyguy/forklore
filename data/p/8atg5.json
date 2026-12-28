@@ -1,0 +1,25 @@
+{
+  "id": "8atg5",
+  "slug": "agent-id-treasury",
+  "title": "Agent ID Treasury",
+  "tagline": "BNB Chain treasury gated by Binance Agent ID: only holders can create, deposit and approve payouts.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8atg5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/R202Ct900pGZ1b8VQkdoN8KIWwbwvRGnnnSm37RCa9Vjs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8atg5/screenshots/g2zt4/default.jpg",
+    "https://cdn.ethglobal.com/projects/8atg5/screenshots/fjt4a/default.jpg",
+    "https://cdn.ethglobal.com/projects/8atg5/screenshots/fwq72/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "BNB Chain treasury gated by Binance Agent ID: only holders can create, deposit and approve payouts.",
+  "auto_summary": "Agent ID Treasury is a BNB Chain treasury that restricts creation, deposits, payout approvals, and standing instructions to Binance Agent ID holders. Payouts require member approvals, scheduled instructions run daily, and Uniswap v3 rebalances BNB and stablecoins with slippage guards.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-id-treasury-8atg5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

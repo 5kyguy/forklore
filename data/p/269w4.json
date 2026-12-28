@@ -1,0 +1,27 @@
+{
+  "id": "269w4",
+  "slug": "l3ash",
+  "title": "L3ash",
+  "tagline": "Onchain spending limits for AI agents: even a tricked agent can't spend more than you allowed.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/269w4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/S20189t4ZlvAPUU23A021QRIw5xk1A6hLNw01ipVRqFT9M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/269w4/screenshots/ofq7j/default.jpg",
+    "https://cdn.ethglobal.com/projects/269w4/screenshots/74wou/default.jpg",
+    "https://cdn.ethglobal.com/projects/269w4/screenshots/fgkzw/default.jpg",
+    "https://cdn.ethglobal.com/projects/269w4/screenshots/obeo4/default.jpg",
+    "https://cdn.ethglobal.com/projects/269w4/screenshots/oodu0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Onchain spending limits for AI agents: even a tricked agent can't spend more than you allowed.",
+  "auto_summary": "L3ash protects AI agent funds with onchain spending limits, so a tricked agent cannot exceed its owner's rules. Each agent acts through a vault enforcing token, protocol, trade, daily, cooldown and slippage limits; actions execute, queue for approval or are rejected onchain for audit.",
+  "showcase_url": "https://ethglobal.com/showcase/l3ash-269w4",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

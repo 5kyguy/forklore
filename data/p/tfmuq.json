@@ -1,0 +1,28 @@
+{
+  "id": "tfmuq",
+  "slug": "knock",
+  "title": "KNock",
+  "tagline": "Paid messages for ENS names. Senders pay to reach you; ignore them and they're refunded at once.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tfmuq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kItKoQeA2ttzrFHHoeVCyqilabax8vzDjR3SiBw5kZA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tfmuq/screenshots/6pi18/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfmuq/screenshots/jp55f/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfmuq/screenshots/0rk2x/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfmuq/screenshots/jyhoi/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfmuq/screenshots/ibqd4/default.jpg",
+    "https://cdn.ethglobal.com/projects/tfmuq/screenshots/fo4mz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Paid messages for ENS names. Senders pay to reach you; ignore them and they're refunded at once.",
+  "auto_summary": "Knock makes messaging an ENS name cost a sender-set fee, so spam is no longer free. The fee waits in a Bloxchain vault with a refund filed; reply to keep it or tap Ignore to refund instantly. ENS records supply endpoint, price, chain, token and vault; payments use x402 USDC and Telegram alerts.",
+  "showcase_url": "https://ethglobal.com/showcase/knock-tfmuq",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

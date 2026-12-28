@@ -1,0 +1,27 @@
+{
+  "id": "rjfsc",
+  "slug": "a-g-e-n-t-a-g",
+  "title": "a g e n t a g",
+  "tagline": "Know Your Agent: passkey-owned, ENS-named, post-quantum-signed identity for AI agents that pay.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rjfsc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/WmcSKg24jamoGclNWBb0101zWVQG9d7db01kxDfwY00eZpU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rjfsc/screenshots/ezu8o/default.jpg",
+    "https://cdn.ethglobal.com/projects/rjfsc/screenshots/8yv70/default.jpg",
+    "https://cdn.ethglobal.com/projects/rjfsc/screenshots/bazkt/default.jpg",
+    "https://cdn.ethglobal.com/projects/rjfsc/screenshots/omvf6/default.jpg",
+    "https://cdn.ethglobal.com/projects/rjfsc/screenshots/0xudc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Know Your Agent: passkey-owned, ENS-named, post-quantum-signed identity for AI agents that pay.",
+  "auto_summary": "agentag gives AI agents paying over x402 a verifiable identity: an ENS name owned by a passkey, a signed spending mandate, and ML-DSA-65 post-quantum signatures. Merchants check the owner, budget, and Hedera receipts before allowing payment, so bans follow the owner across new wallets.",
+  "showcase_url": "https://ethglobal.com/showcase/a-g-e-n-t-a-g-rjfsc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

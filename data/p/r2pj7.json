@@ -1,0 +1,28 @@
+{
+  "id": "r2pj7",
+  "slug": "whiteflow",
+  "title": "WhiteFlow",
+  "tagline": "Gasless USDT payments for merchants, with instant settlement and on-chain revenue financing.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/r2pj7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6FFT2BYhopEY0001VNUenbw8Y1ZYPYvsvw5r0102i8g7B00k.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/r2pj7/screenshots/tm52d/default.jpg",
+    "https://cdn.ethglobal.com/projects/r2pj7/screenshots/wocfe/default.jpg",
+    "https://cdn.ethglobal.com/projects/r2pj7/screenshots/oww8a/default.jpg",
+    "https://cdn.ethglobal.com/projects/r2pj7/screenshots/d9x0m/default.jpg",
+    "https://cdn.ethglobal.com/projects/r2pj7/screenshots/08jmn/default.jpg",
+    "https://cdn.ethglobal.com/projects/r2pj7/screenshots/tfni3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Gasless USDT payments for merchants, with instant settlement and on-chain revenue financing.",
+  "auto_summary": "WhiteFlow is a stablecoin payment gateway for international merchants, accepting USDT via links, invoices and QR codes without customers needing gas tokens. Customers sign EIP-3009 authorizations, a relayer settles on Whitechain, and merchants use a dashboard, API or MCP-enabled AI assistant.",
+  "showcase_url": "https://ethglobal.com/showcase/whiteflow-r2pj7",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

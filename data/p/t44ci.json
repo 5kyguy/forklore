@@ -1,0 +1,28 @@
+{
+  "id": "t44ci",
+  "slug": "scoobydao",
+  "title": "ScoobyDAO",
+  "tagline": "AI investigates rugs; stake on the verdict, keep the principal side, and trade the yield side as YT",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/t44ci/banner/default.jpg",
+  "video_url": "https://stream.mux.com/A025nfOzwHfoVLwpn1qEuTXrl3nnghvQgqVhMY1yeDMk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/t44ci/screenshots/rgxo7/default.jpg",
+    "https://cdn.ethglobal.com/projects/t44ci/screenshots/9u1n4/default.jpg",
+    "https://cdn.ethglobal.com/projects/t44ci/screenshots/arj98/default.jpg",
+    "https://cdn.ethglobal.com/projects/t44ci/screenshots/n2zbo/default.jpg",
+    "https://cdn.ethglobal.com/projects/t44ci/screenshots/s6fat/default.jpg",
+    "https://cdn.ethglobal.com/projects/t44ci/screenshots/uz05q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI investigates rugs; stake on the verdict, keep the principal side, and trade the yield side as YT",
+  "auto_summary": "ScoobyDAO uses AI agents to investigate suspected rug-pull tokens, with a World ID-verified human approving each report before it opens an onchain market. Users stake dUSD on Yes/No verdicts; stakes split into non-transferable principal and tradable yield tokens priced by a Uniswap v4 hook.",
+  "showcase_url": "https://ethglobal.com/showcase/scoobydao-t44ci",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

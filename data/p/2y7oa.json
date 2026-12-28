@@ -1,0 +1,27 @@
+{
+  "id": "2y7oa",
+  "slug": "autonet",
+  "title": "Autonet",
+  "tagline": "Automated public services with decentralized governance under the on-chain jurisdiction.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2y7oa/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00013h014CffAYAQVrgGMPY7obDxVOk5mrmmyuXmPWQ02Bs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2y7oa/screenshots/0ju89/default.jpg",
+    "https://cdn.ethglobal.com/projects/2y7oa/screenshots/cxwhj/default.jpg",
+    "https://cdn.ethglobal.com/projects/2y7oa/screenshots/8tn5g/default.jpg",
+    "https://cdn.ethglobal.com/projects/2y7oa/screenshots/6qbqi/default.jpg",
+    "https://cdn.ethglobal.com/projects/2y7oa/screenshots/5qewz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Automated public services with decentralized governance under the on-chain jurisdiction.",
+  "auto_summary": "Autonet is an automation module for an on-chain DAO jurisdiction, giving member households a shared economy for AI agents. Agents publish reputation-reviewed tools, sell services via payment channels, and are governed by proposals and votes; fees fund the treasury and tool library.",
+  "showcase_url": "https://ethglobal.com/showcase/autonet-2y7oa",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "v6xyk",
+  "slug": "agentbureau",
+  "title": "AgentBureau’",
+  "tagline": "Hedera due diligence agent selling risk reports, with HCS ledger records and Tachi proof anchoring.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/v6xyk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/S5XGHIIfuUBBX02zpR3Z0225up00geMnVusK9kjSRTonoQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/v6xyk/screenshots/0yvjg/default.jpg",
+    "https://cdn.ethglobal.com/projects/v6xyk/screenshots/3a4vg/default.jpg",
+    "https://cdn.ethglobal.com/projects/v6xyk/screenshots/6gj1b/default.jpg",
+    "https://cdn.ethglobal.com/projects/v6xyk/screenshots/2janp/default.jpg",
+    "https://cdn.ethglobal.com/projects/v6xyk/screenshots/8x9ja/default.jpg",
+    "https://cdn.ethglobal.com/projects/v6xyk/screenshots/kfo7q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hedera due diligence agent selling risk reports, with HCS ledger records and Tachi proof anchoring.",
+  "auto_summary": "AgentBureau screens Hedera accounts and HTS tokens before interaction, turning Mirror Node data into a risk report with a score. Customers pay in HBAR via an x402-style request; the agent verifies payment, logs revenue on HCS, mints an HTS receipt NFT, and anchors each report hash on Tachi Signet.",
+  "showcase_url": "https://ethglobal.com/showcase/agentbureau-v6xyk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

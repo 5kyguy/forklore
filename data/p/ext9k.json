@@ -1,0 +1,28 @@
+{
+  "id": "ext9k",
+  "slug": "dynaura",
+  "title": "Dynaura",
+  "tagline": "A smart solar energy distribution and management system, powered by AI and paid on-chain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ext9k/banner/default.jpg",
+  "video_url": "https://stream.mux.com/TgJLqUjZ201spYXbpjmQZUiUqu01H5sxk6thL2VoKxn9c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ext9k/screenshots/6pmrz/default.jpg",
+    "https://cdn.ethglobal.com/projects/ext9k/screenshots/jpnaj/default.jpg",
+    "https://cdn.ethglobal.com/projects/ext9k/screenshots/7tjkp/default.jpg",
+    "https://cdn.ethglobal.com/projects/ext9k/screenshots/hahxp/default.jpg",
+    "https://cdn.ethglobal.com/projects/ext9k/screenshots/rvdu0/default.jpg",
+    "https://cdn.ethglobal.com/projects/ext9k/screenshots/bu5qu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A smart solar energy distribution and management system, powered by AI and paid on-chain.",
+  "auto_summary": "Distributed solar is outpacing manual metering and billing. Dynaura meters generation and consumption at the edge, uses AI on 0G to schedule loads, price surplus and detect faults, settles on-chain USDC on Arc against metered proof, and records signed readings and decisions on Arkiv.",
+  "showcase_url": "https://ethglobal.com/showcase/dynaura-ext9k",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

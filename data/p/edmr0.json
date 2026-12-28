@@ -1,0 +1,29 @@
+{
+  "id": "edmr0",
+  "slug": "hooktax",
+  "title": "HookTax",
+  "tagline": "What a Uniswap v4 hook takes from your swap today, and what it could take tomorrow.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/edmr0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02BO7ZW8hkAQtpBZ9QDldfOvL00wLKT568euTNgXgesYo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/edmr0/screenshots/rbp89/default.jpg",
+    "https://cdn.ethglobal.com/projects/edmr0/screenshots/x8mo2/default.jpg",
+    "https://cdn.ethglobal.com/projects/edmr0/screenshots/6aeq5/default.jpg",
+    "https://cdn.ethglobal.com/projects/edmr0/screenshots/ch009/default.jpg",
+    "https://cdn.ethglobal.com/projects/edmr0/screenshots/r8ixm/default.jpg",
+    "https://cdn.ethglobal.com/projects/edmr0/screenshots/4f812/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/edmr0/p-edmr0-overview-46cd9b5247e7e890",
+  "finalist": false,
+  "description": "What a Uniswap v4 hook takes from your swap today, and what it could take tomorrow.",
+  "auto_summary": "HookTax helps Uniswap v4 traders see what a pool hook takes from a swap today and what it could take if upgraded. It measures real swaps on a mainnet fork, computes worst-case hook powers from onchain permissions and proxy data, and publishes results in a browser-queryable Arkiv directory.",
+  "showcase_url": "https://ethglobal.com/showcase/hooktax-edmr0",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

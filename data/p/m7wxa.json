@@ -1,0 +1,28 @@
+{
+  "id": "m7wxa",
+  "slug": "paisalink",
+  "title": "PaisaLink",
+  "tagline": "Send a link, get paid in USDT. Your client pays no fees, and you can sell the invoice for cash.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/m7wxa/banner/default.jpg",
+  "video_url": "https://stream.mux.com/x8d00axhWp2tD0102LyLL00ZuROjlgjNKUe84yIvc000213qs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/m7wxa/screenshots/2s590/default.jpg",
+    "https://cdn.ethglobal.com/projects/m7wxa/screenshots/nskd0/default.jpg",
+    "https://cdn.ethglobal.com/projects/m7wxa/screenshots/i9ksh/default.jpg",
+    "https://cdn.ethglobal.com/projects/m7wxa/screenshots/gw08a/default.jpg",
+    "https://cdn.ethglobal.com/projects/m7wxa/screenshots/bfejr/default.jpg",
+    "https://cdn.ethglobal.com/projects/m7wxa/screenshots/sq3uf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Send a link, get paid in USDT. Your client pays no fees, and you can sell the invoice for cash.",
+  "auto_summary": "PaisaLink helps Indian freelancers and small businesses bill overseas clients in USDT without bank fees or delays. Freelancers send a payment link on WhatsApp; clients approve a gas-sponsored Whitechain USDT payment, and unpaid invoices can be sold to approved investors at a small discount.",
+  "showcase_url": "https://ethglobal.com/showcase/paisalink-m7wxa",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

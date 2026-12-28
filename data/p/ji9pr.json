@@ -1,0 +1,26 @@
+{
+  "id": "ji9pr",
+  "slug": "dripwise",
+  "title": "Dripwise",
+  "tagline": "An AI agent that DCAs for you, and shows its reasoning. Each cycle it reads the pool price, etc.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ji9pr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/R7006i9TokAS5MVi021wvSwcmxQ7cYkMEhQDi5PxIRe9Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ji9pr/screenshots/mgeek/default.jpg",
+    "https://cdn.ethglobal.com/projects/ji9pr/screenshots/yfx90/default.jpg",
+    "https://cdn.ethglobal.com/projects/ji9pr/screenshots/oodcw/default.jpg",
+    "https://cdn.ethglobal.com/projects/ji9pr/screenshots/wuvsg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent that DCAs for you, and shows its reasoning. Each cycle it reads the pool price, etc.",
+  "auto_summary": "Dripwise automates scheduled token buys on Hedera: an AI agent reads pool price, volatility and news, then sizes each USDC-to-HBAR swap, spending only from a user-approved allowance. Every decision and reason is written to a public HCS topic, with large buys requiring the user's signature.",
+  "showcase_url": "https://ethglobal.com/showcase/dripwise-ji9pr",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

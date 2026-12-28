@@ -1,0 +1,28 @@
+{
+  "id": "aow90",
+  "slug": "wondrpay",
+  "title": "WondrPay",
+  "tagline": "UPI for digital dollars: pay anyone's name in USDT on Whitechain with a PIN. No gas, ~3 s to settle.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/aow90/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fRfxDwtYpSAfl02BUme4BbiVwY5NBjEPHBVAqe802n02RA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/aow90/screenshots/s4a6j/default.jpg",
+    "https://cdn.ethglobal.com/projects/aow90/screenshots/nqi26/default.jpg",
+    "https://cdn.ethglobal.com/projects/aow90/screenshots/7j8bf/default.jpg",
+    "https://cdn.ethglobal.com/projects/aow90/screenshots/1fv5j/default.jpg",
+    "https://cdn.ethglobal.com/projects/aow90/screenshots/gu7fu/default.jpg",
+    "https://cdn.ethglobal.com/projects/aow90/screenshots/f4kny/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "UPI for digital dollars: pay anyone's name in USDT on Whitechain with a PIN. No gas, ~3 s to settle.",
+  "auto_summary": "WondrPay lets people pay any name or QR in USDT on Whitechain with a PIN or passkey, no seed phrase or gas. Gasless EIP-3009 payments settle in about three seconds. Shops get QR checkout, API refunds, and subscriptions backed by ENS names, World ID, and live on-chain Arkiv records.",
+  "showcase_url": "https://ethglobal.com/showcase/wondrpay-aow90",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

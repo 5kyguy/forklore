@@ -1,0 +1,26 @@
+{
+  "id": "69c0a",
+  "slug": "lattice",
+  "title": "Lattice",
+  "tagline": "A DeFi agent on Hedera whose owner authority and decision log are post-quantum today.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/69c0a/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6QCG4HsTNxh4RyvtcPt4p02KxKFMvqRVbk5Grehri2m00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/69c0a/screenshots/8y4x7/default.jpg",
+    "https://cdn.ethglobal.com/projects/69c0a/screenshots/4hyuv/default.jpg",
+    "https://cdn.ethglobal.com/projects/69c0a/screenshots/j0xrh/default.jpg",
+    "https://cdn.ethglobal.com/projects/69c0a/screenshots/qs2us/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A DeFi agent on Hedera whose owner authority and decision log are post-quantum today.",
+  "auto_summary": "Lattice is a Hedera treasury agent that keeps a small HBAR/USDC vault balanced by reading Chainlink feeds, asking a model for a trade, and executing on SaucerSwap. Owner actions and decision logs use ML-DSA-65 signatures verified on chain, while a capped short-lived ECDSA key limits agent trades.",
+  "showcase_url": "https://ethglobal.com/showcase/lattice-69c0a",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

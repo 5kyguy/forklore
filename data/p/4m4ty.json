@@ -1,0 +1,27 @@
+{
+  "id": "4m4ty",
+  "slug": "agentix",
+  "title": "Agentix",
+  "tagline": "Master your tradespace with autonomous crypto trading across multiple sectors and orbs",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4m4ty/banner/default.jpg",
+  "video_url": "https://stream.mux.com/OtEsN01Y3nKc3h34PbjkpC2N9o66kNZJPkHgieVwBXME.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4m4ty/screenshots/1zch4/default.jpg",
+    "https://cdn.ethglobal.com/projects/4m4ty/screenshots/iesbc/default.jpg",
+    "https://cdn.ethglobal.com/projects/4m4ty/screenshots/5xagj/default.jpg",
+    "https://cdn.ethglobal.com/projects/4m4ty/screenshots/0td69/default.jpg",
+    "https://cdn.ethglobal.com/projects/4m4ty/screenshots/ja3n4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Master your tradespace with autonomous crypto trading across multiple sectors and orbs",
+  "auto_summary": "Agentix is a local-first runtime for autonomous crypto trading across sectors and orbs. Users define rule-based strategies that run in a deterministic Rust/WASM engine, while sandboxed threads connect venues and a wallet pipeline enforces slippage, allowance, and ledger reconciliation.",
+  "showcase_url": "https://ethglobal.com/showcase/agentix-4m4ty",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

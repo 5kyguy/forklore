@@ -1,0 +1,26 @@
+{
+  "id": "vrojw",
+  "slug": "jasoos",
+  "title": "Jasoos",
+  "tagline": "Type a dream, walk into it: an AI detective world painted on 0G, saved on Arkiv, for humans only.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vrojw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01KlJrj8BTyCybmVdfb02Udxxm7wcr3gSksa01j602IYmLA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vrojw/screenshots/84g9w/default.jpg",
+    "https://cdn.ethglobal.com/projects/vrojw/screenshots/uceu5/default.jpg",
+    "https://cdn.ethglobal.com/projects/vrojw/screenshots/rob0h/default.jpg",
+    "https://cdn.ethglobal.com/projects/vrojw/screenshots/rou2s/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Type a dream, walk into it: an AI detective world painted on 0G, saved on Arkiv, for humans only.",
+  "auto_summary": "Jasoos turns a one-line dream into an explorable AI detective mystery: 0G generates the world, suspects and playable maps, while Arkiv stores worlds, votes and sealed accusations. World ID gates sign-in and evidence unlocks so each human gets one quota, one vote and one accusation per case.",
+  "showcase_url": "https://ethglobal.com/showcase/jasoos-vrojw",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

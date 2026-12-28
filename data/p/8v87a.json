@@ -1,0 +1,26 @@
+{
+  "id": "8v87a",
+  "slug": "understudy",
+  "title": "Understudy",
+  "tagline": "When your AI agent goes down, an understudy takes over its ENS name. Same name, same payee.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8v87a/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01bZp4Ag1mZWXMq0102ba02A5pYoEJxvQ3vLkIaCHjYPZ1k.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8v87a/screenshots/hc0zb/default.jpg",
+    "https://cdn.ethglobal.com/projects/8v87a/screenshots/w3t2p/default.jpg",
+    "https://cdn.ethglobal.com/projects/8v87a/screenshots/kkkkt/default.jpg",
+    "https://cdn.ethglobal.com/projects/8v87a/screenshots/byj7d/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "When your AI agent goes down, an understudy takes over its ENS name. Same name, same payee.",
+  "auto_summary": "AI agents are hard-coded URLs, so a dead host breaks every caller. Understudy publishes an agent under one ENS stage name and runs a lead plus two understudies; clients resolve the name, and a healthy understudy rewrites the endpoint record to take over. Payments and signatures follow the name.",
+  "showcase_url": "https://ethglobal.com/showcase/understudy-8v87a",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

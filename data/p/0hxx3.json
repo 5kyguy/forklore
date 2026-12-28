@@ -1,0 +1,28 @@
+{
+  "id": "0hxx3",
+  "slug": "blackbox",
+  "title": "BlackBox",
+  "tagline": "An AI agent that manages your concentrated-liquidity LP position and logs every decision on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0hxx3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/f006kQr5NfJ8nRohb01gBCEdNy2r1uSAWcEW01lUC1CmLo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0hxx3/screenshots/wwabr/default.jpg",
+    "https://cdn.ethglobal.com/projects/0hxx3/screenshots/ijnso/default.jpg",
+    "https://cdn.ethglobal.com/projects/0hxx3/screenshots/6t9g9/default.jpg",
+    "https://cdn.ethglobal.com/projects/0hxx3/screenshots/xivz3/default.jpg",
+    "https://cdn.ethglobal.com/projects/0hxx3/screenshots/dqj3h/default.jpg",
+    "https://cdn.ethglobal.com/projects/0hxx3/screenshots/qh5v4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent that manages your concentrated-liquidity LP position and logs every decision on Hedera.",
+  "auto_summary": "Concentrated-liquidity LPs often set a range once and earn nothing when price leaves it. BlackBox is an AI keeper that values hold, recenter, widen and exit, executes only moves that beat holding after costs and pass owner guardrails, and logs every decision to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/blackbox-0hxx3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

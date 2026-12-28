@@ -1,0 +1,26 @@
+{
+  "id": "yy44h",
+  "slug": "mukaeb-world",
+  "title": "Mukaeb World",
+  "tagline": "A world of swords, magic and trading. conquer the world and build you financial power ",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/yy44h/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sQQUH1w5kHzsVcJyCBisTaz00DrUk3f3jmzurZkXGqeY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/yy44h/screenshots/qfk8o/default.jpg",
+    "https://cdn.ethglobal.com/projects/yy44h/screenshots/y2d1s/default.jpg",
+    "https://cdn.ethglobal.com/projects/yy44h/screenshots/hi3xn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/malawadd/mukaeb-world/blob/f032e2bc21609d108b0baf573d13ff448c3d30aa/docs/traders-guild.md#L46-L57",
+  "finalist": false,
+  "description": "A world of swords, magic and trading. conquer the world and build you financial power",
+  "auto_summary": "Mukaeb World is a fantasy adventure game where trading funds exploration. Players run stalls or delegate trades to an AI clerk within set limits, and confirmed testnet trades update ownership and merchant stock. A Uniswap v4 bank, Hedera quotes, ENSv2 names, and x402 freight support the economy.",
+  "showcase_url": "https://ethglobal.com/showcase/mukaeb-world-yy44h",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

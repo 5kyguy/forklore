@@ -1,0 +1,25 @@
+{
+  "id": "uwr05",
+  "slug": "senfund",
+  "title": "SenFund",
+  "tagline": "Turn invoices into USDT payment requests on Whitechain testnet, with simulated conversion and payout",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uwr05/banner/default.jpg",
+  "video_url": "https://stream.mux.com/vTwsBfwQ6RoVk0202otllqlH7nMY4vkq9TmL5c8YpIhsM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uwr05/screenshots/j0hmk/default.jpg",
+    "https://cdn.ethglobal.com/projects/uwr05/screenshots/jv8a5/default.jpg",
+    "https://cdn.ethglobal.com/projects/uwr05/screenshots/mtn6p/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Turn invoices into USDT payment requests on Whitechain testnet, with simulated conversion and payout",
+  "auto_summary": "SenFund lets freelancers and small businesses issue USD invoices paid in test USDT on Whitechain Sepolia. A verified settlement contract records each payment as a final onchain event, a Python service matches events to invoices, and a Chainlink CRE workflow records a simulated USD-to-INR payout.",
+  "showcase_url": "https://ethglobal.com/showcase/senfund-uwr05",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

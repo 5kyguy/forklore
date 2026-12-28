@@ -1,0 +1,27 @@
+{
+  "id": "x46cp",
+  "slug": "smart-dca",
+  "title": "Smart DCA",
+  "tagline": "AI agent that buys HBAR on SaucerSwap. The AI picks the size, safety rules in code cap every trade",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x46cp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/yPoocudRQQWgO7rtv3zQpO8JZh6koq5ZBLylduUefgY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x46cp/screenshots/u8dce/default.jpg",
+    "https://cdn.ethglobal.com/projects/x46cp/screenshots/2va8r/default.jpg",
+    "https://cdn.ethglobal.com/projects/x46cp/screenshots/8jt9h/default.jpg",
+    "https://cdn.ethglobal.com/projects/x46cp/screenshots/i2ikz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/x46cp/p-x46cp-web-3ac2d652eed6437d",
+  "finalist": false,
+  "description": "AI agent that buys HBAR on SaucerSwap. The AI picks the size, safety rules in code cap every trade",
+  "auto_summary": "Smart DCA automates HBAR buys on SaucerSwap: an AI picks a buy size from market data, while code enforces seven safety rules. It reads CoinGecko prices and volatility, asks Groq for a size suggestion, then previews or executes a Hedera testnet swap with on-chain spending limits and rule checks.",
+  "showcase_url": "https://ethglobal.com/showcase/smart-dca-x46cp",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

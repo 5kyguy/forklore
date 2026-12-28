@@ -1,0 +1,28 @@
+{
+  "id": "sx82d",
+  "slug": "wardvault",
+  "title": "WardVault",
+  "tagline": "Dual-walled AI DeFi custody on Hedera & ENSv2: air-gapped rule verification + fail-closed vault.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sx82d/banner/default.jpg",
+  "video_url": "https://stream.mux.com/59HQ96KoH1LpIeME6VL3020128xTaOw01K9G75nt02rdbhg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sx82d/screenshots/jpkgd/default.jpg",
+    "https://cdn.ethglobal.com/projects/sx82d/screenshots/oo39f/default.jpg",
+    "https://cdn.ethglobal.com/projects/sx82d/screenshots/y7m8c/default.jpg",
+    "https://cdn.ethglobal.com/projects/sx82d/screenshots/u92yu/default.jpg",
+    "https://cdn.ethglobal.com/projects/sx82d/screenshots/2smcy/default.jpg",
+    "https://cdn.ethglobal.com/projects/sx82d/screenshots/po4zs/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Dual-walled AI DeFi custody on Hedera & ENSv2: air-gapped rule verification + fail-closed vault.",
+  "auto_summary": "WardVault lets an AI agent trade a Hedera Testnet vault without holding keys. A sandboxed strategist emits JSON intents that a stateless verifier checks against owner rules on HCS, while a fail-closed vault caps trades, queues large ones for owner approval, and blocks agent withdrawals.",
+  "showcase_url": "https://ethglobal.com/showcase/wardvault-sx82d",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

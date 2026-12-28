@@ -1,0 +1,28 @@
+{
+  "id": "vxwpj",
+  "slug": "trace",
+  "title": "TRACE",
+  "tagline": "Turn a Uniswap V3 wallet's on-chain history into an evidence-backed, backtested LP strategy.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vxwpj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ohZ1Q02mLB6Us9Fhg4T7J7YzyBICMBzPd6v1CN900SOAM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vxwpj/screenshots/ssnm6/default.jpg",
+    "https://cdn.ethglobal.com/projects/vxwpj/screenshots/v88vz/default.jpg",
+    "https://cdn.ethglobal.com/projects/vxwpj/screenshots/7unze/default.jpg",
+    "https://cdn.ethglobal.com/projects/vxwpj/screenshots/c64a3/default.jpg",
+    "https://cdn.ethglobal.com/projects/vxwpj/screenshots/vva0t/default.jpg",
+    "https://cdn.ethglobal.com/projects/vxwpj/screenshots/77snf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Turn a Uniswap V3 wallet's on-chain history into an evidence-backed, backtested LP strategy.",
+  "auto_summary": "TRACE turns a Uniswap V3 wallet's on-chain history into an evidence-backed LP strategy. It reconstructs positions, infers rules with confidence scores, backtests them on real swaps, and lets users authorize and ship compatible strategies to 1inch Aqua from their own wallet using linked evidence.",
+  "showcase_url": "https://ethglobal.com/showcase/trace-vxwpj",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

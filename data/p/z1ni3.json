@@ -1,0 +1,28 @@
+{
+  "id": "z1ni3",
+  "slug": "dithub",
+  "title": "Dithub",
+  "tagline": "Decentralized Git & CI/CD: repos on Arkiv + Swarm, Chainlink CRE-verified builds, 0G-scoped access",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/z1ni3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/s4KG027zO6F5GoA59ND001IDZYkWoYbMSH6rSQmd8yS400.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/z1ni3/screenshots/h8jq3/default.jpg",
+    "https://cdn.ethglobal.com/projects/z1ni3/screenshots/iyi8b/default.jpg",
+    "https://cdn.ethglobal.com/projects/z1ni3/screenshots/vcnsr/default.jpg",
+    "https://cdn.ethglobal.com/projects/z1ni3/screenshots/temof/default.jpg",
+    "https://cdn.ethglobal.com/projects/z1ni3/screenshots/1wguu/default.jpg",
+    "https://cdn.ethglobal.com/projects/z1ni3/screenshots/8e1u9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Decentralized Git & CI/CD: repos on Arkiv + Swarm, Chainlink CRE-verified builds, 0G-scoped access",
+  "auto_summary": "Dithub is a decentralized Git host for teams that need to keep working when centralized providers go down. Code lives on Swarm, history and issues on Arkiv, and pushes are anchored on Sepolia so repos can be rebuilt without the server; Chainlink CRE verifies releases and 0G powers task-scoped AI.",
+  "showcase_url": "https://ethglobal.com/showcase/dithub-z1ni3",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

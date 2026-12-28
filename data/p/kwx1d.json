@@ -1,0 +1,28 @@
+{
+  "id": "kwx1d",
+  "slug": "splitfill",
+  "title": "SplitFill",
+  "tagline": "ts share one document prefill. The n-th reader pays C/n and earlier readers get rebates.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kwx1d/banner/default.jpg",
+  "video_url": "https://stream.mux.com/poVatHdNGEyghDKpa2gPiAgRGnv4SlIbAxkfGh5cUEw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kwx1d/screenshots/yxwaj/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwx1d/screenshots/srz7t/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwx1d/screenshots/jhac8/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwx1d/screenshots/qjuxa/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwx1d/screenshots/1wxkn/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwx1d/screenshots/e32b5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "ts share one document prefill. The n-th reader pays C/n and earlier readers get rebates.",
+  "auto_summary": "SplitFill lets AI agents share one LLM prefill for a public document instead of each paying to process it from scratch. The first reader pays C, the n-th pays C/n, and later payments rebate earlier readers so all end near C/N, settled in USDC on Base Sepolia via x402 with no accounts.",
+  "showcase_url": "https://ethglobal.com/showcase/splitfill-kwx1d",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

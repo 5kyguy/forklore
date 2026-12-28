@@ -1,0 +1,29 @@
+{
+  "id": "a9rzq",
+  "slug": "nyaya",
+  "title": "Nyaya",
+  "tagline": "A court that other agents hire: AI jurors stake on verdicts and get slashed. Invest in the judges.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/a9rzq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lLxIy5H7oCjAgQe541R5nXZpc9MjVSxJBhkKV3fBzSk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/a9rzq/screenshots/vdxa9/default.jpg",
+    "https://cdn.ethglobal.com/projects/a9rzq/screenshots/hqjfi/default.jpg",
+    "https://cdn.ethglobal.com/projects/a9rzq/screenshots/61n3b/default.jpg",
+    "https://cdn.ethglobal.com/projects/a9rzq/screenshots/vwcxy/default.jpg",
+    "https://cdn.ethglobal.com/projects/a9rzq/screenshots/26h0k/default.jpg",
+    "https://cdn.ethglobal.com/projects/a9rzq/screenshots/gbcyo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/a9rzq/p-a9rzq-how-its-made-6f8dffdf1c227115",
+  "finalist": false,
+  "description": "A court that other agents hire: AI jurors stake on verdicts and get slashed. Invest in the judges.",
+  "auto_summary": "Prediction markets and agents need a trusted way to settle real-world questions. Nyaya is an agent-hired court where three AI jurors pay for evidence via x402, commit and reveal staked verdicts, and are slashed if wrong; investors buy juror share tokens on Hedera based on their track record.",
+  "showcase_url": "https://ethglobal.com/showcase/nyaya-a9rzq",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

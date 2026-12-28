@@ -1,0 +1,26 @@
+{
+  "id": "jyp2a",
+  "slug": "dani-ai",
+  "title": "dani.ai",
+  "tagline": "AI jobs with a guaranteed start time, paid through escrow, and a market to trade your place in line",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jyp2a/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00qyBtkJ1XxjwwQhv29R9nANBfzmTK1vE1UBjx2Tbp1c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jyp2a/screenshots/g3oh9/default.jpg",
+    "https://cdn.ethglobal.com/projects/jyp2a/screenshots/6v07a/default.jpg",
+    "https://cdn.ethglobal.com/projects/jyp2a/screenshots/ni42n/default.jpg",
+    "https://cdn.ethglobal.com/projects/jyp2a/screenshots/zeg8u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI jobs with a guaranteed start time, paid through escrow, and a market to trade your place in line",
+  "auto_summary": "dani.ai gives AI jobs a guaranteed start-by time on rented GPU capacity, using worst-case queue simulation so new bookings never delay existing promises. Payment sits in escrow on Hedera, with refunds for late starts judged by consensus timestamps, and agents can trade queue positions atomically.",
+  "showcase_url": "https://ethglobal.com/showcase/dani-ai-jyp2a",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

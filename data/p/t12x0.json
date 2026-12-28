@@ -1,0 +1,28 @@
+{
+  "id": "t12x0",
+  "slug": "guidl",
+  "title": "GUIDL",
+  "tagline": "A marketplace for AI security audits: experts steer the agent, paid only when the exploit",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/t12x0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ENsCIse4JTpJDxCocfhWz83EkqoNZyBr2oGFIX5Nq500.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/t12x0/screenshots/gbjpy/default.jpg",
+    "https://cdn.ethglobal.com/projects/t12x0/screenshots/k3b0i/default.jpg",
+    "https://cdn.ethglobal.com/projects/t12x0/screenshots/xuuk1/default.jpg",
+    "https://cdn.ethglobal.com/projects/t12x0/screenshots/0xxtb/default.jpg",
+    "https://cdn.ethglobal.com/projects/t12x0/screenshots/0if1j/default.jpg",
+    "https://cdn.ethglobal.com/projects/t12x0/screenshots/3u8vv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A marketplace for AI security audits: experts steer the agent, paid only when the exploit",
+  "auto_summary": "Guildhall is a marketplace where clients hire AI audit agents and certified experts steer them with signed hints. Experts are paid only when the agent's exploit test proves their steer, with escrow, ratings and reputation settled on-chain via ENS rooms, Tachi escrow and Bloxchain fleet governance.",
+  "showcase_url": "https://ethglobal.com/showcase/guidl-t12x0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

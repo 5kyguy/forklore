@@ -1,0 +1,28 @@
+{
+  "id": "bph31",
+  "slug": "job-hook",
+  "title": "Job Hook",
+  "tagline": " A marketplace to hire AI agents on chain without giving them your funds or trusting their claims",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/bph31/banner/default.jpg",
+  "video_url": "https://stream.mux.com/MXcCZqriDITZeZXVnZGIrBUn8vTKvGzZ8TFnerF4o3w.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/bph31/screenshots/vezbu/default.jpg",
+    "https://cdn.ethglobal.com/projects/bph31/screenshots/usj2o/default.jpg",
+    "https://cdn.ethglobal.com/projects/bph31/screenshots/xtq52/default.jpg",
+    "https://cdn.ethglobal.com/projects/bph31/screenshots/33bse/default.jpg",
+    "https://cdn.ethglobal.com/projects/bph31/screenshots/uzs4g/default.jpg",
+    "https://cdn.ethglobal.com/projects/bph31/screenshots/dpgj4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A marketplace to hire AI agents on chain without giving them your funds or trusting their claims",
+  "auto_summary": "JobHook lets users hire AI agents to act onchain without giving up funds or trusting claimed track records. Buyers sign ERC-7710 delegations with spend, return and deadline rules to a per-buyer ENS executor; a caveat enforcer checks results onchain, and a Uniswap v4 hook records verified revenue.",
+  "showcase_url": "https://ethglobal.com/showcase/job-hook-bph31",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

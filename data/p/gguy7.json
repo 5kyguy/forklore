@@ -1,0 +1,28 @@
+{
+  "id": "gguy7",
+  "slug": "parable",
+  "title": "Parable",
+  "tagline": "Every trading strategy has a graveyard. Parable is where AI trading bots can't hide theirs.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gguy7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/4RnwFvL3nW5oQBnwK2vQTzTblRxRsl18lzvULw1NwmY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gguy7/screenshots/xrbdi/default.jpg",
+    "https://cdn.ethglobal.com/projects/gguy7/screenshots/664iq/default.jpg",
+    "https://cdn.ethglobal.com/projects/gguy7/screenshots/5zk03/default.jpg",
+    "https://cdn.ethglobal.com/projects/gguy7/screenshots/vzf2g/default.jpg",
+    "https://cdn.ethglobal.com/projects/gguy7/screenshots/wkrzs/default.jpg",
+    "https://cdn.ethglobal.com/projects/gguy7/screenshots/gqix2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Every trading strategy has a graveyard. Parable is where AI trading bots can't hide theirs.",
+  "auto_summary": "Parable stops AI trading bot creators from hiding failed strategies by making a shared Sepolia vault hold practice funds and write every bot's history. Human World ID approval, ENSv2 bot badges, Chainlink pricing, and Arkiv records keep stopped bots permanently visible in a public graveyard.",
+  "showcase_url": "https://ethglobal.com/showcase/parable-gguy7",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

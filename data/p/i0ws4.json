@@ -1,0 +1,33 @@
+{
+  "id": "i0ws4",
+  "slug": "watermark",
+  "title": "Watermark",
+  "tagline": "Keep bots out of your app: users tap a real bank card once to get in, and bots can't. No KYC.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/i0ws4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5dth02tZFWe2P4E55wRKw01OeP6aVSlwd3G3b01RlUoKn8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/i0ws4/screenshots/qck4m/default.jpg",
+    "https://cdn.ethglobal.com/projects/i0ws4/screenshots/v3p5o/default.jpg",
+    "https://cdn.ethglobal.com/projects/i0ws4/screenshots/xzcrc/default.jpg",
+    "https://cdn.ethglobal.com/projects/i0ws4/screenshots/um338/default.jpg",
+    "https://cdn.ethglobal.com/projects/i0ws4/screenshots/ixvpc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Prague",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Keep bots out of your app: users tap a real bank card once to get in, and bots can't. No KYC.",
+  "auto_summary": "Bots farm free crypto because new wallets cost nothing. Watermark adds an anti-bot check: users tap a RuPay debit card once over NFC, a zero-knowledge proof confirms it without revealing card data, and the wallet gets a Whitechain stamp that apps verify via Solidity, SDK or MCP, with no KYC.",
+  "showcase_url": "https://ethglobal.com/showcase/watermark-i0ws4",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

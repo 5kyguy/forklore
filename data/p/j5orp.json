@@ -1,0 +1,26 @@
+{
+  "id": "j5orp",
+  "slug": "makermind",
+  "title": "MakerMind",
+  "tagline": "Multi-agent market making: custom goals & controls for independent LPs + bootstrapped DeFi protocols",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/j5orp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ifdX01zVAin4QmkCGu5vp7bSy7BUSFN101ylTmpeiKdcY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/j5orp/screenshots/wvkve/default.jpg",
+    "https://cdn.ethglobal.com/projects/j5orp/screenshots/vajze/default.jpg",
+    "https://cdn.ethglobal.com/projects/j5orp/screenshots/i7u64/default.jpg",
+    "https://cdn.ethglobal.com/projects/j5orp/screenshots/aadr2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Multi-agent market making: custom goals & controls for independent LPs + bootstrapped DeFi protocols",
+  "auto_summary": "MakerMind gives independent LPs and bootstrapped DeFi protocols an autonomous market-making desk for liquidity on SaucerSwap and Uniswap. Users set vault limits, and a multi-agent system proposes, scores, vetoes, and executes rebalances with on-chain signed records and a dead-man switch.",
+  "showcase_url": "https://ethglobal.com/showcase/makermind-j5orp",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

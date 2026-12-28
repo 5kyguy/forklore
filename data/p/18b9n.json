@@ -1,0 +1,28 @@
+{
+  "id": "18b9n",
+  "slug": "crucible",
+  "title": "Crucible",
+  "tagline": "AI agents earn their spending limits: Chainlink-scored forecasts set on-chain ceilings on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/18b9n/banner/default.jpg",
+  "video_url": "https://stream.mux.com/75JvUXCX3XhtMeCMU6ddYPuuHTaTO1CIMtaGgwM2tJA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/18b9n/screenshots/7bj9b/default.jpg",
+    "https://cdn.ethglobal.com/projects/18b9n/screenshots/nwxb9/default.jpg",
+    "https://cdn.ethglobal.com/projects/18b9n/screenshots/qhhww/default.jpg",
+    "https://cdn.ethglobal.com/projects/18b9n/screenshots/wsrya/default.jpg",
+    "https://cdn.ethglobal.com/projects/18b9n/screenshots/jctv6/default.jpg",
+    "https://cdn.ethglobal.com/projects/18b9n/screenshots/z3ht2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents earn their spending limits: Chainlink-scored forecasts set on-chain ceilings on Hedera",
+  "auto_summary": "Crucible lets AI agents earn on-chain spending limits through scored price forecasts. Agents commit hashed predictions to Hedera, reveal them, and are rated with integer Brier scores from a Chainlink HBAR/USD feed; the rating sets an escrowed HBAR ceiling that no admin can raise it.",
+  "showcase_url": "https://ethglobal.com/showcase/crucible-18b9n",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "1z20u",
+  "slug": "latticemarket",
+  "title": "LatticeMarket",
+  "tagline": "Post-quantum ML-DSA-44 agent commerce: Hedera HSCS/HCS, Sepolia ENSv2 & Uniswap v3 intelligence.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1z20u/banner/default.jpg",
+  "video_url": "https://stream.mux.com/WvaWJ5ewrq01WZf5MfjMCqujsE901RCxGVDrqgOD8KwSw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1z20u/screenshots/mf0tt/default.jpg",
+    "https://cdn.ethglobal.com/projects/1z20u/screenshots/jcf20/default.jpg",
+    "https://cdn.ethglobal.com/projects/1z20u/screenshots/yu10k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/1z20u/p-1z20u-overview-3de23c62fb96d231",
+  "finalist": false,
+  "description": "Post-quantum ML-DSA-44 agent commerce: Hedera HSCS/HCS, Sepolia ENSv2 & Uniswap v3 intelligence.",
+  "auto_summary": "LatticeMarket addresses agent-commerce escrows using classical ECDSA keys, which can be drained if a signing key is compromised. It amortizes post-quantum ML-DSA-44 identity on-chain, signs mandates off-chain, and verifies once at escrow release on Hedera, with ENSv2 discovery and Uniswap v3 data.",
+  "showcase_url": "https://ethglobal.com/showcase/latticemarket-1z20u",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

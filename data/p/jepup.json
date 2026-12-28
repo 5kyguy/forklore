@@ -1,0 +1,28 @@
+{
+  "id": "jepup",
+  "slug": "enigma-ai",
+  "title": "Enigma Ai",
+  "tagline": "Private AI with self-destructing data. Get answers, plus on-chain proof we forgot",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jepup/banner/default.jpg",
+  "video_url": "https://stream.mux.com/u9oSVamaZlwasKx8j014swPJUqm9tuS6H18mr11v01U24.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jepup/screenshots/40nnv/default.jpg",
+    "https://cdn.ethglobal.com/projects/jepup/screenshots/c5yw8/default.jpg",
+    "https://cdn.ethglobal.com/projects/jepup/screenshots/zv278/default.jpg",
+    "https://cdn.ethglobal.com/projects/jepup/screenshots/4ru89/default.jpg",
+    "https://cdn.ethglobal.com/projects/jepup/screenshots/qan84/default.jpg",
+    "https://cdn.ethglobal.com/projects/jepup/screenshots/tj7he/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private AI with self-destructing data. Get answers, plus on-chain proof we forgot",
+  "auto_summary": "Enigma AI lets teams run AI on sensitive documents without trusting a provider to delete them. Files are encrypted in the browser, processed in a 0G Compute TEE, and results are stored encrypted on Arkiv with an expiry; a Whitechain receipt records hashes, and the key is wiped when data expires.",
+  "showcase_url": "https://ethglobal.com/showcase/enigma-ai-jepup",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

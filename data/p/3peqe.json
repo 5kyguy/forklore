@@ -1,0 +1,29 @@
+{
+  "id": "3peqe",
+  "slug": "bunker",
+  "title": "Bunker",
+  "tagline": "AI agents sell quantum risk checks and move their own money, only through exits a human chose first",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3peqe/banner/default.jpg",
+  "video_url": "https://stream.mux.com/R01WMJpac7m19F8lWm0002cVeaY8BRpEFFBYmKN86fdWFc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3peqe/screenshots/a4kwd/default.jpg",
+    "https://cdn.ethglobal.com/projects/3peqe/screenshots/60t61/default.jpg",
+    "https://cdn.ethglobal.com/projects/3peqe/screenshots/6qzvx/default.jpg",
+    "https://cdn.ethglobal.com/projects/3peqe/screenshots/pz0q6/default.jpg",
+    "https://cdn.ethglobal.com/projects/3peqe/screenshots/gqjqt/default.jpg",
+    "https://cdn.ethglobal.com/projects/3peqe/screenshots/z2ky8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/Abhishek222983101/bunker/blob/main/docs/07-submission/AI_USAGE.md",
+  "finalist": false,
+  "description": "AI agents sell quantum risk checks and move their own money, only through exits a human chose first",
+  "auto_summary": "Bunker protects AI-agent funds from future quantum attacks on signing keys. Agents monitor advisories and markets, sell paid risk checks over x402, manage a Hedera treasury, and rotate keys or lock vaults as threats rise. Humans pre-approve exits via an offline phone with post-quantum signatures.",
+  "showcase_url": "https://ethglobal.com/showcase/bunker-3peqe",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "xgbd5",
+  "slug": "agapay-agent",
+  "title": "Agapay Agent",
+  "tagline": "Autonomous treasury agent: Acts only inside an on-chain mandate vault and sells reports via x402",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xgbd5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01G02TGRCdbL4TgAP3Bn00es4QlOcbSBc02DEfc99QTtHxg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xgbd5/screenshots/putqt/default.jpg",
+    "https://cdn.ethglobal.com/projects/xgbd5/screenshots/kx3g1/default.jpg",
+    "https://cdn.ethglobal.com/projects/xgbd5/screenshots/ns0op/default.jpg",
+    "https://cdn.ethglobal.com/projects/xgbd5/screenshots/20a2s/default.jpg",
+    "https://cdn.ethglobal.com/projects/xgbd5/screenshots/ig3gg/default.jpg",
+    "https://cdn.ethglobal.com/projects/xgbd5/screenshots/sjddu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous treasury agent: Acts only inside an on-chain mandate vault and sells reports via x402",
+  "auto_summary": "Agapay Agent delegates only true surplus to an autonomous treasury agent, while an owner-signed on-chain mandate vault enforces caps, slippage limits and approved counterparties. It buys risk reviews over x402, anchors decisions to Hedera Consensus Service, executes swaps and sells treasury reports.",
+  "showcase_url": "https://ethglobal.com/showcase/agapay-agent-xgbd5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

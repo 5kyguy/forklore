@@ -1,0 +1,28 @@
+{
+  "id": "gbz72",
+  "slug": "soter",
+  "title": "Soter",
+  "tagline": "Don't let your AI agent pay a stranger: Soter checks an ENS name's owner before every payment.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gbz72/banner/default.jpg",
+  "video_url": "https://stream.mux.com/rL8hd2GZaNmvIrHLiqxfEhTd4SDzBmiMgo500Lvk6aW8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gbz72/screenshots/5faxo/default.jpg",
+    "https://cdn.ethglobal.com/projects/gbz72/screenshots/vixth/default.jpg",
+    "https://cdn.ethglobal.com/projects/gbz72/screenshots/3bg74/default.jpg",
+    "https://cdn.ethglobal.com/projects/gbz72/screenshots/2di0k/default.jpg",
+    "https://cdn.ethglobal.com/projects/gbz72/screenshots/tu0a7/default.jpg",
+    "https://cdn.ethglobal.com/projects/gbz72/screenshots/fy8uh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Don't let your AI agent pay a stranger: Soter checks an ENS name's owner before every payment.",
+  "auto_summary": "Expired ENS names are often re-registered by new owners, so saved contacts and AI agents can keep paying a stranger. Soter pins each name's owner and ENSv2 version before an agent pays, rechecks before every payment, and refuses or asks on change; a Bloxchain account enforces the block on-chain.",
+  "showcase_url": "https://ethglobal.com/showcase/soter-gbz72",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "cwkfp",
+  "slug": "rally",
+  "title": "Rally",
+  "tagline": "Rally gets people off their phones and out the door, with others who want to do the same thing.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cwkfp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/n00u2NILUKsa2HjXSWviyUwAIxzeM6ftEjGUawBxVCoI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cwkfp/screenshots/wnpp9/default.jpg",
+    "https://cdn.ethglobal.com/projects/cwkfp/screenshots/9kx1f/default.jpg",
+    "https://cdn.ethglobal.com/projects/cwkfp/screenshots/ho9sq/default.jpg",
+    "https://cdn.ethglobal.com/projects/cwkfp/screenshots/980v2/default.jpg",
+    "https://cdn.ethglobal.com/projects/cwkfp/screenshots/b0bo8/default.jpg",
+    "https://cdn.ethglobal.com/projects/cwkfp/screenshots/7kcac/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Rally gets people off their phones and out the door, with others who want to do the same thing.",
+  "auto_summary": "Rally helps people get off their phones and meet others for real-world activities. A Next.js and TypeScript app uses 0G AI to match people by preferences, Arkiv to publish open plans without exposing personal details, and Privy for wallet sign-in, with optional RALLY token rewards.",
+  "showcase_url": "https://ethglobal.com/showcase/rally-cwkfp",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "s6tdd",
+  "slug": "flowfi",
+  "title": "Flowfi",
+  "tagline": "Pay-per-quote API: AI agents pay 0.01 USDC via x402 on Arc to get the best swap price",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/s6tdd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7CSVlzKlTKsQfmhCozqhXypZOAdGMfCrtvgTUlEC00YU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/s6tdd/screenshots/qhqbb/default.jpg",
+    "https://cdn.ethglobal.com/projects/s6tdd/screenshots/qphob/default.jpg",
+    "https://cdn.ethglobal.com/projects/s6tdd/screenshots/vr24w/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/s6tdd/p-s6tdd-web-a9affb9466157d4d",
+  "finalist": false,
+  "description": "Pay-per-quote API: AI agents pay 0.01 USDC via x402 on Arc to get the best swap price",
+  "auto_summary": "FlowFi is a pay-per-quote API that lets AI agents pay 0.01 USDC via x402 on Arc to receive the best swap quote across KyberSwap, De¹, Uniswap and LI.FI. Agents sign an EIP-3009 authorization, Circle's Facilitator settles it, and the quote is returned only after payment; no route means no charge.",
+  "showcase_url": "https://ethglobal.com/showcase/flowfi-s6tdd",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

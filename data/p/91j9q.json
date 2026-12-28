@@ -1,0 +1,28 @@
+{
+  "id": "91j9q",
+  "slug": "gpu4u",
+  "title": "GPU4U",
+  "tagline": "AI agent that finds suitable GPUs and makes secure, policy-controlled x402 payments on Hedera.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/91j9q/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QaEm023E59VGT4f9BYmtLQ3puNqfL9loCpVT01yAbJFL8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/91j9q/screenshots/wdwx9/default.jpg",
+    "https://cdn.ethglobal.com/projects/91j9q/screenshots/jm5fd/default.jpg",
+    "https://cdn.ethglobal.com/projects/91j9q/screenshots/12a21/default.jpg",
+    "https://cdn.ethglobal.com/projects/91j9q/screenshots/7vbj5/default.jpg",
+    "https://cdn.ethglobal.com/projects/91j9q/screenshots/y9fg5/default.jpg",
+    "https://cdn.ethglobal.com/projects/91j9q/screenshots/8ax4e/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agent that finds suitable GPUs and makes secure, policy-controlled x402 payments on Hedera.",
+  "auto_summary": "GPU4U lets users describe AI workloads in natural language so an agent can find suitable GPU offers, compare costs, and select the cheapest option. It then uses x402 payments on Hedera with spending policies, human approval above thresholds, and verifiable Hedera transaction records.",
+  "showcase_url": "https://ethglobal.com/showcase/gpu4u-91j9q",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

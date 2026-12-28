@@ -1,0 +1,25 @@
+{
+  "id": "0mfr8",
+  "slug": "held",
+  "title": "Held",
+  "tagline": "An AI agent that helps people with Complex PTSD keep essential bills paid when daily life gets hard.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0mfr8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/S502V3K7KoZrVt01e9sNdqsTFdWOdTmeo7QtntKzogvYs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0mfr8/screenshots/3etyx/default.jpg",
+    "https://cdn.ethglobal.com/projects/0mfr8/screenshots/yd5px/default.jpg",
+    "https://cdn.ethglobal.com/projects/0mfr8/screenshots/2929k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent that helps people with Complex PTSD keep essential bills paid when daily life gets hard.",
+  "auto_summary": "Held is an AI agent for people with Complex PTSD who struggle to pay bills during hard periods. Users set bills and spending limits; when they go quiet, Held gathers helper bids, funds jobs from a vault, and reimburses helpers after payment evidence is reviewed. Offline handoffs use lower caps.",
+  "showcase_url": "https://ethglobal.com/showcase/held-0mfr8",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

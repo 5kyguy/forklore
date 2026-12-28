@@ -1,0 +1,28 @@
+{
+  "id": "tpf0k",
+  "slug": "private-pq-messaging",
+  "title": "Private PQ Messaging",
+  "tagline": "Post-quantum private messaging on Ethereum: Kyber512 + ZK proofs, sender and recipient hidden.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tpf0k/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mTPSoqbT02etkRuM4nIKuC1yQ01aDRWyDrLl2kmngEsac.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tpf0k/screenshots/64usz/default.jpg",
+    "https://cdn.ethglobal.com/projects/tpf0k/screenshots/m4r6n/default.jpg",
+    "https://cdn.ethglobal.com/projects/tpf0k/screenshots/yhj70/default.jpg",
+    "https://cdn.ethglobal.com/projects/tpf0k/screenshots/cyf8d/default.jpg",
+    "https://cdn.ethglobal.com/projects/tpf0k/screenshots/b5vi1/default.jpg",
+    "https://cdn.ethglobal.com/projects/tpf0k/screenshots/ha8xs/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Post-quantum private messaging on Ethereum: Kyber512 + ZK proofs, sender and recipient hidden.",
+  "auto_summary": "Private PQ Messaging enables post-quantum encrypted messaging on Ethereum: messages are public on-chain, but only participants can read them and the chain hides who is talking. It uses Kyber512 and Groth16 proofs, storing bulky keys on Arkiv and hashes on Ethereum to cut gas 83-88%.",
+  "showcase_url": "https://ethglobal.com/showcase/private-pq-messaging-tpf0k",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

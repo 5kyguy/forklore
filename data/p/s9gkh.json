@@ -1,0 +1,28 @@
+{
+  "id": "s9gkh",
+  "slug": "omen",
+  "title": "OMEN",
+  "tagline": "A multiplayer Web3 world with playable lessons, a Mumbai venue and human-verified predictions.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/s9gkh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XAt801Rt8pjOZmWH00NYXojRMFxPuVcQETMytBKLrxUA00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/s9gkh/screenshots/3cmej/default.jpg",
+    "https://cdn.ethglobal.com/projects/s9gkh/screenshots/s00hq/default.jpg",
+    "https://cdn.ethglobal.com/projects/s9gkh/screenshots/zrp5e/default.jpg",
+    "https://cdn.ethglobal.com/projects/s9gkh/screenshots/61cee/default.jpg",
+    "https://cdn.ethglobal.com/projects/s9gkh/screenshots/cei4j/default.jpg",
+    "https://cdn.ethglobal.com/projects/s9gkh/screenshots/nkx00/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A multiplayer Web3 world with playable lessons, a Mumbai venue and human-verified predictions.",
+  "auto_summary": "OMEN is a multiplayer Web3 world that teaches wallets, signatures and payments through a playable courier story and a Mumbai-inspired venue. Players use World ID to make free-point Bounty Royale predictions, while ChaiPay adds Whitechain testnet payments and Arkiv receipt storage.",
+  "showcase_url": "https://ethglobal.com/showcase/omen-s9gkh",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

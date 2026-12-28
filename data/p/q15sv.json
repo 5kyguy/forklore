@@ -1,0 +1,27 @@
+{
+  "id": "q15sv",
+  "slug": "hook-radar",
+  "title": "Hook Radar",
+  "tagline": "An ENS name for every Uniswap v4 hook that tells your AI agent if the hook pays what it quotes.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/q15sv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/esbp4FKwp5h6LEM6beLgda4AoTW01pdIuzbFdJ01ePbGs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/q15sv/screenshots/35ukn/default.jpg",
+    "https://cdn.ethglobal.com/projects/q15sv/screenshots/eti6e/default.jpg",
+    "https://cdn.ethglobal.com/projects/q15sv/screenshots/f522s/default.jpg",
+    "https://cdn.ethglobal.com/projects/q15sv/screenshots/1hi8u/default.jpg",
+    "https://cdn.ethglobal.com/projects/q15sv/screenshots/zg8mo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An ENS name for every Uniswap v4 hook that tells your AI agent if the hook pays what it quotes.",
+  "auto_summary": "Uniswap v4 hooks can quote one price and pay another, hiding skims from swap events. Hook Radar's router re-quotes each swap via V4Quoter, compares actual settlement, and records or reverts shortfalls. ENS names expose each hook's status to AI agents via an MCP server before routing.",
+  "showcase_url": "https://ethglobal.com/showcase/hook-radar-q15sv",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

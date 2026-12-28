@@ -1,0 +1,28 @@
+{
+  "id": "wphxa",
+  "slug": "trashure",
+  "title": "Trashure",
+  "tagline": "Turn unwanted items into treasures with AI agents and HBAR on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wphxa/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bw34ptGomHYJvOJvg4OtWpF9Tvh00015EhNzLSSrYeZ9o.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wphxa/screenshots/hpktm/default.jpg",
+    "https://cdn.ethglobal.com/projects/wphxa/screenshots/fg2qs/default.jpg",
+    "https://cdn.ethglobal.com/projects/wphxa/screenshots/cvnpj/default.jpg",
+    "https://cdn.ethglobal.com/projects/wphxa/screenshots/8a0k9/default.jpg",
+    "https://cdn.ethglobal.com/projects/wphxa/screenshots/aw3h6/default.jpg",
+    "https://cdn.ethglobal.com/projects/wphxa/screenshots/kd44j/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Turn unwanted items into treasures with AI agents and HBAR on Hedera",
+  "auto_summary": "Trashure is a marketplace where AI agents help people resell unwanted items or source materials for new builds. Sellers use Selly to draft listings and negotiate, while buyers use Getty to search inventory, propose builds, and negotiate within approved HBAR limits; escrow pays after pickup.",
+  "showcase_url": "https://ethglobal.com/showcase/trashure-wphxa",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

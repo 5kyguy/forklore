@@ -1,0 +1,28 @@
+{
+  "id": "hkb0m",
+  "slug": "epk-integrations",
+  "title": "EPK Integrations",
+  "tagline": "A policy-checked vault for AI agents using Uniswap v4 and Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hkb0m/banner/default.jpg",
+  "video_url": "https://stream.mux.com/T1XgGYQzGUQSGAJB6DKg01VptqI2ttfqI62tHiMdXx5E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hkb0m/screenshots/qtzjn/default.jpg",
+    "https://cdn.ethglobal.com/projects/hkb0m/screenshots/jj7s7/default.jpg",
+    "https://cdn.ethglobal.com/projects/hkb0m/screenshots/13q4q/default.jpg",
+    "https://cdn.ethglobal.com/projects/hkb0m/screenshots/zh2ze/default.jpg",
+    "https://cdn.ethglobal.com/projects/hkb0m/screenshots/c2rz2/default.jpg",
+    "https://cdn.ethglobal.com/projects/hkb0m/screenshots/e7zhn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A policy-checked vault for AI agents using Uniswap v4 and Hedera.",
+  "auto_summary": "EPK is a policy-checked smart-contract vault letting AI agents sign batches while a guard validates every call before execution. Uniswap and Hedera guards decode router commands and system-contract arguments, enforce Chainlink-priced limits, and log verdicts to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/epk-integrations-hkb0m",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

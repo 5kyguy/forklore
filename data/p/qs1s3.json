@@ -1,0 +1,26 @@
+{
+  "id": "qs1s3",
+  "slug": "warden-agent",
+  "title": "Warden Agent",
+  "tagline": "An AI treasury agent on Hedera whose every move passes on-chain guardrails; every refusal is public.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qs1s3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/2cffGgY02yGYVQ9aLF01MHwHbu7CbfhNPOUkgvaO9mNJM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qs1s3/screenshots/hvkgh/default.jpg",
+    "https://cdn.ethglobal.com/projects/qs1s3/screenshots/2kxcx/default.jpg",
+    "https://cdn.ethglobal.com/projects/qs1s3/screenshots/kxnxa/default.jpg",
+    "https://cdn.ethglobal.com/projects/qs1s3/screenshots/yppkh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI treasury agent on Hedera whose every move passes on-chain guardrails; every refusal is public.",
+  "auto_summary": "AI agents are hard to trust with funds because off-chain safety checks can be bypassed. Warden Agent lets an AI manage an HBAR/USD treasury on Hedera, but its key can only propose trades to an on-chain vault enforcing limits, approvals, cooldowns and a kill switch, logging every refusal publicly.",
+  "showcase_url": "https://ethglobal.com/showcase/warden-agent-qs1s3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

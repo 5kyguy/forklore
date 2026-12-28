@@ -1,0 +1,29 @@
+{
+  "id": "dsnjz",
+  "slug": "veylor",
+  "title": "Veylor",
+  "tagline": "Veylor is a Shielded wallet which supports Shielded USD and Zec with a built in Atomic bridge",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dsnjz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5zwil6ejeZUSD01bDirfzsInCB8lr101w8nSYVcJXPeKE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dsnjz/screenshots/vwcu1/default.jpg",
+    "https://cdn.ethglobal.com/projects/dsnjz/screenshots/a17sb/default.jpg",
+    "https://cdn.ethglobal.com/projects/dsnjz/screenshots/wj9i5/default.jpg",
+    "https://cdn.ethglobal.com/projects/dsnjz/screenshots/vdgu6/default.jpg",
+    "https://cdn.ethglobal.com/projects/dsnjz/screenshots/ogkrq/default.jpg",
+    "https://cdn.ethglobal.com/projects/dsnjz/screenshots/k1yjz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/ChinmayGopal931/veylor/compare/eb465f3dd9d9...feature/anon-rpc",
+  "finalist": false,
+  "description": "Veylor is a Shielded wallet which supports Shielded USD and Zec with a built in Atomic bridge",
+  "auto_summary": "Veylor is a non-custodial shielded wallet for Railgun USD and Zcash ZEC, with a trustless atomic bridge that splits each swap key between user and market maker. Hackathon work adds relayerless claims via EIP-8141 frames and default Anon-RPC Ethereum reads over Tor or Nox on Android.",
+  "showcase_url": "https://ethglobal.com/showcase/veylor-dsnjz",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

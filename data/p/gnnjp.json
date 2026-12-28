@@ -1,0 +1,25 @@
+{
+  "id": "gnnjp",
+  "slug": "no-cap",
+  "title": "No Cap",
+  "tagline": "NoCap turns real revenue into reputation that can't be faked.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gnnjp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/021WFe18dY102NcRjvFNOIU02VMaLjWZmlrR1d01N9XFfKc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gnnjp/screenshots/0htmh/default.jpg",
+    "https://cdn.ethglobal.com/projects/gnnjp/screenshots/ju2uc/default.jpg",
+    "https://cdn.ethglobal.com/projects/gnnjp/screenshots/o83xe/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "NoCap turns real revenue into reputation that can't be faked.",
+  "auto_summary": "AI agents are hired and funded on revenue and reviews, but owners can fake both with fresh wallets. NoCap uses refund-by-default escrow, encrypted delivery checks and an auditor that traces buyer funds, then publishes a re-runnable revenue statement to ENS and weights ERC-8004 feedback.",
+  "showcase_url": "https://ethglobal.com/showcase/no-cap-gnnjp",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

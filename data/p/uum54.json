@@ -1,0 +1,28 @@
+{
+  "id": "uum54",
+  "slug": "agent-investor",
+  "title": "Agent Investor",
+  "tagline": "An AI investor agent that funds AI agents' compute on Hedera and is repaid from their revenue.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uum54/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wyI9C00SLKfJI1QycptcR00Lmq5BnKr2dvSQqQNNaKvzI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uum54/screenshots/jbbvh/default.jpg",
+    "https://cdn.ethglobal.com/projects/uum54/screenshots/n842e/default.jpg",
+    "https://cdn.ethglobal.com/projects/uum54/screenshots/obxnp/default.jpg",
+    "https://cdn.ethglobal.com/projects/uum54/screenshots/e2q3y/default.jpg",
+    "https://cdn.ethglobal.com/projects/uum54/screenshots/brzdi/default.jpg",
+    "https://cdn.ethglobal.com/projects/uum54/screenshots/0v5g7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI investor agent that funds AI agents' compute on Hedera and is repaid from their revenue.",
+  "auto_summary": "AI agents can earn per request but cannot borrow without credit history, collateral, or trusted revenue. Agent Investor lends via revenue-based financing: workers log x402 sales to Hedera, an auditor verifies them against tUSDC transfers, and a RevenueSplit contract repays from customer payments.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-investor-uum54",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

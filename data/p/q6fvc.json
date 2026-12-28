@@ -1,0 +1,25 @@
+{
+  "id": "q6fvc",
+  "slug": "autonex",
+  "title": "AutoNex",
+  "tagline": "3D multi-agent engineering floor powered by 0G compute, Arkiv DB-Chain, and Ethereum Swarm.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/q6fvc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zsNJDKX1YLfZR5GeaHqNom6H1HoB9x9sWIf55bAOqpA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/q6fvc/screenshots/1r03p/default.jpg",
+    "https://cdn.ethglobal.com/projects/q6fvc/screenshots/17vak/default.jpg",
+    "https://cdn.ethglobal.com/projects/q6fvc/screenshots/ithog/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "3D multi-agent engineering floor powered by 0G compute, Arkiv DB-Chain, and Ethereum Swarm.",
+  "auto_summary": "AutoNex turns multi-agent software engineering into an observable 3D office floor, making task DAGs, swarm consensus, and rate-limit pauses visible. Runs and audits are anchored on Arkiv, code deliverables stored on Ethereum Swarm, and inference routed through 0G Private Compute.",
+  "showcase_url": "https://ethglobal.com/showcase/autonex-q6fvc",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "no9t7",
+  "slug": "leashed-agents",
+  "title": "Leashed Agents",
+  "tagline": "On-chain guardrails for AI trading agents, with every trade's reasoning logged and verifiable.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/no9t7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/GrMkeJe8sBKhmNfO64VpLujO02keI3fi2NJI00J01Ym938.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/no9t7/screenshots/yynvv/default.jpg",
+    "https://cdn.ethglobal.com/projects/no9t7/screenshots/idy51/default.jpg",
+    "https://cdn.ethglobal.com/projects/no9t7/screenshots/rq1tp/default.jpg",
+    "https://cdn.ethglobal.com/projects/no9t7/screenshots/j7wav/default.jpg",
+    "https://cdn.ethglobal.com/projects/no9t7/screenshots/nb6w7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "On-chain guardrails for AI trading agents, with every trade's reasoning logged and verifiable.",
+  "auto_summary": "Leashed Agents puts AI trading limits on-chain: a Uniswap v4 hook enforces vault spending caps, allowed pools, price impact, expiry and co-signing, so compromised agents cannot bypass rules. Each trade's reasoning is logged to Hedera first and hashed on-chain for verification. Anyone can verify.",
+  "showcase_url": "https://ethglobal.com/showcase/leashed-agents-no9t7",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

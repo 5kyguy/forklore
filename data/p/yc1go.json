@@ -1,0 +1,28 @@
+{
+  "id": "yc1go",
+  "slug": "hexfence",
+  "title": "HexFence",
+  "tagline": "Your Safe refuses to pay a lookalike of a supplier you approved. Open evidence on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/yc1go/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QQj6nW102t9fl02xmzmY01wSFZ6e1sb2MRsKGTrD6kSasI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/yc1go/screenshots/8gj4e/default.jpg",
+    "https://cdn.ethglobal.com/projects/yc1go/screenshots/eig7f/default.jpg",
+    "https://cdn.ethglobal.com/projects/yc1go/screenshots/3i39u/default.jpg",
+    "https://cdn.ethglobal.com/projects/yc1go/screenshots/v3trd/default.jpg",
+    "https://cdn.ethglobal.com/projects/yc1go/screenshots/zrino/default.jpg",
+    "https://cdn.ethglobal.com/projects/yc1go/screenshots/muc0m/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your Safe refuses to pay a lookalike of a supplier you approved. Open evidence on Arkiv.",
+  "auto_summary": "HexFence protects Safe wallets from address-poisoning and deceptive signing. A non-upgradeable Safe guard reverts payments to lookalikes of approved payees, while Arkiv stores suspected mainnet evidence and a browser extension checks site files and wallet requests before signing.",
+  "showcase_url": "https://ethglobal.com/showcase/hexfence-yc1go",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "qe0c5",
+  "slug": "taint-zero",
+  "title": "Taint Zero",
+  "tagline": "Bank-freeze insurance for P2P crypto sellers, sold per trade by Insurer Agents with pools on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qe0c5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Hqmi02600U00RIHpY2euDxmkjfen956E7fqpqmts2YWWCQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qe0c5/screenshots/6ggw7/default.jpg",
+    "https://cdn.ethglobal.com/projects/qe0c5/screenshots/nmtzb/default.jpg",
+    "https://cdn.ethglobal.com/projects/qe0c5/screenshots/0fghi/default.jpg",
+    "https://cdn.ethglobal.com/projects/qe0c5/screenshots/qfeq4/default.jpg",
+    "https://cdn.ethglobal.com/projects/qe0c5/screenshots/7n8t4/default.jpg",
+    "https://cdn.ethglobal.com/projects/qe0c5/screenshots/a4x1y/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Bank-freeze insurance for P2P crypto sellers, sold per trade by Insurer Agents with pools on Hedera",
+  "auto_summary": "Taint Zero insures a single P2P crypto trade against bank freezes caused by stolen buyer funds. Buyers prove bank facts via Reclaim zkTLS, AI insurer agents quote from USDC pools on Hedera, and escrow plus policy contracts pay verified freeze claims. Payouts are capped by cover and pool limits.",
+  "showcase_url": "https://ethglobal.com/showcase/taint-zero-qe0c5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

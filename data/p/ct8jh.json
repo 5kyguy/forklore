@@ -1,0 +1,28 @@
+{
+  "id": "ct8jh",
+  "slug": "overdraft",
+  "title": "Overdraft",
+  "tagline": "Credit lines for AI agents, repaid automatically from their x402 income on Hedera.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ct8jh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lKzMqQ3FiIrN01Aaxu1GwLFufMiTZckFAcwRVHYDmiew.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ct8jh/screenshots/y0qsd/default.jpg",
+    "https://cdn.ethglobal.com/projects/ct8jh/screenshots/6hh3n/default.jpg",
+    "https://cdn.ethglobal.com/projects/ct8jh/screenshots/1q9nc/default.jpg",
+    "https://cdn.ethglobal.com/projects/ct8jh/screenshots/poddm/default.jpg",
+    "https://cdn.ethglobal.com/projects/ct8jh/screenshots/1voms/default.jpg",
+    "https://cdn.ethglobal.com/projects/ct8jh/screenshots/aea1v/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Credit lines for AI agents, repaid automatically from their x402 income on Hedera.",
+  "auto_summary": "AI agents often pay for compute before customers pay them, so profitable agents can run out of budget during busy periods. Overdraft gives agents credit lines repaid automatically from x402 income on Hedera, with loans restricted to 0G compute, ERC-8004 IDs as collateral, and Arkiv credit records.",
+  "showcase_url": "https://ethglobal.com/showcase/overdraft-ct8jh",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "jaqjj",
+  "slug": "mats",
+  "title": "MATS",
+  "tagline": "Chat once, trade forever: AI Traders run your strategy 24/7 inside deterministic risk limits",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jaqjj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/1KMi15HuMwbamASU4o00YLkNlsesCrBkeUdNiGnH0100Sc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jaqjj/screenshots/pt9z8/default.jpg",
+    "https://cdn.ethglobal.com/projects/jaqjj/screenshots/ggumj/default.jpg",
+    "https://cdn.ethglobal.com/projects/jaqjj/screenshots/mp7st/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Lisbon 2026",
+      "placement": "Winner ARUS",
+      "title": "Market Agent Guardrailed DeFi agent with ENSv2 identity — trades SaucerSwap V2 & Uniswap v3, audited on HCS. Agentic Markets Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Chat once, trade forever: AI Traders run your strategy 24/7 inside deterministic risk limits",
+  "auto_summary": "MATS turns a plain-language trading strategy into an autonomous agent that trades a user's own exchange account or wallet. The model only proposes typed order intents; a deterministic risk layer enforces user-set limits, simulates, and executes, while keys stay outside the model.",
+  "showcase_url": "https://ethglobal.com/showcase/mats-jaqjj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

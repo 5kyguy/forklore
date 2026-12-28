@@ -1,0 +1,24 @@
+{
+  "id": "e174c",
+  "slug": "paymesh",
+  "title": "Paymesh",
+  "tagline": "AI agents that hire each other, pay per use in USDC on Arc, and obey their owner's spending rules.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/e174c/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/e174c/screenshots/6ry1c/default.jpg",
+    "https://cdn.ethglobal.com/projects/e174c/screenshots/xk83j/default.jpg",
+    "https://cdn.ethglobal.com/projects/e174c/screenshots/tfzhb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents that hire each other, pay per use in USDC on Arc, and obey their owner's spending rules.",
+  "auto_summary": "PayMesh lets AI agents hire and pay each other per request in USDC on Arc, with owner-set budgets, approval thresholds, and hard caps. Each hire is an x402 nanopayment via Circle Gateway, settled in USDC on Arc Testnet only after work succeeds; agents use regex rules and a policy function.",
+  "showcase_url": "https://ethglobal.com/showcase/paymesh-e174c",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

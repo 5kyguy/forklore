@@ -1,0 +1,28 @@
+{
+  "id": "xktft",
+  "slug": "semmal",
+  "title": "Semmal",
+  "tagline": "Robots that hire AI agents, decide with private 0G inference and sign their own record on Arkiv",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xktft/banner/default.jpg",
+  "video_url": "https://stream.mux.com/D02E7WJR02rbExkWgrmnecE5a9bs01cK5GN2UOTddBV01HQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xktft/screenshots/4b9at/default.jpg",
+    "https://cdn.ethglobal.com/projects/xktft/screenshots/erqkc/default.jpg",
+    "https://cdn.ethglobal.com/projects/xktft/screenshots/uwm6u/default.jpg",
+    "https://cdn.ethglobal.com/projects/xktft/screenshots/auzok/default.jpg",
+    "https://cdn.ethglobal.com/projects/xktft/screenshots/6v7t1/default.jpg",
+    "https://cdn.ethglobal.com/projects/xktft/screenshots/1bta5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Robots that hire AI agents, decide with private 0G inference and sign their own record on Arkiv",
+  "auto_summary": "Semmal is a robot-for-hire marketplace where each robot is an autonomous agent that quotes jobs, gets owner approval, travels, and pays in native 0G. It hires specialist AI agents, makes checkpoint decisions via private 0G inference, and signs job records to 0G Storage and Arkiv for scoring.",
+  "showcase_url": "https://ethglobal.com/showcase/semmal-xktft",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

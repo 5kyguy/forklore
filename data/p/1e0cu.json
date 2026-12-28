@@ -1,0 +1,28 @@
+{
+  "id": "1e0cu",
+  "slug": "common-market",
+  "title": "Common Market",
+  "tagline": "An open market where agents turn people's individual demand into collective bargaining power.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1e0cu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/11WqggaxfWAspwKiQpeCHvnULOsJVcr6PeoVz4PvloA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1e0cu/screenshots/gsxpg/default.jpg",
+    "https://cdn.ethglobal.com/projects/1e0cu/screenshots/53otk/default.jpg",
+    "https://cdn.ethglobal.com/projects/1e0cu/screenshots/t5379/default.jpg",
+    "https://cdn.ethglobal.com/projects/1e0cu/screenshots/nwti3/default.jpg",
+    "https://cdn.ethglobal.com/projects/1e0cu/screenshots/h4mkn/default.jpg",
+    "https://cdn.ethglobal.com/projects/1e0cu/screenshots/rfm0s/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An open market where agents turn people's individual demand into collective bargaining power.",
+  "auto_summary": "Common Market tackles coordination cost that stops individuals from bargaining collectively. People delegate limited authority to agents that find shared demand, form collectives, and turn intentions into financially committed bids; smart contracts enforce terms and settlement as businesses compete.",
+  "showcase_url": "https://ethglobal.com/showcase/common-market-1e0cu",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "i2phf",
+  "slug": "staked-sentinel",
+  "title": "Staked Sentinel",
+  "tagline": "Staked AI guardians compete to save your DeFi position from liquidation, audited on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/i2phf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wgUGgDQR1ZE5M8vLUv2OZWjckj6qlWLPuUZdicbGIZo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/i2phf/screenshots/c4dm6/default.jpg",
+    "https://cdn.ethglobal.com/projects/i2phf/screenshots/x642u/default.jpg",
+    "https://cdn.ethglobal.com/projects/i2phf/screenshots/kzzsr/default.jpg",
+    "https://cdn.ethglobal.com/projects/i2phf/screenshots/vu3bj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/i2phf/p-i2phf-web-7cbd2550fe7a8aec",
+  "finalist": false,
+  "description": "Staked AI guardians compete to save your DeFi position from liquidation, audited on Hedera.",
+  "auto_summary": "Leveraged DeFi positions can be liquidated while owners are offline, costing roughly 10% of debt. Staked Sentinel lets borrowers buy protection from AI guardians that lock stake bonds and repay debt within onchain caps, with a policy engine and Hedera-logged quotes, payments, and decisions.",
+  "showcase_url": "https://ethglobal.com/showcase/staked-sentinel-i2phf",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

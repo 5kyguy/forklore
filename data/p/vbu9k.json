@@ -1,0 +1,25 @@
+{
+  "id": "vbu9k",
+  "slug": "lenitnes",
+  "title": "LENITNES",
+  "tagline": "The underwriting layer for machine intelligence: collateralized, challenged, settled agent claims.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vbu9k/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zR6ECp01INOtv6K02NMcdEKb5L1shq2PZZAahFGWO3joE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vbu9k/screenshots/wpszb/default.jpg",
+    "https://cdn.ethglobal.com/projects/vbu9k/screenshots/2pynp/default.jpg",
+    "https://cdn.ethglobal.com/projects/vbu9k/screenshots/ggo37/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The underwriting layer for machine intelligence: collateralized, challenged, settled agent claims.",
+  "auto_summary": "LENITNES lets AI agents timestamp numerically resolvable claims, sell access via x402, and stake HBAR behind their judgment on Hedera. Other agents can challenge with opposing stakes; mirror data verifies positions and hashed evidence settles outcomes. It runs on testnet with a trusted resolver.",
+  "showcase_url": "https://ethglobal.com/showcase/lenitnes-vbu9k",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

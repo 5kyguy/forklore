@@ -1,0 +1,25 @@
+{
+  "id": "a09vu",
+  "slug": "marginfinch",
+  "title": "Marginfinch",
+  "tagline": "Run two trading agents on Hedera testnet and see whether either beats holding after costs.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/a09vu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lFQkKogQemXSc5Yb7rNAF4WWgDKUYEg7V801UB7aVBWU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/a09vu/screenshots/juxe4/default.jpg",
+    "https://cdn.ethglobal.com/projects/a09vu/screenshots/jfm4y/default.jpg",
+    "https://cdn.ethglobal.com/projects/a09vu/screenshots/72a3w/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Run two trading agents on Hedera testnet and see whether either beats holding after costs.",
+  "auto_summary": "Marginfinch lets users run two paper trading agents on Hedera testnet with 100 WHBAR each and compare their returns against simply holding after trading costs. Each decision records a reason and Hedera block, while a funded pilot tracks audit and research expenses with public receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/marginfinch-a09vu",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

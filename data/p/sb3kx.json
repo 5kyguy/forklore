@@ -1,0 +1,25 @@
+{
+  "id": "sb3kx",
+  "slug": "satgaurd",
+  "title": "satgaurd",
+  "tagline": "AI agent policy enforcer on Bitcoin — every rejection is a cryptographic receipt on Tachi EVM.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sb3kx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ri3vSk602fZlVKTfhkBS3JJG1X02w02JQZh39rq7ePYaUU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sb3kx/screenshots/bem9m/default.jpg",
+    "https://cdn.ethglobal.com/projects/sb3kx/screenshots/nrnd6/default.jpg",
+    "https://cdn.ethglobal.com/projects/sb3kx/screenshots/yren6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agent policy enforcer on Bitcoin — every rejection is a cryptographic receipt on Tachi EVM.",
+  "auto_summary": "SatGuard is an on-chain policy enforcer between an autonomous AI agent and a Tachi EVM on Bitcoin Signet, requiring every transaction to pass through GuardedAgent.sol. It enforces an allowlist, blocked selectors, and a session budget; execute() never reverts, so violations emit on-chain receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/satgaurd-sb3kx",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

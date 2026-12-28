@@ -1,0 +1,28 @@
+{
+  "id": "6zfev",
+  "slug": "bestex",
+  "title": "BESTEX",
+  "tagline": " Autonomous agents compete to execute DeFi swaps. BestEx verifies execution ",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6zfev/banner/default.jpg",
+  "video_url": "https://stream.mux.com/aiyuSR00002vZQf3owv00FyXE4sKZSRD014cYdUBduRayB00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6zfev/screenshots/7ag9c/default.jpg",
+    "https://cdn.ethglobal.com/projects/6zfev/screenshots/b1gac/default.jpg",
+    "https://cdn.ethglobal.com/projects/6zfev/screenshots/hwgge/default.jpg",
+    "https://cdn.ethglobal.com/projects/6zfev/screenshots/6mabp/default.jpg",
+    "https://cdn.ethglobal.com/projects/6zfev/screenshots/eqx1p/default.jpg",
+    "https://cdn.ethglobal.com/projects/6zfev/screenshots/ufgg5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous agents compete to execute DeFi swaps. BestEx verifies execution",
+  "auto_summary": "BestEx is an autonomous marketplace for DeFi swaps: buyers submit requests and independent agents bid in a reverse auction to execute them. A deterministic score selects the winner, which swaps via Uniswap v4 on Unichain Sepolia; after verification, its fee is paid in USDC through x402 on Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/bestex-6zfev",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

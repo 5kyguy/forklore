@@ -1,0 +1,28 @@
+{
+  "id": "p4ye8",
+  "slug": "vertigo",
+  "title": "Vertigo",
+  "tagline": "Vertigo is prediction markets for every squad. Any group of friends, community gets its own market.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p4ye8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DyHeMzZV00A01bs1NZfEMN301oL2bANzIfinTNVBYM4L24.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p4ye8/screenshots/i4zjd/default.jpg",
+    "https://cdn.ethglobal.com/projects/p4ye8/screenshots/rbm2r/default.jpg",
+    "https://cdn.ethglobal.com/projects/p4ye8/screenshots/g7wwz/default.jpg",
+    "https://cdn.ethglobal.com/projects/p4ye8/screenshots/3ffmq/default.jpg",
+    "https://cdn.ethglobal.com/projects/p4ye8/screenshots/2msn4/default.jpg",
+    "https://cdn.ethglobal.com/projects/p4ye8/screenshots/mqd3m/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Vertigo is prediction markets for every squad. Any group of friends, community gets its own market.",
+  "auto_summary": "Vertigo lets friend groups and communities run onchain prediction markets over up to eight events, with single-event and three-leg parlay positions. A per-squad LOPMM engine prices trades across LMSR books, checks traders with World ID, and routes buys and sells via 1inch Aqua or a Uniswap v4 hook.",
+  "showcase_url": "https://ethglobal.com/showcase/vertigo-p4ye8",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

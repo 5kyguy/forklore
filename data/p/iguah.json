@@ -1,0 +1,25 @@
+{
+  "id": "iguah",
+  "slug": "scoped",
+  "title": "Scoped",
+  "tagline": "Let agents act on sensitive work without exposing the data or handing over control.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/iguah/banner/default.jpg",
+  "video_url": "https://stream.mux.com/joCgkfS02fvAyAWZhwZV3MX2kxlCGMnPE98c58mCksDI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/iguah/screenshots/x9v9c/default.jpg",
+    "https://cdn.ethglobal.com/projects/iguah/screenshots/hoh4h/default.jpg",
+    "https://cdn.ethglobal.com/projects/iguah/screenshots/jsrp7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Let agents act on sensitive work without exposing the data or handing over control.",
+  "auto_summary": "Scoped lets businesses delegate work to agents without exposing records or granting broad authority. Zero-knowledge proofs and a Solidity contract let an agent verify an invoice advance fits an 80% cap and close one scoped action; the business can revoke or replace it without restarting the deal.",
+  "showcase_url": "https://ethglobal.com/showcase/scoped-iguah",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "erzub",
+  "slug": "khata",
+  "title": "Khata",
+  "tagline": "Invoice financing for small Indian suppliers. A contract checks the e-invoice QR, investors pay USDT",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/erzub/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BLfOpXy4WYwjkHd3wuMBU6hGJf00wABU5KHYmGc7MhC8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/erzub/screenshots/hi75a/default.jpg",
+    "https://cdn.ethglobal.com/projects/erzub/screenshots/qj3xp/default.jpg",
+    "https://cdn.ethglobal.com/projects/erzub/screenshots/540yt/default.jpg",
+    "https://cdn.ethglobal.com/projects/erzub/screenshots/yghij/default.jpg",
+    "https://cdn.ethglobal.com/projects/erzub/screenshots/4xr43/default.jpg",
+    "https://cdn.ethglobal.com/projects/erzub/screenshots/cvic4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Invoice financing for small Indian suppliers. A contract checks the e-invoice QR, investors pay USDT",
+  "auto_summary": "Khata lets investors advance USDT to small Indian suppliers against e-invoices. A Whitechain contract verifies the invoice QR's RSA signature, binds each invoice to one nullifier to prevent double financing, and issues a credential-gated ERC-20 note while paying the supplier in the same transaction.",
+  "showcase_url": "https://ethglobal.com/showcase/khata-erzub",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "6osau",
+  "slug": "clausecover",
+  "title": "ClauseCover",
+  "tagline": "Parametric DeFi cover from plain-English rules on Hedera, ENSv2, and Uniswap v4.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6osau/banner/default.jpg",
+  "video_url": "https://stream.mux.com/uqWheh02rcILZoMG7CGCaeFVp02q3L57dCUKWCyqNU3eM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6osau/screenshots/z1o70/default.jpg",
+    "https://cdn.ethglobal.com/projects/6osau/screenshots/tft7c/default.jpg",
+    "https://cdn.ethglobal.com/projects/6osau/screenshots/j8jdg/default.jpg",
+    "https://cdn.ethglobal.com/projects/6osau/screenshots/hhvn6/default.jpg",
+    "https://cdn.ethglobal.com/projects/6osau/screenshots/9tiuy/default.jpg",
+    "https://cdn.ethglobal.com/projects/6osau/screenshots/k11dy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal New York 2026",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Parametric DeFi cover from plain-English rules on Hedera, ENSv2, and Uniswap v4.",
+  "auto_summary": "ClauseCover is a parametric DeFi protection market for risks without standard price feeds, like DAO votes or depegs. Users write plain-English trigger rules; AI desks price them, a 2-of-3 tribunal settles claims on Hedera, and ENSv2 and Uniswap v4 hooks record policy state and hedge exposure.",
+  "showcase_url": "https://ethglobal.com/showcase/clausecover-6osau",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

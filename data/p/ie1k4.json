@@ -1,0 +1,25 @@
+{
+  "id": "ie1k4",
+  "slug": "osiris",
+  "title": "Osiris",
+  "tagline": "an AI trading bot's treasury, sealed on-chain, with rules published on ENS..",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ie1k4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/gKaw5onOXEKg02bFQWM23VR02YcbBxrALDys6ReQW7NP8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ie1k4/screenshots/aohyo/default.jpg",
+    "https://cdn.ethglobal.com/projects/ie1k4/screenshots/0vh63/default.jpg",
+    "https://cdn.ethglobal.com/projects/ie1k4/screenshots/k79q5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "an AI trading bot's treasury, sealed on-chain, with rules published on ENS..",
+  "auto_summary": "Osiris protects an AI trading bot's funds by keeping the wallet key away from the bot. A human-owned Bloxchain vault only permits Uniswap swaps, with limits and the active vault address published on ENS; if compromised, the owner retires the vault and migrates funds to a fresh one.",
+  "showcase_url": "https://ethglobal.com/showcase/osiris-ie1k4",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

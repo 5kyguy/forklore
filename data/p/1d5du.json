@@ -1,0 +1,27 @@
+{
+  "id": "1d5du",
+  "slug": "pusdc",
+  "title": "pUSDC",
+  "tagline": " A seatbelt for your stablecoins: big pUSDC sends are delayed and cancellable by your backup.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1d5du/banner/default.jpg",
+  "video_url": "https://stream.mux.com/c8dGtXPQwYBPZATPHdJhXGxdAZFCjwO00J9ArfvfFTzg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1d5du/screenshots/8jas3/default.jpg",
+    "https://cdn.ethglobal.com/projects/1d5du/screenshots/hteqp/default.jpg",
+    "https://cdn.ethglobal.com/projects/1d5du/screenshots/47y71/default.jpg",
+    "https://cdn.ethglobal.com/projects/1d5du/screenshots/dho10/default.jpg",
+    "https://cdn.ethglobal.com/projects/1d5du/screenshots/py7xr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A seatbelt for your stablecoins: big pUSDC sends are delayed and cancellable by your backup.",
+  "auto_summary": "pUSDC wraps ERC-20 tokens 1:1 so large transfers are scheduled and held, letting a registered backup wallet cancel them before arrival. Small transfers stay instant, emergency sweeps move funds to backup, and weakening protection takes a delay; the app reads data via anon-rpc over a mixnet.",
+  "showcase_url": "https://ethglobal.com/showcase/pusdc-1d5du",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

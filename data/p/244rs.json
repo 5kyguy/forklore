@@ -1,0 +1,27 @@
+{
+  "id": "244rs",
+  "slug": "kai",
+  "title": "Kai",
+  "tagline": "An AI agent that can only act inside an on-chain ERC-8226 mandate. Out-of-bounds calls revert.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/244rs/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Lo4OeYkT2XsmTRYIgwZKpHqkXTwjgocPGrFLl9rd0200g.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/244rs/screenshots/6ttdc/default.jpg",
+    "https://cdn.ethglobal.com/projects/244rs/screenshots/midno/default.jpg",
+    "https://cdn.ethglobal.com/projects/244rs/screenshots/iwojw/default.jpg",
+    "https://cdn.ethglobal.com/projects/244rs/screenshots/gqzq0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/244rs/p-244rs-side-9a214e40f83f8808",
+  "finalist": false,
+  "description": "An AI agent that can only act inside an on-chain ERC-8226 mandate. Out-of-bounds calls revert.",
+  "auto_summary": "Kai lets an AI agent act on-chain under an ERC-8226 mandate that pins allowed contracts, functions, parameters and spending caps. Every call is checked on-chain, so out-of-bounds actions revert even after prompt injection. Demos on Ethereum and Hedera add audit logs and cap forecasting.",
+  "showcase_url": "https://ethglobal.com/showcase/kai-244rs",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

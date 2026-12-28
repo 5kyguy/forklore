@@ -1,0 +1,26 @@
+{
+  "id": "tsm9q",
+  "slug": "tremor",
+  "title": "Tremor",
+  "tagline": "A Uniswap v4 hook that buys volatility cover on 1inch Aqua and pays LPs back when markets swing.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tsm9q/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lkln5w01kxLEIPXwXTvTeen3eRJ01uZPVDXBZ61vMRdrQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tsm9q/screenshots/ypshm/default.jpg",
+    "https://cdn.ethglobal.com/projects/tsm9q/screenshots/hn0bd/default.jpg",
+    "https://cdn.ethglobal.com/projects/tsm9q/screenshots/0bpud/default.jpg",
+    "https://cdn.ethglobal.com/projects/tsm9q/screenshots/0c421/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A Uniswap v4 hook that buys volatility cover on 1inch Aqua and pays LPs back when markets swing.",
+  "auto_summary": "Tremor is a Uniswap v4 hook that protects LPs from volatility-driven arbitrage losses. A Chainlink CRE workflow measures weekly loss, sets a capped hook fee, and the hook buys fully backed LONG volatility claims on 1inch Aqua; Chainlink Data Feeds settle the week and payouts return to in-range LPs.",
+  "showcase_url": "https://ethglobal.com/showcase/tremor-tsm9q",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

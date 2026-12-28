@@ -1,0 +1,35 @@
+{
+  "id": "z7yeo",
+  "slug": "zeeto-whitechain",
+  "title": "Zeeto whitechain",
+  "tagline": "Gas-free USDT checkout for street stalls: order, pay with one signature, pick up. Web + mobile.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/z7yeo/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zNx6NKuptDY4a4bxG5yUy2aVWDZGWD6HooNyheVlcks.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/z7yeo/screenshots/vqncc/default.jpg",
+    "https://cdn.ethglobal.com/projects/z7yeo/screenshots/z03a2/default.jpg",
+    "https://cdn.ethglobal.com/projects/z7yeo/screenshots/yzv3i/default.jpg",
+    "https://cdn.ethglobal.com/projects/z7yeo/screenshots/drwcg/default.jpg",
+    "https://cdn.ethglobal.com/projects/z7yeo/screenshots/x7x60/default.jpg",
+    "https://cdn.ethglobal.com/projects/z7yeo/screenshots/vbhvy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "demo Zeeto whitechain ETHGlobal Mumbai Whitechain",
+      "placement": "3rd place",
+      "title": "Operate · Stablecoin Payments for Business Dates Nov 5–7, 2026 Format In person Category Payments & Settlement Website zeeto.vercel.app Source vij-sameerb5/zeeto Share More projects Partner with ETHGlobal At a glance Street stalls often accept only cash or UPI, so customers holding stablecoins cannot pay. Zeeto lets stalls accept USDT on Whitechain without gas: customers sign in by phone or email, get an embedded wallet, pay with one signature, and receive a pickup code while a relayer pays gas. Built from scratch Project stack Protocols & networks Uniswap Whitechain Codebase DNA Swift TypeScript Contracts & Web3 Foundry Privy web3.js Frameworks & UI Node.js React.js react native Data & cloud PostgreSQL Supabase AI tools used Gemini Cursor Description Gas-free USDT checkout for street stalls: order, pay with one signature, pick up. Web + mobile. Project overview Street stalls and small shops run on cash and UPI, but a growing number of customers (tourists, freelancers paid in crypto, NRIs) hold stablecoins instead. Zeeto lets any stall accept USDT on Whitechain with no gas, no seed phrase and no new hardware. Customers sign in with a phone number or email (a wallet is made for them), explore live stalls on a map, add items to a bag and pay with one signature. A relayer submits the payment and pays the gas, so the customer never needs a gas token. They get a pickup code and loyalty points; the stall sees the order live, taps Accept → Packed → Hand over and checks the code. Merchants get a dashboard with sales, busiest hours, best sellers, stock, receipts with explorer links, capped refunds and an AI assistant (Gemini) that answers questions about their own sales and turns a photo into a menu listing. One contract supports 7 ways to pay: order ahead, counter amount, printed stall QR, bill QR, WhatsApp pay link, a website checkout API and bring-your-own MetaMask. WhatsApp ordering for stalls is built and is coming next. How it’s made Contract: ZeetoCheckout (Solidity, Foundry) on Whitechain Sepolia (chain 1874) at 0xB3D0d4FB70f1C09C311194E322CDE225eCf3f22f. Whitechain's test USDT supports EIP-3009, so the customer signs a receiveWithAuthorization message off-chain. The nonce is derived from the order reference and the stall address, so a signature can only pay that stall, for that order, once. The contract pulls the USDT, checks the exact amount arrived, forwards it to the stall and emits Paid(orderRef, payer, merchant, amount, relayer). It holds no funds and has no withdraw function; refunds are capped at the amount paid. Relayer: a Vercel serverless function holds a separate relayer key, checks the order server-side (prices, stall, amount), caps the gas price, submits pay() and reconciles from Paid logs if a request is retried, so an order can't be charged twice. Apps: React + Vite PWA (web, customer + merchant) and Expo / React Native (phone). Privy for phone/email/MetaMask login and embedded wallets; the phone app hands off to a secure checkout page for the single signature and returns with the result. Supabase stores stalls, products and orders. viem for chain calls. Gemini drafts listings from photos and answers merchant questions — it never moves money. WhatsApp Cloud API webhook (commands, buttons, photo → listing) is built and tested offline. A fork test replays the full gas-free payment against the real USDT contract. Hacky bit: Expo Go can't host the wallet signature, so the app creates the order natively and opens /app-pay/:id with a whitelisted return URL (zeeto:/exp:) — one tap, sign, back in the app with the pickup code. Show more Related projects Browse all showcase projects Quiet-Pay Gasless USDT payments for shoppers and AI agents, with refunds and verifiable merchant records. ETHGlobal Mumbai ChainCred Gasless USDT checkout for small shops, with loyalty points that work across every shop. ETHGlobal Mumbai whitepay You have USDT. You can't spend it. WhitePay fixes that — no WBT, one signature, zero gas fees. ETHGlobal Mumbai Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Gas-free USDT checkout for street stalls: order, pay with one signature, pick up. Web + mobile.",
+  "auto_summary": "Street stalls often accept only cash or UPI, so customers holding stablecoins cannot pay. Zeeto lets stalls accept USDT on Whitechain without gas: customers sign in by phone or email, get an embedded wallet, pay with one signature, and receive a pickup code while a relayer pays gas.",
+  "showcase_url": "https://ethglobal.com/showcase/zeeto-whitechain-z7yeo",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

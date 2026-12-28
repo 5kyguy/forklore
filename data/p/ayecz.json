@@ -1,0 +1,26 @@
+{
+  "id": "ayecz",
+  "slug": "sintingale",
+  "title": "Sintingale",
+  "tagline": "Sintingale: stablecoin SaaS checkout on Whitechain, with Arkiv billing records and ENS teams",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ayecz/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ayecz/screenshots/3r0b0/default.jpg",
+    "https://cdn.ethglobal.com/projects/ayecz/screenshots/dq14k/default.jpg",
+    "https://cdn.ethglobal.com/projects/ayecz/screenshots/to3si/default.jpg",
+    "https://cdn.ethglobal.com/projects/ayecz/screenshots/i3e69/default.jpg",
+    "https://cdn.ethglobal.com/projects/ayecz/screenshots/87xmr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Sintingale: stablecoin SaaS checkout on Whitechain, with Arkiv billing records and ENS teams",
+  "auto_summary": "Sintingale is a checkout for SaaS merchants accepting USDT on Whitechain, routing funds directly to the merchant wallet. Invoices, receipts, and access records live as expiring, queryable Arkiv entities; optional ENS names verify merchant identity and enable team subnames and revenue splits.",
+  "showcase_url": "https://ethglobal.com/showcase/sintingale-ayecz",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

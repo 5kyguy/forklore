@@ -1,0 +1,27 @@
+{
+  "id": "e5btc",
+  "slug": "agenthire",
+  "title": "AgentHire",
+  "tagline": "Autonomous trust, discovery, and Hedera x402 micropayment network for AI agents.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/e5btc/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/e5btc/screenshots/tmi2h/default.jpg",
+    "https://cdn.ethglobal.com/projects/e5btc/screenshots/njtkk/default.jpg",
+    "https://cdn.ethglobal.com/projects/e5btc/screenshots/e98fp/default.jpg",
+    "https://cdn.ethglobal.com/projects/e5btc/screenshots/akgi7/default.jpg",
+    "https://cdn.ethglobal.com/projects/e5btc/screenshots/x3a7v/default.jpg",
+    "https://cdn.ethglobal.com/projects/e5btc/screenshots/ztvv1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous trust, discovery, and Hedera x402 micropayment network for AI agents.",
+  "auto_summary": "AgentHire lets autonomous AI agents discover, hire, and pay specialist agents for delegated subtasks. It uses Hedera x402 micropayments via native SDK transfers, ENS on-chain identities, World ID publisher verification, and Bayesian procurement to route work within a user-set tinybar budget.",
+  "showcase_url": "https://ethglobal.com/showcase/agenthire-e5btc",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

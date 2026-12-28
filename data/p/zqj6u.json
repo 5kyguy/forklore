@@ -1,0 +1,32 @@
+{
+  "id": "zqj6u",
+  "slug": "backstop",
+  "title": "Backstop",
+  "tagline": "Execution insurance for AI agents: one agent sells price cover, another buys it, Hedera settles.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zqj6u/banner/default.jpg",
+  "video_url": "https://stream.mux.com/41tQTQVeiTBDupcZkjPlWj9oq1RS5Eave9cU01N5y0002E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zqj6u/screenshots/x7i8z/default.jpg",
+    "https://cdn.ethglobal.com/projects/zqj6u/screenshots/ndxp0/default.jpg",
+    "https://cdn.ethglobal.com/projects/zqj6u/screenshots/bdfy5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/zqj6u/p-zqj6u-side-61760326cfbc6a08",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal New York 2026",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Execution insurance for AI agents: one agent sells price cover, another buys it, Hedera settles.",
+  "auto_summary": "AI agents holding volatile assets between decision and settlement cannot hedge small, short-lived price risk. Backstop lets a buyer agent request cover and an underwriter agent quote it over HTTP 402; the premium opens a policy in a Hedera vault, which settles against Chainlink feeds at expiry.",
+  "showcase_url": "https://ethglobal.com/showcase/backstop-zqj6u",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

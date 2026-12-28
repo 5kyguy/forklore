@@ -1,0 +1,29 @@
+{
+  "id": "6uzds",
+  "slug": "payagentbyname",
+  "title": "PayAgentByName",
+  "tagline": "AI agent pays invoices by ENS name in the preferred token; the governed treasury decides the rest.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6uzds/banner/default.jpg",
+  "video_url": "https://stream.mux.com/c7I4sZiaKmezxIy1l5m026IAo3Fn1wQa2IY5U73jJO008.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6uzds/screenshots/j5jw3/default.jpg",
+    "https://cdn.ethglobal.com/projects/6uzds/screenshots/o7eh0/default.jpg",
+    "https://cdn.ethglobal.com/projects/6uzds/screenshots/cdeur/default.jpg",
+    "https://cdn.ethglobal.com/projects/6uzds/screenshots/kzq5j/default.jpg",
+    "https://cdn.ethglobal.com/projects/6uzds/screenshots/dhrx0/default.jpg",
+    "https://cdn.ethglobal.com/projects/6uzds/screenshots/1f3b4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/6uzds/p-6uzds-web-841c0d1a3cb96bfe",
+  "finalist": false,
+  "description": "AI agent pays invoices by ENS name in the preferred token; the governed treasury decides the rest.",
+  "auto_summary": "PayAgentByName lets finance teams pay invoices by ENS name in the token each recipient prefers. An AI agent resolves ENS payment preferences, quotes Uniswap swaps when needed, and submits payments through a role-separated governed treasury with caps, reviewer approval, and on-chain checks.",
+  "showcase_url": "https://ethglobal.com/showcase/payagentbyname-6uzds",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "1671j",
+  "slug": "s-p-e-a-r",
+  "title": "S.P.E.A.R.",
+  "tagline": "Structured notes sold in Uniswap auctions where only AI agents under an ENS mandate can bid",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1671j/banner/default.jpg",
+  "video_url": "https://stream.mux.com/itvJpYHqbzeDz02guPSPIrICXa1Y00wHTNA1iWJu2H901c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1671j/screenshots/a8th3/default.jpg",
+    "https://cdn.ethglobal.com/projects/1671j/screenshots/zvtau/default.jpg",
+    "https://cdn.ethglobal.com/projects/1671j/screenshots/x8b90/default.jpg",
+    "https://cdn.ethglobal.com/projects/1671j/screenshots/o0gq0/default.jpg",
+    "https://cdn.ethglobal.com/projects/1671j/screenshots/3ab98/default.jpg",
+    "https://cdn.ethglobal.com/projects/1671j/screenshots/je4r4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Structured notes sold in Uniswap auctions where only AI agents under an ENS mandate can bid",
+  "auto_summary": "S.P.E.A.R. sells tokenized structured notes through a Uniswap auction restricted to AI agents whose ENS records hold bidding mandates. Onchain validation hooks enforce limits, LLMs translate term sheets checked against payoffs, and Monte Carlo prices notes without letting models set prices.",
+  "showcase_url": "https://ethglobal.com/showcase/s-p-e-a-r-1671j",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

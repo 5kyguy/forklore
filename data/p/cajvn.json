@@ -1,0 +1,25 @@
+{
+  "id": "cajvn",
+  "slug": "arcwealth",
+  "title": "ARCWEALTH",
+  "tagline": "Onchain alternative investment: auditable USDC strategy vaults and markets on Arc Testnet.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cajvn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/k5ldwBZ1PNiBwRL01aPAkcWWzKvcmN6xzuDEMTs5CVW00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cajvn/screenshots/dsxrg/default.jpg",
+    "https://cdn.ethglobal.com/projects/cajvn/screenshots/piaw8/default.jpg",
+    "https://cdn.ethglobal.com/projects/cajvn/screenshots/nsvwn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Onchain alternative investment: auditable USDC strategy vaults and markets on Arc Testnet.",
+  "auto_summary": "ARCWEALTH is an onchain asset-management platform on Arc Testnet where USDC settles trades and funds three ERC-4626 strategy vaults plus a demo lending pool. It labels every figure as live-testnet, demo-onchain or simulated-offchain, and uses keepers for NAV updates and queued withdrawals.",
+  "showcase_url": "https://ethglobal.com/showcase/arcwealth-cajvn",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "zojpe",
+  "slug": "arkivector",
+  "title": "arkivector",
+  "tagline": "pgvector for Arkiv: similarity search over vectors stored on-chain, behind one REST call",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zojpe/banner/default.jpg",
+  "video_url": "https://stream.mux.com/h11W60227RdF01DIn7M6x02nypf00y02X01ZsjuVBH19wMSvU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zojpe/screenshots/3toe4/default.jpg",
+    "https://cdn.ethglobal.com/projects/zojpe/screenshots/t6ctc/default.jpg",
+    "https://cdn.ethglobal.com/projects/zojpe/screenshots/nhtf5/default.jpg",
+    "https://cdn.ethglobal.com/projects/zojpe/screenshots/8hoj3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "pgvector for Arkiv: similarity search over vectors stored on-chain, behind one REST call",
+  "auto_summary": "Arkivector adds pgvector-style vector search to Arkiv, so RAG embeddings live on-chain rather than in a third-party database. A C daemon signs upserts, indexes entities read from the chain, and serves nearest-neighbour search over REST or MCP, with Arkiv expiry as automatic retention.",
+  "showcase_url": "https://ethglobal.com/showcase/arkivector-zojpe",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

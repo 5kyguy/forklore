@@ -1,0 +1,28 @@
+{
+  "id": "dr7ue",
+  "slug": "veris",
+  "title": "veris",
+  "tagline": "Clip-on hardware for phones & cameras that proves a photo is real the instant the shutter fires.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dr7ue/banner/default.jpg",
+  "video_url": "https://stream.mux.com/A01hK02q01v8NbtmTQXQNk01yuBj7oFtKpv9TOYRpMzU7LI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dr7ue/screenshots/myd46/default.jpg",
+    "https://cdn.ethglobal.com/projects/dr7ue/screenshots/b3pa0/default.jpg",
+    "https://cdn.ethglobal.com/projects/dr7ue/screenshots/i5cz4/default.jpg",
+    "https://cdn.ethglobal.com/projects/dr7ue/screenshots/tphmv/default.jpg",
+    "https://cdn.ethglobal.com/projects/dr7ue/screenshots/9nqn9/default.jpg",
+    "https://cdn.ethglobal.com/projects/dr7ue/screenshots/zeb7z/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Clip-on hardware for phones & cameras that proves a photo is real the instant the shutter fires.",
+  "auto_summary": "Veris is clip-on hardware for phones and cameras that proves a photo is real at capture. It takes a hardware-signed witness image, matches it to the main photo, adds a zero-knowledge proof, stores both on decentralized storage, and mints an on-chain ownership certificate anyone can verify.",
+  "showcase_url": "https://ethglobal.com/showcase/veris-dr7ue",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

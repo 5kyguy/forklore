@@ -1,0 +1,34 @@
+{
+  "id": "kgk4k",
+  "slug": "0xgeez",
+  "title": "0xGeez",
+  "tagline": "Quantum-safe payments for AI agents: hash-based signatures verified on Hedera, aggregated by STARKs",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kgk4k/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QvKisqVP01UKOskDRDzaPhjiN6x74w7Y00vfOFzbmgiPc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kgk4k/screenshots/jorrt/default.jpg",
+    "https://cdn.ethglobal.com/projects/kgk4k/screenshots/725md/default.jpg",
+    "https://cdn.ethglobal.com/projects/kgk4k/screenshots/ob5uc/default.jpg",
+    "https://cdn.ethglobal.com/projects/kgk4k/screenshots/yydq7/default.jpg",
+    "https://cdn.ethglobal.com/projects/kgk4k/screenshots/ycmxn/default.jpg",
+    "https://cdn.ethglobal.com/projects/kgk4k/screenshots/a93pm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Quantum-safe payments for AI agents: hash-based signatures verified on Hedera, aggregated by STARKs",
+  "auto_summary": "AI agents sign payments without human oversight, but today's signatures are vulnerable to quantum computers. 0xGeez authorizes payments with hash-based signatures verified on Hedera, aggregates them into one STARK proof, and uses a guardian to migrate keys when cryptography is no longer trusted.",
+  "showcase_url": "https://ethglobal.com/showcase/0xgeez-kgk4k",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

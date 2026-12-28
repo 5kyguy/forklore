@@ -1,0 +1,26 @@
+{
+  "id": "17kgj",
+  "slug": "gatekeep",
+  "title": "GATEKEEP",
+  "tagline": "GATEKEEP: autonomous PR-triage agent — reads diffs, runs tests, stops before irreversible actions.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/17kgj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/hjeJHbpMFhlgacZVJRtNj7Hw02I1cszdOsrdPqnboiF4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/17kgj/screenshots/4ou4w/default.jpg",
+    "https://cdn.ethglobal.com/projects/17kgj/screenshots/y5y1z/default.jpg",
+    "https://cdn.ethglobal.com/projects/17kgj/screenshots/92eef/default.jpg",
+    "https://cdn.ethglobal.com/projects/17kgj/screenshots/n57z7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "GATEKEEP: autonomous PR-triage agent — reads diffs, runs tests, stops before irreversible actions.",
+  "auto_summary": "GATEKEEP is an autonomous PR triage agent that treats PR text as untrusted, scans for prompt injection, runs tests in a sandbox, and flags risky changes. It never merges or approves; uncertain cases escalate to human review, with optional ENS identity checks and Hedera testnet bounties.",
+  "showcase_url": "https://ethglobal.com/showcase/gatekeep-17kgj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

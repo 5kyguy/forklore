@@ -1,0 +1,28 @@
+{
+  "id": "0t4um",
+  "slug": "bagseven",
+  "title": "bagseven",
+  "tagline": "Payments, living entitlements, and spending permissions for apps and AI agents.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0t4um/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nHE6IBYacFURglOyJU9liMJcAGV4eu01FgunKVKK02wNs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0t4um/screenshots/7hnzr/default.jpg",
+    "https://cdn.ethglobal.com/projects/0t4um/screenshots/qgmox/default.jpg",
+    "https://cdn.ethglobal.com/projects/0t4um/screenshots/wd182/default.jpg",
+    "https://cdn.ethglobal.com/projects/0t4um/screenshots/gynt1/default.jpg",
+    "https://cdn.ethglobal.com/projects/0t4um/screenshots/mwxvi/default.jpg",
+    "https://cdn.ethglobal.com/projects/0t4um/screenshots/ydtru/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Payments, living entitlements, and spending permissions for apps and AI agents.",
+  "auto_summary": "Bagseven is billing and entitlement infrastructure for apps and AI agents. It verifies USDT payments on Whitechain, creates Arkiv entitlements with credits and expiry, and enforces access separately from on-chain spending mandates for agent purchases. Payment, renewal, and access are separate.",
+  "showcase_url": "https://ethglobal.com/showcase/bagseven-0t4um",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

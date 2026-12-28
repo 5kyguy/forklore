@@ -1,0 +1,28 @@
+{
+  "id": "ew4w8",
+  "slug": "ghosty",
+  "title": "Ghosty",
+  "tagline": "Ghosty: market intelligence besides you 24/7. It speaks the news so you never miss a move.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ew4w8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8KcckEyp101QXme8U3gx2GtDUTF0062zbeXodoCgrVpzQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ew4w8/screenshots/2oh8h/default.jpg",
+    "https://cdn.ethglobal.com/projects/ew4w8/screenshots/bjx5x/default.jpg",
+    "https://cdn.ethglobal.com/projects/ew4w8/screenshots/kf4zp/default.jpg",
+    "https://cdn.ethglobal.com/projects/ew4w8/screenshots/5etoy/default.jpg",
+    "https://cdn.ethglobal.com/projects/ew4w8/screenshots/uaj0b/default.jpg",
+    "https://cdn.ethglobal.com/projects/ew4w8/screenshots/13gbx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Ghosty: market intelligence besides you 24/7. It speaks the news so you never miss a move.",
+  "auto_summary": "Ghosty is a voice pod that monitors crypto and world news, scores credibility, and buys a headline report over x402 on Hedera when news may move positions. It asks 0G Compute for the implication, speaks it aloud, and only opens a capped Hyperliquid trade plus Base swap after a press.",
+  "showcase_url": "https://ethglobal.com/showcase/ghosty-ew4w8",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

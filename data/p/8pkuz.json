@@ -1,0 +1,28 @@
+{
+  "id": "8pkuz",
+  "slug": "markdown-marketplace",
+  "title": "MarkDown MarketPlace",
+  "tagline": "AI agents buy short-dated milk and eggs before they become shrink, settling atomically on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8pkuz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kdzd6H8mEgiKHQO1yjuvid4n02qx7c9bdXPtq1U8D9G00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8pkuz/screenshots/rx7h1/default.jpg",
+    "https://cdn.ethglobal.com/projects/8pkuz/screenshots/18us1/default.jpg",
+    "https://cdn.ethglobal.com/projects/8pkuz/screenshots/4vnt0/default.jpg",
+    "https://cdn.ethglobal.com/projects/8pkuz/screenshots/kkwxa/default.jpg",
+    "https://cdn.ethglobal.com/projects/8pkuz/screenshots/5j2er/default.jpg",
+    "https://cdn.ethglobal.com/projects/8pkuz/screenshots/9v73b/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents buy short-dated milk and eggs before they become shrink, settling atomically on Hedera.",
+  "auto_summary": "Grocery stores discard dairy nearing its code date; MarkDown Marketplace lets Claude-driven AI buyer agents bid on short-dated lots in a descending-price auction on Hedera. Each lot is an NFT listed on a Consensus Service topic, and settlement moves payment, a 3% fee and the NFT atomically.",
+  "showcase_url": "https://ethglobal.com/showcase/markdown-marketplace-8pkuz",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

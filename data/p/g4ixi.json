@@ -1,0 +1,28 @@
+{
+  "id": "g4ixi",
+  "slug": "supercall",
+  "title": "Supercall",
+  "tagline": "Copy-trade crypto callers whose every call, outcome, and payout lives on-chain",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/g4ixi/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zYJZjshDbtZREH00SnpAIr00HMxoVBTgs8K6VIugThDaU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/g4ixi/screenshots/jmcwy/default.jpg",
+    "https://cdn.ethglobal.com/projects/g4ixi/screenshots/xobo2/default.jpg",
+    "https://cdn.ethglobal.com/projects/g4ixi/screenshots/28joc/default.jpg",
+    "https://cdn.ethglobal.com/projects/g4ixi/screenshots/s00ca/default.jpg",
+    "https://cdn.ethglobal.com/projects/g4ixi/screenshots/n5pdf/default.jpg",
+    "https://cdn.ethglobal.com/projects/g4ixi/screenshots/t11nn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Copy-trade crypto callers whose every call, outcome, and payout lives on-chain",
+  "auto_summary": "Supercall lets callers publish crypto trade calls and followers copy them in one click. Each call is burned to an immutable Arkiv record, copied via Definitive Flash bracket orders, and settled in USDC by the Hisaab contract on Arc, creating a verifiable track record without trusting the platform.",
+  "showcase_url": "https://ethglobal.com/showcase/supercall-g4ixi",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

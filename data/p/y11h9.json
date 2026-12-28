@@ -1,0 +1,28 @@
+{
+  "id": "y11h9",
+  "slug": "memoryseal",
+  "title": "MemorySeal",
+  "tagline": "MemorySeal is a security protocol for AI agent memory, permissions, and verifiable provenance",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y11h9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/tPvQePrIouiDA8k1TpQhHzIvZHRxgXlzFPc74D02DIEA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y11h9/screenshots/a0vhs/default.jpg",
+    "https://cdn.ethglobal.com/projects/y11h9/screenshots/ncsz6/default.jpg",
+    "https://cdn.ethglobal.com/projects/y11h9/screenshots/xcau5/default.jpg",
+    "https://cdn.ethglobal.com/projects/y11h9/screenshots/ru935/default.jpg",
+    "https://cdn.ethglobal.com/projects/y11h9/screenshots/1su7u/default.jpg",
+    "https://cdn.ethglobal.com/projects/y11h9/screenshots/ca5s4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "MemorySeal is a security protocol for AI agent memory, permissions, and verifiable provenance",
+  "auto_summary": "MemorySeal is a memory protocol for multi-agent systems that prevents remembered observations from becoming permissions. Owners set collection access and acceptance rules, suspicious memories are quarantined, and ENS identities plus Arkiv provenance records let agents retrieve eligible memories.",
+  "showcase_url": "https://ethglobal.com/showcase/memoryseal-y11h9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

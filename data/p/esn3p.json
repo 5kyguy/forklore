@@ -1,0 +1,26 @@
+{
+  "id": "esn3p",
+  "slug": "rentmeout",
+  "title": "RentMeOut",
+  "tagline": "Rent Me Out tokenises rental rights so only the token holder can rent out a room.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/esn3p/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6999NJ5C3KlhRRAV00UPN01joUi9Ue012CDZAB2DTisg38.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/esn3p/screenshots/4k668/default.jpg",
+    "https://cdn.ethglobal.com/projects/esn3p/screenshots/anayt/default.jpg",
+    "https://cdn.ethglobal.com/projects/esn3p/screenshots/vm5mj/default.jpg",
+    "https://cdn.ethglobal.com/projects/esn3p/screenshots/bve1c/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Rent Me Out tokenises rental rights so only the token holder can rent out a room.",
+  "auto_summary": "RentMeOut tokenises the right to rent out a room for a fixed period, so tenants can verify a broker actually holds that right. Owners verify with World ID, a registrar approves listings, and each room becomes a Hedera token. Brokers buy it with USDC in a single transaction on Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/rentmeout-esn3p",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

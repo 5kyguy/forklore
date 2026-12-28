@@ -1,0 +1,26 @@
+{
+  "id": "mrp31",
+  "slug": "onleash",
+  "title": "onleash",
+  "tagline": "Let agents in, on your terms: reusable identity, scoped consent, and onchain guardrails.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mrp31/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Xujhz4jG8Al00zaTBZHk4opnwhr1hzXroeUcGNedxL0100.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mrp31/screenshots/bkwhu/default.jpg",
+    "https://cdn.ethglobal.com/projects/mrp31/screenshots/4bkif/default.jpg",
+    "https://cdn.ethglobal.com/projects/mrp31/screenshots/shcrg/default.jpg",
+    "https://cdn.ethglobal.com/projects/mrp31/screenshots/nm8ox/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Let agents in, on your terms: reusable identity, scoped consent, and onchain guardrails.",
+  "auto_summary": "onleash lets AI agents connect to apps with scoped, revocable permissions instead of open-ended access. Owners approve role, resource, expiry, and call limits; apps check authorization before protected operations. ENSv2 and ERC-8004 give reusable identity, while Bloxchain enforces guardrails.",
+  "showcase_url": "https://ethglobal.com/showcase/onleash-mrp31",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

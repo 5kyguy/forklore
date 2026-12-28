@@ -1,0 +1,27 @@
+{
+  "id": "b58yk",
+  "slug": "zetta",
+  "title": "Zetta",
+  "tagline": "Use every Ethereum key once. Zetta auto-rotates your wallet & AI agent behind one .eth name.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/b58yk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/MojNslRCYaQdT8kecNUQqhvGneaSmvPb00PVbBleKCWM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/b58yk/screenshots/1pq9b/default.jpg",
+    "https://cdn.ethglobal.com/projects/b58yk/screenshots/qavne/default.jpg",
+    "https://cdn.ethglobal.com/projects/b58yk/screenshots/4zojn/default.jpg",
+    "https://cdn.ethglobal.com/projects/b58yk/screenshots/7s6dp/default.jpg",
+    "https://cdn.ethglobal.com/projects/b58yk/screenshots/6okx7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Use every Ethereum key once. Zetta auto-rotates your wallet & AI agent behind one .eth name.",
+  "auto_summary": "Zetta limits Ethereum key exposure by rotating wallets after every transaction, so each ECDSA key is used once. EIP-7702 atomically runs DeFi calls, sweeps tokens and LP NFTs, and moves ENSv2 ownership to a fresh vault. A Gemini agent and MCP server let external agents resolve the .eth name and pay.",
+  "showcase_url": "https://ethglobal.com/showcase/zetta-b58yk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

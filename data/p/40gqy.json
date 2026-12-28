@@ -1,0 +1,28 @@
+{
+  "id": "40gqy",
+  "slug": "public-plan",
+  "title": "Public Plan",
+  "tagline": "Token sales on a public clock: an AI agent sells on Uniswap inside a plan Bloxchain enforces.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/40gqy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BFkaBlOnUu2WByrmkBAUY00MJIgz800wYC022t6SDe5HHQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/40gqy/screenshots/iynbg/default.jpg",
+    "https://cdn.ethglobal.com/projects/40gqy/screenshots/0roxw/default.jpg",
+    "https://cdn.ethglobal.com/projects/40gqy/screenshots/20wgx/default.jpg",
+    "https://cdn.ethglobal.com/projects/40gqy/screenshots/3stvx/default.jpg",
+    "https://cdn.ethglobal.com/projects/40gqy/screenshots/g4bz2/default.jpg",
+    "https://cdn.ethglobal.com/projects/40gqy/screenshots/xvj5w/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Token sales on a public clock: an AI agent sells on Uniswap inside a plan Bloxchain enforces.",
+  "auto_summary": "Public Plan lets token founders commit to a fixed sale schedule, so holders can verify sales were planned. Tokens sit in a Bloxchain account whose only broadcaster is the plan contract, enforcing tranche size, interval and price floor. An AI agent runs each tranche via Uniswap swaps or CCA auctions.",
+  "showcase_url": "https://ethglobal.com/showcase/public-plan-40gqy",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

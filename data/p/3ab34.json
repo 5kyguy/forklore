@@ -1,0 +1,28 @@
+{
+  "id": "3ab34",
+  "slug": "prowl",
+  "title": "Prowl",
+  "tagline": "Private wallet with passkey login, Tor-routed requests, and offline transfers.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3ab34/banner/default.jpg",
+  "video_url": "https://stream.mux.com/M5wmHlXVKbhMK3ZOaA01Se00ibYE6Gq5rN2TVXaXjmbck.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3ab34/screenshots/yuah6/default.jpg",
+    "https://cdn.ethglobal.com/projects/3ab34/screenshots/gbgia/default.jpg",
+    "https://cdn.ethglobal.com/projects/3ab34/screenshots/adoku/default.jpg",
+    "https://cdn.ethglobal.com/projects/3ab34/screenshots/9jgsr/default.jpg",
+    "https://cdn.ethglobal.com/projects/3ab34/screenshots/2j32h/default.jpg",
+    "https://cdn.ethglobal.com/projects/3ab34/screenshots/8rote/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private wallet with passkey login, Tor-routed requests, and offline transfers.",
+  "auto_summary": "Prowl is a private Ethereum wallet unlocked by passkey instead of a seed phrase. It hides payments through RAILGUN shielded balances, routes each identity over separate Tor circuits, and supports offline Android Bluetooth transfers backed by on-chain escrow. No Prowl server is required.",
+  "showcase_url": "https://ethglobal.com/showcase/prowl-3ab34",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

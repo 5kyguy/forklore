@@ -1,0 +1,28 @@
+{
+  "id": "kb6tn",
+  "slug": "contour",
+  "title": "Contour",
+  "tagline": "Sculpt your payoff curve first, hit real liquidity walls, and compile LP ranges live.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kb6tn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HTEbmfat3Gr4B01pSobvll26oMm02mySmUYoxlvG9gfjs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kb6tn/screenshots/89o8w/default.jpg",
+    "https://cdn.ethglobal.com/projects/kb6tn/screenshots/b5p5y/default.jpg",
+    "https://cdn.ethglobal.com/projects/kb6tn/screenshots/kz46e/default.jpg",
+    "https://cdn.ethglobal.com/projects/kb6tn/screenshots/1vj2d/default.jpg",
+    "https://cdn.ethglobal.com/projects/kb6tn/screenshots/6quu6/default.jpg",
+    "https://cdn.ethglobal.com/projects/kb6tn/screenshots/ierwn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Sculpt your payoff curve first, hit real liquidity walls, and compile LP ranges live.",
+  "auto_summary": "Contour lets users shape a payoff curve across prices, then compiles up to three feasible concentrated liquidity ranges from real balances. It flags reserve, position-limit, and AMM constraints before transactions, and supports Uniswap v4 deployment plus Hedera agent-selected actions.",
+  "showcase_url": "https://ethglobal.com/showcase/contour-kb6tn",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

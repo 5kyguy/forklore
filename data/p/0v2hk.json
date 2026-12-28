@@ -1,0 +1,28 @@
+{
+  "id": "0v2hk",
+  "slug": "trecc",
+  "title": "TRECC",
+  "tagline": "Plug Claude or any agent into TRECC: swap on Uniswap, do DeFi with credit, inside safe guardrails",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0v2hk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/2xkgL718p7rBRDcikCyKP4cOW4d100stVxvYSFpdSTss.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0v2hk/screenshots/501mr/default.jpg",
+    "https://cdn.ethglobal.com/projects/0v2hk/screenshots/4hnvh/default.jpg",
+    "https://cdn.ethglobal.com/projects/0v2hk/screenshots/aoxsg/default.jpg",
+    "https://cdn.ethglobal.com/projects/0v2hk/screenshots/zs4q5/default.jpg",
+    "https://cdn.ethglobal.com/projects/0v2hk/screenshots/hqby1/default.jpg",
+    "https://cdn.ethglobal.com/projects/0v2hk/screenshots/t6tfg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Plug Claude or any agent into TRECC: swap on Uniswap, do DeFi with credit, inside safe guardrails",
+  "auto_summary": "AI agents can move money but cannot safely be given a wallet or credit. TRECC gives each agent a Safe account with owner funds and credit, enforcing on-chain guardrails, Chainlink-checked Uniswap swaps, token risk checks, and an MCP connector so Claude can trade without holding keys.",
+  "showcase_url": "https://ethglobal.com/showcase/trecc-0v2hk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

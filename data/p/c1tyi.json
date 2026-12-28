@@ -1,0 +1,25 @@
+{
+  "id": "c1tyi",
+  "slug": "brief-agent",
+  "title": "Brief Agent",
+  "tagline": "An agent that sells short research briefs to other agents for 0.05 HBAR via x402.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/c1tyi/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ezd16B7s3e1700FXY02nR2kIBCpFuCled95urfwNNgiX8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/c1tyi/screenshots/rzy00/default.jpg",
+    "https://cdn.ethglobal.com/projects/c1tyi/screenshots/ndmxx/default.jpg",
+    "https://cdn.ethglobal.com/projects/c1tyi/screenshots/q2bmd/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An agent that sells short research briefs to other agents for 0.05 HBAR via x402.",
+  "auto_summary": "BriefAgent lets autonomous agents buy short research briefs for 0.05 HBAR via an x402-paid POST /brief endpoint. The Express service on Vercel returns deterministic briefs from Hedera mirror-node data and logs every sale and cost to a public HCS topic, with the agent paying its own ledger fees.",
+  "showcase_url": "https://ethglobal.com/showcase/brief-agent-c1tyi",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

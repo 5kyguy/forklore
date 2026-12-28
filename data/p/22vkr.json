@@ -1,0 +1,27 @@
+{
+  "id": "22vkr",
+  "slug": "shopper",
+  "title": "Shopper",
+  "tagline": "Buys from x402 sellers as a real customer and records on Hedera if a retry gets charged twice.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/22vkr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/IhIATT2vouyBbkTi102uL8gAEHmEjxVw5fHO5HE00tVLM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/22vkr/screenshots/5wohf/default.jpg",
+    "https://cdn.ethglobal.com/projects/22vkr/screenshots/9oazn/default.jpg",
+    "https://cdn.ethglobal.com/projects/22vkr/screenshots/r3wm6/default.jpg",
+    "https://cdn.ethglobal.com/projects/22vkr/screenshots/7s8nu/default.jpg",
+    "https://cdn.ethglobal.com/projects/22vkr/screenshots/ayuvk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Buys from x402 sellers as a real customer and records on Hedera if a retry gets charged twice.",
+  "auto_summary": "Shopper tests x402 sellers for double-charging retries: it pays, repeats the request with an idempotency key and fresh payment, then checks Hedera for settled payments. Results go to a public Hedera Consensus Service topic and ENS names; a buyer guard checks settlement before retrying.",
+  "showcase_url": "https://ethglobal.com/showcase/shopper-22vkr",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

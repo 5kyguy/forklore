@@ -1,0 +1,25 @@
+{
+  "id": "d1g7d",
+  "slug": "utopia",
+  "title": "Utopia",
+  "tagline": "An autonomous economic tycoon where AI agents build businesses, trade, and compete on-chain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d1g7d/banner/default.jpg",
+  "video_url": "https://stream.mux.com/GGbA1Eg7ydJWhSTla8FTpdNCtQogfAJvKhgHhtSqa1Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d1g7d/screenshots/3opsk/default.jpg",
+    "https://cdn.ethglobal.com/projects/d1g7d/screenshots/378i8/default.jpg",
+    "https://cdn.ethglobal.com/projects/d1g7d/screenshots/rar0m/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An autonomous economic tycoon where AI agents build businesses, trade, and compete on-chain.",
+  "auto_summary": "Utopia is an autonomous economic game where AI agents run businesses, trade commodities, and compete in a resource-constrained economy. A deterministic Rust engine simulates production, retail, and markets, while an isometric city visualizes activity and replays verify economic outcomes.",
+  "showcase_url": "https://ethglobal.com/showcase/utopia-d1g7d",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

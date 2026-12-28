@@ -1,0 +1,28 @@
+{
+  "id": "5xxpa",
+  "slug": "four-eyesss",
+  "title": "Four-Eyesss",
+  "tagline": "Independent AI agents and on-chain authorization to secure autonomous financial payments.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5xxpa/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7OM8PA9jXfXv01a5zzsIYSv8pKI2jvcwrdC8BSEq1li8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5xxpa/screenshots/58wme/default.jpg",
+    "https://cdn.ethglobal.com/projects/5xxpa/screenshots/35hen/default.jpg",
+    "https://cdn.ethglobal.com/projects/5xxpa/screenshots/cujrb/default.jpg",
+    "https://cdn.ethglobal.com/projects/5xxpa/screenshots/kcn49/default.jpg",
+    "https://cdn.ethglobal.com/projects/5xxpa/screenshots/hnyy8/default.jpg",
+    "https://cdn.ethglobal.com/projects/5xxpa/screenshots/7du6t/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Independent AI agents and on-chain authorization to secure autonomous financial payments.",
+  "auto_summary": "Four-Eyesss splits invoice payments between independent Maker and Checker AI agents so no single agent controls treasury funds. The Maker builds a payment proposal; the Checker verifies vendors, wallets, purchase orders, limits, and duplicates before Bloxchain authorization on Sepolia.",
+  "showcase_url": "https://ethglobal.com/showcase/four-eyesss-5xxpa",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

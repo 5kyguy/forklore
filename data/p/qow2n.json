@@ -1,0 +1,25 @@
+{
+  "id": "qow2n",
+  "slug": "streetsync",
+  "title": "StreetSync",
+  "tagline": "JanLekha: Blockchain-powered transparency for every rupee of public spending.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qow2n/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mOapbq602vU9keVR7vrHy01vKVCXY00qZQrp1MlwgdUA02M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qow2n/screenshots/9v3ym/default.jpg",
+    "https://cdn.ethglobal.com/projects/qow2n/screenshots/778c2/default.jpg",
+    "https://cdn.ethglobal.com/projects/qow2n/screenshots/nthp0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "JanLekha: Blockchain-powered transparency for every rupee of public spending.",
+  "auto_summary": "StreetSync/JanLekha is a blockchain platform for tracing public spending from budget to procurement, contractor payments, milestones, and audits. It combines Arc smart contracts, Arkiv and Swarm storage, role-based workspaces, and a risk engine so citizens and auditors can verify records.",
+  "showcase_url": "https://ethglobal.com/showcase/streetsync-qow2n",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

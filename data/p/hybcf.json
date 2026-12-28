@@ -1,0 +1,25 @@
+{
+  "id": "hybcf",
+  "slug": "prophet",
+  "title": "Prophet",
+  "tagline": "A prediction Marketplace where you can bet on without worrying about chains using chainlink ccip",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hybcf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jXj8HmnI6NlMrvR4Sx4rHYPvexBgk02zCAnMclnVOldI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hybcf/screenshots/w3vqc/default.jpg",
+    "https://cdn.ethglobal.com/projects/hybcf/screenshots/65v7n/default.jpg",
+    "https://cdn.ethglobal.com/projects/hybcf/screenshots/kenif/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A prediction Marketplace where you can bet on without worrying about chains using chainlink ccip",
+  "auto_summary": "Prediction markets are split across chains, so liquidity is thin and users must bridge before betting. Prophet keeps one pool per market on Base and lets users bet from Base, Arbitrum or Ethereum via Chainlink CCIP programmable token transfers, with Data Feeds settling markets at a post-close price.",
+  "showcase_url": "https://ethglobal.com/showcase/prophet-hybcf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

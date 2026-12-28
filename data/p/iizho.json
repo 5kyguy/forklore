@@ -1,0 +1,28 @@
+{
+  "id": "iizho",
+  "slug": "proofbolt",
+  "title": "proofbolt",
+  "tagline": "A physical lock AI can't open alone: Arkiv grants, 0G decisions, on-chain proof, real hardware.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/iizho/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jp5X4tjNn6I2yBQNmxjihxE4XN5nWorQvQPQbMDGSVs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/iizho/screenshots/1mev4/default.jpg",
+    "https://cdn.ethglobal.com/projects/iizho/screenshots/h00wi/default.jpg",
+    "https://cdn.ethglobal.com/projects/iizho/screenshots/fjh2k/default.jpg",
+    "https://cdn.ethglobal.com/projects/iizho/screenshots/qz9zt/default.jpg",
+    "https://cdn.ethglobal.com/projects/iizho/screenshots/3hy0z/default.jpg",
+    "https://cdn.ethglobal.com/projects/iizho/screenshots/dp6os/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A physical lock AI can't open alone: Arkiv grants, 0G decisions, on-chain proof, real hardware.",
+  "auto_summary": "proofbolt is a physical lock that AI cannot open alone: it requires a live Arkiv access grant, a 0G vision-model decision, and a signed one-time command to an ESP8266 hardware board. Owner revocation is rechecked, and every decision is anchored on 0G Chain for public verification.",
+  "showcase_url": "https://ethglobal.com/showcase/proofbolt-iizho",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

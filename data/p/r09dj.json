@@ -1,0 +1,28 @@
+{
+  "id": "r09dj",
+  "slug": "payee-check",
+  "title": "Payee Check",
+  "tagline": "Pay an AI agent's invoice by ENS name. The agent can never redirect where the money goes.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/r09dj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sHrEATH4hBDlMG4HUMhUd6mw9YGn4mTRs01b8C8zt5mc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/r09dj/screenshots/pwjq9/default.jpg",
+    "https://cdn.ethglobal.com/projects/r09dj/screenshots/3f91v/default.jpg",
+    "https://cdn.ethglobal.com/projects/r09dj/screenshots/cn86n/default.jpg",
+    "https://cdn.ethglobal.com/projects/r09dj/screenshots/iro1y/default.jpg",
+    "https://cdn.ethglobal.com/projects/r09dj/screenshots/vvy2a/default.jpg",
+    "https://cdn.ethglobal.com/projects/r09dj/screenshots/9pi73/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pay an AI agent's invoice by ENS name. The agent can never redirect where the money goes.",
+  "auto_summary": "Payee Check lets you pay a vendor's AI billing agent by ENS name without trusting it with funds. The payout address lives on the vendor's ENS record, and settlement re-reads it at payment time, reverting if it changed after approval. The agent's subname can invoice but cannot change it.",
+  "showcase_url": "https://ethglobal.com/showcase/payee-check-r09dj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "st9sz",
+  "slug": "hokora",
+  "title": "Hokora",
+  "tagline": "Secondary market for transferable claims on locked Uniswap CCA v2.1 bids before clearing.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/st9sz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DWUATJohcWcPTdgS8ckXrVSI58WgDK4Y8SnE7hptQP8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/st9sz/screenshots/rkde1/default.jpg",
+    "https://cdn.ethglobal.com/projects/st9sz/screenshots/ug35w/default.jpg",
+    "https://cdn.ethglobal.com/projects/st9sz/screenshots/vg0ty/default.jpg",
+    "https://cdn.ethglobal.com/projects/st9sz/screenshots/he7xx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Secondary market for transferable claims on locked Uniswap CCA v2.1 bids before clearing.",
+  "auto_summary": "Hokora lets traders sell claims on locked Uniswap CCA bids before auction clearing on Ethereum Sepolia. Each bid is owned by an isolated EIP-1167 BidPod, while an ERC-721 registry makes the claim transferable and tradable atomically; two-phase settlement sweeps proceeds to the current holder.",
+  "showcase_url": "https://ethglobal.com/showcase/hokora-st9sz",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

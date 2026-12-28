@@ -1,0 +1,28 @@
+{
+  "id": "4bbyz",
+  "slug": "pocket-pay",
+  "title": "Pocket Pay",
+  "tagline": "A simple way for businesses and freelancers to accept crypto payments and track transactions.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4bbyz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Gm19q02L5NqSvOick9xGoUyFMbnpmJTnylK2X5jSMbvk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4bbyz/screenshots/otrmd/default.jpg",
+    "https://cdn.ethglobal.com/projects/4bbyz/screenshots/dr1as/default.jpg",
+    "https://cdn.ethglobal.com/projects/4bbyz/screenshots/8usfw/default.jpg",
+    "https://cdn.ethglobal.com/projects/4bbyz/screenshots/v1nz9/default.jpg",
+    "https://cdn.ethglobal.com/projects/4bbyz/screenshots/d9dp0/default.jpg",
+    "https://cdn.ethglobal.com/projects/4bbyz/screenshots/f7irf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A simple way for businesses and freelancers to accept crypto payments and track transactions.",
+  "auto_summary": "Pocket Pay helps businesses and freelancers manage crypto payments, invoices, team payouts, and outstanding balances in one place. Flutter app and FastAPI backend verify USDT payments on Whitechain by matching on-chain events to payment IDs, merchant wallets, and amounts, then send signed webhooks.",
+  "showcase_url": "https://ethglobal.com/showcase/pocket-pay-4bbyz",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

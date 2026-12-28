@@ -1,0 +1,28 @@
+{
+  "id": "72yhv",
+  "slug": "sangam",
+  "title": "Sangam",
+  "tagline": "AI agents pay Indian merchants in USDC; Sangam verifies it on-chain and pays them rupees over UPI.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/72yhv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/SU58l57LrGjiwpg200WbWFRG6DFLNK79G02Y02CY026ULQo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/72yhv/screenshots/gad0f/default.jpg",
+    "https://cdn.ethglobal.com/projects/72yhv/screenshots/wewab/default.jpg",
+    "https://cdn.ethglobal.com/projects/72yhv/screenshots/3zwpx/default.jpg",
+    "https://cdn.ethglobal.com/projects/72yhv/screenshots/mp2gk/default.jpg",
+    "https://cdn.ethglobal.com/projects/72yhv/screenshots/becy7/default.jpg",
+    "https://cdn.ethglobal.com/projects/72yhv/screenshots/wx63w/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents pay Indian merchants in USDC; Sangam verifies it on-chain and pays them rupees over UPI.",
+  "auto_summary": "AI agents hold crypto but Indian merchants need rupees. Sangam uses zero-knowledge KYC and ENS to publish merchant prices and payout details; agents pay USDC via x402 on Hedera, then Sangam verifies on-chain, lets 0G decide payout or refund, and settles INR over UPI with auditable receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/sangam-72yhv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "27ge4",
+  "slug": "moneta",
+  "title": "Moneta",
+  "tagline": "AI advisors paid per opinion, graded by the market, fired when they fail, inside limits you set.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/27ge4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QeoTrtPXOsjc02fb00vHIKL6A9l01DSxYQ6Rf69m32l00kg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/27ge4/screenshots/nhdhu/default.jpg",
+    "https://cdn.ethglobal.com/projects/27ge4/screenshots/mcy6c/default.jpg",
+    "https://cdn.ethglobal.com/projects/27ge4/screenshots/nr3dg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI advisors paid per opinion, graded by the market, fired when they fail, inside limits you set.",
+  "auto_summary": "Moneta is an investor agent that trades within owner-set on-chain limits, advised by a committee of AI agents paid per opinion. Advisors are graded by market outcomes, and failing ones are fired and replaced. Vaults enforce caps and price impact, with decisions and payments logged publicly.",
+  "showcase_url": "https://ethglobal.com/showcase/moneta-27ge4",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "r00y9",
+  "slug": "payguard-on-hedera",
+  "title": "Payguard on Hedera",
+  "tagline": "A policy guard that checks every agent payment before it is signed. Now on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/r00y9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/64YrtRVhlc4Ba4V01lhNojd2Y8TYaYLeu3t7BPGXYOag.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/r00y9/screenshots/6erp0/default.jpg",
+    "https://cdn.ethglobal.com/projects/r00y9/screenshots/dqz9m/default.jpg",
+    "https://cdn.ethglobal.com/projects/r00y9/screenshots/c2rz9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A policy guard that checks every agent payment before it is signed. Now on Hedera.",
+  "auto_summary": "Payguard sits between an AI agent and its wallet, checking payments against a policy before signing: allowlists, a pinned payee, and per-payment and daily HBAR caps in an append-only ledger. Refusals are logged and never broadcast; settled payments are recorded and verified on Hedera's mirror node.",
+  "showcase_url": "https://ethglobal.com/showcase/payguard-on-hedera-r00y9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

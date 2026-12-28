@@ -1,0 +1,26 @@
+{
+  "id": "efgoq",
+  "slug": "mandate-market",
+  "title": "Mandate Market",
+  "tagline": "A procurement agent that checks a shop’s spending mandate before it places an order.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/efgoq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02MFEqjFQSIi02gs7s7dC7qI00aFN84v6Ll9Fgp62HD4Pg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/efgoq/screenshots/q16ez/default.jpg",
+    "https://cdn.ethglobal.com/projects/efgoq/screenshots/n71ww/default.jpg",
+    "https://cdn.ethglobal.com/projects/efgoq/screenshots/4m1jf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/efgoq/p-efgoq-overview-fcf6bc044ce67cf4",
+  "finalist": false,
+  "description": "A procurement agent that checks a shop’s spending mandate before it places an order.",
+  "auto_summary": "Mandate Market lets small retailers authorize a procurement agent with an expiry, order cap, and supplier allowlist. The agent ranks quotes by price, while ENS-resolved seller wallets and on-chain MandateGuard checks approve valid orders or hold over-cap, wrong-wallet, or expired ones for review.",
+  "showcase_url": "https://ethglobal.com/showcase/mandate-market-efgoq",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "3mp3p",
+  "slug": "standby-gpu-overflow",
+  "title": "Standby:GPU Overflow",
+  "tagline": "Agents use protected Uniswap v4 swap capacity to fund extra GPUs before a deadline",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3mp3p/banner/default.jpg",
+  "video_url": "https://stream.mux.com/xj7BjnL7A00iDQ7SK00frAKiGiPRiHMD3uloCDtrq6XXo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3mp3p/screenshots/cbnqe/default.jpg",
+    "https://cdn.ethglobal.com/projects/3mp3p/screenshots/hpmju/default.jpg",
+    "https://cdn.ethglobal.com/projects/3mp3p/screenshots/fcv7w/default.jpg",
+    "https://cdn.ethglobal.com/projects/3mp3p/screenshots/846ib/default.jpg",
+    "https://cdn.ethglobal.com/projects/3mp3p/screenshots/dzwod/default.jpg",
+    "https://cdn.ethglobal.com/projects/3mp3p/screenshots/yyeem/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agents use protected Uniswap v4 swap capacity to fund extra GPUs before a deadline",
+  "auto_summary": "Standby GPU Overflow lets operations and treasury agents reserve Uniswap v4 swap capacity to fund extra GPUs before a deadline. A Standby hook protects that commitment while compatible swaps continue; treasury exercises it within an approved cap only if a forecasted deadline miss passes checks.",
+  "showcase_url": "https://ethglobal.com/showcase/standby-gpu-overflow-3mp3p",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "x7awy",
+  "slug": "nexxore",
+  "title": "nexxore",
+  "tagline": "A DeFi execution agent that prices risk before every trade and settles only what you approve",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x7awy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/CYnSpUL71k13rJos6OOOdgntvVrKHK6RJSmYwV5WKDo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x7awy/screenshots/eeevv/default.jpg",
+    "https://cdn.ethglobal.com/projects/x7awy/screenshots/5z016/default.jpg",
+    "https://cdn.ethglobal.com/projects/x7awy/screenshots/2i6kx/default.jpg",
+    "https://cdn.ethglobal.com/projects/x7awy/screenshots/h6rdw/default.jpg",
+    "https://cdn.ethglobal.com/projects/x7awy/screenshots/32n2y/default.jpg",
+    "https://cdn.ethglobal.com/projects/x7awy/screenshots/hoq54/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A DeFi execution agent that prices risk before every trade and settles only what you approve",
+  "auto_summary": "DeFi interfaces show quotes and yields but not full execution costs or crash exposure. Nexxore, a deterministic risk engine, prices net edge, stress-tests portfolios, issues approve/reject/requote verdicts, and settles only signed trades via Uniswap v4 hooks, 1inch Aqua, and Arc USDC escrow.",
+  "showcase_url": "https://ethglobal.com/showcase/nexxore-x7awy",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

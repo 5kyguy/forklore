@@ -1,0 +1,26 @@
+{
+  "id": "dd6zy",
+  "slug": "daemons-watch",
+  "title": "Daemon's Watch",
+  "tagline": "Your trading bot gets prompt-injected, has zero keys, and hits on-chain EVM limits.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dd6zy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fwRsi8H3WvixG2o902w01p1pXuUcCH9mtEFVVZaBDQ324.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dd6zy/screenshots/i9rop/default.jpg",
+    "https://cdn.ethglobal.com/projects/dd6zy/screenshots/viio1/default.jpg",
+    "https://cdn.ethglobal.com/projects/dd6zy/screenshots/yzo6i/default.jpg",
+    "https://cdn.ethglobal.com/projects/dd6zy/screenshots/gyq66/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your trading bot gets prompt-injected, has zero keys, and hits on-chain EVM limits.",
+  "auto_summary": "Daemon's Watch keeps trading-bot keys away from the LLM: the model only proposes structured trade actions against an approved mandate policy. A harness checks policy rules and exposure, simulates each trade, then signs and sends it, with on-chain guardrails and manual approval for larger actions.",
+  "showcase_url": "https://ethglobal.com/showcase/daemons-watch-dd6zy",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "f0gw8",
+  "slug": "el-bicho",
+  "title": "El Bicho",
+  "tagline": "An autonomous AI investor that studies, remembers, learns and manages real capital.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/f0gw8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lt6jU15X2p2Rm1oNv9wZO2bYaeVM71G5o02vtwI8jxlQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/f0gw8/screenshots/2xrpk/default.jpg",
+    "https://cdn.ethglobal.com/projects/f0gw8/screenshots/867n7/default.jpg",
+    "https://cdn.ethglobal.com/projects/f0gw8/screenshots/kv9w4/default.jpg",
+    "https://cdn.ethglobal.com/projects/f0gw8/screenshots/9ciof/default.jpg",
+    "https://cdn.ethglobal.com/projects/f0gw8/screenshots/vct9w/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://dsilberschmidt.github.io/bicho-investor-live/",
+  "finalist": false,
+  "description": "An autonomous AI investor that studies, remembers, learns and manages real capital.",
+  "auto_summary": "El Bicho is an autonomous AI investor managing real capital, observing markets and researching world events for medium- to long-term decisions. Built in Python with Kimi K3.1 Pro, Kraken and Tavily, it trades via Uniswap on Base through an offline signer and learns from persistent memory.",
+  "showcase_url": "https://ethglobal.com/showcase/el-bicho-f0gw8",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

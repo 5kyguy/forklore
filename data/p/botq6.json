@@ -1,0 +1,28 @@
+{
+  "id": "botq6",
+  "slug": "quietpay",
+  "title": "Quietpay",
+  "tagline": "Gasless Stripe-style USDT payments on Whitechain: checkout, links, subscriptions and refunds.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/botq6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/NxxSFn84MEMjHLV9ZAVzuV55SjXqFkDQzPidvqZ102dw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/botq6/screenshots/5v3s8/default.jpg",
+    "https://cdn.ethglobal.com/projects/botq6/screenshots/j9792/default.jpg",
+    "https://cdn.ethglobal.com/projects/botq6/screenshots/h2ao3/default.jpg",
+    "https://cdn.ethglobal.com/projects/botq6/screenshots/k1bht/default.jpg",
+    "https://cdn.ethglobal.com/projects/botq6/screenshots/3vqrm/default.jpg",
+    "https://cdn.ethglobal.com/projects/botq6/screenshots/9ixba/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Gasless Stripe-style USDT payments on Whitechain: checkout, links, subscriptions and refunds.",
+  "auto_summary": "QuietPay lets businesses accept USDT on Whitechain without gas or seed phrases. Customers pay via hosted checkout, links, or subscriptions using embedded wallets and signed authorizations; a relayer submits transactions, while contracts enforce refunds and limits non-custodially, with an SDK.",
+  "showcase_url": "https://ethglobal.com/showcase/quietpay-botq6",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

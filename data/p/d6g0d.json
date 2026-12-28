@@ -1,0 +1,26 @@
+{
+  "id": "d6g0d",
+  "slug": "aegis-protocol",
+  "title": "Aegis protocol",
+  "tagline": "Decentralized Web3 wallet intelligence to detect, report, and verify risk.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d6g0d/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d6g0d/screenshots/fkhzv/default.jpg",
+    "https://cdn.ethglobal.com/projects/d6g0d/screenshots/vgfqg/default.jpg",
+    "https://cdn.ethglobal.com/projects/d6g0d/screenshots/xmfko/default.jpg",
+    "https://cdn.ethglobal.com/projects/d6g0d/screenshots/3uhwh/default.jpg",
+    "https://cdn.ethglobal.com/projects/d6g0d/screenshots/2rscf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Decentralized Web3 wallet intelligence to detect, report, and verify risk.",
+  "auto_summary": "Aegis Protocol lets users check suspicious wallet addresses before interacting, replacing fragmented, centralized reputation data with verifiable on-chain records. Arc smart contracts hold a registry of security reports, while Arkiv stores searchable report metadata and evidence references.",
+  "showcase_url": "https://ethglobal.com/showcase/aegis-protocol-d6g0d",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "nxkfe",
+  "slug": "hedera-council-agent",
+  "title": "Hedera Council Agent",
+  "tagline": "An AI agent holds one signing seat on a Hedera treasury council.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/nxkfe/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mi9hux3HW2IQwsTkbv242h229vxmc02JDp28acWVysdg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/nxkfe/screenshots/8nww1/default.jpg",
+    "https://cdn.ethglobal.com/projects/nxkfe/screenshots/ntm04/default.jpg",
+    "https://cdn.ethglobal.com/projects/nxkfe/screenshots/w0bp8/default.jpg",
+    "https://cdn.ethglobal.com/projects/nxkfe/screenshots/xif7w/default.jpg",
+    "https://cdn.ethglobal.com/projects/nxkfe/screenshots/8m1vt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent holds one signing seat on a Hedera treasury council.",
+  "auto_summary": "Hedera Council Agent lets an AI agent hold a treasury signing seat: owners write plain-language spending rules, 0G compiles them into checkable rules, and verified humans adopt them by vote. In-rule payments are co-signed automatically; others wait for council approval, with code checking transfer.",
+  "showcase_url": "https://ethglobal.com/showcase/hedera-council-agent-nxkfe",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

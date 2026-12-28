@@ -1,0 +1,25 @@
+{
+  "id": "2uz8e",
+  "slug": "zerodrop",
+  "title": "ZeroDrop",
+  "tagline": "Leak the document, not yourself.  Censorship-resistant, zero-ETH anonymous disclosures.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2uz8e/banner/default.jpg",
+  "video_url": "https://stream.mux.com/f2Q5ihNKjlxXMB1z7madbZhQVHbyTbQ01LaaKQMzvpSI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2uz8e/screenshots/h921o/default.jpg",
+    "https://cdn.ethglobal.com/projects/2uz8e/screenshots/1mmnp/default.jpg",
+    "https://cdn.ethglobal.com/projects/2uz8e/screenshots/b84j8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Leak the document, not yourself. Censorship-resistant, zero-ETH anonymous disclosures.",
+  "auto_summary": "ZeroDrop lets members of a group publish evidence that anyone can verify came from one of N verified members without revealing which one. It uses Semaphore zero-knowledge proofs, EIP-8141 frame transactions for zero-ETH writes via an alternative mempool, Tor-routed RPC, and a single-file frontend.",
+  "showcase_url": "https://ethglobal.com/showcase/zerodrop-2uz8e",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

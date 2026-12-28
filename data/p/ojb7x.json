@@ -1,0 +1,25 @@
+{
+  "id": "ojb7x",
+  "slug": "send2trade",
+  "title": "Send2Trade",
+  "tagline": "Send ETH to a strategy's ENS name. Policy enforced on-chain; paid only for beating a plain swap.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ojb7x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bylEWxns00n5DTdd00UMGDoqaWgPoI81NXVvQH1C01rM3A.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ojb7x/screenshots/hk60q/default.jpg",
+    "https://cdn.ethglobal.com/projects/ojb7x/screenshots/66nae/default.jpg",
+    "https://cdn.ethglobal.com/projects/ojb7x/screenshots/7xg6h/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Send ETH to a strategy's ENS name. Policy enforced on-chain; paid only for beating a plain swap.",
+  "auto_summary": "Send2Trade lets anyone send ETH to a strategy's ENS name and have an on-chain router enforce that name's policy, swap to USDC on Uniswap v4, and refund in the same transaction if rules fail. Creators earn a fee only when the fill beats a plain swap, with optional bonded best-execution guarantees.",
+  "showcase_url": "https://ethglobal.com/showcase/send2trade-ojb7x",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

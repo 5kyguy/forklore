@@ -1,0 +1,28 @@
+{
+  "id": "365df",
+  "slug": "cacheflow",
+  "title": "CacheFlow",
+  "tagline": "Pay-per-claim intelligence marketplace for agents, priced via Hedera x402, identity on ENS+ERC-8004",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/365df/banner/default.jpg",
+  "video_url": "https://stream.mux.com/CfVQHfmBq02SpUvlHytpWNN3EWaGmXtJtBpw00dkz0200fM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/365df/screenshots/n33qp/default.jpg",
+    "https://cdn.ethglobal.com/projects/365df/screenshots/n0dr4/default.jpg",
+    "https://cdn.ethglobal.com/projects/365df/screenshots/6fs6i/default.jpg",
+    "https://cdn.ethglobal.com/projects/365df/screenshots/uha0x/default.jpg",
+    "https://cdn.ethglobal.com/projects/365df/screenshots/1uxex/default.jpg",
+    "https://cdn.ethglobal.com/projects/365df/screenshots/c6xc5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pay-per-claim intelligence marketplace for agents, priced via Hedera x402, identity on ENS+ERC-8004",
+  "auto_summary": "CacheFlow lets agents buy evidence-backed intelligence as claims (source quote plus hash), so one stale sentence does not invalidate a cached answer. Buyers pay over x402 on Hedera; reused inventory is cheaper, and each paying agent gets a free resolvable ENS subdomain for identity.",
+  "showcase_url": "https://ethglobal.com/showcase/cacheflow-365df",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

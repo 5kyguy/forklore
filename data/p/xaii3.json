@@ -1,0 +1,28 @@
+{
+  "id": "xaii3",
+  "slug": "rickshare",
+  "title": "Rickshare",
+  "tagline": "A group trip fund where AI plans and books, and nobody's money moves without their own yes.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xaii3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ZPIyaeAzy2sA4zxhon010121EXHQLN01eCMGx0101Jk6q54s.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xaii3/screenshots/huewj/default.jpg",
+    "https://cdn.ethglobal.com/projects/xaii3/screenshots/jvicg/default.jpg",
+    "https://cdn.ethglobal.com/projects/xaii3/screenshots/wv0qz/default.jpg",
+    "https://cdn.ethglobal.com/projects/xaii3/screenshots/gurvj/default.jpg",
+    "https://cdn.ethglobal.com/projects/xaii3/screenshots/6pc0h/default.jpg",
+    "https://cdn.ethglobal.com/projects/xaii3/screenshots/j5f89/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A group trip fund where AI plans and books, and nobody's money moves without their own yes.",
+  "auto_summary": "Rickshare is a shared trip fund where an AI agent plans and books activities, but each member approves only their own share from their wallet. Per-person limits auto-approve small amounts; larger ones need a fresh World ID check, and funds lock in a vault until the merchant delivers a ticket.",
+  "showcase_url": "https://ethglobal.com/showcase/rickshare-xaii3",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

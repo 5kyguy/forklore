@@ -1,0 +1,29 @@
+{
+  "id": "ixikg",
+  "slug": "tomoshibi",
+  "title": "tomoshibi",
+  "tagline": "AI agents use your API keys without ever holding them. The light goes out when the skill changes.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ixikg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Gh7yrJWywp8hbWOmluULfmeoCtRn8aloClL5FtTnB68.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ixikg/screenshots/9yvr6/default.jpg",
+    "https://cdn.ethglobal.com/projects/ixikg/screenshots/pt39m/default.jpg",
+    "https://cdn.ethglobal.com/projects/ixikg/screenshots/fpfbw/default.jpg",
+    "https://cdn.ethglobal.com/projects/ixikg/screenshots/ob1w4/default.jpg",
+    "https://cdn.ethglobal.com/projects/ixikg/screenshots/qt1w6/default.jpg",
+    "https://cdn.ethglobal.com/projects/ixikg/screenshots/kn50f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/ixikg/p-ixikg-overview-262855b3e4c6bc47",
+  "finalist": false,
+  "description": "AI agents use your API keys without ever holding them. The light goes out when the skill changes.",
+  "auto_summary": "AI agent skills request API keys with no scope, expiry, or receipt. Tomoshibi puts a Ledger-signed scope in front of the key: a broker holds a child token, checks each request against the signed scope, and refuses anything outside it, with 0G grading request risk and World ID gating stars.",
+  "showcase_url": "https://ethglobal.com/showcase/tomoshibi-ixikg",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "8vd1r",
+  "slug": "thaamba",
+  "title": "Thaamba",
+  "tagline": "Thaamba uses SEBI & Nasdaq inspirred circuit breakers and price bands to limit market premium gaps..",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8vd1r/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nghMvlQmeB00WJerlaoG01Tk9CkMDA5d6EJetiCJg4jZk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8vd1r/screenshots/pxgvb/default.jpg",
+    "https://cdn.ethglobal.com/projects/8vd1r/screenshots/cote8/default.jpg",
+    "https://cdn.ethglobal.com/projects/8vd1r/screenshots/kxyut/default.jpg",
+    "https://cdn.ethglobal.com/projects/8vd1r/screenshots/y6aeo/default.jpg",
+    "https://cdn.ethglobal.com/projects/8vd1r/screenshots/ime93/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Thaamba uses SEBI & Nasdaq inspirred circuit breakers and price bands to limit market premium gaps..",
+  "auto_summary": "Thaamba adapts SEBI-style circuit breakers and price bands to onchain stock tokens, blocking trades that widen the gap between a token's price and its reference price while allowing corrective trades. A Uniswap v4 hook enforces policy set by a Chainlink CRE workflow reading off-chain data.",
+  "showcase_url": "https://ethglobal.com/showcase/thaamba-8vd1r",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

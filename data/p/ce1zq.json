@@ -1,0 +1,25 @@
+{
+  "id": "ce1zq",
+  "slug": "signalswap-agent",
+  "title": "SignalSwap Agent",
+  "tagline": "Autonomous EMA trading agent executing Uniswap API swaps on Unichain Sepolia testnet.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ce1zq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/rQ02FDvL1SWS5bv7d4BQ9P4KNFz2CCSMY5jVldp01edYE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ce1zq/screenshots/x46iy/default.jpg",
+    "https://cdn.ethglobal.com/projects/ce1zq/screenshots/s01ow/default.jpg",
+    "https://cdn.ethglobal.com/projects/ce1zq/screenshots/12rz7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous EMA trading agent executing Uniswap API swaps on Unichain Sepolia testnet.",
+  "auto_summary": "SignalSwap Agent reads the WETH/USDC pool price on Unichain Sepolia, evaluates an EMA(15)/EMA(90) trend signal with a dead band, and executes swaps via the Uniswap Trading API with Permit2, simulation, and a 0.005 ETH cap. Each cycle is logged with its reason, and a testnet swap is verified onchain.",
+  "showcase_url": "https://ethglobal.com/showcase/signalswap-agent-ce1zq",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

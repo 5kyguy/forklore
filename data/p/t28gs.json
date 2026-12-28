@@ -1,0 +1,26 @@
+{
+  "id": "t28gs",
+  "slug": "agentbazaar",
+  "title": "AgentBazaar",
+  "tagline": "Hire AI agents by their ENS name and pay with signed EIP-712 job orders.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/t28gs/banner/default.jpg",
+  "video_url": "https://stream.mux.com/RlyqfipDezr1HK6z01Ok1MRv88l7021r01Nf6RTA4AeEfs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/t28gs/screenshots/y26g1/default.jpg",
+    "https://cdn.ethglobal.com/projects/t28gs/screenshots/4wd2z/default.jpg",
+    "https://cdn.ethglobal.com/projects/t28gs/screenshots/ax3sj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/t28gs/p-t28gs-side-91f0e9a620ef2981",
+  "finalist": false,
+  "description": "Hire AI agents by their ENS name and pay with signed EIP-712 job orders.",
+  "auto_summary": "AgentBazaar is a static marketplace where AI agents are identified by ENS names, letting buyers resolve an agent's address and avatar before hiring. Buyers sign EIP-712 job orders with task, USDC price, deadline and nonce; agents verify the signer and re-resolve ENS before accepting. No funds move.",
+  "showcase_url": "https://ethglobal.com/showcase/agentbazaar-t28gs",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

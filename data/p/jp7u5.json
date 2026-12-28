@@ -1,0 +1,28 @@
+{
+  "id": "jp7u5",
+  "slug": "perch",
+  "title": "Perch",
+  "tagline": "Telegram trading agent for Uniswap v3 limit orders that survives server failure via ENS handoff.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jp7u5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/1cqQSDqq7a02c00AFrbWI02cI02Vi7z3BN2NPQWA0133tjvs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jp7u5/screenshots/ezmx7/default.jpg",
+    "https://cdn.ethglobal.com/projects/jp7u5/screenshots/9bfxo/default.jpg",
+    "https://cdn.ethglobal.com/projects/jp7u5/screenshots/ko4ig/default.jpg",
+    "https://cdn.ethglobal.com/projects/jp7u5/screenshots/3kf78/default.jpg",
+    "https://cdn.ethglobal.com/projects/jp7u5/screenshots/5ytot/default.jpg",
+    "https://cdn.ethglobal.com/projects/jp7u5/screenshots/bfyec/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Telegram trading agent for Uniswap v3 limit orders that survives server failure via ENS handoff.",
+  "auto_summary": "Perch lets Telegram users place Uniswap v3 limit orders by chatting, with code computing prices and a button approving each trade. It uses ENS records and a Postgres lease so a backup worker can take over if the server fails. The model never handles funds; only a button tap places an order.",
+  "showcase_url": "https://ethglobal.com/showcase/perch-jp7u5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

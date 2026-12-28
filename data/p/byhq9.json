@@ -1,0 +1,33 @@
+{
+  "id": "byhq9",
+  "slug": "nivasa",
+  "title": "NIVASA",
+  "tagline": "Verifiable RWA lifecycle on Hedera with gated ATS issuance & 0G AI intelligence.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/byhq9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02hc19RQkpp00P3vKK4px2XOTpCFWixSLklKPpAzhaIvU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/byhq9/screenshots/xxm7v/default.jpg",
+    "https://cdn.ethglobal.com/projects/byhq9/screenshots/1b9de/default.jpg",
+    "https://cdn.ethglobal.com/projects/byhq9/screenshots/jb6bb/default.jpg",
+    "https://cdn.ethglobal.com/projects/byhq9/screenshots/gcokc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "app Loading demo NIVASA ETHGlobal Mumbai Hedera",
+      "placement": "2nd place",
+      "title": "Tokenize Anything with Hedera Studios Dates Nov 5–7, 2026 Format In person Category Payments & Settlement Website ethglobal-nivasa.vercel.app Source iykyk-vedant/Ethglobal-NIVASA Share More projects Partner with ETHGlobal At a glance NIVASA prototypes a verifiable real-world asset lifecycle on Hedera, gating token issuance on approved property evidence and investor rights. Documents and hashes stay off-chain in Supabase, while Hedera ATS handles restricted issuance and 0G Private Computer explains snapshot changes. Built from scratch Project stack Protocols & networks 0G Hedera Hedera Asset Tokenization Studio (ATS) 0G Private Computer (TEE Inference) 0G Decentralized Storage Hedera Mirror Node REST API Hedera Consensus Service (HCS) Codebase DNA TypeScript 93% JavaScript 4% PLpgSQL 3% Solidity SQL Contracts & Web3 ethers.js OpenZeppelin SDK Hedera SDK Frameworks & UI Next.js React.js Zod (Schema Validation) Zod Tailwind CSS Node.js Data & cloud PostgreSQL Supabase (Row-Level Security & Private Storage) Docker Vercel Supabase Testing & tooling Vitest AI tools used OpenAI Codex Google Antigravity Claude Description Verifiable RWA lifecycle on Hedera with gated ATS issuance & 0G AI intelligence. Project overview NIVASA is an India-first prototype that demonstrates a complete lifecycle for a fictional Mumbai commercial property: property documents are submitted for review, investor rights are recorded, and token issuance is gated on approved evidence. The demo uses Hedera Testnet to show restricted issuance, investor eligibility, settlement recovery, and pausing and resuming an offering when evidence changes. A public verification page lets visitors inspect technical records, while 0G Private Computer helps explain changes between property snapshots. The project uses simulated data and is not an investment offering, proof of property ownership or title, or a government-approved service. How it’s made NIVASA is built with Next.js, React and TypeScript, with Supabase providing Postgres workflow records, role-based access, row-level security and private storage for uploaded evidence. Its design separates document review, verification decisions and on-chain recordkeeping, so sensitive files stay off-chain while their hashes can be used to check integrity. For the blockchain layer, we use Hedera Testnet and the Asset Tokenization Studio SDK to manage restricted asset issuance and record evidence-manifest and rights hashes. A protected worker processes chain actions through a transactional outbox and reconciles their results, helping settlement recover safely after interruptions. Public verification checks the recorded asset state against Hedera data. AI supports change analysis: deterministic code computes and validates differences between property snapshots, then 0G Private Computer generates an explanation grounded in those inputs. AI output does not make verification decisions or authorize transactions. A key engineering choice is requiring the approved evidence and rights hashes to be read back from the asset before an offering can activate, connecting the reviewed evidence to the on-chain record. Related projects Browse all showcase projects Faultline Earthquake cat bond on Hedera: a locked rule, signed USGS data and payout in one transaction ETHGlobal Mumbai Winner LeaseLedger Hedera-powered rental evidence, dispute resolution, and deposit refund workflow. ETHGlobal Cannes 2026 Laminaa AI Orchestrator for lifecycle management of Tokenized Assets. ETHOnline 2026 Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Verifiable RWA lifecycle on Hedera with gated ATS issuance & 0G AI intelligence.",
+  "auto_summary": "NIVASA prototypes a verifiable real-world asset lifecycle on Hedera, gating token issuance on approved property evidence and investor rights. Documents and hashes stay off-chain in Supabase, while Hedera ATS handles restricted issuance and 0G Private Computer explains snapshot changes.",
+  "showcase_url": "https://ethglobal.com/showcase/nivasa-byhq9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

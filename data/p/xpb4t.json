@@ -1,0 +1,26 @@
+{
+  "id": "xpb4t",
+  "slug": "aaj",
+  "title": "Aaj",
+  "tagline": "Aaj turns multilingual voice notes into simple, actionable daily plans powered by 0G AI.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xpb4t/banner/default.jpg",
+  "video_url": "https://stream.mux.com/2py011lu9ximMkj43rerUiEzAPkGgFAt00SaM5LAB8fUo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xpb4t/screenshots/xq47f/default.jpg",
+    "https://cdn.ethglobal.com/projects/xpb4t/screenshots/nihdk/default.jpg",
+    "https://cdn.ethglobal.com/projects/xpb4t/screenshots/wo6xr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/xpb4t/p-xpb4t-web-2fdf21873e5330dd",
+  "finalist": false,
+  "description": "Aaj turns multilingual voice notes into simple, actionable daily plans powered by 0G AI.",
+  "auto_summary": "Aaj is a mobile-first daily planner for people who find task organization overwhelming. Users speak a 30–60 second voice note in their preferred language; 0G AI transcribes it and returns three priorities, one blocker, one first step, and encouragement, with plans stored locally in the browser.",
+  "showcase_url": "https://ethglobal.com/showcase/aaj-xpb4t",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

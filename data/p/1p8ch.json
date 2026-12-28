@@ -1,0 +1,27 @@
+{
+  "id": "1p8ch",
+  "slug": "agentseal",
+  "title": "AgentSeal",
+  "tagline": "AgentSeal lets teams hire, monitor, audit, and approve AI coding agents with cryptographic proof.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1p8ch/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01HlSFodiga022yKuYkeMI4VO98T2p3eGlmdwBtw1OSeo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1p8ch/screenshots/o3p53/default.jpg",
+    "https://cdn.ethglobal.com/projects/1p8ch/screenshots/sv0vc/default.jpg",
+    "https://cdn.ethglobal.com/projects/1p8ch/screenshots/jte04/default.jpg",
+    "https://cdn.ethglobal.com/projects/1p8ch/screenshots/4riqa/default.jpg",
+    "https://cdn.ethglobal.com/projects/1p8ch/screenshots/8km22/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AgentSeal lets teams hire, monitor, audit, and approve AI coding agents with cryptographic proof.",
+  "auto_summary": "AgentSeal is a workspace for AI coding agents where teams delegate scoped work to an isolated cloud sandbox, an independent observer and Gemini audit review the diff, and a human signs off with an Ed25519 signature before the CLI applies the patch. ENS identity and Hedera proofs anchor trust.",
+  "showcase_url": "https://ethglobal.com/showcase/agentseal-1p8ch",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

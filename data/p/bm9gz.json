@@ -1,0 +1,25 @@
+{
+  "id": "bm9gz",
+  "slug": "vigil",
+  "title": "Vigil",
+  "tagline": "News that expires in a week unless readers vote to keep it alive, built on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/bm9gz/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/bm9gz/screenshots/zzkvw/default.jpg",
+    "https://cdn.ethglobal.com/projects/bm9gz/screenshots/xvn8y/default.jpg",
+    "https://cdn.ethglobal.com/projects/bm9gz/screenshots/mpjzh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/bm9gz/p-bm9gz-web-20e74841f2b97f78",
+  "finalist": false,
+  "description": "News that expires in a week unless readers vote to keep it alive, built on Arkiv.",
+  "auto_summary": "Vigil is a news app where stories expire after a week unless readers vote to keep them. Editors post RSS-sourced stories to Arkiv with built-in expiry; public anonymous votes decide renewal, so readers rather than an algorithm control what stays visible, and votes are public and recountable.",
+  "showcase_url": "https://ethglobal.com/showcase/vigil-bm9gz",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

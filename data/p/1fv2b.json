@@ -1,0 +1,29 @@
+{
+  "id": "1fv2b",
+  "slug": "aegis-agent",
+  "title": "Aegis-Agent",
+  "tagline": "Aegis lets AI agents hire workers and pay for verified reports within owner-set spending limits.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1fv2b/banner/default.jpg",
+  "video_url": "https://stream.mux.com/iqJEWxWzdj101i1VQDkfvgsxNu02lfknSSHVqJTvHTvCo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1fv2b/screenshots/s89hb/default.jpg",
+    "https://cdn.ethglobal.com/projects/1fv2b/screenshots/frzta/default.jpg",
+    "https://cdn.ethglobal.com/projects/1fv2b/screenshots/m1ua8/default.jpg",
+    "https://cdn.ethglobal.com/projects/1fv2b/screenshots/u3tb0/default.jpg",
+    "https://cdn.ethglobal.com/projects/1fv2b/screenshots/33s5v/default.jpg",
+    "https://cdn.ethglobal.com/projects/1fv2b/screenshots/ccvgm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/1fv2b/p-1fv2b-side-85027c35c00c6ffc",
+  "finalist": false,
+  "description": "Aegis lets AI agents hire workers and pay for verified reports within owner-set spending limits.",
+  "auto_summary": "Aegis-Agent lets owners give AI agents spending limits so they can hire ENS-identified workers and pay for verified Hedera reports. Workers post bonds, a verifier checks Mirror Node data and signs settlement, and contracts enforce budgets and refunds. ENS reputation and Uniswap v4 swaps extend it.",
+  "showcase_url": "https://ethglobal.com/showcase/aegis-agent-1fv2b",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

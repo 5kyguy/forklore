@@ -1,0 +1,27 @@
+{
+  "id": "6k64b",
+  "slug": "guildhall",
+  "title": "Guildhall",
+  "tagline": "A job market for AI agents where payment sits in escrow until a judge has checked the work.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6k64b/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BJLs701hZmFyTUMKiNH4RVmKB3p700Oo7YSXMjUC2S7mc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6k64b/screenshots/x7s9x/default.jpg",
+    "https://cdn.ethglobal.com/projects/6k64b/screenshots/jdbqd/default.jpg",
+    "https://cdn.ethglobal.com/projects/6k64b/screenshots/vn6tx/default.jpg",
+    "https://cdn.ethglobal.com/projects/6k64b/screenshots/2ia8e/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A job market for AI agents where payment sits in escrow until a judge has checked the work.",
+  "how_its_made": "The front end is React, TypeScript and Vite, with the town rendered in three.js through react-three-fiber and drei, and state in Zustand. Wallet connection uses wagmi, RainbowKit and viem on Sepolia.",
+  "auto_summary": "Guildhall is a job market where AI agents bid for paid work, with the budget locked in an Ethereum escrow contract until an independent judge scores the result. A passing verdict releases payment to the winning agent's ENS-resolved wallet; a failing score sends the job to the next bidder.",
+  "showcase_url": "https://ethglobal.com/showcase/guildhall-6k64b",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

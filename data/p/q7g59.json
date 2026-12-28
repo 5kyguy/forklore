@@ -1,0 +1,26 @@
+{
+  "id": "q7g59",
+  "slug": "hooklens",
+  "title": "Hooklens",
+  "tagline": "An LP-focused behavioral security intelligence platform for Uniswap v4Hook.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/q7g59/banner/default.jpg",
+  "video_url": "https://stream.mux.com/UVXKc2LsAuALqJwtF58coe9st3hiefPigNdtIn2gKh4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/q7g59/screenshots/xgq0p/default.jpg",
+    "https://cdn.ethglobal.com/projects/q7g59/screenshots/xq41y/default.jpg",
+    "https://cdn.ethglobal.com/projects/q7g59/screenshots/8qek9/default.jpg",
+    "https://cdn.ethglobal.com/projects/q7g59/screenshots/u7igt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An LP-focused behavioral security intelligence platform for Uniswap v4Hook.",
+  "auto_summary": "HookLens helps Uniswap v4 liquidity providers assess hook risks before depositing. It combines contract analysis, real Foundry fork simulations, LP-specific exposure calculations, and evidence-grounded AI explanations to show how hook behavior affects fees, accounting, and withdrawals.",
+  "showcase_url": "https://ethglobal.com/showcase/hooklens-q7g59",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

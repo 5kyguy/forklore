@@ -1,0 +1,26 @@
+{
+  "id": "99hb7",
+  "slug": "p2p-father",
+  "title": "p2p-Father",
+  "tagline": "Decentralized on-chain P2P crypto escrow inside Telegram & WhatsApp",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/99hb7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/y201CvwF7UgYdt4O8akzaKIp75d01DPtkXX501ZoM1dlLA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/99hb7/screenshots/u118b/default.jpg",
+    "https://cdn.ethglobal.com/projects/99hb7/screenshots/286ox/default.jpg",
+    "https://cdn.ethglobal.com/projects/99hb7/screenshots/m9esj/default.jpg",
+    "https://cdn.ethglobal.com/projects/99hb7/screenshots/vdptw/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Decentralized on-chain P2P crypto escrow inside Telegram & WhatsApp",
+  "auto_summary": "P2PFather is a peer-to-peer stablecoin marketplace for local fiat payments like UPI and bank transfers. It uses smart-contract escrow on Base and BNB Chain to lock funds until payment is confirmed, while Arkiv records trade activity and World ID verifies humans to reduce bots in the marketplace.",
+  "showcase_url": "https://ethglobal.com/showcase/p2p-father-99hb7",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

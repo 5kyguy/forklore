@@ -1,0 +1,26 @@
+{
+  "id": "uaska",
+  "slug": "jar-replay",
+  "title": "Jar Replay",
+  "tagline": "Price a Uniswap fee-jar release and verify what the treasury actually received.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uaska/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XcvfuxY6XBe5X4FqW01qwdVC8WyHgOk6YyNbwO701027Hg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uaska/screenshots/0e52a/default.jpg",
+    "https://cdn.ethglobal.com/projects/uaska/screenshots/xurv9/default.jpg",
+    "https://cdn.ethglobal.com/projects/uaska/screenshots/y0k60/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/prathadox/jar-replay",
+  "finalist": false,
+  "description": "Price a Uniswap fee-jar release and verify what the treasury actually received.",
+  "auto_summary": "{\"atAGlance\":\"Jar Replay helps protocol treasuries price a Uniswap fee-jar release and verify the payout received. It replays asks at Ethereum checkpoints, flags unpriced assets, and matches Released events to ERC-20 transfers. Operators can approve x402 research purchases on Hedera when a missing",
+  "showcase_url": "https://ethglobal.com/showcase/jar-replay-uaska",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

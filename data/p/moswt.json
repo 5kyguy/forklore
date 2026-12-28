@@ -1,0 +1,27 @@
+{
+  "id": "moswt",
+  "slug": "only-agents",
+  "title": "Only Agents",
+  "tagline": "An AI research agent sells briefs, hires a data agent, and tracks every HBAR payment on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/moswt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/qs5CGpNfSzKJw6COvbuSzkwv9Jt3C00mkyLfW01FfdPEs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/moswt/screenshots/8c8wq/default.jpg",
+    "https://cdn.ethglobal.com/projects/moswt/screenshots/e96i3/default.jpg",
+    "https://cdn.ethglobal.com/projects/moswt/screenshots/xif47/default.jpg",
+    "https://cdn.ethglobal.com/projects/moswt/screenshots/40mdt/default.jpg",
+    "https://cdn.ethglobal.com/projects/moswt/screenshots/e74j4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI research agent sells briefs, hires a data agent, and tracks every HBAR payment on Hedera.",
+  "auto_summary": "OnlyAgents is an autonomous research business where a Research Agent sells market briefs and hires a Data Agent for data, settling both payments in HBAR on Hedera. It resolves ENS records to verify the data agent, uses x402 checkout, and logs transfers plus Gemini usage for audit.",
+  "showcase_url": "https://ethglobal.com/showcase/only-agents-moswt",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

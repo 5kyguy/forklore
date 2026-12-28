@@ -1,0 +1,29 @@
+{
+  "id": "5hr40",
+  "slug": "agentguard",
+  "title": "AgentGuard",
+  "tagline": "On-chain guardrails for AI agents that pay each other over x402, settled on Bitcoin via Tachi.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5hr40/banner/default.jpg",
+  "video_url": "https://stream.mux.com/R0201T6evJ25s02QbWWEznDeHs7ljJXBxR01I00l17ihzK00E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5hr40/screenshots/m26cc/default.jpg",
+    "https://cdn.ethglobal.com/projects/5hr40/screenshots/mtn3m/default.jpg",
+    "https://cdn.ethglobal.com/projects/5hr40/screenshots/7gjp5/default.jpg",
+    "https://cdn.ethglobal.com/projects/5hr40/screenshots/1rfzy/default.jpg",
+    "https://cdn.ethglobal.com/projects/5hr40/screenshots/ra6um/default.jpg",
+    "https://cdn.ethglobal.com/projects/5hr40/screenshots/evyfg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/5hr40/p-5hr40-overview-c839da9caee4580e",
+  "finalist": false,
+  "description": "On-chain guardrails for AI agents that pay each other over x402, settled on Bitcoin via Tachi.",
+  "auto_summary": "AI agents paying each other over x402 need spending limits, not blank cheques. AgentGuard puts a policy contract on Bitcoin via Tachi: the owner keeps funds and sets per-call caps, a rolling budget, and payee allowlist; the agent can only request payments, which settle atomically or revert on-chain.",
+  "showcase_url": "https://ethglobal.com/showcase/agentguard-5hr40",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ircmo",
+  "slug": "credra",
+  "title": "Credra",
+  "tagline": "Verified invoices. Instant USDT financing. Every step onchain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ircmo/banner/default.jpg",
+  "video_url": "https://stream.mux.com/LB4S6P1KYhWtXHoCyemj7qRbiLkmTP4SBgRJzJWgVg8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ircmo/screenshots/iswb4/default.jpg",
+    "https://cdn.ethglobal.com/projects/ircmo/screenshots/u7gws/default.jpg",
+    "https://cdn.ethglobal.com/projects/ircmo/screenshots/bu625/default.jpg",
+    "https://cdn.ethglobal.com/projects/ircmo/screenshots/97mx2/default.jpg",
+    "https://cdn.ethglobal.com/projects/ircmo/screenshots/6gtme/default.jpg",
+    "https://cdn.ethglobal.com/projects/ircmo/screenshots/ca5wb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/abbylester1/credra",
+  "finalist": false,
+  "description": "Verified invoices. Instant USDT financing. Every step onchain.",
+  "auto_summary": "Credra enables invoice financing on Whitechain: businesses register invoice fingerprints, and a Chainlink CRE workflow checks them against a registry, returning ELIGIBLE, REJECTED, or MANUAL_REVIEW. Allowlisted investors fund eligible invoices in USDT; repayment goes to the ERC-721 holder.",
+  "showcase_url": "https://ethglobal.com/showcase/credra-ircmo",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

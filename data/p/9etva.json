@@ -1,0 +1,27 @@
+{
+  "id": "9etva",
+  "slug": "gasless-payroll",
+  "title": "Gasless-payroll",
+  "tagline": "Verified USDT payroll with gasless settlement for contractors by World ID, Whitechain, and ENSv2.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9etva/banner/default.jpg",
+  "video_url": "https://stream.mux.com/iUIR5A4DJmD01KYLJ1HbVBu3mID7vbo3edwmk9mdR01Ks.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9etva/screenshots/7bu4b/default.jpg",
+    "https://cdn.ethglobal.com/projects/9etva/screenshots/suvf1/default.jpg",
+    "https://cdn.ethglobal.com/projects/9etva/screenshots/4ojsu/default.jpg",
+    "https://cdn.ethglobal.com/projects/9etva/screenshots/nh16q/default.jpg",
+    "https://cdn.ethglobal.com/projects/9etva/screenshots/omzye/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Verified USDT payroll with gasless settlement for contractors by World ID, Whitechain, and ENSv2.",
+  "auto_summary": "Gasless Payroll lets merchants onboard contractors, create invoices, and settle USDT payroll without workers needing native gas tokens. World ID proves personhood, ENSv2 links subnames and payment reputation, and a relayer submits transactions on Whitechain, earning a merchant service fee.",
+  "showcase_url": "https://ethglobal.com/showcase/gasless-payroll-9etva",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "i2x3m",
+  "slug": "pardesk",
+  "title": "ParDesk",
+  "tagline": "Testnet autonomous commerce and treasury agent on Hedera with ENS identity and SaucerSwap swaps",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/i2x3m/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ulort9EMlbak3GVMQm1ZNKeQz02kRdc7mpBuVPVJVk2c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/i2x3m/screenshots/rdyy7/default.jpg",
+    "https://cdn.ethglobal.com/projects/i2x3m/screenshots/7aq65/default.jpg",
+    "https://cdn.ethglobal.com/projects/i2x3m/screenshots/f6wt9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Testnet autonomous commerce and treasury agent on Hedera with ENS identity and SaucerSwap swaps",
+  "auto_summary": "ParDesk lets an AI agent propose actions like bounded token swaps or paid services, while a deterministic policy engine using hash-pinned config allows, rejects, or holds each one. All decisions are hash-chained on Hedera Consensus Service, with ENS identity and SaucerSwap testnet swaps.",
+  "showcase_url": "https://ethglobal.com/showcase/pardesk-i2x3m",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

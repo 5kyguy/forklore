@@ -1,0 +1,28 @@
+{
+  "id": "sbsku",
+  "slug": "canary",
+  "title": "Canary",
+  "tagline": "Canary sounds the alarm on address leaks, blocks culprits, and keeps your reads private.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sbsku/banner/default.jpg",
+  "video_url": "https://stream.mux.com/vgHu7LyoKvXIdtSGdkmPDUno72hw94GAxFRiqXbrd00g.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sbsku/screenshots/3o866/default.jpg",
+    "https://cdn.ethglobal.com/projects/sbsku/screenshots/95c70/default.jpg",
+    "https://cdn.ethglobal.com/projects/sbsku/screenshots/29tjf/default.jpg",
+    "https://cdn.ethglobal.com/projects/sbsku/screenshots/g89b3/default.jpg",
+    "https://cdn.ethglobal.com/projects/sbsku/screenshots/rxc0r/default.jpg",
+    "https://cdn.ethglobal.com/projects/sbsku/screenshots/qsew1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Canary sounds the alarm on address leaks, blocks culprits, and keeps your reads private.",
+  "auto_summary": "Canary is a browser extension that stops dapps from leaking wallet addresses to RPC providers and third-party trackers. It routes supported Ethereum reads through Anon-RPC over Tor and blocks requests carrying the user's address across fetch, XHR, WebSocket, beacons, and tracking pixels.",
+  "showcase_url": "https://ethglobal.com/showcase/canary-sbsku",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

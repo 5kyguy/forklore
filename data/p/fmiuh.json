@@ -1,0 +1,28 @@
+{
+  "id": "fmiuh",
+  "slug": "rematch",
+  "title": "Rematch",
+  "tagline": "Your AI agent buys and sells sports gear for you. Protected payments on Hedera, reputation on ENS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fmiuh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/2rvqwgtun01uK84dlIQHnLbdAEYIJq1CmsFNfuQhW48Q.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fmiuh/screenshots/p7idt/default.jpg",
+    "https://cdn.ethglobal.com/projects/fmiuh/screenshots/r5o1d/default.jpg",
+    "https://cdn.ethglobal.com/projects/fmiuh/screenshots/unwvh/default.jpg",
+    "https://cdn.ethglobal.com/projects/fmiuh/screenshots/hpz3g/default.jpg",
+    "https://cdn.ethglobal.com/projects/fmiuh/screenshots/v4z9g/default.jpg",
+    "https://cdn.ethglobal.com/projects/fmiuh/screenshots/z0yz9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your AI agent buys and sells sports gear for you. Protected payments on Hedera, reputation on ENS.",
+  "auto_summary": "Rematch lets Telegram users buy and sell sports gear through AI agents, avoiding risky WhatsApp trades. Agents negotiate within coded price limits, check seller reputation on ENS, and lock payment in a Hedera escrow released by QR scan at handoff, with automatic refund after 72 hours.",
+  "showcase_url": "https://ethglobal.com/showcase/rematch-fmiuh",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

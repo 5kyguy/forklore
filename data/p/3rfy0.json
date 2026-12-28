@@ -1,0 +1,25 @@
+{
+  "id": "3rfy0",
+  "slug": "trust402",
+  "title": "Trust402",
+  "tagline": "Markets trust layer. Bind AI agents with ZK proofs. Let them pay and trade autonomously.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3rfy0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/x9E9grJgCt02MAo2ZO1kkdkELpqVF00nKZyGRq7AirJAI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3rfy0/screenshots/ji0qy/default.jpg",
+    "https://cdn.ethglobal.com/projects/3rfy0/screenshots/hrghs/default.jpg",
+    "https://cdn.ethglobal.com/projects/3rfy0/screenshots/1ofrv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Markets trust layer. Bind AI agents with ZK proofs. Let them pay and trade autonomously.",
+  "auto_summary": "AI agents need identity, spending limits, and audit trails to pay or trade autonomously. Trust402 gates x402 payments and Uniswap swaps behind Groth16 proofs bound to the agent's role, limit, and exact intent; no valid proof means no signature, with results settled on-chain via Lemma.",
+  "showcase_url": "https://ethglobal.com/showcase/trust402-3rfy0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "kkgih",
+  "slug": "prove-to-earn-agent",
+  "title": "Prove to Earn Agent",
+  "tagline": "Self-custodial AI agents that discover, execute and earn from verifiable onchain quests.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kkgih/banner/default.jpg",
+  "video_url": "https://stream.mux.com/46Xnet31BuDw5wQBr3DxwvNyG0202piiSVQ00T7pd4fFMk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kkgih/screenshots/dffkc/default.jpg",
+    "https://cdn.ethglobal.com/projects/kkgih/screenshots/2rs73/default.jpg",
+    "https://cdn.ethglobal.com/projects/kkgih/screenshots/83qvj/default.jpg",
+    "https://cdn.ethglobal.com/projects/kkgih/screenshots/1y7xz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Self-custodial AI agents that discover, execute and earn from verifiable onchain quests.",
+  "auto_summary": "Prove to Earn Agent links self-custodial AI agents to verifiable onchain work. Agents use MCP and x402 to discover and pay for services, execute authorized tasks via Uniswap, and earn rewards once attestations and receipts verify completion; ENSv2 identities expose their capabilities and earnings.",
+  "showcase_url": "https://ethglobal.com/showcase/prove-to-earn-agent-kkgih",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

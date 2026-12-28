@@ -1,0 +1,25 @@
+{
+  "id": "1pf3m",
+  "slug": "face-value",
+  "title": "Face Value",
+  "tagline": "License your face to AI agents. Platforms check uploads. A bonded claim your face can reclaim.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1pf3m/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EqfNhFKPJAHZ01AsKctLl9K4OZZsfAG2CLE5S2UB66Es.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1pf3m/screenshots/4ia6u/default.jpg",
+    "https://cdn.ethglobal.com/projects/1pf3m/screenshots/8tuxa/default.jpg",
+    "https://cdn.ethglobal.com/projects/1pf3m/screenshots/29qr0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "License your face to AI agents. Platforms check uploads. A bonded claim your face can reclaim.",
+  "auto_summary": "Face Value is a likeness rights registry and clearance API: people register their face, prove uniqueness with World ID, and set a price for AI agents. Platforms check uploads for licensed, unlicensed, or unknown status; bonded provisional records can be challenged and reclaimed with a live capture.",
+  "showcase_url": "https://ethglobal.com/showcase/face-value-1pf3m",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

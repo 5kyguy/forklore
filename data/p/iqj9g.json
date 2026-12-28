@@ -1,0 +1,25 @@
+{
+  "id": "iqj9g",
+  "slug": "name-route",
+  "title": "name-route",
+  "tagline": "Route any task to the right AI agent, discovered live from ENS names on Ethereum Sepolia.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/iqj9g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/yycBsQUrYQvK2DyZoTWz01lEKOjHEnz00RSKl8zGszHYo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/iqj9g/screenshots/h4hf4/default.jpg",
+    "https://cdn.ethglobal.com/projects/iqj9g/screenshots/zsm0v/default.jpg",
+    "https://cdn.ethglobal.com/projects/iqj9g/screenshots/rvy0f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Route any task to the right AI agent, discovered live from ENS names on Ethereum Sepolia.",
+  "auto_summary": "NameRoute routes tasks to AI agents without a central registry. Agents publish their specialty and endpoint as ENS text records on Sepolia; a Node/Express backend reads them via viem, matches a prompt to the best agent, and calls its endpoint. Repointing an agent only needs an ENS record update.",
+  "showcase_url": "https://ethglobal.com/showcase/name-route-iqj9g",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

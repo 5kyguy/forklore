@@ -1,0 +1,28 @@
+{
+  "id": "2nz6i",
+  "slug": "going-concern",
+  "title": "Going Concern",
+  "tagline": "AI agents on Hedera that must earn their keep: the insolvent are wound down, the best fund a child.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2nz6i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/f3OyQz61Gmzg2cVVox7aFvCjbVottzq3jd8mcYdsj01s.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2nz6i/screenshots/usxmt/default.jpg",
+    "https://cdn.ethglobal.com/projects/2nz6i/screenshots/z3dpr/default.jpg",
+    "https://cdn.ethglobal.com/projects/2nz6i/screenshots/vf64f/default.jpg",
+    "https://cdn.ethglobal.com/projects/2nz6i/screenshots/zwsfk/default.jpg",
+    "https://cdn.ethglobal.com/projects/2nz6i/screenshots/h2v5z/default.jpg",
+    "https://cdn.ethglobal.com/projects/2nz6i/screenshots/cpnsb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents on Hedera that must earn their keep: the insolvent are wound down, the best fund a child.",
+  "auto_summary": "AI agents often run out of funds unnoticed. Going Concern runs a fleet of Hedera mainnet agent-businesses with public books, x402-paid services and six-hourly audits that rebuild finances from public chain data only, wind down insolvent agents in public and let the best fund a child.",
+  "showcase_url": "https://ethglobal.com/showcase/going-concern-2nz6i",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

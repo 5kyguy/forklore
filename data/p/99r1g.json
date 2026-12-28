@@ -1,0 +1,26 @@
+{
+  "id": "99r1g",
+  "slug": "ordin",
+  "title": "Ordin",
+  "tagline": "Automated recurring token payments on Whitechain with user automated terms",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/99r1g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/C5gTO3WMAfKr8z8nGpr7b3JukCPl00hynq4eQxPh8fq00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/99r1g/screenshots/8syqi/default.jpg",
+    "https://cdn.ethglobal.com/projects/99r1g/screenshots/4ee3t/default.jpg",
+    "https://cdn.ethglobal.com/projects/99r1g/screenshots/hco3z/default.jpg",
+    "https://cdn.ethglobal.com/projects/99r1g/screenshots/jwbnm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Automated recurring token payments on Whitechain with user automated terms",
+  "auto_summary": "Ordin enables recurring token payments on Whitechain. Customers approve token access and sign a policy with merchant, amount, interval and expiry; merchants collect renewals without new signatures, funds stay in wallet until success, and the contract enforces one charge per window and cancellation.",
+  "showcase_url": "https://ethglobal.com/showcase/ordin-99r1g",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

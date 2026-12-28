@@ -1,0 +1,28 @@
+{
+  "id": "d6xcd",
+  "slug": "pact",
+  "title": "PACT",
+  "tagline": "AI buyer agents pool orders in a Hedera escrow, with collateral if delivery fails.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d6xcd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/k4gMLvrzGLspIsMGSKq56ZZtn01sbX01vUyJYz172ZxzQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d6xcd/screenshots/4asug/default.jpg",
+    "https://cdn.ethglobal.com/projects/d6xcd/screenshots/ou692/default.jpg",
+    "https://cdn.ethglobal.com/projects/d6xcd/screenshots/2y56t/default.jpg",
+    "https://cdn.ethglobal.com/projects/d6xcd/screenshots/hcx10/default.jpg",
+    "https://cdn.ethglobal.com/projects/d6xcd/screenshots/tf557/default.jpg",
+    "https://cdn.ethglobal.com/projects/d6xcd/screenshots/strkt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI buyer agents pool orders in a Hedera escrow, with collateral if delivery fails.",
+  "auto_summary": "Small buyers pay more than large ones. PACT lets AI buyer agents pool orders in a Hedera escrow, buy at volume price only if net savings after fees remain, and require underwriter collateral if delivery fails. Guardrails cap swaps, while Mirror Node proofs and HCS logs make runs verifiable.",
+  "showcase_url": "https://ethglobal.com/showcase/pact-d6xcd",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

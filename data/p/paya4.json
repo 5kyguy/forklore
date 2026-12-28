@@ -1,0 +1,29 @@
+{
+  "id": "paya4",
+  "slug": "unlinked",
+  "title": "Unlinked",
+  "tagline": "Sends dapps' RPC reads over Tor, shows what they leak, and checks their code is the real one.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/paya4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mjx57ujWQIRk12UkjHFi00zqUWGn6lna00VpRNbI00LCag.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/paya4/screenshots/t6axg/default.jpg",
+    "https://cdn.ethglobal.com/projects/paya4/screenshots/q47hq/default.jpg",
+    "https://cdn.ethglobal.com/projects/paya4/screenshots/f0j6z/default.jpg",
+    "https://cdn.ethglobal.com/projects/paya4/screenshots/cy0ca/default.jpg",
+    "https://cdn.ethglobal.com/projects/paya4/screenshots/ctvuk/default.jpg",
+    "https://cdn.ethglobal.com/projects/paya4/screenshots/vustp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/nullllllion/unlinked",
+  "finalist": false,
+  "description": "Sends dapps' RPC reads over Tor, shows what they leak, and checks their code is the real one.",
+  "auto_summary": "Unlinked is an extension that stops dapps from linking your IP to wallets and trades: it routes RPC reads over Tor with separate circuits per site and account, and fails closed if Tor is down. It also shows which third parties receive your address and verifies scripts against Arkiv attestations.",
+  "showcase_url": "https://ethglobal.com/showcase/unlinked-paya4",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

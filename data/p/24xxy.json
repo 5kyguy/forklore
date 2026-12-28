@@ -1,0 +1,25 @@
+{
+  "id": "24xxy",
+  "slug": "facechain",
+  "title": "Facechain",
+  "tagline": "FaceChain finds matching social profiles from a photo and verifies the evidence on blockchain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/24xxy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/NctJW8OU3iWXBA5BtTf01D1STMIVumIGe9jOewYQJOQA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/24xxy/screenshots/ts7gf/default.jpg",
+    "https://cdn.ethglobal.com/projects/24xxy/screenshots/muwpd/default.jpg",
+    "https://cdn.ethglobal.com/projects/24xxy/screenshots/haoe0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "FaceChain finds matching social profiles from a photo and verifies the evidence on blockchain.",
+  "auto_summary": "FaceChain finds publicly available social profiles matching a photo and records verifiable evidence on Ethereum. It compares faces locally, searches Google Lens via SerpApi, discovers profiles from metadata, then hashes matched content and writes a compact record to Ethereum calldata for read-back.",
+  "showcase_url": "https://ethglobal.com/showcase/facechain-24xxy",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

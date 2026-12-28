@@ -1,0 +1,27 @@
+{
+  "id": "gdp5i",
+  "slug": "btc-vault-guardian",
+  "title": "BTC Vault Guardian",
+  "tagline": "AI proposes, Bitcoin decides: an agent-run vault on Tachi with its own ENS name.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gdp5i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/3nAC7ZsWTJilO9IY025MdpIzdQFFWQibM01dpgVJ3801300.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gdp5i/screenshots/hvzwh/default.jpg",
+    "https://cdn.ethglobal.com/projects/gdp5i/screenshots/wepui/default.jpg",
+    "https://cdn.ethglobal.com/projects/gdp5i/screenshots/ydkm2/default.jpg",
+    "https://cdn.ethglobal.com/projects/gdp5i/screenshots/hg87h/default.jpg",
+    "https://cdn.ethglobal.com/projects/gdp5i/screenshots/ig1g8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI proposes, Bitcoin decides: an agent-run vault on Tachi with its own ENS name.",
+  "auto_summary": "BTC Vault Guardian lets an AI agent propose Bitcoin vault moves on Tachi Signet while an on-chain contract enforces a 10% cap and destination whitelist. Executed and rejected decisions are recorded on-chain with reason hashes, and the agent's ENS name publishes its vault and guardrails.",
+  "showcase_url": "https://ethglobal.com/showcase/btc-vault-guardian-gdp5i",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

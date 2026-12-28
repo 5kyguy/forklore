@@ -1,0 +1,26 @@
+{
+  "id": "hv9qd",
+  "slug": "perp2ai",
+  "title": "Perp2AI",
+  "tagline": "A market for perpetual futures on the x402 revenue of AI agents, on Hedera and ENSv2.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hv9qd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/4tfqcpmd5KwxsXR6wmIGrcKnyINAJ02DWwejzZiENZd8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hv9qd/screenshots/doxo5/default.jpg",
+    "https://cdn.ethglobal.com/projects/hv9qd/screenshots/i6jhf/default.jpg",
+    "https://cdn.ethglobal.com/projects/hv9qd/screenshots/1behh/default.jpg",
+    "https://cdn.ethglobal.com/projects/hv9qd/screenshots/uzcme/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A market for perpetual futures on the x402 revenue of AI agents, on Hedera and ENSv2.",
+  "auto_summary": "AI agents earn public x402 USDC payments, but owners cannot hedge that revenue and traders cannot take positions on it. Perp2AI creates perpetual futures on each agent's revenue, using independent indexers and Hedera Consensus Service quorum reports, ENSv2 agent names, and a bounded AI trader.",
+  "showcase_url": "https://ethglobal.com/showcase/perp2ai-hv9qd",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

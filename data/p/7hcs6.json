@@ -1,0 +1,27 @@
+{
+  "id": "7hcs6",
+  "slug": "kavach",
+  "title": "Kavach",
+  "tagline": "Bounded-loss control plane for AI agent fleets: max loss 130 kUSDC/24h even if all keys are stolen.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7hcs6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00W5BeZ3AYuaYgPxt02wV9vxx9pFjA7yp02xkNniLF5eMs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7hcs6/screenshots/8mdvc/default.jpg",
+    "https://cdn.ethglobal.com/projects/7hcs6/screenshots/wxzrz/default.jpg",
+    "https://cdn.ethglobal.com/projects/7hcs6/screenshots/0bs2t/default.jpg",
+    "https://cdn.ethglobal.com/projects/7hcs6/screenshots/g42ng/default.jpg",
+    "https://cdn.ethglobal.com/projects/7hcs6/screenshots/eneiy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Bounded-loss control plane for AI agent fleets: max loss 130 kUSDC/24h even if all keys are stolen.",
+  "auto_summary": "Kavach bounds losses for AI agent fleets on-chain: agents can only call a router enforcing a 24h fleet cap, TWAP price floor, and tiered approvals, capping loss at 130 kUSDC per day even if keys are stolen. Bloxchain whitelists only router calls, and ENS records expose limits and consent.",
+  "showcase_url": "https://ethglobal.com/showcase/kavach-7hcs6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

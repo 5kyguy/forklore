@@ -1,0 +1,25 @@
+{
+  "id": "7k5is",
+  "slug": "mesh",
+  "title": "Mesh",
+  "tagline": "Spare compute you can prove: tiles committed on Hedera, spot-checked, cheaters slashed.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7k5is/banner/default.jpg",
+  "video_url": "https://stream.mux.com/2M7inrwoRt01m2ULTF5FpMAm2bQYvUTq8jSzu003aSFLI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7k5is/screenshots/5wdj9/default.jpg",
+    "https://cdn.ethglobal.com/projects/7k5is/screenshots/y53k7/default.jpg",
+    "https://cdn.ethglobal.com/projects/7k5is/screenshots/xqb9i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Spare compute you can prove: tiles committed on Hedera, spot-checked, cheaters slashed.",
+  "auto_summary": "Mesh is a spare-compute marketplace that replaces platform trust with checks. Providers commit tile results on Hedera, a verifier recomputes a random sample in a pinned Docker image, and wrong tiles are slashed and refunded while honest providers are paid after the challenge window.",
+  "showcase_url": "https://ethglobal.com/showcase/mesh-7k5is",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

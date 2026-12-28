@@ -1,0 +1,26 @@
+{
+  "id": "5j8my",
+  "slug": "leafguard",
+  "title": "Leafguard",
+  "tagline": "Post-quantum 2-of-3 smart wallet on EIP-8141 that blocks hash-based signature reuse on-chain",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5j8my/banner/default.jpg",
+  "video_url": "https://stream.mux.com/MqbXGMSL1iP01Pj2X7a9aAO500V702Q3NZUtJFnecHjfEs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5j8my/screenshots/uwx33/default.jpg",
+    "https://cdn.ethglobal.com/projects/5j8my/screenshots/pcadk/default.jpg",
+    "https://cdn.ethglobal.com/projects/5j8my/screenshots/fobdy/default.jpg",
+    "https://cdn.ethglobal.com/projects/5j8my/screenshots/hm7ay/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Post-quantum 2-of-3 smart wallet on EIP-8141 that blocks hash-based signature reuse on-chain",
+  "auto_summary": "Leafguard is a 2-of-3 smart wallet using post-quantum hash-based signatures, where reusing a one-time leaf leaks a guardian key. It records a key slot's high-water mark on-chain in a LeafLedger, so duplicate approvals are rejected after restores or rollbacks, and rotates keys before exhaustion.",
+  "showcase_url": "https://ethglobal.com/showcase/leafguard-5j8my",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

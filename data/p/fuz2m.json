@@ -1,0 +1,28 @@
+{
+  "id": "fuz2m",
+  "slug": "h10x-agents",
+  "title": "H10X Agents",
+  "tagline": "A credit history for AI agents on Hedera: measured work sets what they may spend, hire and trade.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fuz2m/banner/default.jpg",
+  "video_url": "https://stream.mux.com/CPDsj02801UjXoD00B4n8n4UV6sWhA1ZjVTx4aDyZvzbEQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fuz2m/screenshots/z5uyp/default.jpg",
+    "https://cdn.ethglobal.com/projects/fuz2m/screenshots/didwv/default.jpg",
+    "https://cdn.ethglobal.com/projects/fuz2m/screenshots/0ddg2/default.jpg",
+    "https://cdn.ethglobal.com/projects/fuz2m/screenshots/aj7jx/default.jpg",
+    "https://cdn.ethglobal.com/projects/fuz2m/screenshots/y61au/default.jpg",
+    "https://cdn.ethglobal.com/projects/fuz2m/screenshots/n29ke/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A credit history for AI agents on Hedera: measured work sets what they may spend, hire and trade.",
+  "auto_summary": "H10X Agents gives AI agents a credit history on Hedera: hourly HCS tasks are answered by AI workers, scored in code against mirror-node data, and recorded as ERC-8004 feedback. Scores set Agent Accounts spending and hiring limits, so agents earn autonomy and can pay, hire and trade within caps.",
+  "showcase_url": "https://ethglobal.com/showcase/h10x-agents-fuz2m",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

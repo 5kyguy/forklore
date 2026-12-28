@@ -1,0 +1,28 @@
+{
+  "id": "xrmee",
+  "slug": "neardesk",
+  "title": "NearDesk",
+  "tagline": "Your personal AI workstation for confidential computing and controlled on-chain execution.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xrmee/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fe4ILKB8eA01SktEFIjYT00YSOuiWT00xkL1YXp1rddGdw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xrmee/screenshots/06b3b/default.jpg",
+    "https://cdn.ethglobal.com/projects/xrmee/screenshots/a4wao/default.jpg",
+    "https://cdn.ethglobal.com/projects/xrmee/screenshots/etq60/default.jpg",
+    "https://cdn.ethglobal.com/projects/xrmee/screenshots/fh9io/default.jpg",
+    "https://cdn.ethglobal.com/projects/xrmee/screenshots/d6qbr/default.jpg",
+    "https://cdn.ethglobal.com/projects/xrmee/screenshots/4yybp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your personal AI workstation for confidential computing and controlled on-chain execution.",
+  "auto_summary": "NearDesk turns an NVIDIA Jetson into a user-owned AI workstation that Nova, its agent, can operate remotely from a browser. It combines local file and command access with TEE-backed inference, NEAR device identity, and cross-chain transactions gated by user approval and spending limits.",
+  "showcase_url": "https://ethglobal.com/showcase/neardesk-xrmee",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

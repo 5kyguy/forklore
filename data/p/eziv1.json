@@ -1,0 +1,28 @@
+{
+  "id": "eziv1",
+  "slug": "glyf",
+  "title": "Glyf",
+  "tagline": "An AI keyboard for mobile that swaps on Uniswap, places Flash orders and thinks privately on 0G.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/eziv1/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lb367z01s8dmp0202dtiWSmeIregPhB2w4yoENpJZ01J5BM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/eziv1/screenshots/2466v/default.jpg",
+    "https://cdn.ethglobal.com/projects/eziv1/screenshots/rzq9p/default.jpg",
+    "https://cdn.ethglobal.com/projects/eziv1/screenshots/bnsj5/default.jpg",
+    "https://cdn.ethglobal.com/projects/eziv1/screenshots/ubou2/default.jpg",
+    "https://cdn.ethglobal.com/projects/eziv1/screenshots/fdeeq/default.jpg",
+    "https://cdn.ethglobal.com/projects/eziv1/screenshots/8fjom/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI keyboard for mobile that swaps on Uniswap, places Flash orders and thinks privately on 0G.",
+  "auto_summary": "Glyf is a mobile AI keyboard that turns typed phrases into trades in any app. It parses commands on-device, quotes Uniswap swaps and Definitive Flash orders like stops and TWAP across EVM chains and Solana, then signs via its wallet or MetaMask/Phantom deeplinks; AI runs privately on 0G.",
+  "showcase_url": "https://ethglobal.com/showcase/glyf-eziv1",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

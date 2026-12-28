@@ -1,0 +1,25 @@
+{
+  "id": "8zgxr",
+  "slug": "reelay",
+  "title": "Reelay",
+  "tagline": "Self-funding AI agent: sells video storyboards over x402 on Hedera, pays its own bills, books on HCS",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8zgxr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/icc02CPwL0193P2d6X9NBM24odJan5HQl5EzGXGSHNLog.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8zgxr/screenshots/sd0n0/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zgxr/screenshots/vdddb/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zgxr/screenshots/43ywm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Self-funding AI agent: sells video storyboards over x402 on Hedera, pays its own bills, books on HCS",
+  "auto_summary": "Reelay is a pre-production service for AI video agents: it returns typed JSON hooks, scripts and shot-by-shot storyboards before costly rendering. Agents pay per job in HBAR over x402 with no account or API key, and payment settles only after delivery, with sales and costs recorded on Hedera HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/reelay-8zgxr",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

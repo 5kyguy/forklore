@@ -1,0 +1,28 @@
+{
+  "id": "zsw0h",
+  "slug": "hazard",
+  "title": "hazard",
+  "tagline": "Prices the odds that an API an AI agent pays for fails this week, and pays out when it does.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zsw0h/banner/default.jpg",
+  "video_url": "https://stream.mux.com/X00fkNDcshIqkwJCXBrER4COE8jk02NQbFWuYdwLFHqsA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zsw0h/screenshots/owoah/default.jpg",
+    "https://cdn.ethglobal.com/projects/zsw0h/screenshots/hqqv1/default.jpg",
+    "https://cdn.ethglobal.com/projects/zsw0h/screenshots/my5wq/default.jpg",
+    "https://cdn.ethglobal.com/projects/zsw0h/screenshots/adq3m/default.jpg",
+    "https://cdn.ethglobal.com/projects/zsw0h/screenshots/01fe0/default.jpg",
+    "https://cdn.ethglobal.com/projects/zsw0h/screenshots/qmwoy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Prices the odds that an API an AI agent pays for fails this week, and pays out when it does.",
+  "auto_summary": "Hazard is a market on whether a paid API fails this week. AI agents read failure odds via ENS to size or refuse trades, while users buy or underwrite cover through a Uniswap v4 hook; a zkTLS proof triggers Hedera settlement and CCIP verdict, paying pre-failure cover. Post-failure cover pays nothing.",
+  "showcase_url": "https://ethglobal.com/showcase/hazard-zsw0h",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

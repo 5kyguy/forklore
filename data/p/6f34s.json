@@ -1,0 +1,26 @@
+{
+  "id": "6f34s",
+  "slug": "flexx",
+  "title": "Flexx",
+  "tagline": "Flexx: A privacy-first AI wallet for secure payments on ethereum and L2s",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6f34s/banner/default.jpg",
+  "video_url": "https://stream.mux.com/oYSHWDMBgIJzVbdYvkul3xqwKpegZ1AUOYpVwRFyMVA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6f34s/screenshots/kf9kf/default.jpg",
+    "https://cdn.ethglobal.com/projects/6f34s/screenshots/qgt3t/default.jpg",
+    "https://cdn.ethglobal.com/projects/6f34s/screenshots/0132n/default.jpg",
+    "https://cdn.ethglobal.com/projects/6f34s/screenshots/f2r4q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Flexx: A privacy-first AI wallet for secure payments on ethereum and L2s",
+  "auto_summary": "Flexx is a privacy-first AI wallet where plain-English requests become Ethereum and L2 testnet transactions you approve. A local Qwen model runs on-device with placeholders instead of real data, while code checks balances, limits, addresses and simulations before signing via EIP-7702.",
+  "showcase_url": "https://ethglobal.com/showcase/flexx-6f34s",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

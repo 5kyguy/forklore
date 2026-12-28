@@ -1,0 +1,27 @@
+{
+  "id": "boxam",
+  "slug": "proofmark",
+  "title": "Proofmark",
+  "tagline": "A trust gate for AI agents: verify who backs an MCP server, pay on Hedera, block tools that change",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/boxam/banner/default.jpg",
+  "video_url": "https://stream.mux.com/N02Fk00iw6mvCLlXugDSO2lU68u01fG9n3ZtAyLnDkIaoo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/boxam/screenshots/axx12/default.jpg",
+    "https://cdn.ethglobal.com/projects/boxam/screenshots/ftkz4/default.jpg",
+    "https://cdn.ethglobal.com/projects/boxam/screenshots/icn5s/default.jpg",
+    "https://cdn.ethglobal.com/projects/boxam/screenshots/vc8rh/default.jpg",
+    "https://cdn.ethglobal.com/projects/boxam/screenshots/m4d5i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A trust gate for AI agents: verify who backs an MCP server, pay on Hedera, block tools that change",
+  "auto_summary": "Proofmark is a trust gate for AI agents connecting to MCP servers, which get shell, filesystem and payment access. It resolves the server on ENS, pays the maintainer via x402 on Hedera, and verifies a sandbox-derived tool manifest, blocking servers whose tools change or whose backing is revoked.",
+  "showcase_url": "https://ethglobal.com/showcase/proofmark-boxam",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

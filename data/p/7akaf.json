@@ -1,0 +1,24 @@
+{
+  "id": "7akaf",
+  "slug": "corven",
+  "title": "CORVEN",
+  "tagline": "Dependency-aware incident response for interconnected autonomous AI agents.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7akaf/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7akaf/screenshots/1vqd5/default.jpg",
+    "https://cdn.ethglobal.com/projects/7akaf/screenshots/0um7y/default.jpg",
+    "https://cdn.ethglobal.com/projects/7akaf/screenshots/coeh7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Dependency-aware incident response for interconnected autonomous AI agents.",
+  "auto_summary": "Corven is an incident-response platform for interconnected autonomous AI agents. It maps dependencies to calculate blast radius, picks a minimum-safe containment boundary, executes containment, verifies blocked paths and unaffected workflows, and records evidence via ENS, Arkiv, and Chainlink CRE.",
+  "showcase_url": "https://ethglobal.com/showcase/corven-7akaf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

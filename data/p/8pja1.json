@@ -1,0 +1,34 @@
+{
+  "id": "8pja1",
+  "slug": "soundbeats-ethglobal",
+  "title": "SoundBeats EthGlobal",
+  "tagline": "Creator revenue splits for image-made music and playable beatmaps.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8pja1/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jnA92nBvMBxOpoKzweBuZ1GG2T0202481DrZ702xS02PQzE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8pja1/screenshots/8r2gf/default.jpg",
+    "https://cdn.ethglobal.com/projects/8pja1/screenshots/vjsec/default.jpg",
+    "https://cdn.ethglobal.com/projects/8pja1/screenshots/tqtnc/default.jpg",
+    "https://cdn.ethglobal.com/projects/8pja1/screenshots/wx384/default.jpg",
+    "https://cdn.ethglobal.com/projects/8pja1/screenshots/f3r81/default.jpg",
+    "https://cdn.ethglobal.com/projects/8pja1/screenshots/t3xke/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Cannes 2026",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Creator revenue splits for image-made music and playable beatmaps.",
+  "auto_summary": "SoundBeats turns images into music and playable rhythm levels, aiming to split creator revenue among creators, collaborators, and the platform. The prototype uses World ID authorization, Lyria generation, Arc USDC access, and Arkiv metadata publishing; automated revenue splits are future work.",
+  "showcase_url": "https://ethglobal.com/showcase/soundbeats-ethglobal-8pja1",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

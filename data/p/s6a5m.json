@@ -1,0 +1,28 @@
+{
+  "id": "s6a5m",
+  "slug": "bluechip",
+  "title": "bluechip",
+  "tagline": "AI agents that trade tokenized US stocks on Base, inside rules a smart contract enforces",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/s6a5m/banner/default.jpg",
+  "video_url": "https://stream.mux.com/VFdhIszyH900v5pSpfomzjACVdEZeIpEySYwbT3M1J7U.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/s6a5m/screenshots/msnsf/default.jpg",
+    "https://cdn.ethglobal.com/projects/s6a5m/screenshots/xd545/default.jpg",
+    "https://cdn.ethglobal.com/projects/s6a5m/screenshots/8795k/default.jpg",
+    "https://cdn.ethglobal.com/projects/s6a5m/screenshots/rk5o6/default.jpg",
+    "https://cdn.ethglobal.com/projects/s6a5m/screenshots/vs9w2/default.jpg",
+    "https://cdn.ethglobal.com/projects/s6a5m/screenshots/jjku8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents that trade tokenized US stocks on Base, inside rules a smart contract enforces",
+  "auto_summary": "bluechip lets users fund an AI agent to trade tokenized US stocks on Base, with spending and risk rules enforced by a smart contract before each trade. Users set limits via Face ID; trades over a per-trade cap wait for approval, and rule-breaking trades are refused before a block at no cost.",
+  "showcase_url": "https://ethglobal.com/showcase/bluechip-s6a5m",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ezp30",
+  "slug": "darwin",
+  "title": "Darwin",
+  "tagline": "An evolving fleet of ENS-named agents that make your files permanent. The room decides who survives.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ezp30/banner/default.jpg",
+  "video_url": "https://stream.mux.com/dfP2dxOvrnjezk1RroEy6Ex00MaKYbFFTCEe5D7tynU00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ezp30/screenshots/r5u8i/default.jpg",
+    "https://cdn.ethglobal.com/projects/ezp30/screenshots/fpshe/default.jpg",
+    "https://cdn.ethglobal.com/projects/ezp30/screenshots/si6u2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An evolving fleet of ENS-named agents that make your files permanent. The room decides who survives.",
+  "auto_summary": "Darwin is a fleet of ENS-named AI agents on Base that sell file permanence: pay a cent in USDC via x402, and an agent publishes your file to ABX FS, returning a permanent link and receipt. Clients hire by ENS name only, and periodic cull rounds retire the weakest agents while breeding the top two.",
+  "showcase_url": "https://ethglobal.com/showcase/darwin-ezp30",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

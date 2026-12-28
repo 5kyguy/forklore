@@ -1,0 +1,26 @@
+{
+  "id": "k9yz9",
+  "slug": "axp",
+  "title": "AXP",
+  "tagline": "AI advertising with receipt-linked USDC nanopayments on Arc.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/k9yz9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/x1GSsVio0102uoncX1wt7hjtKQytpV1B3sDBIPy53fwYI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/k9yz9/screenshots/07rtz/default.jpg",
+    "https://cdn.ethglobal.com/projects/k9yz9/screenshots/3uzyd/default.jpg",
+    "https://cdn.ethglobal.com/projects/k9yz9/screenshots/9sgif/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://ethglob.al/GaaILT",
+  "finalist": false,
+  "description": "AI advertising with receipt-linked USDC nanopayments on Arc.",
+  "auto_summary": "AXP lets advertisers sponsor placements in independent AI apps, with each accepted delivery tied to a signed insertion receipt. On Arc, Circle Gateway Nanopayments authorize one exact USDC payment per receipt, settling small payments in shared batches with public transaction evidence.",
+  "showcase_url": "https://ethglobal.com/showcase/axp-k9yz9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

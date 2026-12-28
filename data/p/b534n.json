@@ -1,0 +1,27 @@
+{
+  "id": "b534n",
+  "slug": "curator",
+  "title": "Curator",
+  "tagline": "An AI runs your Uniswap v4 liquidity. The pool blocks rule breaks, and every move gets graded.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/b534n/banner/default.jpg",
+  "video_url": "https://stream.mux.com/YaE00L01QMKqrfuZhDMys1eRl8q1nWxmz5dgxBwtYLnIk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/b534n/screenshots/tamyu/default.jpg",
+    "https://cdn.ethglobal.com/projects/b534n/screenshots/qnu6g/default.jpg",
+    "https://cdn.ethglobal.com/projects/b534n/screenshots/cmt5s/default.jpg",
+    "https://cdn.ethglobal.com/projects/b534n/screenshots/p5351/default.jpg",
+    "https://cdn.ethglobal.com/projects/b534n/screenshots/ge10k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI runs your Uniswap v4 liquidity. The pool blocks rule breaks, and every move gets graded.",
+  "auto_summary": "Curator lets an AI agent manage Uniswap v4 liquidity via a vault hook that enforces published limits on chain, so it can move ranges but never withdraw funds. Each move creates a Decision Receipt settled later to show if it beat holding; ENS names and ERC-8004 identities track rules and scores.",
+  "showcase_url": "https://ethglobal.com/showcase/curator-b534n",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

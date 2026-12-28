@@ -1,0 +1,27 @@
+{
+  "id": "73wfk",
+  "slug": "morado",
+  "title": "Morado",
+  "tagline": "Trade history, turned into a crowd of AI traders that calls the next 6 hours and seals it on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/73wfk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/oTvRvOHgItHk6MggSrVNxYDNfAIpJIoAz6iLEgMVraQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/73wfk/screenshots/bue3g/default.jpg",
+    "https://cdn.ethglobal.com/projects/73wfk/screenshots/6t7h0/default.jpg",
+    "https://cdn.ethglobal.com/projects/73wfk/screenshots/4ofj5/default.jpg",
+    "https://cdn.ethglobal.com/projects/73wfk/screenshots/3mhpe/default.jpg",
+    "https://cdn.ethglobal.com/projects/73wfk/screenshots/g32dh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Trade history, turned into a crowd of AI traders that calls the next 6 hours and seals it on Hedera.",
+  "auto_summary": "Morado turns 60 days of Uniswap and SaucerSwap swaps into 32 trader personas that forecast 6-hour direction and volatility. Forecasts are sealed on Hedera Consensus Service, then drive a SaucerSwap agent, a Uniswap v4 fee hook, and ENS records, with HCS sequence numbers linking trades to calls.",
+  "showcase_url": "https://ethglobal.com/showcase/morado-73wfk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

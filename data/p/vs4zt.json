@@ -1,0 +1,34 @@
+{
+  "id": "vs4zt",
+  "slug": "botpay-for-mcp",
+  "title": "BotPay for MCP",
+  "tagline": "Let AI agents pay your MCP server per tool call in USDC or USDT, straight into your wallet.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vs4zt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/LPz5PFIGdO01JaOG1Wul8MPJg4a9pyvBJCH5jVUoPrr8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vs4zt/screenshots/acqet/default.jpg",
+    "https://cdn.ethglobal.com/projects/vs4zt/screenshots/6ixs5/default.jpg",
+    "https://cdn.ethglobal.com/projects/vs4zt/screenshots/4d2d8/default.jpg",
+    "https://cdn.ethglobal.com/projects/vs4zt/screenshots/3qkkz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/BotHireAgent/botpay-mcp",
+  "prizes": [
+    {
+      "sponsor": "HackMoney 2026",
+      "placement": "Finalist Strata402 x402-powered pay-per-request DeFi service on Hedera",
+      "title": "AI agents pay HBAR automatically, no API keys. ETHOnline 2026 Flowfi Pay-per-quote API: AI agents pay 0.01 USDC via x402 on Arc to get the best swap price Agentic Markets Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Let AI agents pay your MCP server per tool call in USDC or USDT, straight into your wallet.",
+  "auto_summary": "BotPay for MCP lets MCP servers charge AI agents per tool call in USDC or USDT. A TypeScript package prices tools, returns payment requirements, and runs each tool once after BotHire verifies and settles payment on-chain to the seller's wallet. ENS and Uniswap aid discovery and swaps.",
+  "showcase_url": "https://ethglobal.com/showcase/botpay-for-mcp-vs4zt",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

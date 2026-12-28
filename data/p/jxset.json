@@ -1,0 +1,29 @@
+{
+  "id": "jxset",
+  "slug": "voxmesh",
+  "title": "VoxMesh",
+  "tagline": "Voice-controlled multi-agent runtime: ENS identities, World ID gating, Arkiv tasks, 0G inference.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jxset/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QzCOsG0202hfxHA00dhSCWDxrylXKq1aaRcMIge01zrue4M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jxset/screenshots/td3z2/default.jpg",
+    "https://cdn.ethglobal.com/projects/jxset/screenshots/2e05x/default.jpg",
+    "https://cdn.ethglobal.com/projects/jxset/screenshots/79ika/default.jpg",
+    "https://cdn.ethglobal.com/projects/jxset/screenshots/2u6n5/default.jpg",
+    "https://cdn.ethglobal.com/projects/jxset/screenshots/v4jb6/default.jpg",
+    "https://cdn.ethglobal.com/projects/jxset/screenshots/nddpf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/jxset/p-jxset-web-d473e77e2bf85d53",
+  "finalist": false,
+  "description": "Voice-controlled multi-agent runtime: ENS identities, World ID gating, Arkiv tasks, 0G inference.",
+  "auto_summary": "VoxMesh is a voice-controlled multi-agent runtime that makes AI agent work auditable. A supervisor turns commands into a DAG of tasks on Arkiv, while ENS identities, World ID gating and 0G inference traces record who authorised and executed each step, with deterministic plan validation.",
+  "showcase_url": "https://ethglobal.com/showcase/voxmesh-jxset",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

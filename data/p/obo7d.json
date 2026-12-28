@@ -1,0 +1,26 @@
+{
+  "id": "obo7d",
+  "slug": "aegisswarm",
+  "title": "AegisSwarm",
+  "tagline": "Governed quant swarm unifying ENSv2 EAC, Hedera x402 & HCS, and Bloxchain RBAC guardrails.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/obo7d/banner/default.jpg",
+  "video_url": "https://stream.mux.com/laz4HWWIqd6ecTnEXgSiQgvNfIsjb6CdVMueyD1NTgY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/obo7d/screenshots/u09g9/default.jpg",
+    "https://cdn.ethglobal.com/projects/obo7d/screenshots/oxtab/default.jpg",
+    "https://cdn.ethglobal.com/projects/obo7d/screenshots/8rdd9/default.jpg",
+    "https://cdn.ethglobal.com/projects/obo7d/screenshots/tdueb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Governed quant swarm unifying ENSv2 EAC, Hedera x402 & HCS, and Bloxchain RBAC guardrails.",
+  "auto_summary": "AegisSwarm addresses fragmented autonomous agents by giving each a governed ENSv2 identity with lifecycle rotation, Hedera x402 payments and HCS audit logs, and Bloxchain RBAC guardrails. Agents settle commerce and swaps while on-chain DeFi actions require whitelisted, timelocked review.",
+  "showcase_url": "https://ethglobal.com/showcase/aegisswarm-obo7d",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

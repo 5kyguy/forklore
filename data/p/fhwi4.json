@@ -1,0 +1,26 @@
+{
+  "id": "fhwi4",
+  "slug": "three-keys",
+  "title": "Three Keys",
+  "tagline": "Three AIs from three labs hold a 2-of-3 key to a Hedera treasury. Convince two and the network pays.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fhwi4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/yYAwsVqQIuQXWd5pQRmUCRmh1EC5XUmokCjQCRp5ark.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fhwi4/screenshots/fnwnw/default.jpg",
+    "https://cdn.ethglobal.com/projects/fhwi4/screenshots/ndpfm/default.jpg",
+    "https://cdn.ethglobal.com/projects/fhwi4/screenshots/jvf6n/default.jpg",
+    "https://cdn.ethglobal.com/projects/fhwi4/screenshots/d8bdi/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Three AIs from three labs hold a 2-of-3 key to a Hedera treasury. Convince two and the network pays.",
+  "auto_summary": "Three Keys lets visitors pitch small HBAR swaps to an AI committee that controls a Hedera treasury with a native 2-of-3 key. Each agent checks a scheduled transaction against a fixed policy, then asks its own model for a yes or no; two yes votes execute the swap, two no votes delete it.",
+  "showcase_url": "https://ethglobal.com/showcase/three-keys-fhwi4",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "giz5e",
+  "slug": "prananet",
+  "title": "PranaNet",
+  "tagline": "Honest air-quality nodes anyone can run: signed, cross-checked, slashable readings you can verify",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/giz5e/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Hg2BPJ01y8kesEvo3di883202mIC3xeNxH995UNbwUans.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/giz5e/screenshots/hn53i/default.jpg",
+    "https://cdn.ethglobal.com/projects/giz5e/screenshots/76anr/default.jpg",
+    "https://cdn.ethglobal.com/projects/giz5e/screenshots/14771/default.jpg",
+    "https://cdn.ethglobal.com/projects/giz5e/screenshots/f3wj8/default.jpg",
+    "https://cdn.ethglobal.com/projects/giz5e/screenshots/pjars/default.jpg",
+    "https://cdn.ethglobal.com/projects/giz5e/screenshots/ikm47/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Honest air-quality nodes anyone can run: signed, cross-checked, slashable readings you can verify",
+  "auto_summary": "PranaNet tackles fake air-quality data with ESP32 nodes that sign readings on-device and World ID caps operators at three nodes. Neighbours and official monitors cross-check readings; three outliers trigger slashing, and verified data sold to AI agents via x402 on Hedera funds honest nodes.",
+  "showcase_url": "https://ethglobal.com/showcase/prananet-giz5e",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

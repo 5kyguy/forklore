@@ -1,0 +1,26 @@
+{
+  "id": "c2rdd",
+  "slug": "walletdesk",
+  "title": "WalletDesk",
+  "tagline": "WalletDesk turns idle tokens in a wallet into Uniswap v4 liquidity without depositing them.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/c2rdd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Fd13zFlqH3I00e5qMTx01yCL98tGqsLJ1X81JRf3L7r2I.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/c2rdd/screenshots/qu5nf/default.jpg",
+    "https://cdn.ethglobal.com/projects/c2rdd/screenshots/pswdr/default.jpg",
+    "https://cdn.ethglobal.com/projects/c2rdd/screenshots/v4sip/default.jpg",
+    "https://cdn.ethglobal.com/projects/c2rdd/screenshots/5nxnr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "WalletDesk turns idle tokens in a wallet into Uniswap v4 liquidity without depositing them.",
+  "auto_summary": "WalletDesk lets makers provide Uniswap v4 liquidity from tokens kept in their wallets, using 1inch Aqua SwapVM DeskBand quotes. Its OverflowHook caps pool fills and fills the residual from registered desks, while Chainlink CRE reference prices skip stale quotes. Failed fills fall back to the pool.",
+  "showcase_url": "https://ethglobal.com/showcase/walletdesk-c2rdd",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

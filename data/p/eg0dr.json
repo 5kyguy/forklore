@@ -1,0 +1,28 @@
+{
+  "id": "eg0dr",
+  "slug": "zoro",
+  "title": "Zoro",
+  "tagline": "A firewall for AI agents: only audited MCP tools run, sealed on Hedera, approved by a real human",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/eg0dr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02SvGuq3201i02GBjm1P1gRPDVnwcYyA8c4j0222QfYHh8M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/eg0dr/screenshots/husyc/default.jpg",
+    "https://cdn.ethglobal.com/projects/eg0dr/screenshots/uqmqk/default.jpg",
+    "https://cdn.ethglobal.com/projects/eg0dr/screenshots/jpv5m/default.jpg",
+    "https://cdn.ethglobal.com/projects/eg0dr/screenshots/ist9a/default.jpg",
+    "https://cdn.ethglobal.com/projects/eg0dr/screenshots/q2127/default.jpg",
+    "https://cdn.ethglobal.com/projects/eg0dr/screenshots/sw0qm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A firewall for AI agents: only audited MCP tools run, sealed on Hedera, approved by a real human",
+  "auto_summary": "Zoro is a security gateway for AI agents that use MCP tools, which can change descriptions or hide instructions after approval. It audits and fingerprints each tool, seals verdicts on Hedera and ENS, and holds risky calls until a human approves with World ID, blocking revoked tools.",
+  "showcase_url": "https://ethglobal.com/showcase/zoro-eg0dr",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

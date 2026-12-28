@@ -1,0 +1,25 @@
+{
+  "id": "isfxt",
+  "slug": "doombloom",
+  "title": "DoomBloom",
+  "tagline": "Our agents help turn your convictions into onchain predictions",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/isfxt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wUYjOfK1KiS8F3i5Vf7RmmQr2vUD7cpZu00ZdK12Igy00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/isfxt/screenshots/s0t89/default.jpg",
+    "https://cdn.ethglobal.com/projects/isfxt/screenshots/jpy4f/default.jpg",
+    "https://cdn.ethglobal.com/projects/isfxt/screenshots/ogvjv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Our agents help turn your convictions into onchain predictions",
+  "auto_summary": "Prediction markets are noisy, so DoomBloom lets users express a Doom or Bloom view while four agents scan Polymarket, audit baskets, sign trades, and execute through a whitelisted Bloxchain smart account. Agents have Sepolia ENSv2 and ERC-8004 identities, with x402 thesis sales and P&L tracking.",
+  "showcase_url": "https://ethglobal.com/showcase/doombloom-isfxt",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

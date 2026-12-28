@@ -1,0 +1,26 @@
+{
+  "id": "u1o7p",
+  "slug": "openlabel",
+  "title": "OpenLabel",
+  "tagline": "Crowdfunded food testing. Verify the label before you eat it.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u1o7p/banner/default.jpg",
+  "video_url": "https://stream.mux.com/023XSsGiARZqC1VKGOVeDBCwrHp8rqCcyPZ3qIi9jETQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u1o7p/screenshots/zoygg/default.jpg",
+    "https://cdn.ethglobal.com/projects/u1o7p/screenshots/6sf5n/default.jpg",
+    "https://cdn.ethglobal.com/projects/u1o7p/screenshots/gnrnr/default.jpg",
+    "https://cdn.ethglobal.com/projects/u1o7p/screenshots/y8pzg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Crowdfunded food testing. Verify the label before you eat it.",
+  "auto_summary": "OpenLabel lets people crowdfund lab tests to check whether food labels are accurate, including contaminants and adulteration. Testers submit lab reports proven with zero-knowledge proofs, keeping identity private while publishing verified results on-chain. Results remain a permanent public record.",
+  "showcase_url": "https://ethglobal.com/showcase/openlabel-u1o7p",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

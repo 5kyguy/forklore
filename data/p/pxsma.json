@@ -1,0 +1,28 @@
+{
+  "id": "pxsma",
+  "slug": "fallow",
+  "title": "Fallow",
+  "tagline": " Finds the money a Hedera account loses while nothing looks wrong. HIP-755 applies the fix.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pxsma/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ysaY2FLb73Q01YRaMD01TUeyX8y8AvsPD5XqRbzcPqIdA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pxsma/screenshots/wcwou/default.jpg",
+    "https://cdn.ethglobal.com/projects/pxsma/screenshots/myxgq/default.jpg",
+    "https://cdn.ethglobal.com/projects/pxsma/screenshots/ar7f9/default.jpg",
+    "https://cdn.ethglobal.com/projects/pxsma/screenshots/mjrh7/default.jpg",
+    "https://cdn.ethglobal.com/projects/pxsma/screenshots/avtrz/default.jpg",
+    "https://cdn.ethglobal.com/projects/pxsma/screenshots/3pc39/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Finds the money a Hedera account loses while nothing looks wrong. HIP-755 applies the fix.",
+  "auto_summary": "Fallow audits any Hedera account, token, contract or topic via the public mirror node, running 26 checks to quantify staking, allowance and reward losses. It generates unsigned fixes, using HIP-755 schedules so EVM wallets can authorize native updates, and sells surveys and monitoring via x402.",
+  "showcase_url": "https://ethglobal.com/showcase/fallow-pxsma",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "8bs8y",
+  "slug": "aupm-supply-chain",
+  "title": "AuPM: supply-chain",
+  "tagline": "Agents donate via x402 for npm packages as they go; maintainers get paid by ENS name.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8bs8y/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nLxJJknBiB00WiCkZ00Q8u6S4sTVU8Z7wP1KDUrO3d7ME.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8bs8y/screenshots/8s12f/default.jpg",
+    "https://cdn.ethglobal.com/projects/8bs8y/screenshots/pwrwa/default.jpg",
+    "https://cdn.ethglobal.com/projects/8bs8y/screenshots/03559/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/8bs8y/p-8bs8y-overview-19fdb663f283e1f0",
+  "finalist": false,
+  "description": "Agents donate via x402 for npm packages as they go; maintainers get paid by ENS name.",
+  "auto_summary": "AuPM is an npm registry overlay that lets AI agents and CI jobs donate 0.01 USDC via x402 for each reviewed package version, splitting it among reviewer, maintainer and contributor. Maintainers link an ENS name in their funding config, and AuPM reads the Algorand payout address from it to pay them.",
+  "showcase_url": "https://ethglobal.com/showcase/aupm-supply-chain-8bs8y",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

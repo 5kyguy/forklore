@@ -1,0 +1,26 @@
+{
+  "id": "4b9k6",
+  "slug": "hindsight",
+  "title": "Hindsight",
+  "tagline": "Your AI trading agent earns how much it may trade alone, from a public, graded record on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4b9k6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pl0000EhxY901D5Zd02yLoDZbsjesaHWSG9eGrvu6WekR00M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4b9k6/screenshots/1zy2t/default.jpg",
+    "https://cdn.ethglobal.com/projects/4b9k6/screenshots/fng37/default.jpg",
+    "https://cdn.ethglobal.com/projects/4b9k6/screenshots/q0iqs/default.jpg",
+    "https://cdn.ethglobal.com/projects/4b9k6/screenshots/qz382/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your AI trading agent earns how much it may trade alone, from a public, graded record on Hedera",
+  "auto_summary": "Hindsight lets an AI trading agent earn how much it may trade alone from a public, graded record on Hedera. Before each trade it logs a price-range forecast and confidence; after 15 minutes the forecast is scored against SaucerSwap prices, and good or bad scores raise or cut its limit.",
+  "showcase_url": "https://ethglobal.com/showcase/hindsight-4b9k6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "dhiv9",
+  "slug": "lean-lp",
+  "title": "lean-lp",
+  "tagline": "Tell an agent the market you want; it adds the smallest SaucerSwap LP position that delivers it.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dhiv9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/cNDOglTTGSmQnCZTyJQYMc00PCQ2ZsvnYuA9835aywpU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dhiv9/screenshots/ppuu6/default.jpg",
+    "https://cdn.ethglobal.com/projects/dhiv9/screenshots/mikx8/default.jpg",
+    "https://cdn.ethglobal.com/projects/dhiv9/screenshots/ghkv6/default.jpg",
+    "https://cdn.ethglobal.com/projects/dhiv9/screenshots/097wz/default.jpg",
+    "https://cdn.ethglobal.com/projects/dhiv9/screenshots/r5h3b/default.jpg",
+    "https://cdn.ethglobal.com/projects/dhiv9/screenshots/5kxci/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Tell an agent the market you want; it adds the smallest SaucerSwap LP position that delivers it.",
+  "auto_summary": "Token issuers add SaucerSwap liquidity by guessing fee tiers and ranges without checking whether customers can trade. lean-lp takes a plain-language target, quotes the pool, and deposits the smallest position that meets it, then re-quotes on-chain to verify; if not, it declines before spending.",
+  "showcase_url": "https://ethglobal.com/showcase/lean-lp-dhiv9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

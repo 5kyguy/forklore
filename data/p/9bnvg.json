@@ -1,0 +1,28 @@
+{
+  "id": "9bnvg",
+  "slug": "trenches",
+  "title": "Trenches",
+  "tagline": "The collaborative social layer for on-chain traders. Turn solo trading into a team sport.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9bnvg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/WJtctzG26zcrRdhgx2U01S6eBHoanFMhqqZU47gZ6I7U.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9bnvg/screenshots/jvemr/default.jpg",
+    "https://cdn.ethglobal.com/projects/9bnvg/screenshots/22t14/default.jpg",
+    "https://cdn.ethglobal.com/projects/9bnvg/screenshots/pfuww/default.jpg",
+    "https://cdn.ethglobal.com/projects/9bnvg/screenshots/z3rwd/default.jpg",
+    "https://cdn.ethglobal.com/projects/9bnvg/screenshots/zt4vy/default.jpg",
+    "https://cdn.ethglobal.com/projects/9bnvg/screenshots/ywuam/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The collaborative social layer for on-chain traders. Turn solo trading into a team sport.",
+  "auto_summary": "Trenches turns solo trading into team competitions: traders form groups, enter seasons with set assets, windows and prize pools, and trade from their own wallets via Definitive Flash on Base. World ID enforces one human per slot, Arkiv ranks fills in real time, and Hedera escrows and pays prizes.",
+  "showcase_url": "https://ethglobal.com/showcase/trenches-9bnvg",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

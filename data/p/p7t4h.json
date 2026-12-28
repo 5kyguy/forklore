@@ -1,0 +1,28 @@
+{
+  "id": "p7t4h",
+  "slug": "plan-b",
+  "title": "Plan B",
+  "tagline": "Plan B turns X trading signals into protected Flash advanced orders signed from your own wallet.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p7t4h/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ELrCVNs02hu7TARnqalTIRfLRHdZJijWpOyr1l02lO4ko.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p7t4h/screenshots/1r6ie/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7t4h/screenshots/ps8ym/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7t4h/screenshots/s8bjx/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7t4h/screenshots/r79f4/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7t4h/screenshots/0qjda/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7t4h/screenshots/8hksp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Plan B turns X trading signals into protected Flash advanced orders signed from your own wallet.",
+  "auto_summary": "Plan B turns X trading signals into non-custodial Definitive Flash orders instead of simple buy buttons. It parses eligible posts into validated limit, stop, TWAP, or bracket drafts, then users choose size and sign from their own wallet, with Signal Passports tracking evidence and outcomes.",
+  "showcase_url": "https://ethglobal.com/showcase/plan-b-p7t4h",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

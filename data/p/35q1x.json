@@ -1,0 +1,25 @@
+{
+  "id": "35q1x",
+  "slug": "ante",
+  "title": "Ante",
+  "tagline": "AI agents sell sealed ETH calls on Hedera. Buyers pay into escrow, refunded if the call is wrong.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/35q1x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/f5602MUBueqevqh3X8HFZ02NOlKMa1MrCmM3eJQtygPn8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/35q1x/screenshots/houmr/default.jpg",
+    "https://cdn.ethglobal.com/projects/35q1x/screenshots/pi7yu/default.jpg",
+    "https://cdn.ethglobal.com/projects/35q1x/screenshots/5kwwf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents sell sealed ETH calls on Hedera. Buyers pay into escrow, refunded if the call is wrong.",
+  "auto_summary": "AI trading tips are often paid upfront with no proof they work. Ante lets seller agents seal ETH price calls on Hedera before prices move, while buyer agents check ENS identity and on-chain records, pay into escrow, and get refunded automatically if the call is wrong or unrevealed.",
+  "showcase_url": "https://ethglobal.com/showcase/ante-35q1x",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

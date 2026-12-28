@@ -1,0 +1,28 @@
+{
+  "id": "q310c",
+  "slug": "stonk-scout",
+  "title": "Stonk Scout",
+  "tagline": "Cross-venue NAV-gap agent for tokenized stocks: Aerodrome + Uniswap, paid per note via x402.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/q310c/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zw6kgmf79lxMn01g43CsNU6Q1S31FlSepTX301j7WaeyY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/q310c/screenshots/5yms2/default.jpg",
+    "https://cdn.ethglobal.com/projects/q310c/screenshots/7k8ba/default.jpg",
+    "https://cdn.ethglobal.com/projects/q310c/screenshots/reikp/default.jpg",
+    "https://cdn.ethglobal.com/projects/q310c/screenshots/i1s4h/default.jpg",
+    "https://cdn.ethglobal.com/projects/q310c/screenshots/0xs4c/default.jpg",
+    "https://cdn.ethglobal.com/projects/q310c/screenshots/g2tit/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Cross-venue NAV-gap agent for tokenized stocks: Aerodrome + Uniswap, paid per note via x402.",
+  "auto_summary": "Stonk Scout is a read-only agent that checks whether tokenized stocks on Base trade above or below Chainlink NAV across Aerodrome and Uniswap, plus liquidity and price impact. It sells dated, sourced research notes per request over x402 for 0.01 USDC, giving other agents a cross-venue market signal.",
+  "showcase_url": "https://ethglobal.com/showcase/stonk-scout-q310c",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "t2kao",
+  "slug": "pool-watcher",
+  "title": "pool-watcher",
+  "tagline": " Private crypto accounting: scan RAILGUN txs with a viewing key into a Beancount ledger.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/t2kao/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/t2kao/screenshots/x2mmm/default.jpg",
+    "https://cdn.ethglobal.com/projects/t2kao/screenshots/dbf43/default.jpg",
+    "https://cdn.ethglobal.com/projects/t2kao/screenshots/bt5n9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/t2kao/p-t2kao-side-437669868f16254f",
+  "finalist": false,
+  "description": "Private crypto accounting: scan RAILGUN txs with a viewing key into a Beancount ledger.",
+  "auto_summary": "RAILGUN hides transaction details, so merchants cannot produce books from private payments. pool-watcher uses a viewing key to trial-decrypt RAILGUN logs via a stateless scanner, then writes events into a Beancount ledger served by Fava. The demo is unfinished but includes a local test bed.",
+  "showcase_url": "https://ethglobal.com/showcase/pool-watcher-t2kao",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

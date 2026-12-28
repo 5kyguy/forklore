@@ -1,0 +1,29 @@
+{
+  "id": "5ss9b",
+  "slug": "licencedesk",
+  "title": "LicenceDesk",
+  "tagline": "Agent-to-agent market for data-licence quotes: x402 tolls, ENS-named agents, Hedera books.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5ss9b/banner/default.jpg",
+  "video_url": "https://stream.mux.com/SXSyjeAzP9Dx9WCpa8vuR7DyhFiGSgbRe902AxaOrJRI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5ss9b/screenshots/30jen/default.jpg",
+    "https://cdn.ethglobal.com/projects/5ss9b/screenshots/5805g/default.jpg",
+    "https://cdn.ethglobal.com/projects/5ss9b/screenshots/nva9j/default.jpg",
+    "https://cdn.ethglobal.com/projects/5ss9b/screenshots/rmsac/default.jpg",
+    "https://cdn.ethglobal.com/projects/5ss9b/screenshots/ayr8v/default.jpg",
+    "https://cdn.ethglobal.com/projects/5ss9b/screenshots/5od85/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/5ss9b/p-5ss9b-overview-2e721b0cb1acadd5",
+  "finalist": false,
+  "description": "Agent-to-agent market for data-licence quotes: x402 tolls, ENS-named agents, Hedera books.",
+  "auto_summary": "Agents licensing datasets lack a way to get and pay for a price opinion. LicenceDesk sells quotes from a published rate card via an x402-paywalled API, with ENS-named quote, comps and treasury agents on Sepolia and revenue, costs and treasury actions logged to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/licencedesk-5ss9b",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

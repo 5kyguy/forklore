@@ -1,0 +1,28 @@
+{
+  "id": "5sx8o",
+  "slug": "fulcrum",
+  "title": "Fulcrum",
+  "tagline": "Buy $1,000 of ETH with $100. Real spot, no perps, no funding rate. Lenders are paid first.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5sx8o/banner/default.jpg",
+  "video_url": "https://stream.mux.com/KXxxA6eQoqoLJNIMPagZYumuNwjQBxm60100vAV9pSvGc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5sx8o/screenshots/mxefw/default.jpg",
+    "https://cdn.ethglobal.com/projects/5sx8o/screenshots/eo3hr/default.jpg",
+    "https://cdn.ethglobal.com/projects/5sx8o/screenshots/9bwms/default.jpg",
+    "https://cdn.ethglobal.com/projects/5sx8o/screenshots/rxkzx/default.jpg",
+    "https://cdn.ethglobal.com/projects/5sx8o/screenshots/bnhp5/default.jpg",
+    "https://cdn.ethglobal.com/projects/5sx8o/screenshots/kfjot/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Buy $1,000 of ETH with $100. Real spot, no perps, no funding rate. Lenders are paid first.",
+  "auto_summary": "Fulcrum lets traders buy real spot ETH or BTC with borrowed USDC, up to 9x margin, while lenders deposit into an ERC-4626 vault and are repaid first. Each position sits in an isolated proxy, trades on Uniswap v4, and settles through a waterfall where trader margin absorbs losses first.",
+  "showcase_url": "https://ethglobal.com/showcase/fulcrum-5sx8o",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

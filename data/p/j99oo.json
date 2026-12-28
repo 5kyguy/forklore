@@ -1,0 +1,25 @@
+{
+  "id": "j99oo",
+  "slug": "namevault",
+  "title": "NameVault",
+  "tagline": "An AI guard for your ENS name that proposes and cancels changes but can never approve one.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/j99oo/banner/default.jpg",
+  "video_url": "https://stream.mux.com/NnTfn7Ikg1ztRojGWVtCvL02sFFvygDXiuppYfTKJdzM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/j99oo/screenshots/o0c98/default.jpg",
+    "https://cdn.ethglobal.com/projects/j99oo/screenshots/ytp99/default.jpg",
+    "https://cdn.ethglobal.com/projects/j99oo/screenshots/o9za3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI guard for your ENS name that proposes and cancels changes but can never approve one.",
+  "auto_summary": "NameVault protects an ENS name's records by making a Bloxchain vault the only writer, with every change publicly pending for 24 hours. An AI guard decodes and checks each request, cancels risky ones on-chain, and can propose releases, but only the Owner can approve after the timelock.",
+  "showcase_url": "https://ethglobal.com/showcase/namevault-j99oo",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

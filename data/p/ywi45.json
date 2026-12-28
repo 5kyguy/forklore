@@ -1,0 +1,26 @@
+{
+  "id": "ywi45",
+  "slug": "secret-spaces",
+  "title": "Secret Spaces",
+  "tagline": "Sattelite Agents manage coffee conservation rules on Hedera's supply chain infrastructure",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ywi45/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DnM7KVX2dcJQmNnjFMfZKD01DXaRrdXWY6iE8F2xi3Vc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ywi45/screenshots/v2m3b/default.jpg",
+    "https://cdn.ethglobal.com/projects/ywi45/screenshots/ayjf1/default.jpg",
+    "https://cdn.ethglobal.com/projects/ywi45/screenshots/6adhc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://csajedi.github.io/standing/#friday=2026-09-04&view=grower&plot=P10",
+  "finalist": false,
+  "description": "Sattelite Agents manage coffee conservation rules on Hedera's supply chain infrastructure",
+  "auto_summary": "Secret Spaces uses Hedera supply-chain records and satellite agents to enforce coffee conservation rules and auditable incentives aimed at reducing deforestation. Burin geospatial cryptographic proofs, circom and snarkjs verify ground-truth data without exposing farmer details to rivals.",
+  "showcase_url": "https://ethglobal.com/showcase/secret-spaces-ywi45",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

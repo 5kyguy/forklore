@@ -1,0 +1,25 @@
+{
+  "id": "ga4pc",
+  "slug": "everhomie",
+  "title": "Everhomie",
+  "tagline": "An AI agent with a DAO seat: it proposes Uniswap v3 positions; on-chain limits decide what executes.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ga4pc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pN8TP6usYi0179cS02Pt31Ts3ykOHC00a4t00cc02KxGiLkY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ga4pc/screenshots/a57ep/default.jpg",
+    "https://cdn.ethglobal.com/projects/ga4pc/screenshots/rb3su/default.jpg",
+    "https://cdn.ethglobal.com/projects/ga4pc/screenshots/bvusr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent with a DAO seat: it proposes Uniswap v3 positions; on-chain limits decide what executes.",
+  "auto_summary": "Everhomie lets an AI agent propose Uniswap v3 liquidity positions through an Aragon DAO seat, while on-chain limits decide what can execute. AgentSeat verifies the agent's ERC-8004 identity and ML-DSA signature; EnvelopeCondition checks pool, recipient, ticks, TWAP and budget, with guardian veto.",
+  "showcase_url": "https://ethglobal.com/showcase/everhomie-ga4pc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

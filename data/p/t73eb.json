@@ -1,0 +1,26 @@
+{
+  "id": "t73eb",
+  "slug": "catallaxy",
+  "title": "Catallaxy",
+  "tagline": "A DeFi desk with no manager: AI minds bid for each step, pay each other and go bankrupt on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/t73eb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/S702hfPeUkKcq7FkkLKUouOCxnCcbrGo15hXMECo01sr8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/t73eb/screenshots/ais75/default.jpg",
+    "https://cdn.ethglobal.com/projects/t73eb/screenshots/qrgze/default.jpg",
+    "https://cdn.ethglobal.com/projects/t73eb/screenshots/zamo1/default.jpg",
+    "https://cdn.ethglobal.com/projects/t73eb/screenshots/ktkg4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A DeFi desk with no manager: AI minds bid for each step, pay each other and go bankrupt on Hedera",
+  "auto_summary": "Catallaxy runs an investment desk without a manager: narrow AI agents bid for each step, pay one another, and go bankrupt on Hedera. Each agent has one tool and its account; auctions, payments, births and deaths are logged on Hedera Consensus Service, with SaucerSwap trades and code-based scoring.",
+  "showcase_url": "https://ethglobal.com/showcase/catallaxy-t73eb",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

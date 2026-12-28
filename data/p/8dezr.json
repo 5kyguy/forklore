@@ -1,0 +1,29 @@
+{
+  "id": "8dezr",
+  "slug": "cca-bidder",
+  "title": "CCA Bidder",
+  "tagline": "Your AI agent bids in Uniswap token auctions. It never touches your keys. You sign every tx",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8dezr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01bl9SW5a1MKd7O5dCTtc01cGjCs2WGtykMCks2KJZeoc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8dezr/screenshots/i73qt/default.jpg",
+    "https://cdn.ethglobal.com/projects/8dezr/screenshots/t998z/default.jpg",
+    "https://cdn.ethglobal.com/projects/8dezr/screenshots/q80zc/default.jpg",
+    "https://cdn.ethglobal.com/projects/8dezr/screenshots/3ij8g/default.jpg",
+    "https://cdn.ethglobal.com/projects/8dezr/screenshots/oxvuv/default.jpg",
+    "https://cdn.ethglobal.com/projects/8dezr/screenshots/jxfi3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/8dezr/p-8dezr-overview-0ccef927fde384ee",
+  "finalist": false,
+  "description": "Your AI agent bids in Uniswap token auctions. It never touches your keys. You sign every tx",
+  "auto_summary": "CCA Bidder is an agent skill for Uniswap Continuous Clearing Auctions that helps bidders vet auctions, place bids, and exit and claim funds. It verifies auctions from factory logs, does exact Q96 math, previews transactions on a local fork, and hands unsigned transactions to the user to sign.",
+  "showcase_url": "https://ethglobal.com/showcase/cca-bidder-8dezr",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

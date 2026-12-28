@@ -1,0 +1,27 @@
+{
+  "id": "eeh9v",
+  "slug": "rell",
+  "title": "Rell",
+  "tagline": "Rell finds Hedera wallet opportunities, checks them with two agents, and acts with your approval.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/eeh9v/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sbpgkXqy8lNgNL7R9z8UVgQSd01Suub5olbyNTN1CKg00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/eeh9v/screenshots/t5o5x/default.jpg",
+    "https://cdn.ethglobal.com/projects/eeh9v/screenshots/8i3xj/default.jpg",
+    "https://cdn.ethglobal.com/projects/eeh9v/screenshots/osxns/default.jpg",
+    "https://cdn.ethglobal.com/projects/eeh9v/screenshots/xseyv/default.jpg",
+    "https://cdn.ethglobal.com/projects/eeh9v/screenshots/w6otb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Rell finds Hedera wallet opportunities, checks them with two agents, and acts with your approval.",
+  "auto_summary": "Rell helps Hedera wallet owners act on pending airdrops, open allowances, and idle HBAR. Scout proposes an action, an independent Checker can veto it, and deterministic checks verify safety, fees, and limits before the owner signs; decisions are logged on Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/rell-eeh9v",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

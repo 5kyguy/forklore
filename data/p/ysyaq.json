@@ -1,0 +1,25 @@
+{
+  "id": "ysyaq",
+  "slug": "sentinel",
+  "title": "Sentinel",
+  "tagline": "Safety layer that checks AI agent payments before they settle on Hedera",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ysyaq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/a023tVOGL100VWyU202MaWsjx4zh7yuCGJoeesQ5ZsRTZw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ysyaq/screenshots/1ktbr/default.jpg",
+    "https://cdn.ethglobal.com/projects/ysyaq/screenshots/24610/default.jpg",
+    "https://cdn.ethglobal.com/projects/ysyaq/screenshots/aq2k3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Safety layer that checks AI agent payments before they settle on Hedera",
+  "auto_summary": "Sentinel is a safety layer for x402 payments on Hedera that checks AI agent payments before settlement. It verifies intent, recipient allowlists, exploit patterns, reputation, amount anomalies, price matches, and spend limits, then blocks unsafe or replayed payments and logs decisions to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/sentinel-ysyaq",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

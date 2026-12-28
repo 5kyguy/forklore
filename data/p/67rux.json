@@ -1,0 +1,28 @@
+{
+  "id": "67rux",
+  "slug": "atlas-omiiii",
+  "title": "ATLAS-Omiiii",
+  "tagline": "Ethereum, decoded with receipts. Search, decode and trace source evidence via Studio, CLI, SDK & API",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/67rux/banner/default.jpg",
+  "video_url": "https://stream.mux.com/iQtwoqr01aceYmuMKyiTLojczmSdBHtHqoEpXb00JKRTI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/67rux/screenshots/5w6hj/default.jpg",
+    "https://cdn.ethglobal.com/projects/67rux/screenshots/be958/default.jpg",
+    "https://cdn.ethglobal.com/projects/67rux/screenshots/4hke2/default.jpg",
+    "https://cdn.ethglobal.com/projects/67rux/screenshots/tm858/default.jpg",
+    "https://cdn.ethglobal.com/projects/67rux/screenshots/kt6v8/default.jpg",
+    "https://cdn.ethglobal.com/projects/67rux/screenshots/swzi9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Ethereum, decoded with receipts. Search, decode and trace source evidence via Studio, CLI, SDK & API",
+  "auto_summary": "ATLAS helps Ethereum developers trace decoded transaction meanings back to source evidence instead of trusting opaque signature guesses. It combines a provenance-backed Arkiv signature registry with Studio, CLI, SDK, and API tools for calldata decoding, event inspection, and transaction analysis.",
+  "showcase_url": "https://ethglobal.com/showcase/atlas-omiiii-67rux",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

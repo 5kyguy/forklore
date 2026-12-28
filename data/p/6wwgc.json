@@ -1,0 +1,27 @@
+{
+  "id": "6wwgc",
+  "slug": "starproof-for-wedgie",
+  "title": "StarProof for Wedgie",
+  "tagline": "A space game and toolkit for hardware-signed decisions using Wedgie’s Trust M chip.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6wwgc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pTgkOwSsWmMUPje0152VFXt9Pum0001jcFSmCIg9tWdKbQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6wwgc/screenshots/qkvqe/default.jpg",
+    "https://cdn.ethglobal.com/projects/6wwgc/screenshots/dqek7/default.jpg",
+    "https://cdn.ethglobal.com/projects/6wwgc/screenshots/iiwu8/default.jpg",
+    "https://cdn.ethglobal.com/projects/6wwgc/screenshots/cvs98/default.jpg",
+    "https://cdn.ethglobal.com/projects/6wwgc/screenshots/zhsht/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A space game and toolkit for hardware-signed decisions using Wedgie’s Trust M chip.",
+  "auto_summary": "StarProof is a space game and toolkit showing how Wedgie's OPTIGA Trust M chip can hardware-sign actions. Players explore worlds while the device approves launches and optional actions, and a Base airdrop demo lets verified chips claim tokens via server checks and gas-sponsored submission.",
+  "showcase_url": "https://ethglobal.com/showcase/starproof-for-wedgie-6wwgc",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

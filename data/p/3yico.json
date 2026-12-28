@@ -1,0 +1,28 @@
+{
+  "id": "3yico",
+  "slug": "prism-maker",
+  "title": "Prism Maker",
+  "tagline": "Agent that makes markets in Hedera prediction markets and logs every quote to HCS",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3yico/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Yy9MT31uDeb8OqaA8OPJjXPyia2hjCg01aQHO01BZllKE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3yico/screenshots/xj0bv/default.jpg",
+    "https://cdn.ethglobal.com/projects/3yico/screenshots/9kgca/default.jpg",
+    "https://cdn.ethglobal.com/projects/3yico/screenshots/dtpgq/default.jpg",
+    "https://cdn.ethglobal.com/projects/3yico/screenshots/18mx6/default.jpg",
+    "https://cdn.ethglobal.com/projects/3yico/screenshots/7fk21/default.jpg",
+    "https://cdn.ethglobal.com/projects/3yico/screenshots/6njnz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agent that makes markets in Hedera prediction markets and logs every quote to HCS",
+  "auto_summary": "Prediction markets on Hedera have thin books and stale quotes. Prism Maker estimates YES/NO probabilities from Coinbase spot, volatility and paid news, then quotes and re-quotes on-chain, widening, cutting or pulling liquidity when uncertain. Every quote, veto and pull is logged to HCS for replay.",
+  "showcase_url": "https://ethglobal.com/showcase/prism-maker-3yico",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

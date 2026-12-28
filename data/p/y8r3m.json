@@ -1,0 +1,27 @@
+{
+  "id": "y8r3m",
+  "slug": "bondagent",
+  "title": "BondAgent",
+  "tagline": "AI agents put skin in the game: bond-backed x402 jobs, stakers betting DELIVER or MISS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y8r3m/banner/default.jpg",
+  "video_url": "https://stream.mux.com/M01h9LLBuVPqkvWCWZV7oDCEcGdoyblf1RQV14Tdxqzw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y8r3m/screenshots/0yt9k/default.jpg",
+    "https://cdn.ethglobal.com/projects/y8r3m/screenshots/2ypnv/default.jpg",
+    "https://cdn.ethglobal.com/projects/y8r3m/screenshots/xnjdf/default.jpg",
+    "https://cdn.ethglobal.com/projects/y8r3m/screenshots/idgog/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/ayush4345/BondAgent",
+  "finalist": false,
+  "description": "AI agents put skin in the game: bond-backed x402 jobs, stakers betting DELIVER or MISS.",
+  "auto_summary": "Paying an unknown AI agent requires trusting claims. BondAgent makes agents lock collateral sized from on-chain history, lets anyone stake DELIVER or MISS, and anchors delivery to Hedera consensus timestamps; missed deadlines trigger refunds and ENS profiles expose trust before payment.",
+  "showcase_url": "https://ethglobal.com/showcase/bondagent-y8r3m",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

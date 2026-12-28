@@ -1,0 +1,28 @@
+{
+  "id": "p8b28",
+  "slug": "mercatrix",
+  "title": "Mercatrix",
+  "tagline": "An AI market maker on Hedera. It reads each market's rules before quoting and logs decisions on HCS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p8b28/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ACUgDcKpCrz01bSuHxCOmqPp97K6Az2I0001CLjWLNL9xc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p8b28/screenshots/c9eix/default.jpg",
+    "https://cdn.ethglobal.com/projects/p8b28/screenshots/hvf9q/default.jpg",
+    "https://cdn.ethglobal.com/projects/p8b28/screenshots/n0g2q/default.jpg",
+    "https://cdn.ethglobal.com/projects/p8b28/screenshots/a0j04/default.jpg",
+    "https://cdn.ethglobal.com/projects/p8b28/screenshots/b3yrd/default.jpg",
+    "https://cdn.ethglobal.com/projects/p8b28/screenshots/79g6k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI market maker on Hedera. It reads each market's rules before quoting and logs decisions on HCS.",
+  "auto_summary": "Mercatrix is an AI market maker for Prism prediction markets on Hedera that reads each market's rules before quoting and logs decisions to HCS. Claude only classifies rule-compatible references; deterministic code prices quotes and enforces hard risk limits, while ENS verifies identity.",
+  "showcase_url": "https://ethglobal.com/showcase/mercatrix-p8b28",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

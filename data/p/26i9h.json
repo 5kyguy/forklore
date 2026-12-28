@@ -1,0 +1,27 @@
+{
+  "id": "26i9h",
+  "slug": "topiary",
+  "title": "Topiary",
+  "tagline": "An AI agent runs a token desk on Hedera. It shapes the prices; fixed code checks each trade.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/26i9h/banner/default.jpg",
+  "video_url": "https://stream.mux.com/JGb02sWZG2OMcSlwY42uJgedEVw3OUmCGHCT02SdExG9s.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/26i9h/screenshots/fcufu/default.jpg",
+    "https://cdn.ethglobal.com/projects/26i9h/screenshots/gup60/default.jpg",
+    "https://cdn.ethglobal.com/projects/26i9h/screenshots/hi7xi/default.jpg",
+    "https://cdn.ethglobal.com/projects/26i9h/screenshots/fyzez/default.jpg",
+    "https://cdn.ethglobal.com/projects/26i9h/screenshots/jz7m7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent runs a token desk on Hedera. It shapes the prices; fixed code checks each trade.",
+  "auto_summary": "Topiary runs an AI-managed token desk on Hedera testnet, where Claude sets price curves and publishes each quote sheet to HCS. Fixed guard code co-signs only trades that pass its rules, while users and other agents swap atomically or deposit HBAR for pool shares and redeem them at live pool value.",
+  "showcase_url": "https://ethglobal.com/showcase/topiary-26i9h",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

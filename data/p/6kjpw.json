@@ -1,0 +1,27 @@
+{
+  "id": "6kjpw",
+  "slug": "kavach-ai",
+  "title": "Kavach AI",
+  "tagline": "Private AI for startups: chat with your company's secrets that no one else can read, not even us.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6kjpw/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6kjpw/screenshots/mb8jk/default.jpg",
+    "https://cdn.ethglobal.com/projects/6kjpw/screenshots/wu9wh/default.jpg",
+    "https://cdn.ethglobal.com/projects/6kjpw/screenshots/i8g7g/default.jpg",
+    "https://cdn.ethglobal.com/projects/6kjpw/screenshots/kpyuv/default.jpg",
+    "https://cdn.ethglobal.com/projects/6kjpw/screenshots/hheh6/default.jpg",
+    "https://cdn.ethglobal.com/projects/6kjpw/screenshots/x5dmw/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private AI for startups: chat with your company's secrets that no one else can read, not even us.",
+  "auto_summary": "Startups share sensitive documents with AI assistants that can read and store them. Kavach AI encrypts files in the browser before storage, runs queries in 0G's sealed TEE inference with verifiable proofs, and splits the master key across co-founders so no single party can read data.",
+  "showcase_url": "https://ethglobal.com/showcase/kavach-ai-6kjpw",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

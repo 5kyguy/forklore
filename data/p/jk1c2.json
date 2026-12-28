@@ -1,0 +1,27 @@
+{
+  "id": "jk1c2",
+  "slug": "klarity",
+  "title": "Klarity",
+  "tagline": "Decentralized always-on clear-signing data for Ethereum wallets — the ERC-7730 registry",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jk1c2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/c8lJpdSb4UBEnXmTEFnnxu01g6NPoKlUNMjnnQBfk01tM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jk1c2/screenshots/938sn/default.jpg",
+    "https://cdn.ethglobal.com/projects/jk1c2/screenshots/4c3u2/default.jpg",
+    "https://cdn.ethglobal.com/projects/jk1c2/screenshots/ar8ez/default.jpg",
+    "https://cdn.ethglobal.com/projects/jk1c2/screenshots/zht1a/default.jpg",
+    "https://cdn.ethglobal.com/projects/jk1c2/screenshots/69e4t/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Decentralized always-on clear-signing data for Ethereum wallets — the ERC-7730 registry",
+  "auto_summary": "Klarity pairs an untraceable Ethereum wallet with a decentralized mirror of the ERC-7730 clear-signing registry, so wallets can decode transactions when GitHub is down. It serves its UI from a contract or IPFS, routes RPC anonymously, and syncs descriptors to Arkiv by chain, contract, selector.",
+  "showcase_url": "https://ethglobal.com/showcase/klarity-jk1c2",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

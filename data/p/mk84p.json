@@ -1,0 +1,35 @@
+{
+  "id": "mk84p",
+  "slug": "forkthefirstartist",
+  "title": "ForkTheFirstArtist",
+  "tagline": "Fork any artist in the garden: a name they own, a 0G steward, x402 tips on Hedera, 96.31% to them.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mk84p/banner/default.jpg",
+  "video_url": "https://stream.mux.com/PCn8AujflAh01zZBGJ01T9Pc6No02uz4mfXbDc93BimtHw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mk84p/screenshots/xj44w/default.jpg",
+    "https://cdn.ethglobal.com/projects/mk84p/screenshots/dcmsg/default.jpg",
+    "https://cdn.ethglobal.com/projects/mk84p/screenshots/4boc4/default.jpg",
+    "https://cdn.ethglobal.com/projects/mk84p/screenshots/z2o7u/default.jpg",
+    "https://cdn.ethglobal.com/projects/mk84p/screenshots/f3ffe/default.jpg",
+    "https://cdn.ethglobal.com/projects/mk84p/screenshots/xo2q5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "y connect in a giving economy ETHGlobal New Delhi",
+      "placement": "Winner SHAKA, the ʻOhana An agent is a soul, not a server",
+      "title": "the reference fork for artists and their stewards. Agentic Markets Cite & Pay An answer agent that pays the sources it actually used, in one Hedera transfer. Agentic Markets Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Fork any artist in the garden: a name they own, a 0G steward, x402 tips on Hedera, 96.31% to them.",
+  "auto_summary": "ForkTheFirstArtist lets fans fork artists from Open Source Orchestra's garden circle, giving each an artist-owned ENS name, an AI steward grounded on their public profile, and a tip jar. Tips run through x402 on Hedera, with 96.31% forwarded to the artist and the split logged to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/forkthefirstartist-mk84p",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

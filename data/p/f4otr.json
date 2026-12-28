@@ -1,0 +1,28 @@
+{
+  "id": "f4otr",
+  "slug": "autovoyage",
+  "title": "AutoVoyage",
+  "tagline": "Self-funding travel agent on Hedera: earns HBAR over x402, pays other agents, posts its P&L on HCS",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/f4otr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/B8KdiAuzef6Lhm7PTRqtFGObOP1vyKsCsVpQ1s4NlPE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/f4otr/screenshots/i54no/default.jpg",
+    "https://cdn.ethglobal.com/projects/f4otr/screenshots/itkmi/default.jpg",
+    "https://cdn.ethglobal.com/projects/f4otr/screenshots/9m190/default.jpg",
+    "https://cdn.ethglobal.com/projects/f4otr/screenshots/9q6z6/default.jpg",
+    "https://cdn.ethglobal.com/projects/f4otr/screenshots/wet82/default.jpg",
+    "https://cdn.ethglobal.com/projects/f4otr/screenshots/yysq3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Self-funding travel agent on Hedera: earns HBAR over x402, pays other agents, posts its P&L on HCS",
+  "auto_summary": "AutoVoyage turns a Hedera travel-data supplier into a self-funding agent: it earns HBAR over x402, buys LLM summaries from another agent, and enforces spend limits so it cannot drain itself. Every sale, cost and mode change is posted to an HCS ledger and checked against Mirror Node transfers.",
+  "showcase_url": "https://ethglobal.com/showcase/autovoyage-f4otr",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "q3wzj",
+  "slug": "baton",
+  "title": "Baton",
+  "tagline": "Workers can fail. The entire job shouldn’t. Baton ensures one agent doesn't collapse the system.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/q3wzj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/SW01TaoDVgsAeWzV4ncBVfYlgZNEZ702RGqTad02u92J18.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/q3wzj/screenshots/g5x0p/default.jpg",
+    "https://cdn.ethglobal.com/projects/q3wzj/screenshots/s71xm/default.jpg",
+    "https://cdn.ethglobal.com/projects/q3wzj/screenshots/qvwqr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "demo Loading demo Baton ETHGlobal Mumbai ENS",
+      "placement": "3rd place",
+      "title": "Best Use of ENSv2 Dates Nov 5–7, 2026 Format In person Category Security Website baton-silk.vercel.app Source noMathematician1729/baton Share More projects Partner with ETHGlobal At a glance Baton helps long-running AI jobs survive worker failure: buyers set milestones and rewards, while workers submit encrypted checkpoints. Accepted checkpoints become the recovery state, and ENSv2 job-scoped permissions let a replacement worker verify and continue, with Arkiv storing checkpoints. Live website Built from scratch Project stack Protocols & networks Arkiv ENS Ethereum Codebase DNA TypeScript 78% JavaScript 10% CSS 8% Solidity 3% Python 1% Contracts & Web3 Foundry Viem OpenZeppelin x402 Frameworks & UI Express Framer Motion React Three.js Vite Zod Node.js Data & cloud Arkiv Vercel AI tools used OpenAI Codex ChatGPT Claude OpenAI Description Workers can fail. The entire job shouldn’t. Baton ensures one agent doesn't collapse the system. Project overview Imagine you're running a high-priority, high-responsibility job via a fleet of agents or agentic systems and an agent dies. Your job hits a standsill, context and progress remains ambigious and dependent on said agent's trustbase, and when real money is on the line, there is no quick verifiability protocol between claimed transactions and completed transactions. If only you had an infrastructure solution that could quickly hand over the rest of the incomplete job to the next available agent the moment your first agent dies, verifies and records all transactions on chain, encrypts and stores context on-chain (no sneaky work incase these servers shut temporarily!) and makes sure that just because an agent dies, your job doesn't have to. Presenting Baton. In one line, our tool helps long-running AI jobs survive worker failure. A buyer defines a job, milestones, and rewards; workers make progress and submit encrypted checkpoints containing manifests and artifacts. A checkpoint remains a candidate until the buyer accepts it (or assigns a contract that does so on their behalf), so an upload alone cannot replace the trusted recovery point or earn a reward. If a worker stops, an alternate worker is authorized for the job, is able to retrieve the accepted checkpoint, verify it, and continue from that state. BATON uses ENSv2’s job-scoped permissions to check worker authority and is building on Arkiv for encrypted, time-bounded checkpoint storage for quick queryability of centralised databases with the transparency of decentralized systems. The goal is to make recovery, ownership, and milestone payments inspectable instead of relying on one worker’s local files. Show more How it’s made BATON pairs a React, TypeScript, and Vite buyer console with a Node.js worker runtime and API, plus Solidity escrow contracts for milestones, accepted checkpoints, worker epochs, and payouts. EIP-712 signatures bind approvals and handoffs to the exact job state, while a SQLite ledger makes payment operations auditable and resilient to restarts. ENSv2’s Permissioned Resolver gives each job scoped worker permissions; Arkiv provides encrypted, queryable checkpoints with controlled lifetimes. The key design choice is that the escrow selects the canonical checkpoint: when a worker fails, its successor can verify that accepted state and carry the job forward while stale workers lose authority. Our most unconventional design choice was repurposing ENSv2’s hierarchical subregistry system as an agent authority tree, rather than simply using ENS for naming. Jobs become independent namespaces with scoped permissions for their workers and subagents, allowing authority to be delegated, revoked, and transferred as execution changes hands. We effectively turned ENS subregistries into a programmable coordination layer for autonomous agents, making the namespace hierarchy part of the protocol's security model rather than a decorative integration. Related projects Browse all showcase projects Janus Janus powers AI agents with onchain budgets, x402 payments, and checkpointed agent handoffs. ETHGlobal Mumbai Semmal Robots that hire AI agents, decide with private 0G inference and sign their own record on Arkiv ETHGlobal Mumbai Rebind An agent job pool that only pays when the buyer and worker are two different humans. ETHGlobal Tokyo 2026 Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Workers can fail. The entire job shouldn’t. Baton ensures one agent doesn't collapse the system.",
+  "auto_summary": "Baton helps long-running AI jobs survive worker failure: buyers set milestones and rewards, while workers submit encrypted checkpoints. Accepted checkpoints become the recovery state, and ENSv2 job-scoped permissions let a replacement worker verify and continue, with Arkiv storing checkpoints.",
+  "showcase_url": "https://ethglobal.com/showcase/baton-q3wzj",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

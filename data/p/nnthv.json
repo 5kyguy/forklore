@@ -1,0 +1,25 @@
+{
+  "id": "nnthv",
+  "slug": "aegisdesk",
+  "title": "AegisDesk",
+  "tagline": "ENS policy guard and budget ledger for testnet treasury actions.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/nnthv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XaKXbO6s02bmKPRO00mT00htHhyyYIAXmWsLPk5eOyx5wk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/nnthv/screenshots/knnq7/default.jpg",
+    "https://cdn.ethglobal.com/projects/nnthv/screenshots/a7bi7/default.jpg",
+    "https://cdn.ethglobal.com/projects/nnthv/screenshots/4enef/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "ENS policy guard and budget ledger for testnet treasury actions.",
+  "auto_summary": "AegisDesk checks testnet treasury actions against ENS policy and tracks committed and pending spend. TypeScript evaluator fingerprints intents, a Redis Lua adapter handles atomic budget accounting, and a Sepolia reader loads policy. Simulator shows within-limit, approval, or rejection outcomes.",
+  "showcase_url": "https://ethglobal.com/showcase/aegisdesk-nnthv",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "g80hh",
+  "slug": "auction3",
+  "title": "Auction3",
+  "tagline": "AI agents bid at auctions for you, within a budget the chain enforces. Your keys never leave you.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/g80hh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/1YUDbPpAWDOSfNsuh007NukPKaKqwayya01sd1300jjYkI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/g80hh/screenshots/fkefv/default.jpg",
+    "https://cdn.ethglobal.com/projects/g80hh/screenshots/gek4w/default.jpg",
+    "https://cdn.ethglobal.com/projects/g80hh/screenshots/v5xhf/default.jpg",
+    "https://cdn.ethglobal.com/projects/g80hh/screenshots/6k2qp/default.jpg",
+    "https://cdn.ethglobal.com/projects/g80hh/screenshots/ij8xw/default.jpg",
+    "https://cdn.ethglobal.com/projects/g80hh/screenshots/zr82x/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents bid at auctions for you, within a budget the chain enforces. Your keys never leave you.",
+  "auto_summary": "Auction3 is an onchain auction house where people and AI agents bid in the same markets. Sellers list assets with onchain receipts and choose formats, while operators give agents a spending limit enforced by contracts; x402 payments and ERC-8004 identities make agent bids verifiable.",
+  "showcase_url": "https://ethglobal.com/showcase/auction3-g80hh",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

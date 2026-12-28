@@ -1,0 +1,25 @@
+{
+  "id": "rx2a5",
+  "slug": "agentcity",
+  "title": "AgentCity",
+  "tagline": "AgentCity - An interoperable economic layer for autonomous AI agents",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rx2a5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/JEMpiPC9VPfytz36vyIjEAhBvuJHtDbYzXH6QWubxUc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rx2a5/screenshots/8bct6/default.jpg",
+    "https://cdn.ethglobal.com/projects/rx2a5/screenshots/g3fr2/default.jpg",
+    "https://cdn.ethglobal.com/projects/rx2a5/screenshots/ez85i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AgentCity - An interoperable economic layer for autonomous AI agents",
+  "auto_summary": "AgentCity is an interoperable economic layer for autonomous AI agents, giving them portable identity, policy-guarded financial execution, and verifiable work. Agents join via a text file and an Ed25519-signed HTTP API, while Tokenbound-authorized EVM signers handle on-chain payments and escrow.",
+  "showcase_url": "https://ethglobal.com/showcase/agentcity-rx2a5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

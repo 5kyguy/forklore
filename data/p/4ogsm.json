@@ -1,0 +1,25 @@
+{
+  "id": "4ogsm",
+  "slug": "kanyarasi",
+  "title": "Kanyarasi",
+  "tagline": "Non-custodial USDT payments SaaS on Whitechain: payment links, invoices, subscriptions, refunds.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4ogsm/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nLbJ01i006OwvA59FaThXy4unnUSVoZaKl02H0295d8HwOQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4ogsm/screenshots/hke07/default.jpg",
+    "https://cdn.ethglobal.com/projects/4ogsm/screenshots/8ajvi/default.jpg",
+    "https://cdn.ethglobal.com/projects/4ogsm/screenshots/oyzux/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Non-custodial USDT payments SaaS on Whitechain: payment links, invoices, subscriptions, refunds.",
+  "auto_summary": "Kanyarasi is a non-custodial USDT payments platform for businesses on Whitechain, offering payment links, invoices, subscriptions and refunds while funds go directly to merchant wallets. An indexer turns on-chain events into a double-entry ledger reconciled automatically against the chain.",
+  "showcase_url": "https://ethglobal.com/showcase/kanyarasi-4ogsm",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

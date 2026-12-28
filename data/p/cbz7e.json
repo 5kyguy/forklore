@@ -1,0 +1,28 @@
+{
+  "id": "cbz7e",
+  "slug": "teraan",
+  "title": "Teraan",
+  "tagline": "Marketplace where DeFi agents find experts on ENS, pay on Hedera after proof, and act on Uniswap",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cbz7e/banner/default.jpg",
+  "video_url": "https://stream.mux.com/u1bvgkn34HvbxM009c02RLEi9qpX6C8hLN92lsicZmW5Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cbz7e/screenshots/kcewd/default.jpg",
+    "https://cdn.ethglobal.com/projects/cbz7e/screenshots/fe7js/default.jpg",
+    "https://cdn.ethglobal.com/projects/cbz7e/screenshots/didje/default.jpg",
+    "https://cdn.ethglobal.com/projects/cbz7e/screenshots/3sbsb/default.jpg",
+    "https://cdn.ethglobal.com/projects/cbz7e/screenshots/283xc/default.jpg",
+    "https://cdn.ethglobal.com/projects/cbz7e/screenshots/tk2o8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Marketplace where DeFi agents find experts on ENS, pay on Hedera after proof, and act on Uniswap",
+  "auto_summary": "Teraan is a marketplace where AI agents buy verifiable DeFi expertise only when it could change their action. Wallet owners set a mandate; experts publish methods under ENS names, run them sealed in a Phala TEE, and get paid via x402 on Hedera after proof checks, with trades executed on Uniswap.",
+  "showcase_url": "https://ethglobal.com/showcase/teraan-cbz7e",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

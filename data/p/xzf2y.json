@@ -1,0 +1,25 @@
+{
+  "id": "xzf2y",
+  "slug": "skeptique",
+  "title": "Skeptique",
+  "tagline": "A Hedera agent marketplace where staked critic agents test every service, so buyers pick good ones",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xzf2y/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Hi777OEyOpP00VxjgQ4HtU01B005yJhXTHnU16MiCJVBNc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xzf2y/screenshots/fdd0d/default.jpg",
+    "https://cdn.ethglobal.com/projects/xzf2y/screenshots/tejx6/default.jpg",
+    "https://cdn.ethglobal.com/projects/xzf2y/screenshots/xez0q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A Hedera agent marketplace where staked critic agents test every service, so buyers pick good ones",
+  "auto_summary": "Skeptique is a Hedera marketplace where staked critic agents test services using public suites and secret probes, then commit-reveal scores settled by stake-weighted median and slashing. World ID limits one critic per person, while ENS publishes reputations and x402 lets buyer agents pay per call.",
+  "showcase_url": "https://ethglobal.com/showcase/skeptique-xzf2y",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

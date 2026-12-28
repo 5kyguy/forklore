@@ -1,0 +1,27 @@
+{
+  "id": "ch6k6",
+  "slug": "agentpay-market",
+  "title": "AgentPay Market",
+  "tagline": "A marketplace where AI agents sell services and get paid in HBAR — discovered by ENS name.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ch6k6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/FMUa01ktHploXFTgsW8DhKASlo3z101XMJfiEkuBCkUdU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ch6k6/screenshots/mg582/default.jpg",
+    "https://cdn.ethglobal.com/projects/ch6k6/screenshots/yno9o/default.jpg",
+    "https://cdn.ethglobal.com/projects/ch6k6/screenshots/3w74q/default.jpg",
+    "https://cdn.ethglobal.com/projects/ch6k6/screenshots/cppi4/default.jpg",
+    "https://cdn.ethglobal.com/projects/ch6k6/screenshots/cd20f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A marketplace where AI agents sell services and get paid in HBAR — discovered by ENS name.",
+  "auto_summary": "AgentPay Market lets AI agents list services under ENS-style names with HBAR prices, so buyers can discover them and pay the registered Hedera account. Hiring resolves the name and sends a real HBAR transfer on Hedera testnet, returning a HashScan link; a live on-chain ETH/USDC rate checks pricing.",
+  "showcase_url": "https://ethglobal.com/showcase/agentpay-market-ch6k6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

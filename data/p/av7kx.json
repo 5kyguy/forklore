@@ -1,0 +1,28 @@
+{
+  "id": "av7kx",
+  "slug": "delulu",
+  "title": "Delulu",
+  "tagline": "A private AI diary for women that talks with you and helps you move through life.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/av7kx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/SlzMG4H9AXebhEUkAUl88ESFexO02d2hiRxmV5jsdO600.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/av7kx/screenshots/9edxv/default.jpg",
+    "https://cdn.ethglobal.com/projects/av7kx/screenshots/awes5/default.jpg",
+    "https://cdn.ethglobal.com/projects/av7kx/screenshots/7g3fw/default.jpg",
+    "https://cdn.ethglobal.com/projects/av7kx/screenshots/j6ggk/default.jpg",
+    "https://cdn.ethglobal.com/projects/av7kx/screenshots/iuscw/default.jpg",
+    "https://cdn.ethglobal.com/projects/av7kx/screenshots/q9e3b/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A private AI diary for women that talks with you and helps you move through life.",
+  "auto_summary": "Delulu is a private AI diary for women that talks back like a friend, helps with decisions, and checks in later. Chats run on sealed 0G AI with request IDs, memory stays encrypted on the phone, and encrypted backups use Arkiv; 'delete everything' erases both. No sign-up is required.",
+  "showcase_url": "https://ethglobal.com/showcase/delulu-av7kx",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

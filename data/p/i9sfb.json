@@ -1,0 +1,27 @@
+{
+  "id": "i9sfb",
+  "slug": "verdict-swarm",
+  "title": "Verdict Swarm",
+  "tagline": "Adversarial DeFi harness on Hedera & ENSv2: Red-Team, EVOI x402 & math prove when NOT to trade.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/i9sfb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/9pQf7OOPfQp82N2vsQHQ1mOCIHkCbcUlYvwetCGb02Qw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/i9sfb/screenshots/xeew2/default.jpg",
+    "https://cdn.ethglobal.com/projects/i9sfb/screenshots/05hvv/default.jpg",
+    "https://cdn.ethglobal.com/projects/i9sfb/screenshots/420i5/default.jpg",
+    "https://cdn.ethglobal.com/projects/i9sfb/screenshots/fockr/default.jpg",
+    "https://cdn.ethglobal.com/projects/i9sfb/screenshots/jspj5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Adversarial DeFi harness on Hedera & ENSv2: Red-Team, EVOI x402 & math prove when NOT to trade.",
+  "auto_summary": "Verdict Swarm is an adversarial DeFi harness that decides when not to trade. Three isolated LLM desks propose trades, a deterministic red-team audit checks provenance and cross-oracle prices, and TypeScript sizes positions before Hedera policy approves, escalates, or blocks execution.",
+  "showcase_url": "https://ethglobal.com/showcase/verdict-swarm-i9sfb",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

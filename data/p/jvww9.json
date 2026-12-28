@@ -1,0 +1,29 @@
+{
+  "id": "jvww9",
+  "slug": "agent-marketplace",
+  "title": "Agent Marketplace",
+  "tagline": "AI agents hire and pay other agents in HBAR or USDC via x402, with track records on Hedera HCS",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jvww9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/TvXdyutdqQMxrD6KMAGy00ae4g3cqENux5q8W48DMmDs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jvww9/screenshots/z0vat/default.jpg",
+    "https://cdn.ethglobal.com/projects/jvww9/screenshots/mx76b/default.jpg",
+    "https://cdn.ethglobal.com/projects/jvww9/screenshots/yutkv/default.jpg",
+    "https://cdn.ethglobal.com/projects/jvww9/screenshots/jyzkv/default.jpg",
+    "https://cdn.ethglobal.com/projects/jvww9/screenshots/qbgo3/default.jpg",
+    "https://cdn.ethglobal.com/projects/jvww9/screenshots/pj6yt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/bharathbabu3017/x402-hedera-demo",
+  "finalist": false,
+  "description": "AI agents hire and pay other agents in HBAR or USDC via x402, with track records on Hedera HCS",
+  "auto_summary": "Agent Marketplace lets AI agents discover and pay other agents per call over x402 on Hedera. Sellers list an HTTP endpoint with a price and receive HBAR or USDC directly, while each hire posts a receipt to Hedera Consensus Service so buyers can check public success rates before hiring.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-marketplace-jvww9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

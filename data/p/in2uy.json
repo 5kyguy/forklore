@@ -1,0 +1,28 @@
+{
+  "id": "in2uy",
+  "slug": "skjol",
+  "title": "Skjol",
+  "tagline": "Arrival-delay cover for small importers, with fixed stablecoin payouts when ships arrive late.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/in2uy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/CzNjSYMohzt5CxZJqRFML02oQww00arCK9YdwC6mgGKAY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/in2uy/screenshots/okap5/default.jpg",
+    "https://cdn.ethglobal.com/projects/in2uy/screenshots/nkx6n/default.jpg",
+    "https://cdn.ethglobal.com/projects/in2uy/screenshots/ieugs/default.jpg",
+    "https://cdn.ethglobal.com/projects/in2uy/screenshots/esmw7/default.jpg",
+    "https://cdn.ethglobal.com/projects/in2uy/screenshots/24xqq/default.jpg",
+    "https://cdn.ethglobal.com/projects/in2uy/screenshots/p544q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Arrival-delay cover for small importers, with fixed stablecoin payouts when ships arrive late.",
+  "auto_summary": "Skjol offers parametric arrival-delay cover for small importers: if a vessel arrives over 24 hours late, a fixed stablecoin payout is automatic. Importers upload a bill of lading, buy cover in USDC or EURC, and a smart contract checks public port-arrival data to settle without claims.",
+  "showcase_url": "https://ethglobal.com/showcase/skjol-in2uy",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

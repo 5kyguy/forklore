@@ -1,0 +1,25 @@
+{
+  "id": "qy0np",
+  "slug": "imshubs",
+  "title": "Imshubs",
+  "tagline": "The trust layer for commerce: portable reputation and non-custodial escrow, on ENS names.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qy0np/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zxnCVvaO2qd2SGuTRN42XcNJiMQetuLHWKdfRWNJ6jQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qy0np/screenshots/iy8p5/default.jpg",
+    "https://cdn.ethglobal.com/projects/qy0np/screenshots/5dhs0/default.jpg",
+    "https://cdn.ethglobal.com/projects/qy0np/screenshots/5m28k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The trust layer for commerce: portable reputation and non-custodial escrow, on ENS names.",
+  "auto_summary": "Imshubs addresses trust in commerce by giving each member an ENS name and portable reputation. Buyers fund non-custodial escrow; a rule-based agent compares delivery to agreed terms and advises release or dispute, then the buyer signs. Completed deals update a reputation score platforms can read.",
+  "showcase_url": "https://ethglobal.com/showcase/imshubs-qy0np",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

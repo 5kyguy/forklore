@@ -1,0 +1,25 @@
+{
+  "id": "m09ca",
+  "slug": "listreceipt",
+  "title": "ListReceipt",
+  "tagline": "An autonomous listings desk on Hedera x402 that earns fees and buys its own checks.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/m09ca/banner/default.jpg",
+  "video_url": "https://stream.mux.com/t4IYuAaeuJwArUSFVETDQ4MS1eNCuWyxolQed3hwcoU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/m09ca/screenshots/zm3qe/default.jpg",
+    "https://cdn.ethglobal.com/projects/m09ca/screenshots/i2go8/default.jpg",
+    "https://cdn.ethglobal.com/projects/m09ca/screenshots/gws5i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An autonomous listings desk on Hedera x402 that earns fees and buys its own checks.",
+  "auto_summary": "ListReceipt is an autonomous Hedera x402 agent that verifies token listing applications. Sellers pay a 150000 tinybar fee, and the agent buys six capped checks through the same rail, then issues LIST, MANUAL REVIEW, or REJECT. Every payment it makes or receives is appended to a hash-chained ledger.",
+  "showcase_url": "https://ethglobal.com/showcase/listreceipt-m09ca",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

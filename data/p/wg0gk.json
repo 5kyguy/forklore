@@ -1,0 +1,29 @@
+{
+  "id": "wg0gk",
+  "slug": "chainxray",
+  "title": "ChainXray",
+  "tagline": "A Web3 debugging workbench to intercept wallet requests and inspect transaction execution.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wg0gk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nyWL2pLaCEYXXc00vp8D01rZtH1aHtAUpBGQRQu008HN00c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wg0gk/screenshots/crnv1/default.jpg",
+    "https://cdn.ethglobal.com/projects/wg0gk/screenshots/wgpqw/default.jpg",
+    "https://cdn.ethglobal.com/projects/wg0gk/screenshots/ui4dn/default.jpg",
+    "https://cdn.ethglobal.com/projects/wg0gk/screenshots/28jeo/default.jpg",
+    "https://cdn.ethglobal.com/projects/wg0gk/screenshots/ien99/default.jpg",
+    "https://cdn.ethglobal.com/projects/wg0gk/screenshots/pu9a2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/wg0gk/p-wg0gk-side-e2d052af1c476ce4",
+  "finalist": false,
+  "description": "A Web3 debugging workbench to intercept wallet requests and inspect transaction execution.",
+  "auto_summary": "ChainXray is a debugging workbench that intercepts requests between dapps and wallets, letting developers hold, inspect, edit, forward or drop them before approval. Captured transactions are traced via Ethereum JSON-RPC to show receipts, gas, events and execution trees, stored locally in SQLite.",
+  "showcase_url": "https://ethglobal.com/showcase/chainxray-wg0gk",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

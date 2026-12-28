@@ -1,0 +1,25 @@
+{
+  "id": "4jb8z",
+  "slug": "hedera-pay-summary",
+  "title": "hedera-pay-summary",
+  "tagline": "Pay-per-call AI summaries on Hedera testnet - x402-gated, 0.001 HBAR per use, settled via Blocky402.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4jb8z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00qJTXPafO28021NBVx021VRZHeQWCE01QKOdC3d4V6B018c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4jb8z/screenshots/zoen3/default.jpg",
+    "https://cdn.ethglobal.com/projects/4jb8z/screenshots/y1fd1/default.jpg",
+    "https://cdn.ethglobal.com/projects/4jb8z/screenshots/muwdz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pay-per-call AI summaries on Hedera testnet - x402-gated, 0.001 HBAR per use, settled via Blocky402.",
+  "auto_summary": "hedera-pay-summary is an x402-gated microservice on Hedera testnet that charges 0.001 HBAR per summary call via Blocky402. An agent with a hard budget reads the 402, signs the Hedera transfer, retries with proof, and gets a deterministic extractive summary; settlements are logged to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/hedera-pay-summary-4jb8z",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

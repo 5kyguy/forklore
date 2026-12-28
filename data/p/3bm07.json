@@ -1,0 +1,32 @@
+{
+  "id": "3bm07",
+  "slug": "trivvo",
+  "title": "Trivvo",
+  "tagline": "Shops pay real humans to visit. World ID stops bots, 0G AI checks photos, Hedera proves payouts.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3bm07/banner/default.jpg",
+  "video_url": "https://stream.mux.com/s79jl00mR825Pt4TJii4zSu0239PlBGM1gaKgcSb39O4k.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3bm07/screenshots/m014y/default.jpg",
+    "https://cdn.ethglobal.com/projects/3bm07/screenshots/t33sb/default.jpg",
+    "https://cdn.ethglobal.com/projects/3bm07/screenshots/o06zh/default.jpg",
+    "https://cdn.ethglobal.com/projects/3bm07/screenshots/9vf9i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Mumbai",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Shops pay real humans to visit. World ID stops bots, 0G AI checks photos, Hedera proves payouts.",
+  "auto_summary": "Trivvo lets shops fund USDC hunts that pay people to visit and complete photo tasks. World ID prevents duplicate claims per hunt, 0G AI verifies photos against rubrics, and Hedera logs every payout and mints stamps for public verification. Rewards above $5 require a stronger credential.",
+  "showcase_url": "https://ethglobal.com/showcase/trivvo-3bm07",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

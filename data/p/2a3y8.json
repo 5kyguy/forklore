@@ -1,0 +1,28 @@
+{
+  "id": "2a3y8",
+  "slug": "darwin-deskv7",
+  "title": "Darwin-Deskv7",
+  "tagline": "Four AI agents debate trades. Bloxchain guards big moves, ENS names agents, Hedera swaps and logs.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2a3y8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ysGvJGjZjvUxF8UlXJDO02f42akyHWPnRkzwyGxkn2rY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2a3y8/screenshots/yviwh/default.jpg",
+    "https://cdn.ethglobal.com/projects/2a3y8/screenshots/izqxa/default.jpg",
+    "https://cdn.ethglobal.com/projects/2a3y8/screenshots/eeqs4/default.jpg",
+    "https://cdn.ethglobal.com/projects/2a3y8/screenshots/pbb17/default.jpg",
+    "https://cdn.ethglobal.com/projects/2a3y8/screenshots/ryxmp/default.jpg",
+    "https://cdn.ethglobal.com/projects/2a3y8/screenshots/hdvee/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Four AI agents debate trades. Bloxchain guards big moves, ENS names agents, Hedera swaps and logs.",
+  "auto_summary": "DarwinDesk puts AI trading safety rules on-chain so a hallucinating bot cannot drain a wallet. Four ENS-named agents debate trades using paid market data; SaucerSwap swaps run only after confirmation, large moves go to a Bloxchain timelocked vault, and rounds are logged to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/darwin-deskv7-2a3y8",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

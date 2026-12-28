@@ -1,0 +1,25 @@
+{
+  "id": "tpvmk",
+  "slug": "scout-and-settle",
+  "title": "Scout & Settle",
+  "tagline": "Scout agent for hire: find it via ENS, pay HBAR per evidence brief, settle on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tpvmk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8023Wu2JDdFIJW8EgyAK00shqxEWa92KBFDgdY23c7gLQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tpvmk/screenshots/ro3ad/default.jpg",
+    "https://cdn.ethglobal.com/projects/tpvmk/screenshots/dcq5q/default.jpg",
+    "https://cdn.ethglobal.com/projects/tpvmk/screenshots/rdain/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Scout agent for hire: find it via ENS, pay HBAR per evidence brief, settle on Hedera.",
+  "auto_summary": "Scout & Settle lets a buyer agent hire a scout for sourced evidence briefs on prediction-market questions. The buyer resolves the scout's ENS name for price, endpoint and payment account, pays HBAR on Hedera, and the scout verifies payment, writes the brief, and logs the sale with a HashScan link.",
+  "showcase_url": "https://ethglobal.com/showcase/scout-and-settle-tpvmk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

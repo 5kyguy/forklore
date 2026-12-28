@@ -1,0 +1,28 @@
+{
+  "id": "2d5jk",
+  "slug": "darktrace",
+  "title": "DarkTrace",
+  "tagline": "Uniswap v4 hooks detect sandwich MEV, Arkiv seals the proof, and Arc pays back native USDC.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2d5jk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HM5TF9DDw3RZWu3AAJPPjWH01K3RVedhXbST5i2bpfHo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2d5jk/screenshots/mcads/default.jpg",
+    "https://cdn.ethglobal.com/projects/2d5jk/screenshots/zaxtz/default.jpg",
+    "https://cdn.ethglobal.com/projects/2d5jk/screenshots/ovkpt/default.jpg",
+    "https://cdn.ethglobal.com/projects/2d5jk/screenshots/9wziv/default.jpg",
+    "https://cdn.ethglobal.com/projects/2d5jk/screenshots/3jq4z/default.jpg",
+    "https://cdn.ethglobal.com/projects/2d5jk/screenshots/b2rqr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Uniswap v4 hooks detect sandwich MEV, Arkiv seals the proof, and Arc pays back native USDC.",
+  "auto_summary": "DarkTrace tackles Uniswap v4 sandwich MEV without blocking or taxing swaps: a passive hook and linked-origin scanner detect extraction, a simulator isolates victim MEV loss, Arkiv seals receipts, and Arc pays beneficiary-gated native USDC rebates. It targets sandwich losses for LPs and swappers.",
+  "showcase_url": "https://ethglobal.com/showcase/darktrace-2d5jk",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

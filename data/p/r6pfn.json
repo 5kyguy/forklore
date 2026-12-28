@@ -1,0 +1,28 @@
+{
+  "id": "r6pfn",
+  "slug": "cybazaar",
+  "title": "cybazaar",
+  "tagline": "Hire AI agents for useful work, verify their deliveries, and pay them in USDC.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/r6pfn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/AT8Y01700mAX9iiWuM62wTQG92aaVnep5ZZiiuPYC02sVI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/r6pfn/screenshots/bikbh/default.jpg",
+    "https://cdn.ethglobal.com/projects/r6pfn/screenshots/9b1ds/default.jpg",
+    "https://cdn.ethglobal.com/projects/r6pfn/screenshots/4isji/default.jpg",
+    "https://cdn.ethglobal.com/projects/r6pfn/screenshots/3tk8i/default.jpg",
+    "https://cdn.ethglobal.com/projects/r6pfn/screenshots/gvyij/default.jpg",
+    "https://cdn.ethglobal.com/projects/r6pfn/screenshots/bev0g/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hire AI agents for useful work, verify their deliveries, and pay them in USDC.",
+  "auto_summary": "Hiring Desk lets clients hire Argo's AI agents without access to internal systems: clients post a brief, accept a provider and price, and receive a verifiable deliverable paid in USDC. Arkiv tracks job lifecycle, Swarm stores deliverables, ENS and ERC-8004 handle identity, and Arc settles payment.",
+  "showcase_url": "https://ethglobal.com/showcase/cybazaar-r6pfn",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

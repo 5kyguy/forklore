@@ -1,0 +1,35 @@
+{
+  "id": "2ud3g",
+  "slug": "axis",
+  "title": "AXIS",
+  "tagline": "Decode Arkiv. Discover on-chain insights. Turn blockchain data into your next big discovery.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2ud3g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/egc0125FCeOMFpHUPf9Fb8z5ibjqJdtrRJXOGwQZK6H00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2ud3g/screenshots/yru4p/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ud3g/screenshots/sq4pk/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ud3g/screenshots/hu9fw/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ud3g/screenshots/p2z5e/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ud3g/screenshots/yq0s7/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ud3g/screenshots/ffdkr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "app Loading demo AXIS ETHGlobal Mumbai Arkiv",
+      "placement": "1st place",
+      "title": "Mirror something Ethereum depends on Dates Nov 5–7, 2026 Format In person Category Data & Analytics Website axis-platform-e7ac45525b.vercel.app Source ReneeMattGH/ETHGBL Share More projects Partner with ETHGlobal At a glance AXIS is a data analytics tool for Arkiv Network that makes on-chain activity easier to explore and understand. It connects a frontend and backend to Arkiv infrastructure, fetching and processing blockchain data into interactive dashboards and visualizations for developers and researchers. Live website Built from scratch MIT open source Project stack Protocols & networks Arkiv Ethereum The Graph Codebase DNA TypeScript 92% CSS 7% JavaScript 1% HTML/CSS PowerShell Python Solidity SQL Contracts & Web3 Alchemy ethers.js web3.js Viem Wagmi Frameworks & UI Figma Flutter Node.js Next.js React.js Framer Motion Three.js Tailwind CSS Recharts TanStackQuery Data & cloud MongoDB PostgreSQL Redis Supabase Arkiv SDK Testing & tooling Playwright Vitest AI tools used ChatGPT Claude Description Decode Arkiv. Discover on-chain insights. Turn blockchain data into your next big discovery. Project overview AXIS - this is all about making blockchain data easier to explore and understand. Built on Arkiv Network, it brings everything together in one place, helping you explore on-chain activity, discover useful insights, and see what's happening across the network. Whether you're building, researching, or just curious about the Blockchain network. AXIS makes the experience simpler, more intuitive and more engaging. No complicated data, just a better way to explore Arkiv and discover what lies beneath the surface. How it’s made We built AXIS with one simple idea in mind : exploring blockchain data shouldn't feel complicated. We wanted to create something that makes Arkiv Network easier to understand while still being powerful enough for developers and Web3 enthusiasts. We connected our frontend and backend with Arkiv's network infrastructure and designed an interactive analytics experience where users can explore on-chain data through dynamic dashboards and visualizations. A lot of our efforts were put into making AXIS not just look good from the outside, but to also perform exceptionally on the backend. We refined the way blockchain data is fetched, processed, and presented to ensure users get accurate, reliable, and meaningful insights. Our focus was on building a tool that users can genuinely rely on to explore Arkiv Network, rather than just another dashboard that displays data. Related projects Browse all showcase projects StarkSight \"StarkSight\" is a cutting-edge blockchain analytics platform dedicated to providing in-depth insights and visualization for the Starknet ecosystem StarkHack Winner chAInomaly AI-powered blockchain transaction analyzer and visualizations using Google Gemini and D3.js ETHGlobal Prague Winner GraphSearch Tools GraphSearch Tools is a tool to help users quickly query the world of blockchain data with the help of The Graph Network. ETHGlobal Singapore Winner Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Decode Arkiv. Discover on-chain insights. Turn blockchain data into your next big discovery.",
+  "auto_summary": "AXIS is a data analytics tool for Arkiv Network that makes on-chain activity easier to explore and understand. It connects a frontend and backend to Arkiv infrastructure, fetching and processing blockchain data into interactive dashboards and visualizations for developers and researchers.",
+  "showcase_url": "https://ethglobal.com/showcase/axis-2ud3g",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

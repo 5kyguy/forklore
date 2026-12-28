@@ -1,0 +1,28 @@
+{
+  "id": "jtxqw",
+  "slug": "white-money",
+  "title": "White Money",
+  "tagline": "Accept USDT on Whitechain with hosted checkout and direct wallet settlement.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jtxqw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/9I4BcDHpLRC502KhjKkbnyEXgLoN4C4vWLka01a01dZ4sI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jtxqw/screenshots/1dgcw/default.jpg",
+    "https://cdn.ethglobal.com/projects/jtxqw/screenshots/x0wf6/default.jpg",
+    "https://cdn.ethglobal.com/projects/jtxqw/screenshots/700q3/default.jpg",
+    "https://cdn.ethglobal.com/projects/jtxqw/screenshots/0zkdq/default.jpg",
+    "https://cdn.ethglobal.com/projects/jtxqw/screenshots/f2gqi/default.jpg",
+    "https://cdn.ethglobal.com/projects/jtxqw/screenshots/480cr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Accept USDT on Whitechain with hosted checkout and direct wallet settlement.",
+  "auto_summary": "White Money lets merchants accept USDT on Whitechain via hosted checkout, payment links, or embedded storefront checkout, with funds routed directly to their payout wallet. A Solidity PaymentRouter links payments and refunds to orders, while a worker matches onchain events and sends signed webhooks.",
+  "showcase_url": "https://ethglobal.com/showcase/white-money-jtxqw",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

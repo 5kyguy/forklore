@@ -1,0 +1,26 @@
+{
+  "id": "mjfq6",
+  "slug": "qhandshake",
+  "title": "Qhandshake",
+  "tagline": "We built Q-Handshake for ETHGlobal Agentic Markets. An AI agent discovers and trades",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mjfq6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jaPTTUP7uPz2i00TYmO1WUYzceffPllqQVLm88evc400A.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mjfq6/screenshots/odczh/default.jpg",
+    "https://cdn.ethglobal.com/projects/mjfq6/screenshots/w3vap/default.jpg",
+    "https://cdn.ethglobal.com/projects/mjfq6/screenshots/e5qfb/default.jpg",
+    "https://cdn.ethglobal.com/projects/mjfq6/screenshots/93unf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "We built Q-Handshake for ETHGlobal Agentic Markets. An AI agent discovers and trades",
+  "auto_summary": "Q-Handshake lets an AI agent find a research seller via ENS, verify its post-quantum signing key, and open an encrypted channel. The buyer pays 0.01 HBAR on Hedera, then an on-device model reads the decrypted report and a SaucerSwap quote to decide whether to swap or hold within a fixed policy.",
+  "showcase_url": "https://ethglobal.com/showcase/qhandshake-mjfq6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

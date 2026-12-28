@@ -1,0 +1,37 @@
+{
+  "id": "6rp44",
+  "slug": "agentmarketsentinel",
+  "title": "AgentMarketSentinel",
+  "tagline": "AI agent that finds new Uniswap agent-token markets, verifies contracts, and guards every action.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6rp44/banner/default.jpg",
+  "video_url": "https://stream.mux.com/D00ruKqCQpUhXcanWZUJnLGzQerphaJLYOB004JIg800D8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6rp44/screenshots/4bcxi/default.jpg",
+    "https://cdn.ethglobal.com/projects/6rp44/screenshots/xosmn/default.jpg",
+    "https://cdn.ethglobal.com/projects/6rp44/screenshots/55bad/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/6rp44/p-6rp44-web-9cef77f66dccd090",
+  "prizes": [
+    {
+      "sponsor": "zero trust bridges ETHGlobal Buenos Aires",
+      "placement": "Finalist Winner LP Terminal Uniswap V3 LP scanner",
+      "title": "track every position's range, status, and owner, plus pool balances. ETHOnline 2026 Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    },
+    {
+      "sponsor": "ETHGlobal Buenos Aires",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "AI agent that finds new Uniswap agent-token markets, verifies contracts, and guards every action.",
+  "auto_summary": "AgentMarketSentinel is a Python agent that finds new Uniswap agent-token pools on Base via Uniswap API, PoolCreated logs, and GeckoTerminal. It verifies contracts via Sourcify source matching, batched ABI view calls, and owner-power scans, then blocks actions outside pre-cleared guardrails.",
+  "showcase_url": "https://ethglobal.com/showcase/agentmarketsentinel-6rp44",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

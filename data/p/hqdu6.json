@@ -1,0 +1,28 @@
+{
+  "id": "hqdu6",
+  "slug": "sixty-hertz",
+  "title": "Sixty Hertz",
+  "tagline": "Upload a recording and Sixty tells you when it was made, from the power grid's hum in the audio",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hqdu6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/1VbNXHk5YKL01ZXFjcyqgmQLowi7ZN00U011WuPzuTFGCY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hqdu6/screenshots/298ih/default.jpg",
+    "https://cdn.ethglobal.com/projects/hqdu6/screenshots/c39m5/default.jpg",
+    "https://cdn.ethglobal.com/projects/hqdu6/screenshots/pwadv/default.jpg",
+    "https://cdn.ethglobal.com/projects/hqdu6/screenshots/c46k2/default.jpg",
+    "https://cdn.ethglobal.com/projects/hqdu6/screenshots/q0zka/default.jpg",
+    "https://cdn.ethglobal.com/projects/hqdu6/screenshots/peh9b/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Upload a recording and Sixty tells you when it was made, from the power grid's hum in the audio",
+  "auto_summary": "Sixty Hertz dates audio recordings by matching the power grid's 60 Hz hum drift against a public, Hedera-anchored log of grid frequency. Users upload a clip; it searches the log, estimates coincidence risk, and issues a verifiable receipt for $0.50 in HBAR, checked against Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/sixty-hertz-hqdu6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

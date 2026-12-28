@@ -1,0 +1,28 @@
+{
+  "id": "sbqms",
+  "slug": "parole",
+  "title": "Parole",
+  "tagline": "Spending and trading limits for AI agents, kept in ENS names and checked on every payment and swap",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sbqms/banner/default.jpg",
+  "video_url": "https://stream.mux.com/D7o6hE6zrDCWzwJVX46PPEzzHpjPB9urrdLlkxWmPb00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sbqms/screenshots/0w3wy/default.jpg",
+    "https://cdn.ethglobal.com/projects/sbqms/screenshots/macvc/default.jpg",
+    "https://cdn.ethglobal.com/projects/sbqms/screenshots/zsco5/default.jpg",
+    "https://cdn.ethglobal.com/projects/sbqms/screenshots/4c3wc/default.jpg",
+    "https://cdn.ethglobal.com/projects/sbqms/screenshots/nxbob/default.jpg",
+    "https://cdn.ethglobal.com/projects/sbqms/screenshots/fwoj8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Spending and trading limits for AI agents, kept in ENS names and checked on every payment and swap",
+  "auto_summary": "Parole gives AI agents ENS names that store spending and trading limits, checked across every ancestor before any payment or swap. If an agent reads untrusted text, a watcher quarantines it, shrinking its limits and Hedera USDC allowance until a trusted decision or scheduled release.",
+  "showcase_url": "https://ethglobal.com/showcase/parole-sbqms",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "5cnnb",
+  "slug": "karma-sentinel",
+  "title": "Karma Sentinel",
+  "tagline": "An AI agent protects collateralized loans with borrower-approved, capped repayments.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5cnnb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/U6nwwC00moH84Zt01hMB4c8C1JgwSSvi9FMQ01kdu251K00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5cnnb/screenshots/3i7ha/default.jpg",
+    "https://cdn.ethglobal.com/projects/5cnnb/screenshots/bgsuz/default.jpg",
+    "https://cdn.ethglobal.com/projects/5cnnb/screenshots/qozvz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent protects collateralized loans with borrower-approved, capped repayments.",
+  "auto_summary": "Karma Sentinel helps borrowers protect collateralized loans when prices move. Borrowers authorize a capped repayment budget; an AI agent decides to repay or hold while smart contracts enforce spending limits, expiry, and price freshness. A dashboard shows decisions and receipt-confirmed results.",
+  "showcase_url": "https://ethglobal.com/showcase/karma-sentinel-5cnnb",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

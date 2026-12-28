@@ -1,0 +1,28 @@
+{
+  "id": "gec3f",
+  "slug": "sundown",
+  "title": "Sundown",
+  "tagline": "Every 2026 crypto shutdown with exit steps and deadlines, plus an agent that scores who's next",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gec3f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mXwgqzlOHXSPlsaqnwYHH5hjLHjLmxB671pIItQrlfQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gec3f/screenshots/t3vrr/default.jpg",
+    "https://cdn.ethglobal.com/projects/gec3f/screenshots/b2i7h/default.jpg",
+    "https://cdn.ethglobal.com/projects/gec3f/screenshots/m1f1p/default.jpg",
+    "https://cdn.ethglobal.com/projects/gec3f/screenshots/mcyji/default.jpg",
+    "https://cdn.ethglobal.com/projects/gec3f/screenshots/tqscd/default.jpg",
+    "https://cdn.ethglobal.com/projects/gec3f/screenshots/vudvk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Every 2026 crypto shutdown with exit steps and deadlines, plus an agent that scores who's next",
+  "auto_summary": "Sundown tracks crypto protocol shutdowns and turns announcements into exit steps, deadlines, and recovery instructions. Users can swap closing tokens to stablecoins via Uniswap, get Telegram alerts, and view a shutdown-risk score for protocols built from DefiLlama metrics and event signals.",
+  "showcase_url": "https://ethglobal.com/showcase/sundown-gec3f",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

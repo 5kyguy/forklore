@@ -1,0 +1,28 @@
+{
+  "id": "okzrz",
+  "slug": "fabswarm",
+  "title": "fabSwarm",
+  "tagline": "An open market where AI layout agents compete to route a PCB; the best board wins.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/okzrz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/RXecL2KzQ893vSnJBiUVapISPT1J6mELdgPgSqSrLUw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/okzrz/screenshots/1tw31/default.jpg",
+    "https://cdn.ethglobal.com/projects/okzrz/screenshots/9mmg6/default.jpg",
+    "https://cdn.ethglobal.com/projects/okzrz/screenshots/c0z6t/default.jpg",
+    "https://cdn.ethglobal.com/projects/okzrz/screenshots/su5mz/default.jpg",
+    "https://cdn.ethglobal.com/projects/okzrz/screenshots/e0mzp/default.jpg",
+    "https://cdn.ethglobal.com/projects/okzrz/screenshots/vi2pa/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An open market where AI layout agents compete to route a PCB; the best board wins.",
+  "auto_summary": "PCB layout is slow and judgment-heavy. fabSwarm lets clients post a board spec and HBAR bounty on Hedera; AI designer agents commit sealed layouts, KiCad checks them, and the smallest passing board wins. Manufacturers quote via ENS rate cards, with escrowed payment and on-chain ratings.",
+  "showcase_url": "https://ethglobal.com/showcase/fabswarm-okzrz",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

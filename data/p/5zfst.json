@@ -1,0 +1,29 @@
+{
+  "id": "5zfst",
+  "slug": "lala-fi",
+  "title": "Lala Fi",
+  "tagline": "Private payments on the chains you already use: deposit on Ethereum, Base or Arbitrum, exit on any.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5zfst/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lHCDyTjVi43sQhnquYgo00GNP7IcZipZ2o019n4Jbr24U.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5zfst/screenshots/2ru7k/default.jpg",
+    "https://cdn.ethglobal.com/projects/5zfst/screenshots/5za3k/default.jpg",
+    "https://cdn.ethglobal.com/projects/5zfst/screenshots/1sn1n/default.jpg",
+    "https://cdn.ethglobal.com/projects/5zfst/screenshots/cbg0w/default.jpg",
+    "https://cdn.ethglobal.com/projects/5zfst/screenshots/tuokq/default.jpg",
+    "https://cdn.ethglobal.com/projects/5zfst/screenshots/fmdw1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/afk1997/LalaFi",
+  "finalist": false,
+  "description": "Private payments on the chains you already use: deposit on Ethereum, Base or Arbitrum, exit on any.",
+  "auto_summary": "Lala Fi lets users make private payments on Ethereum, Base and Arbitrum without moving to a separate privacy chain. A shared shielded pool uses browser-generated ZK proofs and native rollup messaging to verify deposits and payouts across chains, with Circle CCTP rebalancing USDC.",
+  "showcase_url": "https://ethglobal.com/showcase/lala-fi-5zfst",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

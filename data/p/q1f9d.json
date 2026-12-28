@@ -1,0 +1,25 @@
+{
+  "id": "q1f9d",
+  "slug": "vaultdvp",
+  "title": "VaultDvP",
+  "tagline": "Keyless PQ CE-WOTS+ spend gate, Staked Sentinel guardians & FDC3 StartPayment on Hedera + Sepolia.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/q1f9d/banner/default.jpg",
+  "video_url": "https://stream.mux.com/D017rO8NPa9od7clKzsIfW02GxGyKGOg59W9DZudogkjs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/q1f9d/screenshots/w4joy/default.jpg",
+    "https://cdn.ethglobal.com/projects/q1f9d/screenshots/0200f/default.jpg",
+    "https://cdn.ethglobal.com/projects/q1f9d/screenshots/2g5hi/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Keyless PQ CE-WOTS+ spend gate, Staked Sentinel guardians & FDC3 StartPayment on Hedera + Sepolia.",
+  "auto_summary": "AI agents need bearer private keys, exposing funds if prompts fail. VaultDvP keeps agents keyless: owners sign spend caps, and each action must pass a one-shot WOTS+ commitment gate before Hedera or Sepolia settlement, with FDC3 StartPayment, staked guardians, ENS discovery, and HCS audit logs.",
+  "showcase_url": "https://ethglobal.com/showcase/vaultdvp-q1f9d",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

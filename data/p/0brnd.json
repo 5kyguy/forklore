@@ -1,0 +1,28 @@
+{
+  "id": "0brnd",
+  "slug": "onshift",
+  "title": "Onshift",
+  "tagline": "Expiring ENSv2 names as shift passes: staff and AI agents act for an org until the shift ends.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0brnd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/g7jQBe4Fy63102HXNWJvRDcDYnjJD5PU01TPjuxrJxWS8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0brnd/screenshots/rvigt/default.jpg",
+    "https://cdn.ethglobal.com/projects/0brnd/screenshots/3dpth/default.jpg",
+    "https://cdn.ethglobal.com/projects/0brnd/screenshots/byadh/default.jpg",
+    "https://cdn.ethglobal.com/projects/0brnd/screenshots/8ea9q/default.jpg",
+    "https://cdn.ethglobal.com/projects/0brnd/screenshots/j3zo1/default.jpg",
+    "https://cdn.ethglobal.com/projects/0brnd/screenshots/m17ne/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Expiring ENSv2 names as shift passes: staff and AI agents act for an org until the shift ends.",
+  "auto_summary": "Onshift turns ENSv2 names into expiring shift passes for staff and AI agents, so organisations can grant temporary roles without shared admin keys or manual revokes. Each pass carries a role, spending cap and end time; anyone can check if it is live, and refunds are limited to the original payer.",
+  "showcase_url": "https://ethglobal.com/showcase/onshift-0brnd",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

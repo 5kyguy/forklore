@@ -1,0 +1,25 @@
+{
+  "id": "3yh0h",
+  "slug": "supersonic",
+  "title": "Supersonic",
+  "tagline": "Supersonic: real-time World Chain MEV intelligence with pay-per-analysis APIs for Arc.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3yh0h/banner/default.jpg",
+  "video_url": "https://stream.mux.com/OpdLJLBFToirDsnVBtUJ3ZhenuE9J6rgZXKQkQC47QI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3yh0h/screenshots/scm26/default.jpg",
+    "https://cdn.ethglobal.com/projects/3yh0h/screenshots/4ypco/default.jpg",
+    "https://cdn.ethglobal.com/projects/3yh0h/screenshots/n9k67/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Supersonic: real-time World Chain MEV intelligence with pay-per-analysis APIs for Arc.",
+  "auto_summary": "Supersonic indexes World Chain data from a reth ExEx into ClickHouse, giving researchers and agents queryable MEV intelligence and an investigation interface. A TypeScript x402 payment layer adds per-request Arc Testnet payments, idempotent retries, and stored receipts to the analytics API.",
+  "showcase_url": "https://ethglobal.com/showcase/supersonic-3yh0h",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

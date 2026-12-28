@@ -1,0 +1,28 @@
+{
+  "id": "tgjw4",
+  "slug": "hedgent",
+  "title": "Hedgent",
+  "tagline": "Price protection for people and AI agents on Hedera. Get paid back when prices move against you.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tgjw4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wgj8iGpygS3WrVx6euCc6mzefM02hN0202ZsGcCXI6iO3k.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tgjw4/screenshots/8sh4w/default.jpg",
+    "https://cdn.ethglobal.com/projects/tgjw4/screenshots/4i2h0/default.jpg",
+    "https://cdn.ethglobal.com/projects/tgjw4/screenshots/j6mc4/default.jpg",
+    "https://cdn.ethglobal.com/projects/tgjw4/screenshots/31480/default.jpg",
+    "https://cdn.ethglobal.com/projects/tgjw4/screenshots/s0dcz/default.jpg",
+    "https://cdn.ethglobal.com/projects/tgjw4/screenshots/xzswe/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Price protection for people and AI agents on Hedera. Get paid back when prices move against you.",
+  "auto_summary": "Hedgent offers price protection on Hedera: pay a small fee up front and get USDC if a chosen price moves against you, with losses capped at the fee and no liquidation. An AI agent buys price data via x402, picks Up, Down or HOLD, and anchors decisions to Hedera Consensus Service before acting.",
+  "showcase_url": "https://ethglobal.com/showcase/hedgent-tgjw4",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

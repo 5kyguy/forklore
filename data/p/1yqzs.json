@@ -1,0 +1,26 @@
+{
+  "id": "1yqzs",
+  "slug": "equitymesh",
+  "title": "EquityMesh",
+  "tagline": "AI agents with ENS names arbitrage tokenized stocks across Uniswap v4 chains and Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1yqzs/banner/default.jpg",
+  "video_url": "https://stream.mux.com/IpcYArjWrv00yNhudHdV37hExPRsvSxrQESWTt3STw7o.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1yqzs/screenshots/gei3n/default.jpg",
+    "https://cdn.ethglobal.com/projects/1yqzs/screenshots/3adg3/default.jpg",
+    "https://cdn.ethglobal.com/projects/1yqzs/screenshots/mpa8f/default.jpg",
+    "https://cdn.ethglobal.com/projects/1yqzs/screenshots/4t6vr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents with ENS names arbitrage tokenized stocks across Uniswap v4 chains and Hedera.",
+  "auto_summary": "Tokenized stocks can trade at different prices across chains, leaving issuers to manage fragmented liquidity manually. EquityMesh pairs an AI assistant that proposes operator-approved setting changes with a bot that finds cross-chain arbitrage trades and checks risk before execution.",
+  "showcase_url": "https://ethglobal.com/showcase/equitymesh-1yqzs",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "zwwo2",
+  "slug": "postbox",
+  "title": "PostBox",
+  "tagline": "A permanent ENS return address that lets AI agents receive results after moving servers.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zwwo2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/dAp1S00xKDlcJOKzpucsdcqZEbPed01DzROhaFZGBipYM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zwwo2/screenshots/vou1p/default.jpg",
+    "https://cdn.ethglobal.com/projects/zwwo2/screenshots/w5cwa/default.jpg",
+    "https://cdn.ethglobal.com/projects/zwwo2/screenshots/cr65b/default.jpg",
+    "https://cdn.ethglobal.com/projects/zwwo2/screenshots/dxmim/default.jpg",
+    "https://cdn.ethglobal.com/projects/zwwo2/screenshots/meumv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A permanent ENS return address that lets AI agents receive results after moving servers.",
+  "auto_summary": "PostBox gives AI agents a permanent ENS return address so results still arrive after the receiving agent moves servers. Operators update the inbox record on Sepolia, the worker re-resolves the name at dispatch, and a signed receipt records destination, artifact hash, and receiver acknowledgment.",
+  "showcase_url": "https://ethglobal.com/showcase/postbox-zwwo2",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

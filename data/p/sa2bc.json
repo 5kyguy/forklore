@@ -1,0 +1,28 @@
+{
+  "id": "sa2bc",
+  "slug": "amber",
+  "title": "Amber",
+  "tagline": "An AI agent that decides what's worth paying to know; Hedera enforces every approval.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sa2bc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/AbOC01rr00ef4WIE59mmLRw3SQtE00C6JFQnxwWxBA00XOg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sa2bc/screenshots/3eyna/default.jpg",
+    "https://cdn.ethglobal.com/projects/sa2bc/screenshots/ozqff/default.jpg",
+    "https://cdn.ethglobal.com/projects/sa2bc/screenshots/d4iag/default.jpg",
+    "https://cdn.ethglobal.com/projects/sa2bc/screenshots/1fauy/default.jpg",
+    "https://cdn.ethglobal.com/projects/sa2bc/screenshots/qn3ag/default.jpg",
+    "https://cdn.ethglobal.com/projects/sa2bc/screenshots/7i8j3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent that decides what's worth paying to know; Hedera enforces every approval.",
+  "auto_summary": "Amber is an AI trading agent on Hedera deciding if paid market data is worth buying before each trade. Claude proposes swaps or holds, policy enforces caps and allowlists, and a 2-of-2 vault needs human co-signing. Every decision is a signed, hash-chained HCS receipt verified in-browser.",
+  "showcase_url": "https://ethglobal.com/showcase/amber-sa2bc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

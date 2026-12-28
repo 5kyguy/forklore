@@ -1,0 +1,38 @@
+{
+  "id": "a74m0",
+  "slug": "copeybara",
+  "title": "CopeyBara",
+  "tagline": "A fire exit for DeFi: withdraw straight from the contracts when the website is down or hijacked.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/a74m0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/NGTP6h8YZv02jpNCt5IQY4lZtKge9GfFOs3as6X5cwwc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/a74m0/screenshots/wg37q/default.jpg",
+    "https://cdn.ethglobal.com/projects/a74m0/screenshots/c5igm/default.jpg",
+    "https://cdn.ethglobal.com/projects/a74m0/screenshots/00khr/default.jpg",
+    "https://cdn.ethglobal.com/projects/a74m0/screenshots/t6vz4/default.jpg",
+    "https://cdn.ethglobal.com/projects/a74m0/screenshots/u7rrm/default.jpg",
+    "https://cdn.ethglobal.com/projects/a74m0/screenshots/p8wup/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Mumbai 1 award",
+      "placement": "Finalist"
+    },
+    {
+      "sponsor": "ETHGlobal Mumbai ETHGlobal Mumbai",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "A fire exit for DeFi: withdraw straight from the contracts when the website is down or hijacked.",
+  "auto_summary": "CopeyBara gives users a fallback when a protocol site is hijacked or offline: a saved single-file kit checks its hash against the protocol's ENS v2 name and withdraws positions from contracts via an RPC quorum and fail-closed guard. An extension blocks hijacked sites and drainer approvals.",
+  "showcase_url": "https://ethglobal.com/showcase/copeybara-a74m0",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

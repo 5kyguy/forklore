@@ -1,0 +1,28 @@
+{
+  "id": "7i9f5",
+  "slug": "vajra",
+  "title": "Vajra",
+  "tagline": "Your private key leaks while you sleep. You wake up with your money.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7i9f5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HRy02nP023PV9nLoR94lQSOsbjT02yChtOHgjJrDHOzSE4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7i9f5/screenshots/n44oi/default.jpg",
+    "https://cdn.ethglobal.com/projects/7i9f5/screenshots/fnfi0/default.jpg",
+    "https://cdn.ethglobal.com/projects/7i9f5/screenshots/4rzn4/default.jpg",
+    "https://cdn.ethglobal.com/projects/7i9f5/screenshots/crgy3/default.jpg",
+    "https://cdn.ethglobal.com/projects/7i9f5/screenshots/s970w/default.jpg",
+    "https://cdn.ethglobal.com/projects/7i9f5/screenshots/kipza/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your private key leaks while you sleep. You wake up with your money.",
+  "auto_summary": "Vajra is an Ethereum smart account for stolen-key scenarios: a daily key has spending caps and cooling periods, while a quantum-resistant master key can veto, freeze, or escape funds. It runs on EIP-8141 frame transactions and an ERC-8421 alt mempool so a thief cannot block escape.",
+  "showcase_url": "https://ethglobal.com/showcase/vajra-7i9f5",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

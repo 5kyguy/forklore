@@ -1,0 +1,26 @@
+{
+  "id": "fhpeb",
+  "slug": "cropsfi",
+  "title": "CropsFi",
+  "tagline": "Self-custodial tokenized stocks with on-device AI agents and a verifiable, on-chain agent fleet.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fhpeb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5uP29O015nxjforq8Wq8Ukdvte1srOjaebpB801cASt00Q.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fhpeb/screenshots/r365u/default.jpg",
+    "https://cdn.ethglobal.com/projects/fhpeb/screenshots/y31r8/default.jpg",
+    "https://cdn.ethglobal.com/projects/fhpeb/screenshots/y3uw3/default.jpg",
+    "https://cdn.ethglobal.com/projects/fhpeb/screenshots/8p89u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Self-custodial tokenized stocks with on-device AI agents and a verifiable, on-chain agent fleet.",
+  "auto_summary": "CropsFi is a self-custodial tokenized-stock trading app where users fund a multi-chain wallet and swap tokenized equities via Uniswap. An in-browser AI agent proposes trades within guardrails for user signing, while agent actions are notarized to Hedera HCS for a verifiable audit trail.",
+  "showcase_url": "https://ethglobal.com/showcase/cropsfi-fhpeb",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

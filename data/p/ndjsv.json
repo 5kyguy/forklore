@@ -1,0 +1,34 @@
+{
+  "id": "ndjsv",
+  "slug": "aquaprime",
+  "title": "Aquaprime",
+  "tagline": "Lend from your wallet, borrow cheaper as a verified human, and get liquidated only as much as needed",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ndjsv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/iMLyf1B8fe004hHPrG4QjS5Q9UzcdNwZaO65ecQOpE0000.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ndjsv/screenshots/gvj3p/default.jpg",
+    "https://cdn.ethglobal.com/projects/ndjsv/screenshots/yr6kh/default.jpg",
+    "https://cdn.ethglobal.com/projects/ndjsv/screenshots/7p7qs/default.jpg",
+    "https://cdn.ethglobal.com/projects/ndjsv/screenshots/ci5sc/default.jpg",
+    "https://cdn.ethglobal.com/projects/ndjsv/screenshots/7cpr5/default.jpg",
+    "https://cdn.ethglobal.com/projects/ndjsv/screenshots/yvn4f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Tokyo 2026",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Lend from your wallet, borrow cheaper as a verified human, and get liquidated only as much as needed",
+  "auto_summary": "AquaPrime is a zero-custody lending market on 1inch Aqua where lender funds stay in their wallets and move only when borrowed. It uses custom SwapVM opcodes to liquidate only the collateral needed to restore solvency, while World ID gives verified humans lower collateral requirements.",
+  "showcase_url": "https://ethglobal.com/showcase/aquaprime-ndjsv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

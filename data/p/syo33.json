@@ -1,0 +1,28 @@
+{
+  "id": "syo33",
+  "slug": "swarmos",
+  "title": "SwarmOS",
+  "tagline": "AI agents that autonomously recruit, coordinate and pay devices for distributed computing.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/syo33/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7Ya35ydUMn7R4iBA5p2VyFHgQSma7bzJe2a95JCRhOo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/syo33/screenshots/rrpnd/default.jpg",
+    "https://cdn.ethglobal.com/projects/syo33/screenshots/92u8t/default.jpg",
+    "https://cdn.ethglobal.com/projects/syo33/screenshots/s83wz/default.jpg",
+    "https://cdn.ethglobal.com/projects/syo33/screenshots/3m88v/default.jpg",
+    "https://cdn.ethglobal.com/projects/syo33/screenshots/cvvog/default.jpg",
+    "https://cdn.ethglobal.com/projects/syo33/screenshots/sud5b/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents that autonomously recruit, coordinate and pay devices for distributed computing.",
+  "auto_summary": "SwarmOS lets AI agents recruit idle phones and laptops for distributed compute, with owners approving tasks via browser popups and getting paid on-chain. ENS subnames define device capabilities and payout addresses, while Tachi handles escrow and payments. It supports four workloads on testnet.",
+  "showcase_url": "https://ethglobal.com/showcase/swarmos-syo33",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

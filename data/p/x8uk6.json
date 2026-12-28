@@ -1,0 +1,27 @@
+{
+  "id": "x8uk6",
+  "slug": "dynexa-dxa",
+  "title": "DYNEXA DXA",
+  "tagline": "Company payments you approve, not just send: two-person approval, policy checks, DXA on Uniswap",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x8uk6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zsQ6GEmnQgiYQ1LduxDVnSc60201TdTWY01TcMlC81LNwM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x8uk6/screenshots/mrbka/default.jpg",
+    "https://cdn.ethglobal.com/projects/x8uk6/screenshots/pvunh/default.jpg",
+    "https://cdn.ethglobal.com/projects/x8uk6/screenshots/01ev1/default.jpg",
+    "https://cdn.ethglobal.com/projects/x8uk6/screenshots/jxuwx/default.jpg",
+    "https://cdn.ethglobal.com/projects/x8uk6/screenshots/3eyee/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Company payments you approve, not just send: two-person approval, policy checks, DXA on Uniswap",
+  "auto_summary": "DYNEXA DXA helps companies manage payments with verified identities, roles, two-person wallet approval, SHA-256 invoice fingerprints, and rule-based limits. Requests move through explicit states but stop at approved, without sending funds. DXA is a capped ERC-20 with a Uniswap v4 pool on Sepolia.",
+  "showcase_url": "https://ethglobal.com/showcase/dynexa-dxa-x8uk6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "rm8z8",
+  "slug": "aegis-ids",
+  "title": "Aegis IDS",
+  "tagline": "Real-time network intrusion detection with Scapy, rule-based detectors, and ML anomaly scoring.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rm8z8/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rm8z8/screenshots/5dsqa/default.jpg",
+    "https://cdn.ethglobal.com/projects/rm8z8/screenshots/eejar/default.jpg",
+    "https://cdn.ethglobal.com/projects/rm8z8/screenshots/wehzx/default.jpg",
+    "https://cdn.ethglobal.com/projects/rm8z8/screenshots/wq132/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://chaitanya1092.github.io/Traffic-Anomaly-Detection-IDS/",
+  "finalist": false,
+  "description": "Real-time network intrusion detection with Scapy, rule-based detectors, and ML anomaly scoring.",
+  "auto_summary": "Aegis IDS detects suspicious network traffic such as port scans, DNS anomalies, ARP changes, new devices, and ICMP floods. Python and Scapy feed rule-based detectors plus an Isolation Forest anomaly score into a Flask/SQLite dashboard with alerts, charts, filtering, and CSV export.",
+  "showcase_url": "https://ethglobal.com/showcase/aegis-ids-rm8z8",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

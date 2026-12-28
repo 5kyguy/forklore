@@ -1,0 +1,27 @@
+{
+  "id": "eptd0",
+  "slug": "relay402",
+  "title": "Relay402",
+  "tagline": "Relay402: Pay once for verified Hedera account reports, with automatic provider fallback.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/eptd0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sPDOpEFtg4ZTlXXJn02mvCvQQL00tUktwRs7JZ8FXdle8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/eptd0/screenshots/r05u6/default.jpg",
+    "https://cdn.ethglobal.com/projects/eptd0/screenshots/1inue/default.jpg",
+    "https://cdn.ethglobal.com/projects/eptd0/screenshots/uv6im/default.jpg",
+    "https://cdn.ethglobal.com/projects/eptd0/screenshots/vwnj3/default.jpg",
+    "https://cdn.ethglobal.com/projects/eptd0/screenshots/kqu7p/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Relay402: Pay once for verified Hedera account reports, with automatic provider fallback.",
+  "auto_summary": "Paid API calls can succeed yet return stale or invalid data. Relay402 lets users pay once for a verified Hedera account report: it discovers providers via ENS, routes to a cost-efficient option, validates responses against the Mirror Node, and falls back automatically without charging again.",
+  "showcase_url": "https://ethglobal.com/showcase/relay402-eptd0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

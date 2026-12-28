@@ -1,0 +1,25 @@
+{
+  "id": "fm4qp",
+  "slug": "halflife",
+  "title": "HalfLife",
+  "tagline": "Data With Shelf Life: The quote is the expiration date. No escrow, no refunds, no fine print.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fm4qp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/iXrffj4Dc1fpKBHQAjbqhOjES004xgz8crM5PtMRvzfk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fm4qp/screenshots/ufe2b/default.jpg",
+    "https://cdn.ethglobal.com/projects/fm4qp/screenshots/6shag/default.jpg",
+    "https://cdn.ethglobal.com/projects/fm4qp/screenshots/bqwqv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Data With Shelf Life: The quote is the expiration date. No escrow, no refunds, no fine print.",
+  "auto_summary": "Halflife prices Hedera data snapshots by age: buyers pay the quoted price via x402 and receive the payload in the same request, with no escrow or refunds. Its Sentinel agent buys data, estimates odds under guardrails and risk review, stakes HBAR on a parimutuel market, and logs its trail to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/halflife-fm4qp",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

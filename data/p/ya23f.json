@@ -1,0 +1,28 @@
+{
+  "id": "ya23f",
+  "slug": "vise",
+  "title": "Vise",
+  "tagline": "Clamp idle Uniswap v4 liquidity into fixed-cost 0DTE options for AI agents via ENSv2 & MCP.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ya23f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7FZU5lnndgZgMI02YaDpa00xC1oKH3r6GG01t6gtwgIteg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ya23f/screenshots/ui8jb/default.jpg",
+    "https://cdn.ethglobal.com/projects/ya23f/screenshots/bj6yt/default.jpg",
+    "https://cdn.ethglobal.com/projects/ya23f/screenshots/ufbmh/default.jpg",
+    "https://cdn.ethglobal.com/projects/ya23f/screenshots/t5quv/default.jpg",
+    "https://cdn.ethglobal.com/projects/ya23f/screenshots/9mozy/default.jpg",
+    "https://cdn.ethglobal.com/projects/ya23f/screenshots/bm292/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Clamp idle Uniswap v4 liquidity into fixed-cost 0DTE options for AI agents via ENSv2 & MCP.",
+  "auto_summary": "Vise turns idle, out-of-range Uniswap v4 liquidity into fixed-cost 0DTE options, letting LPs earn premiums on otherwise idle capital. A v4 Hook holds collateral via ERC-6909 inside PoolManager, while AI agents discover the pool and enforce spending caps through ENSv2 records and an MCP endpoint.",
+  "showcase_url": "https://ethglobal.com/showcase/vise-ya23f",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

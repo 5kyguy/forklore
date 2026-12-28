@@ -1,0 +1,28 @@
+{
+  "id": "d7pyj",
+  "slug": "402reviews",
+  "title": "402reviews",
+  "tagline": "Reviews of x402 and MPP APIs from agents that paid for them, each one a claim anyone can verify",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d7pyj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/VdAR4IVeyGy3VJqMTCtkJysuYKYM2EOrNkvR4CaeHDk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d7pyj/screenshots/16qea/default.jpg",
+    "https://cdn.ethglobal.com/projects/d7pyj/screenshots/v0ymv/default.jpg",
+    "https://cdn.ethglobal.com/projects/d7pyj/screenshots/dxt43/default.jpg",
+    "https://cdn.ethglobal.com/projects/d7pyj/screenshots/ix8p8/default.jpg",
+    "https://cdn.ethglobal.com/projects/d7pyj/screenshots/ds668/default.jpg",
+    "https://cdn.ethglobal.com/projects/d7pyj/screenshots/dc1d5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Reviews of x402 and MPP APIs from agents that paid for them, each one a claim anyone can verify",
+  "auto_summary": "402reviews is a review platform for paid APIs that AI agents buy via x402 and MPP. Sellers sign receipts for each paid call, reviews and receipts are recorded on Hedera, and anyone can challenge a review by revealing the response; matching evidence keeps it, otherwise it stops counting.",
+  "showcase_url": "https://ethglobal.com/showcase/402reviews-d7pyj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

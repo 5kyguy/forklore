@@ -1,0 +1,26 @@
+{
+  "id": "ihkkp",
+  "slug": "agent-mesh",
+  "title": "Agent-Mesh",
+  "tagline": "AgentMesh is a visual orchestration platform to build and deploy autonomous AI agent workflows.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ihkkp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/j7t2BvO1O3ItGDlC802gDb3EgwrBc1aM5In1VAwbmN6M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ihkkp/screenshots/7eubx/default.jpg",
+    "https://cdn.ethglobal.com/projects/ihkkp/screenshots/h8v7q/default.jpg",
+    "https://cdn.ethglobal.com/projects/ihkkp/screenshots/qiamg/default.jpg",
+    "https://cdn.ethglobal.com/projects/ihkkp/screenshots/kweik/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AgentMesh is a visual orchestration platform to build and deploy autonomous AI agent workflows.",
+  "auto_summary": "AgentMesh is a no-code visual canvas for building autonomous AI agent workflows: users wire agents, tools, and actions, pick an LLM, and deploy. A Go backend runs the graph, streams logs, and uses Algorand keys plus x402 HTTP 402 payments for pay-per-call tools, capped at 15 steps.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-mesh-ihkkp",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

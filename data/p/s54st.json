@@ -1,0 +1,26 @@
+{
+  "id": "s54st",
+  "slug": "niyam",
+  "title": "Niyam",
+  "tagline": "Pay only who you've paid before: a Bloxchain account refuses look-alikes on-chain, even signed.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/s54st/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00Ipvhf16ApmRxMDYbzRYaDQ8k016Ol02ip20201FDu2xonA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/s54st/screenshots/4wdpp/default.jpg",
+    "https://cdn.ethglobal.com/projects/s54st/screenshots/0kw4y/default.jpg",
+    "https://cdn.ethglobal.com/projects/s54st/screenshots/b1ik6/default.jpg",
+    "https://cdn.ethglobal.com/projects/s54st/screenshots/m83a7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pay only who you've paid before: a Bloxchain account refuses look-alikes on-chain, even signed.",
+  "auto_summary": "Address poisoning tricks users into signing payments to look-alike addresses. Niyam reads a wallet's payment history, flags look-alikes, and proposes a payee allowlist enforced by a Bloxchain governed account on Base Sepolia, so payments to unlisted addresses revert even when validly signed.",
+  "showcase_url": "https://ethglobal.com/showcase/niyam-s54st",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

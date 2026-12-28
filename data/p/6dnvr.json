@@ -1,0 +1,26 @@
+{
+  "id": "6dnvr",
+  "slug": "sentinel-vault",
+  "title": "Sentinel Vault",
+  "tagline": "Autonomous AI trading agent with an on-chain risk-limit vault.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6dnvr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/2PEl7wt01dql9n7QZtpXjtpUc8XPiRHyrZrs5QiEe3gY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6dnvr/screenshots/dbkww/default.jpg",
+    "https://cdn.ethglobal.com/projects/6dnvr/screenshots/y9ig9/default.jpg",
+    "https://cdn.ethglobal.com/projects/6dnvr/screenshots/pauid/default.jpg",
+    "https://cdn.ethglobal.com/projects/6dnvr/screenshots/b9t7u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous AI trading agent with an on-chain risk-limit vault.",
+  "auto_summary": "Sentinel Vault pairs an autonomous AI trading agent with an on-chain vault enforcing hard risk limits, so a compromised agent cannot drain funds or exceed the risk budget. A Node.js agent scores markets via EMA momentum, z-score mean reversion and a volatility filter, then trades within them.",
+  "showcase_url": "https://ethglobal.com/showcase/sentinel-vault-6dnvr",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

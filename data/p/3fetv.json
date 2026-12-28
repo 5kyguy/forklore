@@ -1,0 +1,28 @@
+{
+  "id": "3fetv",
+  "slug": "axon",
+  "title": "Axon",
+  "tagline": "Axon is an AI-native Web3 infrastructure designed for the next generation of autonomous agents.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3fetv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ac4FnIg1IdbkF00thGX7dSTkNSW2NE9B8Ysoll023f3qk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3fetv/screenshots/1dyzf/default.jpg",
+    "https://cdn.ethglobal.com/projects/3fetv/screenshots/0kzwe/default.jpg",
+    "https://cdn.ethglobal.com/projects/3fetv/screenshots/0hhz6/default.jpg",
+    "https://cdn.ethglobal.com/projects/3fetv/screenshots/4if6e/default.jpg",
+    "https://cdn.ethglobal.com/projects/3fetv/screenshots/fr74j/default.jpg",
+    "https://cdn.ethglobal.com/projects/3fetv/screenshots/zebs8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Axon is an AI-native Web3 infrastructure designed for the next generation of autonomous agents.",
+  "auto_summary": "Axon lets AI agents transact on Ethereum without owners sharing private keys. It uses EIP-8141 frame transactions to enforce onchain function permissions and ETH budgets, plus ZK proofs for private authorization, contract action manifests, a TypeScript SDK, ENS identities, and World ID checks.",
+  "showcase_url": "https://ethglobal.com/showcase/axon-3fetv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

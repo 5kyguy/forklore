@@ -1,0 +1,28 @@
+{
+  "id": "xgqmt",
+  "slug": "chrono",
+  "title": "Chrono",
+  "tagline": "Duration-bound lending on Hedera: shorter loans unlock higher borrowing power.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xgqmt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/O5O2sv6hE8d7Tdd3OUNmLHnsXQvUjUpoo8sI1OwyLh8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xgqmt/screenshots/0xh4x/default.jpg",
+    "https://cdn.ethglobal.com/projects/xgqmt/screenshots/fsthf/default.jpg",
+    "https://cdn.ethglobal.com/projects/xgqmt/screenshots/bapom/default.jpg",
+    "https://cdn.ethglobal.com/projects/xgqmt/screenshots/nyzas/default.jpg",
+    "https://cdn.ethglobal.com/projects/xgqmt/screenshots/n6sv3/default.jpg",
+    "https://cdn.ethglobal.com/projects/xgqmt/screenshots/y29bk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Duration-bound lending on Hedera: shorter loans unlock higher borrowing power.",
+  "auto_summary": "Chrono is a duration-bound lending market on Hedera where borrowers choose a loan window and shorter terms unlock higher borrowing limits, while longer terms use more conservative LTVs. It pairs timed maturities with scheduled expiry settlement and Dutch-auction soft liquidation for unhealthy debt.",
+  "showcase_url": "https://ethglobal.com/showcase/chrono-xgqmt",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

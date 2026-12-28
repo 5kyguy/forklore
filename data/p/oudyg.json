@@ -1,0 +1,29 @@
+{
+  "id": "oudyg",
+  "slug": "probably",
+  "title": "Probably",
+  "tagline": "An LP agent on Hedera: learns where SaucerSwap liquidity pays, moves only when sure, logs why.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/oudyg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XjzN02IqSwvLjm28dFjoekFk600cqSbhWHU977mpG01SaU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/oudyg/screenshots/w8hvd/default.jpg",
+    "https://cdn.ethglobal.com/projects/oudyg/screenshots/rzemb/default.jpg",
+    "https://cdn.ethglobal.com/projects/oudyg/screenshots/yyo4b/default.jpg",
+    "https://cdn.ethglobal.com/projects/oudyg/screenshots/c18uy/default.jpg",
+    "https://cdn.ethglobal.com/projects/oudyg/screenshots/5d4uj/default.jpg",
+    "https://cdn.ethglobal.com/projects/oudyg/screenshots/qm1o5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/oudyg/p-oudyg-overview-e01b31fe140b1caa",
+  "finalist": false,
+  "description": "An LP agent on Hedera: learns where SaucerSwap liquidity pays, moves only when sure, logs why.",
+  "auto_summary": "Concentrated liquidity LPs often lose to simply holding, so Probably scores 15 SaucerSwap V2 pool/range positions hourly from real swaps, estimates each one's chance of being best, and moves only when six safety checks pass. Decisions and transactions are logged to Hedera; it never holds user funds.",
+  "showcase_url": "https://ethglobal.com/showcase/probably-oudyg",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

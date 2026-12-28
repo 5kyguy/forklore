@@ -1,0 +1,25 @@
+{
+  "id": "0ybdy",
+  "slug": "ghostscan",
+  "title": "GhostScan",
+  "tagline": "A privacy-first Ethereum explorer using Anon-RPC, with real onchain reads, transport comparisons.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0ybdy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02UQfw2aJOzEm2FuSqDIxRIxcT4acbAjPkqwFsahPSSg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0ybdy/screenshots/u65rt/default.jpg",
+    "https://cdn.ethglobal.com/projects/0ybdy/screenshots/r1ovh/default.jpg",
+    "https://cdn.ethglobal.com/projects/0ybdy/screenshots/pohxo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A privacy-first Ethereum explorer using Anon-RPC, with real onchain reads, transport comparisons.",
+  "auto_summary": "GhostScan is a privacy-first Ethereum explorer for inspecting balances, nonces, bytecode and hashes without a wallet. It routes reads through the Ethereum Foundation Anon-RPC harness with Nym and compares direct versus anonymous requests with visible latency and no silent fallback.",
+  "showcase_url": "https://ethglobal.com/showcase/ghostscan-0ybdy",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

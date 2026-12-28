@@ -1,0 +1,28 @@
+{
+  "id": "tmmyg",
+  "slug": "receipts",
+  "title": "Receipts",
+  "tagline": "Receipts verifies DeFi trading signals before executing transparent, traceable swaps.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tmmyg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ZRWIPVUvJ7bdPV3St01j2gDyxb45801KKDqpCDhLV01Lzw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tmmyg/screenshots/ogchn/default.jpg",
+    "https://cdn.ethglobal.com/projects/tmmyg/screenshots/2kgwo/default.jpg",
+    "https://cdn.ethglobal.com/projects/tmmyg/screenshots/rrzii/default.jpg",
+    "https://cdn.ethglobal.com/projects/tmmyg/screenshots/rtpyu/default.jpg",
+    "https://cdn.ethglobal.com/projects/tmmyg/screenshots/6pr84/default.jpg",
+    "https://cdn.ethglobal.com/projects/tmmyg/screenshots/o5i20/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Receipts verifies DeFi trading signals before executing transparent, traceable swaps.",
+  "auto_summary": "Receipts makes DeFi trading signals verifiable: sellers commit hashed predictions to Hedera before a window, then reveals are graded against market data. Buyers find agents via ENS, pay with x402, and a rule-based agent checks reputation and risk before swapping on Base Sepolia or Hedera Testnet.",
+  "showcase_url": "https://ethglobal.com/showcase/receipts-tmmyg",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

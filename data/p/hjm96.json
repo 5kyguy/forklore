@@ -1,0 +1,25 @@
+{
+  "id": "hjm96",
+  "slug": "caelivren",
+  "title": "Caelivren",
+  "tagline": "Consent-aware financial agents that execute autonomously without exceeding human authority.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hjm96/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nkv8q4uRNZEySgs93PdKUwldzV683hSvh72XTObdjbo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hjm96/screenshots/jt0uh/default.jpg",
+    "https://cdn.ethglobal.com/projects/hjm96/screenshots/n38yb/default.jpg",
+    "https://cdn.ethglobal.com/projects/hjm96/screenshots/1fit2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Consent-aware financial agents that execute autonomously without exceeding human authority.",
+  "auto_summary": "Caelivren lets autonomous financial agents act without blanket authority or approval for every transaction. It checks proposed actions against existing permissions, requests only the missing narrowly scoped authorization, then executes through Bloxchain, ENS and Uniswap with on-chain accountability.",
+  "showcase_url": "https://ethglobal.com/showcase/caelivren-hjm96",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

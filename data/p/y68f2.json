@@ -1,0 +1,25 @@
+{
+  "id": "y68f2",
+  "slug": "ai-assistant",
+  "title": "AI assistant",
+  "tagline": "AI-powered crypto swap analysis with live data, news, and BUY/SELL/HOLD insights.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y68f2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/NELH15jrPlzcArN41pA7x0187NgW1qxEG01v7Lq37WLDQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y68f2/screenshots/d8cz1/default.jpg",
+    "https://cdn.ethglobal.com/projects/y68f2/screenshots/tevnx/default.jpg",
+    "https://cdn.ethglobal.com/projects/y68f2/screenshots/insfg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI-powered crypto swap analysis with live data, news, and BUY/SELL/HOLD insights.",
+  "auto_summary": "SWAPWISE assesses a WETH to USDC swap on Arbitrum One using a read-only Uniswap quote, an independent CoinGecko price check, and recent crypto news. DeepSeek AI turns these signals into a BUY, SELL, or HOLD call with an AI confidence score, validated by Zod and defaulting to HOLD if invalid.",
+  "showcase_url": "https://ethglobal.com/showcase/ai-assistant-y68f2",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

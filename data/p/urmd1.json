@@ -1,0 +1,28 @@
+{
+  "id": "urmd1",
+  "slug": "keyring-credit",
+  "title": "Keyring Credit",
+  "tagline": "Loans on Hedera with no lending contract: 2-of-3 escrow, AI agents that price and vote, named by ENS",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/urmd1/banner/default.jpg",
+  "video_url": "https://stream.mux.com/J9TaE9o01yIYNnDsT01Dwb93EBPLBHP6pyNARI01VoVXbo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/urmd1/screenshots/kqbkh/default.jpg",
+    "https://cdn.ethglobal.com/projects/urmd1/screenshots/amezr/default.jpg",
+    "https://cdn.ethglobal.com/projects/urmd1/screenshots/xg4r1/default.jpg",
+    "https://cdn.ethglobal.com/projects/urmd1/screenshots/di8s1/default.jpg",
+    "https://cdn.ethglobal.com/projects/urmd1/screenshots/2xahm/default.jpg",
+    "https://cdn.ethglobal.com/projects/urmd1/screenshots/ru309/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Loans on Hedera with no lending contract: 2-of-3 escrow, AI agents that price and vote, named by ENS",
+  "auto_summary": "Keyring Credit enables Hedera loans without a lending contract or pooled custody: collateral sits in a 2-of-3 escrow account, and lenders grant token allowances for an atomic open. AI agents price terms and vote on liquidations, logging decisions to HCS, while ENS resolves agent identities.",
+  "showcase_url": "https://ethglobal.com/showcase/keyring-credit-urmd1",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

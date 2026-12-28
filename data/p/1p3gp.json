@@ -1,0 +1,28 @@
+{
+  "id": "1p3gp",
+  "slug": "control-tower",
+  "title": "Control Tower",
+  "tagline": "Coordinate DeFi agents' shared capital and verify Uniswap outcomes against one owner policy",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1p3gp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/orxs1SKrmHMY00vdh6k9iNFH4UI02nu00p5KZTmlNdDIq00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1p3gp/screenshots/v94rs/default.jpg",
+    "https://cdn.ethglobal.com/projects/1p3gp/screenshots/874oz/default.jpg",
+    "https://cdn.ethglobal.com/projects/1p3gp/screenshots/19gcz/default.jpg",
+    "https://cdn.ethglobal.com/projects/1p3gp/screenshots/y1fqr/default.jpg",
+    "https://cdn.ethglobal.com/projects/1p3gp/screenshots/ct4f0/default.jpg",
+    "https://cdn.ethglobal.com/projects/1p3gp/screenshots/i1s8i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Coordinate DeFi agents' shared capital and verify Uniswap outcomes against one owner policy",
+  "auto_summary": "Multiple DeFi agents can collectively overcommit a shared treasury, and Uniswap execution may still miss the owner's policy. Control Tower checks transactions against owner-defined requirements, coordinates capital commitments, verifies Uniswap outcomes, and produces reproducible evidence.",
+  "showcase_url": "https://ethglobal.com/showcase/control-tower-1p3gp",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

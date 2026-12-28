@@ -1,0 +1,27 @@
+{
+  "id": "u5n55",
+  "slug": "preflight",
+  "title": "Preflight",
+  "tagline": "The check agents run before they pay: x402-paid risk checks on Hedera, with public books.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u5n55/banner/default.jpg",
+  "video_url": "https://stream.mux.com/vPUm9skleJ9N01uPt41jFzDm7AkT01aubABkraJpumCrI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u5n55/screenshots/vq7g3/default.jpg",
+    "https://cdn.ethglobal.com/projects/u5n55/screenshots/032bs/default.jpg",
+    "https://cdn.ethglobal.com/projects/u5n55/screenshots/3o6km/default.jpg",
+    "https://cdn.ethglobal.com/projects/u5n55/screenshots/tcsn5/default.jpg",
+    "https://cdn.ethglobal.com/projects/u5n55/screenshots/xxotx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The check agents run before they pay: x402-paid risk checks on Hedera, with public books.",
+  "auto_summary": "Preflight sells AI agents a pre-payment risk check on Hedera: token, address, transaction, and agent-identity verdicts delivered over x402 and settled in USDC. Deterministic rules set allow, warn, or block verdicts, and every result cites mirror-node evidence and is signed. Books are public on HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/preflight-u5n55",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

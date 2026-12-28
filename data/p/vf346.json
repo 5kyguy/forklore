@@ -1,0 +1,27 @@
+{
+  "id": "vf346",
+  "slug": "nexa-billflow",
+  "title": "NEXA BILLFLOW",
+  "tagline": "Stablecoin-powered invoice payments and financing on Whitechain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vf346/banner/default.jpg",
+  "video_url": "https://stream.mux.com/SiFttxwP2GTDA1SicQmvY1VdTGoSvdap8LV02nOCCavI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vf346/screenshots/rt0g5/default.jpg",
+    "https://cdn.ethglobal.com/projects/vf346/screenshots/3mg54/default.jpg",
+    "https://cdn.ethglobal.com/projects/vf346/screenshots/nt79y/default.jpg",
+    "https://cdn.ethglobal.com/projects/vf346/screenshots/xb6zz/default.jpg",
+    "https://cdn.ethglobal.com/projects/vf346/screenshots/y6cv1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Stablecoin-powered invoice payments and financing on Whitechain.",
+  "auto_summary": "NEXA BILLFLOW helps businesses issue digital invoices and accept stablecoin payments through shareable links on Whitechain. Merchants manage invoices via Flutter and FastAPI, while Solidity contracts and wallet connectivity support payment verification and investor access to invoice financing.",
+  "showcase_url": "https://ethglobal.com/showcase/nexa-billflow-vf346",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

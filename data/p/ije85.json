@@ -1,0 +1,27 @@
+{
+  "id": "ije85",
+  "slug": "zeno",
+  "title": "zeno",
+  "tagline": "On-chain index baskets on Arc: deposit USDC, get basket shares at live NAV, redeem any time.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ije85/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ib7rwg2UcL00wYiy97SBYe01zOo7OxoPOQcPoE00700kckY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ije85/screenshots/75er3/default.jpg",
+    "https://cdn.ethglobal.com/projects/ije85/screenshots/5fm93/default.jpg",
+    "https://cdn.ethglobal.com/projects/ije85/screenshots/p7ezk/default.jpg",
+    "https://cdn.ethglobal.com/projects/ije85/screenshots/5vv3m/default.jpg",
+    "https://cdn.ethglobal.com/projects/ije85/screenshots/4hmhy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "On-chain index baskets on Arc: deposit USDC, get basket shares at live NAV, redeem any time.",
+  "auto_summary": "ZenoIndex lets investors deposit USDC into on-chain index baskets and receive ERC-20 shares priced at live NAV, redeemable anytime. Built on Arc, it uses a vault factory, fee escrow, and Uniswap v4 adapter for rebalancing, with an Android app for browsing and investing on Arc testnet.",
+  "showcase_url": "https://ethglobal.com/showcase/zeno-ije85",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

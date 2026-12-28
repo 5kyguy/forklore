@@ -1,0 +1,25 @@
+{
+  "id": "vnpyy",
+  "slug": "repro",
+  "title": "REPRO",
+  "tagline": "An autonomous AI agent that earns, spends, and sells verifiable proof of software correctness.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vnpyy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HiR60138kK2HkA63KMmhoX5zkBJDxJIErd01jbASvWgr4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vnpyy/screenshots/z26sg/default.jpg",
+    "https://cdn.ethglobal.com/projects/vnpyy/screenshots/2i4uo/default.jpg",
+    "https://cdn.ethglobal.com/projects/vnpyy/screenshots/xi5dt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An autonomous AI agent that earns, spends, and sells verifiable proof of software correctness.",
+  "auto_summary": "REPRO is an autonomous AI agent that sells verifiable proof of software correctness. It prices verification jobs, accepts Hedera payments, procures external verification services, runs reproducible tests, and returns signed receipts tied to commits, with ENS identity and Bloxchain governance.",
+  "showcase_url": "https://ethglobal.com/showcase/repro-vnpyy",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

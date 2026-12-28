@@ -1,0 +1,29 @@
+{
+  "id": "uz14p",
+  "slug": "bandwidthx",
+  "title": "BandwidthX",
+  "tagline": "Pay-as-you-go Wi-Fi: phones pay per MB over x402, and an agent gives urgent work the speed.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uz14p/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ZxFTi4jHltYuaiZnpT02nJXWcqHkXipywqeSaKG02uZQU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uz14p/screenshots/9oi32/default.jpg",
+    "https://cdn.ethglobal.com/projects/uz14p/screenshots/vr268/default.jpg",
+    "https://cdn.ethglobal.com/projects/uz14p/screenshots/bzimk/default.jpg",
+    "https://cdn.ethglobal.com/projects/uz14p/screenshots/tpmve/default.jpg",
+    "https://cdn.ethglobal.com/projects/uz14p/screenshots/0y24t/default.jpg",
+    "https://cdn.ethglobal.com/projects/uz14p/screenshots/hae40/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/uz14p/p-uz14p-web-93f6c9c3179641f6",
+  "finalist": false,
+  "description": "Pay-as-you-go Wi-Fi: phones pay per MB over x402, and an agent gives urgent work the speed.",
+  "auto_summary": "BandwidthX is pay-as-you-go Wi-Fi for crowded shared networks, where streaming can stall urgent uploads. A proxy gate meters each phone's traffic, charges per megabyte over x402 with signed receipts, and a priority agent reweights speeds toward submissions and calls. It uses Python and SQLite.",
+  "showcase_url": "https://ethglobal.com/showcase/bandwidthx-uz14p",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

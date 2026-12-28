@@ -1,0 +1,28 @@
+{
+  "id": "e7rs7",
+  "slug": "nodewatch",
+  "title": "NodeWatch",
+  "tagline": "One container next to your Arkiv node: health, live pool queries, and a phone call when it breaks.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/e7rs7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pT6QQU8QGDMoW01YuyD016wC9AVbd1U2AoMKq00jXrdfqk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/e7rs7/screenshots/7xw58/default.jpg",
+    "https://cdn.ethglobal.com/projects/e7rs7/screenshots/hsfk4/default.jpg",
+    "https://cdn.ethglobal.com/projects/e7rs7/screenshots/t1xgy/default.jpg",
+    "https://cdn.ethglobal.com/projects/e7rs7/screenshots/3qrn6/default.jpg",
+    "https://cdn.ethglobal.com/projects/e7rs7/screenshots/xd04y/default.jpg",
+    "https://cdn.ethglobal.com/projects/e7rs7/screenshots/r5z1b/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "One container next to your Arkiv node: health, live pool queries, and a phone call when it breaks.",
+  "auto_summary": "NodeWatch is an ops console for Arkiv community nodes that runs as one Docker container beside the node. It monitors health, sync, load-balancer rotation and disk, sends Telegram and PagerDuty alerts, offers one-click container restarts, and proxies pool queries to time and log them.",
+  "showcase_url": "https://ethglobal.com/showcase/nodewatch-e7rs7",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

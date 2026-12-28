@@ -1,0 +1,28 @@
+{
+  "id": "zfmof",
+  "slug": "kin",
+  "title": "Kin",
+  "tagline": "Paid in stablecoins abroad? Pay your family’s bills back home, only to verified payees.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zfmof/banner/default.jpg",
+  "video_url": "https://stream.mux.com/vr01rkg2w7CHoCtoviHfD01XGw4eqoXTXvJ8MV5DfM8vo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zfmof/screenshots/d74yb/default.jpg",
+    "https://cdn.ethglobal.com/projects/zfmof/screenshots/wonx3/default.jpg",
+    "https://cdn.ethglobal.com/projects/zfmof/screenshots/0jwgy/default.jpg",
+    "https://cdn.ethglobal.com/projects/zfmof/screenshots/saigr/default.jpg",
+    "https://cdn.ethglobal.com/projects/zfmof/screenshots/3eh76/default.jpg",
+    "https://cdn.ethglobal.com/projects/zfmof/screenshots/psaw3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Paid in stablecoins abroad? Pay your family’s bills back home, only to verified payees.",
+  "auto_summary": "Kin lets people paid in stablecoins abroad cover family bills back home. A Whitechain vault holds USDT with spending caps; an AI agent checks Arkiv bills and ENSv2-verified payees, the sender approves with one signature, and a licensed provider pays local currency before USDT releases.",
+  "showcase_url": "https://ethglobal.com/showcase/kin-zfmof",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

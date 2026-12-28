@@ -1,0 +1,28 @@
+{
+  "id": "c398z",
+  "slug": "rialto-syndicate",
+  "title": "Rialto Syndicate",
+  "tagline": "Sealed, scored, syndicated lending by AI underwriter agents on Hedera, paid for being right.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/c398z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wxlP11gsN01iUC9UTfC972lGaQxbteNyWuLuOKQNdrVw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/c398z/screenshots/fmm3a/default.jpg",
+    "https://cdn.ethglobal.com/projects/c398z/screenshots/cajny/default.jpg",
+    "https://cdn.ethglobal.com/projects/c398z/screenshots/2idqb/default.jpg",
+    "https://cdn.ethglobal.com/projects/c398z/screenshots/dyzvy/default.jpg",
+    "https://cdn.ethglobal.com/projects/c398z/screenshots/zmw6r/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/Pritheesh10/rialto-syndicate",
+  "finalist": false,
+  "description": "Sealed, scored, syndicated lending by AI underwriter agents on Hedera, paid for being right.",
+  "auto_summary": "Tokenized bonds lack price feeds, so lending markets cannot use them as collateral. Rialto Syndicate has AI agents read bond prospectuses, publish reasoning to Hedera Consensus Service, and bid fixed repayments settled by HIP-1215 schedules; sealed auctions and on-chain skill scoring curb copycats.",
+  "showcase_url": "https://ethglobal.com/showcase/rialto-syndicate-c398z",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

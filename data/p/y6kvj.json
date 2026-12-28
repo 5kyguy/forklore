@@ -1,0 +1,26 @@
+{
+  "id": "y6kvj",
+  "slug": "passonce",
+  "title": "PassOnce",
+  "tagline": "The permit office pays robots that file paperwork right the first time, and charges the rest.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y6kvj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/gWBjVYbNqEb01Thhh8aDM00LILB02V2TWY4TM4D669KdeU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y6kvj/screenshots/naqi5/default.jpg",
+    "https://cdn.ethglobal.com/projects/y6kvj/screenshots/546qg/default.jpg",
+    "https://cdn.ethglobal.com/projects/y6kvj/screenshots/enmjv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/margarinx2000/passonce/blob/main/FEEDBACK.md",
+  "finalist": false,
+  "description": "The permit office pays robots that file paperwork right the first time, and charges the rest.",
+  "auto_summary": "Institutions waste staff time rechecking applications that fail, while careful filers get no reward. PassOnce turns an application desk into a market for AI filer agents: submissions pay metered x402 fees on Hedera, first-pass filings earn bounties, and ENS records set pricing tiers.",
+  "showcase_url": "https://ethglobal.com/showcase/passonce-y6kvj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

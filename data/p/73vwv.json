@@ -1,0 +1,28 @@
+{
+  "id": "73vwv",
+  "slug": "paidby",
+  "title": "PaidBy",
+  "tagline": "A paid check on Hedera that tells whether an agent's revenue came from outside payers.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/73vwv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EgfU7IvIiM8NMPrphqTWkF4l7tXZg8B01E2N017pM02RQQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/73vwv/screenshots/9wh5r/default.jpg",
+    "https://cdn.ethglobal.com/projects/73vwv/screenshots/5hgcq/default.jpg",
+    "https://cdn.ethglobal.com/projects/73vwv/screenshots/0mza4/default.jpg",
+    "https://cdn.ethglobal.com/projects/73vwv/screenshots/8wmto/default.jpg",
+    "https://cdn.ethglobal.com/projects/73vwv/screenshots/9fxsj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/73vwv/p-73vwv-side-ec3ca10cce038167",
+  "finalist": false,
+  "description": "A paid check on Hedera that tells whether an agent's revenue came from outside payers.",
+  "auto_summary": "Agent revenue claims are hard to trust because wallets can pay themselves. PaidBy is a paid x402 check on Hedera that runs six mirror-node checks on a payment, returns verified, unverified or rejected with reasons, and records each verdict publicly on HCS and ENS for other agents to read.",
+  "showcase_url": "https://ethglobal.com/showcase/paidby-73vwv",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

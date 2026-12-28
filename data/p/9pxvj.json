@@ -1,0 +1,26 @@
+{
+  "id": "9pxvj",
+  "slug": "redress",
+  "title": "Redress",
+  "tagline": "Redress detects wrongful DeFi liquidations and automates evidence based refunds.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9pxvj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Z3rReSVFRY7eSIJMZjXajxQyA02DYgSfJ0000boH01GQ019Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9pxvj/screenshots/nma0j/default.jpg",
+    "https://cdn.ethglobal.com/projects/9pxvj/screenshots/5a3p4/default.jpg",
+    "https://cdn.ethglobal.com/projects/9pxvj/screenshots/payxm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/9pxvj/p-9pxvj-side-2b63e32c22081ec1",
+  "finalist": false,
+  "description": "Redress detects wrongful DeFi liquidations and automates evidence based refunds.",
+  "auto_summary": "Redress detects wrongful DeFi liquidations by comparing lending protocol oracle prices against independent market data and reconstructing borrower positions. Verified losses trigger automated refunds from a funded smart contract vault, with evidence stored onchain for auditability.",
+  "showcase_url": "https://ethglobal.com/showcase/redress-9pxvj",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

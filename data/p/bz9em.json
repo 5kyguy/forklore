@@ -1,0 +1,25 @@
+{
+  "id": "bz9em",
+  "slug": "opportunity",
+  "title": "Opportunity",
+  "tagline": "Options Onchain | Trade, hedge, and write onchain options on tokenized stocks and crypto.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/bz9em/banner/default.jpg",
+  "video_url": "https://stream.mux.com/g3EUd7t00kfKwmFAqC01uuafgNceQnijjwBNjv01jy4NNE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/bz9em/screenshots/6xd37/default.jpg",
+    "https://cdn.ethglobal.com/projects/bz9em/screenshots/a896d/default.jpg",
+    "https://cdn.ethglobal.com/projects/bz9em/screenshots/snesk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Options Onchain | Trade, hedge, and write onchain options on tokenized stocks and crypto.",
+  "auto_summary": "Opportunity is an onchain options marketplace, letting traders hedge or speculate and writers offer collateralized calls or cash-secured puts. Each option uses an ERC-1167 escrow clone with ERC-20 collateral and an ERC-721 exercise right; signed EIP-712 orders settle atomically onchain.",
+  "showcase_url": "https://ethglobal.com/showcase/opportunity-bz9em",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

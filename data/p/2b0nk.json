@@ -1,0 +1,29 @@
+{
+  "id": "2b0nk",
+  "slug": "sharkly",
+  "title": "Sharkly",
+  "tagline": "An AI agent that buys, sells and sends Hedera NFTs on SentX, within a limit you sign in your wallet",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2b0nk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/02tiVEOYf6YiuBwB502PXg3Xz1Oit7xbGm6Mbpk3MEifs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2b0nk/screenshots/7f3qj/default.jpg",
+    "https://cdn.ethglobal.com/projects/2b0nk/screenshots/phv2p/default.jpg",
+    "https://cdn.ethglobal.com/projects/2b0nk/screenshots/nbacp/default.jpg",
+    "https://cdn.ethglobal.com/projects/2b0nk/screenshots/gfoq5/default.jpg",
+    "https://cdn.ethglobal.com/projects/2b0nk/screenshots/673js/default.jpg",
+    "https://cdn.ethglobal.com/projects/2b0nk/screenshots/dviz1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/aguillee/sharkly-agent/compare/5f4ffe3...main",
+  "finalist": false,
+  "description": "An AI agent that buys, sells and sends Hedera NFTs on SentX, within a limit you sign in your wallet",
+  "auto_summary": "Sharkly is an AI agent for buying, selling and sending Hedera NFTs on SentX. Users sign an HBAR allowance as a spending limit, describe what they want, confirm a drafted order, and the agent monitors the market and executes within that limit, logging actions to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/sharkly-2b0nk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

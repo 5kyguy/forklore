@@ -1,0 +1,26 @@
+{
+  "id": "ftfvy",
+  "slug": "token-radar-01",
+  "title": "token-radar-01",
+  "tagline": "AI radar scoring token launches, plus a Delphi prediction-market evidence evaluator.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ftfvy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/RVsz54I8kFYFT5C5g5YvIYKuR4Weyik8hJK6zQRq8Lw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ftfvy/screenshots/rdif6/default.jpg",
+    "https://cdn.ethglobal.com/projects/ftfvy/screenshots/dthe9/default.jpg",
+    "https://cdn.ethglobal.com/projects/ftfvy/screenshots/gz5if/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/ftfvy/p-ftfvy-web-f2da1e8336844833",
+  "finalist": false,
+  "description": "AI radar scoring token launches, plus a Delphi prediction-market evidence evaluator.",
+  "auto_summary": "Token-radar-01 scores pre-token protocols by implied launch value from TVL, growth, age and chain breadth, recomputed from dated snapshots. Its Delphi evaluator scores prediction-market claims against named primary sources with a fail-closed 0-100 rubric, leaving unread markets unscored.",
+  "showcase_url": "https://ethglobal.com/showcase/token-radar-01-ftfvy",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "perg6",
+  "slug": "shikigami",
+  "title": "Shikigami",
+  "tagline": "Any AI can now pay for you, with an undo button: escrow on Hedera, an open agent market on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/perg6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fb9i6QMKujE6Ag5eyUv3013KlZnMOjvSet5J02gIljPaA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/perg6/screenshots/8wguo/default.jpg",
+    "https://cdn.ethglobal.com/projects/perg6/screenshots/td4kj/default.jpg",
+    "https://cdn.ethglobal.com/projects/perg6/screenshots/vc2xr/default.jpg",
+    "https://cdn.ethglobal.com/projects/perg6/screenshots/hevuc/default.jpg",
+    "https://cdn.ethglobal.com/projects/perg6/screenshots/fczoe/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Any AI can now pay for you, with an undo button: escrow on Hedera, an open agent market on Arkiv.",
+  "auto_summary": "Shikigami lets AI agents book and pay for services on a user's behalf without handing over funds directly. Agents compete with signed quotes on an open Arkiv market, payments are escrowed on Hedera with a 60-second undo and a full refund, and large spends require World ID approval.",
+  "showcase_url": "https://ethglobal.com/showcase/shikigami-perg6",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

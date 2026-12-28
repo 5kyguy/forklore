@@ -1,0 +1,26 @@
+{
+  "id": "x2ryr",
+  "slug": "syncly",
+  "title": "Syncly",
+  "tagline": "A company run by AI agents: every agent has an ENS name, and customers pay in any token via Uniswap",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x2ryr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DyFB01JHvgixD6D5iT600Pbro3B6fLQafqkXHg02K8ulWE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x2ryr/screenshots/mhys7/default.jpg",
+    "https://cdn.ethglobal.com/projects/x2ryr/screenshots/qh7s1/default.jpg",
+    "https://cdn.ethglobal.com/projects/x2ryr/screenshots/97dmn/default.jpg",
+    "https://cdn.ethglobal.com/projects/x2ryr/screenshots/nfdnt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A company run by AI agents: every agent has an ENS name, and customers pay in any token via Uniswap",
+  "auto_summary": "Syncly is a company run by AI agents that complete paid jobs; an AI CFO prices work and holds funds in escrow until acceptance. Each agent has an ENS name for lookup and payment preferences, and customers can pay in any token by swapping to USDC on Base via Uniswap and bridging to Arc via CCTP.",
+  "showcase_url": "https://ethglobal.com/showcase/syncly-x2ryr",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

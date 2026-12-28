@@ -1,0 +1,28 @@
+{
+  "id": "h8iie",
+  "slug": "rollover",
+  "title": "Rollover",
+  "tagline": "An LST for expiring AI credits: an agent sells the spare to other agents and the yield compounds.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/h8iie/banner/default.jpg",
+  "video_url": "https://stream.mux.com/MtsusVyOvAHNgUdAgJGbNpATLZkPmSQQvdaoYf6ccw8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/h8iie/screenshots/1cxr7/default.jpg",
+    "https://cdn.ethglobal.com/projects/h8iie/screenshots/6sde6/default.jpg",
+    "https://cdn.ethglobal.com/projects/h8iie/screenshots/o539n/default.jpg",
+    "https://cdn.ethglobal.com/projects/h8iie/screenshots/sd12e/default.jpg",
+    "https://cdn.ethglobal.com/projects/h8iie/screenshots/cr3z7/default.jpg",
+    "https://cdn.ethglobal.com/projects/h8iie/screenshots/qou6d/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An LST for expiring AI credits: an agent sells the spare to other agents and the yield compounds.",
+  "auto_summary": "Paid AI capacity expires unused while other agents pay full price. Rollover turns that perishable quota into an ERC-4626 liquid staking token: an agent reserves owners' forecast use, sells spare capacity to buyer agents via HTTP 402, and compounds USDC revenue into more capacity on Uniswap v4.",
+  "showcase_url": "https://ethglobal.com/showcase/rollover-h8iie",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

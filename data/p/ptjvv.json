@@ -1,0 +1,34 @@
+{
+  "id": "ptjvv",
+  "slug": "opaque",
+  "title": "Opaque",
+  "tagline": "The post-quantum security layer for Ethereum: hash-based keys for accounts, ENS, Uniswap and admins",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ptjvv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/JP1X7oPaBS0021601N2x02PuXr5j02Lt2c6hXzlPy2GJVxg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ptjvv/screenshots/vro0q/default.jpg",
+    "https://cdn.ethglobal.com/projects/ptjvv/screenshots/r6vk7/default.jpg",
+    "https://cdn.ethglobal.com/projects/ptjvv/screenshots/06qcw/default.jpg",
+    "https://cdn.ethglobal.com/projects/ptjvv/screenshots/j1yg2/default.jpg",
+    "https://cdn.ethglobal.com/projects/ptjvv/screenshots/pzvgc/default.jpg",
+    "https://cdn.ethglobal.com/projects/ptjvv/screenshots/edg26/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Mumbai",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "The post-quantum security layer for Ethereum: hash-based keys for accounts, ENS, Uniswap and admins",
+  "auto_summary": "Opaque addresses the quantum risk to Ethereum's ECDSA keys by moving accounts, ENS names, Uniswap positions and admin roles to hash-based FORS+C keys, with private payments via ZKBoo proofs and ML-KEM transport. It is live on Sepolia and the EIP-8141 devnet for users and protocols.",
+  "showcase_url": "https://ethglobal.com/showcase/opaque-ptjvv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

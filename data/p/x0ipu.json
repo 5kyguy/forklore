@@ -1,0 +1,26 @@
+{
+  "id": "x0ipu",
+  "slug": "smartician",
+  "title": "Smartician",
+  "tagline": "Smartician: a 0G AI examiner tests machine operators and issues a licence verifiable on ENS",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x0ipu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kave02ei6Yo5EwG4Ekr024q1OZmJi8KNIewHCjHL02Shck.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x0ipu/screenshots/s7wqt/default.jpg",
+    "https://cdn.ethglobal.com/projects/x0ipu/screenshots/ktcyw/default.jpg",
+    "https://cdn.ethglobal.com/projects/x0ipu/screenshots/12c4w/default.jpg",
+    "https://cdn.ethglobal.com/projects/x0ipu/screenshots/zbcy1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Smartician: a 0G AI examiner tests machine operators and issues a licence verifiable on ENS",
+  "auto_summary": "Smartician trains machine operators in mixed reality on a Quest 3, where a 0G AI examiner judges each action and issues an expiring, revocable ENS licence after a World check-in. Session logs are hash-chained on 0G Storage and anchored on-chain, so anyone can verify a worker's qualification.",
+  "showcase_url": "https://ethglobal.com/showcase/smartician-x0ipu",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

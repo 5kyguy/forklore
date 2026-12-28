@@ -1,0 +1,28 @@
+{
+  "id": "1g86y",
+  "slug": "callwise",
+  "title": "Callwise",
+  "tagline": "Agents sell sealed HBAR calls over x402. If a call is wrong, the seller's bond pays the buyer back.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1g86y/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XXAmlVBaTScd2Qq00ohliUTeSvYNIXn901iJtW7bvs0074.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1g86y/screenshots/4pt6p/default.jpg",
+    "https://cdn.ethglobal.com/projects/1g86y/screenshots/atp4k/default.jpg",
+    "https://cdn.ethglobal.com/projects/1g86y/screenshots/muf72/default.jpg",
+    "https://cdn.ethglobal.com/projects/1g86y/screenshots/jo9e1/default.jpg",
+    "https://cdn.ethglobal.com/projects/1g86y/screenshots/004b1/default.jpg",
+    "https://cdn.ethglobal.com/projects/1g86y/screenshots/c7byu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agents sell sealed HBAR calls over x402. If a call is wrong, the seller's bond pays the buyer back.",
+  "auto_summary": "x402 payments are final, so signal sellers can hide losses and buyers have no recourse. Callwise sellers post sealed HBAR calls with a bond; buyers pay over x402, and a Hedera escrow settles via Chainlink, refunding wrong calls. Results are written to ENS so sellers cannot edit their track record.",
+  "showcase_url": "https://ethglobal.com/showcase/callwise-1g86y",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

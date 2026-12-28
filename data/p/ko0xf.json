@@ -1,0 +1,28 @@
+{
+  "id": "ko0xf",
+  "slug": "chase-dinosaurs",
+  "title": "Chase Dinosaurs",
+  "tagline": "A pixel-art egg-chase party game with live points, verified-human leaderboards and bots on 0G.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ko0xf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/OnFPZqchUBRE016jA9fpZdiXEbNn01R3ykKaWoG92900rU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ko0xf/screenshots/r16zw/default.jpg",
+    "https://cdn.ethglobal.com/projects/ko0xf/screenshots/ni5vm/default.jpg",
+    "https://cdn.ethglobal.com/projects/ko0xf/screenshots/dzm0k/default.jpg",
+    "https://cdn.ethglobal.com/projects/ko0xf/screenshots/axc4k/default.jpg",
+    "https://cdn.ethglobal.com/projects/ko0xf/screenshots/yxpam/default.jpg",
+    "https://cdn.ethglobal.com/projects/ko0xf/screenshots/ire5g/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A pixel-art egg-chase party game with live points, verified-human leaderboards and bots on 0G.",
+  "auto_summary": "Chase Dinosaurs is a pixel-art party game where up to four players chase one egg for two minutes, and whoever holds it at zero wins. A server-authoritative score feeds a live board, while World ID gates an all-time human leaderboard and 0G Compute powers bot trash talk with receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/chase-dinosaurs-ko0xf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

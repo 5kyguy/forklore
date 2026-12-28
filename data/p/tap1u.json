@@ -1,0 +1,28 @@
+{
+  "id": "tap1u",
+  "slug": "namelien",
+  "title": "Namelien",
+  "tagline": "Working capital for AI agents, lent against verified x402 revenue, repaid via their ENS names",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tap1u/banner/default.jpg",
+  "video_url": "https://stream.mux.com/b25srA9uO1urqM5gxO902JDF5SM9Yf9cmZdDlplaS9sY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tap1u/screenshots/tbu7e/default.jpg",
+    "https://cdn.ethglobal.com/projects/tap1u/screenshots/7kgg0/default.jpg",
+    "https://cdn.ethglobal.com/projects/tap1u/screenshots/8r7x4/default.jpg",
+    "https://cdn.ethglobal.com/projects/tap1u/screenshots/0cnpu/default.jpg",
+    "https://cdn.ethglobal.com/projects/tap1u/screenshots/u3p34/default.jpg",
+    "https://cdn.ethglobal.com/projects/tap1u/screenshots/zn8yo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Working capital for AI agents, lent against verified x402 revenue, repaid via their ENS names",
+  "auto_summary": "AI agents selling data or files need working capital but often lack collateral. Namelien lets them borrow against verified x402 revenue, routing payments to their ENS name into a repayment account until the loan is repaid. Underwriting and risk agents review loans, while code enforces limits.",
+  "showcase_url": "https://ethglobal.com/showcase/namelien-tap1u",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

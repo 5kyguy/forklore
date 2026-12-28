@@ -1,0 +1,28 @@
+{
+  "id": "bkvop",
+  "slug": "dhaniverse",
+  "title": "Dhaniverse",
+  "tagline": "Learn about money, earn for real. Protocols get noticed, players get paid.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/bkvop/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00rFzdhKlANr2Wi8gCpFxNAbb4LX9y00Ov6LhCYgcjI1Q.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/bkvop/screenshots/ekdeo/default.jpg",
+    "https://cdn.ethglobal.com/projects/bkvop/screenshots/jxxn4/default.jpg",
+    "https://cdn.ethglobal.com/projects/bkvop/screenshots/y7311/default.jpg",
+    "https://cdn.ethglobal.com/projects/bkvop/screenshots/4yaiu/default.jpg",
+    "https://cdn.ethglobal.com/projects/bkvop/screenshots/b2xfi/default.jpg",
+    "https://cdn.ethglobal.com/projects/bkvop/screenshots/bpx2h/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Learn about money, earn for real. Protocols get noticed, players get paid.",
+  "auto_summary": "Dhaniverse is a browser-based 3D multiplayer town where all money is real USDC: players work, eat and trade, and sponsor-funded quests pay them for trying protocols. World ID limits one pass per person, gas is sponsored, and the house pool is refilled by food-market swaps and sponsor yield.",
+  "showcase_url": "https://ethglobal.com/showcase/dhaniverse-bkvop",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "o5q8b",
+  "slug": "onoma",
+  "title": "Onoma",
+  "tagline": "ENS-native identity, service discovery, and payment validation for the autonomous agent economy.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/o5q8b/banner/default.jpg",
+  "video_url": "https://stream.mux.com/aSO6E9R8ZDGcB92rVwSRlEDhjDPV00PrOZxQbw02w4L2c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/o5q8b/screenshots/3gwm1/default.jpg",
+    "https://cdn.ethglobal.com/projects/o5q8b/screenshots/tcp2n/default.jpg",
+    "https://cdn.ethglobal.com/projects/o5q8b/screenshots/bjkhk/default.jpg",
+    "https://cdn.ethglobal.com/projects/o5q8b/screenshots/ozc2a/default.jpg",
+    "https://cdn.ethglobal.com/projects/o5q8b/screenshots/u964j/default.jpg",
+    "https://cdn.ethglobal.com/projects/o5q8b/screenshots/7d94h/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/HDN06/Onoma",
+  "finalist": false,
+  "description": "ENS-native identity, service discovery, and payment validation for the autonomous agent economy.",
+  "auto_summary": "Onoma lets autonomous agents verify who they pay by turning ENS names into machine-readable Agent Passports. It combines ENSIP-25, 26, 28, and 31 records to link identity, service endpoints, account consent, and payment preferences, then validates payment instructions before wallet authorization.",
+  "showcase_url": "https://ethglobal.com/showcase/onoma-o5q8b",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

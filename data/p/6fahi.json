@@ -1,0 +1,28 @@
+{
+  "id": "6fahi",
+  "slug": "quietodds",
+  "title": "QuietOdds",
+  "tagline": "Private prediction markets and a Uniswap v4 privacy layer. The odds are public, the bettors aren't.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6fahi/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mSEhY9YI4GYH02nYOvoXP300Or9W8Xq8OOvLP3sMvtwH8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6fahi/screenshots/nidy4/default.jpg",
+    "https://cdn.ethglobal.com/projects/6fahi/screenshots/9yb9x/default.jpg",
+    "https://cdn.ethglobal.com/projects/6fahi/screenshots/bvnrg/default.jpg",
+    "https://cdn.ethglobal.com/projects/6fahi/screenshots/9borg/default.jpg",
+    "https://cdn.ethglobal.com/projects/6fahi/screenshots/8xjx6/default.jpg",
+    "https://cdn.ethglobal.com/projects/6fahi/screenshots/5e43u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private prediction markets and a Uniswap v4 privacy layer. The odds are public, the bettors aren't.",
+  "auto_summary": "QuietOdds is a private prediction market and Uniswap v4 privacy layer. Users deposit into a shielded pool, then place bets or join batched swaps using zero-knowledge proofs and a relayer, so activity stays hidden. A v4 hook shields swaps and deters sandwiches; Chainlink settles markets.",
+  "showcase_url": "https://ethglobal.com/showcase/quietodds-6fahi",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

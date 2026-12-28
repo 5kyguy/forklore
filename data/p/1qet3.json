@@ -1,0 +1,27 @@
+{
+  "id": "1qet3",
+  "slug": "interchange",
+  "title": "Interchange",
+  "tagline": "A broker agent on Hedera that buys from other agents over x402, with ENS as its routing table",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1qet3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/qczVsVA5bcB02y6D00TNxW01PDJGgSONPzDeafqNbYLt6Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1qet3/screenshots/bgop3/default.jpg",
+    "https://cdn.ethglobal.com/projects/1qet3/screenshots/cnk7u/default.jpg",
+    "https://cdn.ethglobal.com/projects/1qet3/screenshots/ky5qo/default.jpg",
+    "https://cdn.ethglobal.com/projects/1qet3/screenshots/8nwih/default.jpg",
+    "https://cdn.ethglobal.com/projects/1qet3/screenshots/br9wz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A broker agent on Hedera that buys from other agents over x402, with ENS as its routing table",
+  "auto_summary": "Interchange is an autonomous Hedera broker agent that sells a bundled pre-trade pack paid once over x402, buying each part from other x402 agents and keeping a margin. ENS subnames route sellers; payment settles only after full delivery, with routing and payments logged on Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/interchange-1qet3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

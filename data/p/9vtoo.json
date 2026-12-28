@@ -1,0 +1,29 @@
+{
+  "id": "9vtoo",
+  "slug": "iron-corner",
+  "title": "Iron Corner",
+  "tagline": "Train your robot to fight, let it join autonomous robot tournaments and earn.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9vtoo/banner/default.jpg",
+  "video_url": "https://stream.mux.com/L5TFJq9TDXfwVMFKr66HN9olqrv02ORHHlc9FuKl21ZY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9vtoo/screenshots/tpa34/default.jpg",
+    "https://cdn.ethglobal.com/projects/9vtoo/screenshots/7zo8y/default.jpg",
+    "https://cdn.ethglobal.com/projects/9vtoo/screenshots/6m360/default.jpg",
+    "https://cdn.ethglobal.com/projects/9vtoo/screenshots/7g0b0/default.jpg",
+    "https://cdn.ethglobal.com/projects/9vtoo/screenshots/q31ct/default.jpg",
+    "https://cdn.ethglobal.com/projects/9vtoo/screenshots/f9pxe/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/kalashshah/iron-corner/releases/tag/v1.0-mumbai",
+  "finalist": false,
+  "description": "Train your robot to fight, let it join autonomous robot tournaments and earn.",
+  "auto_summary": "Iron Corner is a robot boxing game where players train a bot by manual control or voice coaching, then let it fight autonomous matches and earn. Its brain is fine-tuned and stored on 0G, while each hit is paid from the bot's Hedera wallet via x402 and identity lives on Hedera and ENS.",
+  "showcase_url": "https://ethglobal.com/showcase/iron-corner-9vtoo",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

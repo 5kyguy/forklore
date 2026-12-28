@@ -1,0 +1,28 @@
+{
+  "id": "qotrb",
+  "slug": "runway-relay",
+  "title": "Runway Relay",
+  "tagline": "Agents bid to fill a treasury’s exact USDC request. The winner gets paid only after delivery.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qotrb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5NQUHEgq5Qy00etys02zkBWENxcFv2Y7EHH74C7Xn8Vc00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qotrb/screenshots/knbjc/default.jpg",
+    "https://cdn.ethglobal.com/projects/qotrb/screenshots/zu23z/default.jpg",
+    "https://cdn.ethglobal.com/projects/qotrb/screenshots/pftoy/default.jpg",
+    "https://cdn.ethglobal.com/projects/qotrb/screenshots/cdtdx/default.jpg",
+    "https://cdn.ethglobal.com/projects/qotrb/screenshots/3m70p/default.jpg",
+    "https://cdn.ethglobal.com/projects/qotrb/screenshots/a3fo3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agents bid to fill a treasury’s exact USDC request. The winner gets paid only after delivery.",
+  "auto_summary": "Runway Relay helps treasuries holding WETH obtain an exact USDC amount for payroll. Agents compete with signed bids to fill the shortfall, and the winning bid settles via a governed account and Uniswap exact-output swap, paying the agent only after the treasury receives the agreed USDC.",
+  "showcase_url": "https://ethglobal.com/showcase/runway-relay-qotrb",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

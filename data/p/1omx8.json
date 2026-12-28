@@ -1,0 +1,35 @@
+{
+  "id": "1omx8",
+  "slug": "web3madeazy",
+  "title": "WEB3MADEAZY",
+  "tagline": "Learn Ethereum by doing. Verify you're human, master concepts, and earn real onchain rewards.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1omx8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zxRyc9C017o01K1H7XX401K5r2oslTfN00Ipgq2PGjaC02KU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1omx8/screenshots/6ook6/default.jpg",
+    "https://cdn.ethglobal.com/projects/1omx8/screenshots/1yqfs/default.jpg",
+    "https://cdn.ethglobal.com/projects/1omx8/screenshots/tmwpg/default.jpg",
+    "https://cdn.ethglobal.com/projects/1omx8/screenshots/o052o/default.jpg",
+    "https://cdn.ethglobal.com/projects/1omx8/screenshots/hufr3/default.jpg",
+    "https://cdn.ethglobal.com/projects/1omx8/screenshots/w8gu2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Taipei",
+      "placement": "Winner ProofLearn AI tutor Mini App for World",
+      "title": "verify with World ID, learn with AI ETHGlobal Cannes 2026 Edugooners Excited to introduce our education app! Learn anytime, anywhere, with seamless access through Worldcoin authentication and Noun blockchain integration. Empowering users to expand their knowledge in a secure and innovative way! #EdTech #Blockchain #Worldcoin ETHGlobal Singapore Winner Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Learn Ethereum by doing. Verify you're human, master concepts, and earn real onchain rewards.",
+  "auto_summary": "Web3MadEazy tackles Ethereum's steep learning curve with interactive lessons, simulations, and beginner/developer paths. Learners pass quizzes and a Master Challenge to claim real LEARN ERC-20 rewards on Sepolia, with World ID limiting each verified human to one reward per chapter.",
+  "showcase_url": "https://ethglobal.com/showcase/web3madeazy-1omx8",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

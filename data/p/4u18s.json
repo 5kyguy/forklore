@@ -1,0 +1,28 @@
+{
+  "id": "4u18s",
+  "slug": "midbook",
+  "title": "Midbook",
+  "tagline": "AI agent that reads your DeFi positions, explains the risk in dollars, and hedges only with your OK",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4u18s/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bMrZktd2014YGUSglpCGMSD8aNZGYzka02VW21DZR2j4k.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4u18s/screenshots/rog0o/default.jpg",
+    "https://cdn.ethglobal.com/projects/4u18s/screenshots/abf5f/default.jpg",
+    "https://cdn.ethglobal.com/projects/4u18s/screenshots/juz0v/default.jpg",
+    "https://cdn.ethglobal.com/projects/4u18s/screenshots/pe3w2/default.jpg",
+    "https://cdn.ethglobal.com/projects/4u18s/screenshots/3mt64/default.jpg",
+    "https://cdn.ethglobal.com/projects/4u18s/screenshots/mbjg1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agent that reads your DeFi positions, explains the risk in dollars, and hedges only with your OK",
+  "auto_summary": "Midbook reads a wallet's DeFi positions across Hyperliquid, Uniswap v3 and Polymarket, explaining in dollars what changed and what is at risk. It drafts fixes as intents, checks spend caps and an allowlist, and executes only after single-use approval, logging each step to Hedera HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/midbook-4u18s",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

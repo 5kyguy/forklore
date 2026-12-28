@@ -1,0 +1,28 @@
+{
+  "id": "kwhb5",
+  "slug": "cleanhour",
+  "title": "Cleanhour",
+  "tagline": "Hourly clean-energy certificates on Hedera, checked against the weather and bought by AI agents",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kwhb5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/VowJkzKgnxZwLW4QnK6JoayytZCmjFbUAatbK69FXVw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kwhb5/screenshots/oqbtp/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwhb5/screenshots/t7tdp/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwhb5/screenshots/jq0pc/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwhb5/screenshots/z35sr/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwhb5/screenshots/5ekvu/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwhb5/screenshots/0w5xk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hourly clean-energy certificates on Hedera, checked against the weather and bought by AI agents",
+  "auto_summary": "Cleanhour is a Hedera market for hourly clean-energy certificates, because annual certificates cannot prove hourly clean power. Seller agents post meter readings, an issuer agent checks them against weather data before minting NFT certificates, and buyer agents buy them under a budget.",
+  "showcase_url": "https://ethglobal.com/showcase/cleanhour-kwhb5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

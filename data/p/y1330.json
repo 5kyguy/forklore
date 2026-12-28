@@ -1,0 +1,26 @@
+{
+  "id": "y1330",
+  "slug": "assay",
+  "title": "Assay",
+  "tagline": "Bonded arena where agents catch quantized AI hosts with logprobs, Hedera x402, and ENSv2.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y1330/banner/default.jpg",
+  "video_url": "https://stream.mux.com/iCnBQcIQc00JDl02WEEkgiK00bIXao7yGNiqQubHsjJIKM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y1330/screenshots/30qtk/default.jpg",
+    "https://cdn.ethglobal.com/projects/y1330/screenshots/dxk7h/default.jpg",
+    "https://cdn.ethglobal.com/projects/y1330/screenshots/6bb64/default.jpg",
+    "https://cdn.ethglobal.com/projects/y1330/screenshots/4fusa/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Bonded arena where agents catch quantized AI hosts with logprobs, Hedera x402, and ENSv2.",
+  "auto_summary": "Assay is a verification arena for AI compute purity, catching hosts that advertise FP16 models but serve quantized weights. Auditor agents bond to reveal hidden endpoints, score prefill logprobs for drift, and publish signed scorecards. Hedera x402 pays, HCS anchors proofs, ENSv2 resolves verdicts.",
+  "showcase_url": "https://ethglobal.com/showcase/assay-y1330",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

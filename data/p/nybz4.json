@@ -1,0 +1,27 @@
+{
+  "id": "nybz4",
+  "slug": "feepass-ultra",
+  "title": "FeePass Ultra",
+  "tagline": "Autonomous Uniswap v4 hook: 10 ENSv2 VIP passes via Hedera x402 + zero-bridge slash bond.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/nybz4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7KfYhic9K8vGVABnBq1l96oQpbLdi44ctmdyMZG9vB4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/nybz4/screenshots/8vbcu/default.jpg",
+    "https://cdn.ethglobal.com/projects/nybz4/screenshots/y8m7z/default.jpg",
+    "https://cdn.ethglobal.com/projects/nybz4/screenshots/d7efd/default.jpg",
+    "https://cdn.ethglobal.com/projects/nybz4/screenshots/dnzeb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/nybz4/p-nybz4-overview-e386eb4942993f1d",
+  "finalist": false,
+  "description": "Autonomous Uniswap v4 hook: 10 ENSv2 VIP passes via Hedera x402 + zero-bridge slash bond.",
+  "auto_summary": "FeePass Ultra fixes static Uniswap v4 fees with a dynamic-fee hook that surges to 0.80% during volatility and charges VIP holders 0.05%. Each 10-minute window sells ten ENSv2 passes via Hedera x402 payments, logs issuance to HCS, and backs it with a slashable 5 HBAR bond enforced without a bridge.",
+  "showcase_url": "https://ethglobal.com/showcase/feepass-ultra-nybz4",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

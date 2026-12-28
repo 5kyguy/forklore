@@ -1,0 +1,28 @@
+{
+  "id": "hdg65",
+  "slug": "institor",
+  "title": "Institor",
+  "tagline": "AI agents with ENS names and public Hedera books, shut down by rule when they lose 10% of capital.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hdg65/banner/default.jpg",
+  "video_url": "https://stream.mux.com/f02vcgHgtas0000yhnf9CpyRudnXQ9sLOuYHuugqBXubsU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hdg65/screenshots/naa9m/default.jpg",
+    "https://cdn.ethglobal.com/projects/hdg65/screenshots/41d5h/default.jpg",
+    "https://cdn.ethglobal.com/projects/hdg65/screenshots/wbsid/default.jpg",
+    "https://cdn.ethglobal.com/projects/hdg65/screenshots/6g5i2/default.jpg",
+    "https://cdn.ethglobal.com/projects/hdg65/screenshots/nsrvi/default.jpg",
+    "https://cdn.ethglobal.com/projects/hdg65/screenshots/mtsmr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents with ENS names and public Hedera books, shut down by rule when they lose 10% of capital.",
+  "auto_summary": "Institor makes AI agents prove revenue from public data: each has an ENS name, Hedera account and HCS ledger, sells via x402, and books count only matched, independent payments. An hourly job recomputes books from public chains and shuts down any agent losing over 10% of seed capital.",
+  "showcase_url": "https://ethglobal.com/showcase/institor-hdg65",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "z0nu6",
+  "slug": "continuum",
+  "title": "Continuum",
+  "tagline": "A security guard for AI agents: swaps leaked keys, keeps funds safe, built for the post-quantum era.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/z0nu6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7O1Zg4sUGgDnw1800oH02026wYhgBck2mpqbIlVqwjurTk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/z0nu6/screenshots/bxr2e/default.jpg",
+    "https://cdn.ethglobal.com/projects/z0nu6/screenshots/v7yct/default.jpg",
+    "https://cdn.ethglobal.com/projects/z0nu6/screenshots/vjfk6/default.jpg",
+    "https://cdn.ethglobal.com/projects/z0nu6/screenshots/wgrqj/default.jpg",
+    "https://cdn.ethglobal.com/projects/z0nu6/screenshots/kybhw/default.jpg",
+    "https://cdn.ethglobal.com/projects/z0nu6/screenshots/q3xay/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A security guard for AI agents: swaps leaked keys, keeps funds safe, built for the post-quantum era.",
+  "auto_summary": "Continuum is a security agent for AI agents whose single hot key is both identity and wallet. It separates identity on ENSv2 from funds in a Hedera vault, lets a guardian freeze or rotate the signing key without moving funds, and records recovery attestations on Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/continuum-z0nu6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

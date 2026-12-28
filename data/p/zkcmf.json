@@ -1,0 +1,28 @@
+{
+  "id": "zkcmf",
+  "slug": "hir",
+  "title": "HIR",
+  "tagline": "An ENSv2-powered evidence layer for verifiable  authority, actions, and audit trails.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zkcmf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pNtKFwL1J138jXD8Yz1wohonYXKaWMtUwqYsxyx35kU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zkcmf/screenshots/y6xv9/default.jpg",
+    "https://cdn.ethglobal.com/projects/zkcmf/screenshots/xv3u3/default.jpg",
+    "https://cdn.ethglobal.com/projects/zkcmf/screenshots/kjfxs/default.jpg",
+    "https://cdn.ethglobal.com/projects/zkcmf/screenshots/dpakt/default.jpg",
+    "https://cdn.ethglobal.com/projects/zkcmf/screenshots/gdugj/default.jpg",
+    "https://cdn.ethglobal.com/projects/zkcmf/screenshots/kauo9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An ENSv2-powered evidence layer for verifiable authority, actions, and audit trails.",
+  "auto_summary": "HIR uses ENSv2 to publish organizational authority and links records to it with signatures and onchain evidence, so third parties can verify who was authorized to act. Two demos cover invoice authenticity and AI agent permissions, with historical policy checkpoints for independent verification.",
+  "showcase_url": "https://ethglobal.com/showcase/hir-zkcmf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

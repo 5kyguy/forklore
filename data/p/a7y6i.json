@@ -1,0 +1,27 @@
+{
+  "id": "a7y6i",
+  "slug": "neverdown",
+  "title": "NeverDown",
+  "tagline": "NeverDown: programmable resilience for any failure spot recover fast, then procure under policy.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/a7y6i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/k8nx2iMD02KL4b9Gp8cQBrnODsqRdmiuDYLxqyeqmkOs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/a7y6i/screenshots/96fw1/default.jpg",
+    "https://cdn.ethglobal.com/projects/a7y6i/screenshots/prnp3/default.jpg",
+    "https://cdn.ethglobal.com/projects/a7y6i/screenshots/aaqp4/default.jpg",
+    "https://cdn.ethglobal.com/projects/a7y6i/screenshots/3iepf/default.jpg",
+    "https://cdn.ethglobal.com/projects/a7y6i/screenshots/25je5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "NeverDown: programmable resilience for any failure spot recover fast, then procure under policy.",
+  "auto_summary": "NeverDown is a programmable resilience operator for live Web3 apps: attach it to a failure spot such as an RPC and encode allowed actions in a Resilience Contract. On failure it fails over to a preapproved standby, then procures capacity via Arkiv, ENS, policy checks, and Hedera settlement.",
+  "showcase_url": "https://ethglobal.com/showcase/neverdown-a7y6i",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

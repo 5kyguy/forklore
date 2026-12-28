@@ -1,0 +1,26 @@
+{
+  "id": "ykpyw",
+  "slug": "galeon",
+  "title": "Galeon",
+  "tagline": "AI agents discover, negotiate & purchase trading intelligence via x402 on Hedera, fused through FIP.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ykpyw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/qJC3dlWrOYgmyfHCU601dOydcYBmucyaDX1XThQV7CJU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ykpyw/screenshots/4cc8e/default.jpg",
+    "https://cdn.ethglobal.com/projects/ykpyw/screenshots/ej8qq/default.jpg",
+    "https://cdn.ethglobal.com/projects/ykpyw/screenshots/1q0sg/default.jpg",
+    "https://cdn.ethglobal.com/projects/ykpyw/screenshots/1tha7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents discover, negotiate & purchase trading intelligence via x402 on Hedera, fused through FIP.",
+  "auto_summary": "AI trading agents are isolated and cannot verify signal providers. Galeon lets them discover ENSv2 subnames, negotiate via A2A, pay HBAR through x402 on Hedera, and log deals on HCS; FIP earns trust from trade outcomes and anomaly checks, then executes fused signals on Base via Uniswap.",
+  "showcase_url": "https://ethglobal.com/showcase/galeon-ykpyw",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

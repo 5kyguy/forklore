@@ -1,0 +1,26 @@
+{
+  "id": "6iqmp",
+  "slug": "shark-bluff",
+  "title": "Shark Bluff",
+  "tagline": "Hold-to-earn game where an AI Shark bluffs to scare you into selling. Hold, and the sellers pay you.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6iqmp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/oF5ORg4gVE900KkpF01q01F02KRStnaK01dM1QEB1uW65UYs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6iqmp/screenshots/9w5sk/default.jpg",
+    "https://cdn.ethglobal.com/projects/6iqmp/screenshots/qbyn8/default.jpg",
+    "https://cdn.ethglobal.com/projects/6iqmp/screenshots/2rngs/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/ysongh/SharkBluff",
+  "finalist": false,
+  "description": "Hold-to-earn game where an AI Shark bluffs to scare you into selling. Hold, and the sellers pay you.",
+  "auto_summary": "Shark Bluff is a multiplayer hold-to-earn game on Hedera testnet: players hold DIAM while an AI Shark bluffs, dumps, and makes offers to scare them into selling. Sellers pay a 20% exit tax into a pot split among holders, with locks, commit-reveal checks, and public ENS identities for all.",
+  "showcase_url": "https://ethglobal.com/showcase/shark-bluff-6iqmp",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

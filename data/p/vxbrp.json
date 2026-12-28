@@ -1,0 +1,29 @@
+{
+  "id": "vxbrp",
+  "slug": "dapping",
+  "title": "Dapping",
+  "tagline": "Dapping (dapp.ing): the verified professional graph for builders in Web3 and AI.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vxbrp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/MyudqHqvcxtu4401yqqz00vo02YGm6LLi014rufmST5TnxY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vxbrp/screenshots/dzpih/default.jpg",
+    "https://cdn.ethglobal.com/projects/vxbrp/screenshots/ntu3e/default.jpg",
+    "https://cdn.ethglobal.com/projects/vxbrp/screenshots/70bgf/default.jpg",
+    "https://cdn.ethglobal.com/projects/vxbrp/screenshots/k3ztq/default.jpg",
+    "https://cdn.ethglobal.com/projects/vxbrp/screenshots/rmqt5/default.jpg",
+    "https://cdn.ethglobal.com/projects/vxbrp/screenshots/od0c6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/vxbrp/p-vxbrp-related-e8a72ff4edeaa581-0sc3t",
+  "finalist": false,
+  "description": "Dapping (dapp.ing): the verified professional graph for builders in Web3 and AI.",
+  "auto_summary": "Dapping is a verified professional graph for Web3 and AI builders, where companies attest roles, hackathon participation and event records and builders link GitHub and dev.to. Karma counts only pull requests merged into repos they don't own, so proof, not payment, earns verification marks.",
+  "showcase_url": "https://ethglobal.com/showcase/dapping-vxbrp",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

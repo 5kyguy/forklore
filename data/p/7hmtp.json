@@ -1,0 +1,27 @@
+{
+  "id": "7hmtp",
+  "slug": "crossfare",
+  "title": "CrossFare",
+  "tagline": "Cross-chain swap API for AI agents: no signup, pay per call on Hedera, every quote public on Arkiv",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7hmtp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/2CI6L1H6OneOGUA7nsD9dXgkqESojiHVQmqrdi7YLy8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7hmtp/screenshots/hf1hc/default.jpg",
+    "https://cdn.ethglobal.com/projects/7hmtp/screenshots/yzihs/default.jpg",
+    "https://cdn.ethglobal.com/projects/7hmtp/screenshots/hj3en/default.jpg",
+    "https://cdn.ethglobal.com/projects/7hmtp/screenshots/djiys/default.jpg",
+    "https://cdn.ethglobal.com/projects/7hmtp/screenshots/eb6se/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Cross-chain swap API for AI agents: no signup, pay per call on Hedera, every quote public on Arkiv",
+  "auto_summary": "CrossFare is an open-source cross-chain swap API for AI agents that need no signup: an agent with only a wallet pays 0.01 testnet USDC per quote via x402 on Hedera. Routes from SwapKit and Uniswap are ranked by guaranteed output and published as public Arkiv records for later verification.",
+  "showcase_url": "https://ethglobal.com/showcase/crossfare-7hmtp",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

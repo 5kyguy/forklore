@@ -1,0 +1,33 @@
+{
+  "id": "4z5po",
+  "slug": "breakwater",
+  "title": "BREAKWATER",
+  "tagline": "Uniswap v4 hook: blocks unannounced minter changes; LP exits stay open.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4z5po/banner/default.jpg",
+  "video_url": "https://stream.mux.com/OrVKAQOmogiPrmplYD4G00iCfesMTagjjWdwlCxP6CMw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4z5po/screenshots/b65gj/default.jpg",
+    "https://cdn.ethglobal.com/projects/4z5po/screenshots/4hi5d/default.jpg",
+    "https://cdn.ethglobal.com/projects/4z5po/screenshots/3v52m/default.jpg",
+    "https://cdn.ethglobal.com/projects/4z5po/screenshots/rwt3v/default.jpg",
+    "https://cdn.ethglobal.com/projects/4z5po/screenshots/e6njh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal San Francisco",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Uniswap v4 hook: blocks unannounced minter changes; LP exits stay open.",
+  "auto_summary": "Breakwater is a Uniswap v4 hook that protects liquidity pools from silent changes to a token's mint, burn, or admin roles. Issuers publish change notices as ENS records; unannounced control changes cause swaps to revert and pools to quarantine, while liquidity removal stays open.",
+  "showcase_url": "https://ethglobal.com/showcase/breakwater-4z5po",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

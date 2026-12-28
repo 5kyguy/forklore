@@ -1,0 +1,27 @@
+{
+  "id": "zddpv",
+  "slug": "aura",
+  "title": "Aura",
+  "tagline": "AI agents debate DeFi swaps, uncover risks, and put verifiable decisions in your hands.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zddpv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wKDKcbqNoUWPA6pjqx02qqs9C3IIiQN5c5i01udTmAbAg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zddpv/screenshots/x003p/default.jpg",
+    "https://cdn.ethglobal.com/projects/zddpv/screenshots/65tfw/default.jpg",
+    "https://cdn.ethglobal.com/projects/zddpv/screenshots/mn1rk/default.jpg",
+    "https://cdn.ethglobal.com/projects/zddpv/screenshots/t9g9z/default.jpg",
+    "https://cdn.ethglobal.com/projects/zddpv/screenshots/scp77/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents debate DeFi swaps, uncover risks, and put verifiable decisions in your hands.",
+  "auto_summary": "Aura helps DeFi users avoid blind token swaps by running each request through six AI agents that investigate market, contract, liquidity, and execution risks. Agents debate findings and anchor report hashes and prediction commitments on Hedera for accountability, while users approve transactions.",
+  "showcase_url": "https://ethglobal.com/showcase/aura-zddpv",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

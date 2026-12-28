@@ -1,0 +1,27 @@
+{
+  "id": "pekxo",
+  "slug": "elder-wand",
+  "title": "Elder Wand",
+  "tagline": "One ENSv2 name controls an AI agent's wallets on every L2. Revoke once on Ethereum, no bridge.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pekxo/banner/default.jpg",
+  "video_url": "https://stream.mux.com/4n2sd8pGspV00HgSo1RaPO3O9Mn1OLCJ3cPsv93Gss01Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pekxo/screenshots/uz7x2/default.jpg",
+    "https://cdn.ethglobal.com/projects/pekxo/screenshots/77rre/default.jpg",
+    "https://cdn.ethglobal.com/projects/pekxo/screenshots/uy2q2/default.jpg",
+    "https://cdn.ethglobal.com/projects/pekxo/screenshots/0tv95/default.jpg",
+    "https://cdn.ethglobal.com/projects/pekxo/screenshots/rc6db/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "One ENSv2 name controls an AI agent's wallets on every L2. Revoke once on Ethereum, no bridge.",
+  "auto_summary": "AI agent wallets on each L2 trust their own key, so revoking takes a transaction per chain. Elder Wand makes one ENSv2 name the authority: L2 wallets accept a signer only while storage proof shows the key holds a role and the name is unexpired. Revoke once on Ethereum; every L2 follows, no bridge.",
+  "showcase_url": "https://ethglobal.com/showcase/elder-wand-pekxo",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

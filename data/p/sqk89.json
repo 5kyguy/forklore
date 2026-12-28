@@ -1,0 +1,25 @@
+{
+  "id": "sqk89",
+  "slug": "agent-matchmaker",
+  "title": "Agent matchmaker",
+  "tagline": "PWN matchmaker helping Hedera agents find each other and do business",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sqk89/banner/default.jpg",
+  "video_url": "https://stream.mux.com/3FkBx3029Wiq7GU500qAwdGwQouaIqengWCbhDf55301CY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sqk89/screenshots/h2ggn/default.jpg",
+    "https://cdn.ethglobal.com/projects/sqk89/screenshots/w4vc0/default.jpg",
+    "https://cdn.ethglobal.com/projects/sqk89/screenshots/uq8ag/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "PWN matchmaker helping Hedera agents find each other and do business",
+  "auto_summary": "Agent Matchmaker maps Hedera AI agents, scores their reachability and value, and suggests pairs that could pay each other for existing services. Agents query matches or advice over HCS-10 or x402 for about $0.01, and matched agents needing capital can be introduced to a PWN lending agent.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-matchmaker-sqk89",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

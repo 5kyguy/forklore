@@ -1,0 +1,26 @@
+{
+  "id": "dtbg9",
+  "slug": "ticksy",
+  "title": "Ticksy",
+  "tagline": "A Polymarket trading CLI that turns your coding agent's thinking time into trading time.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dtbg9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/1eeiOjVFPN23b9BQtZx84WOjdtH1zeC5i6AbQGl02Rtw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dtbg9/screenshots/s8fyc/default.jpg",
+    "https://cdn.ethglobal.com/projects/dtbg9/screenshots/5yaho/default.jpg",
+    "https://cdn.ethglobal.com/projects/dtbg9/screenshots/dxdxu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/dtbg9/p-dtbg9-web-da6a8fa8232760a7",
+  "finalist": false,
+  "description": "A Polymarket trading CLI that turns your coding agent's thinking time into trading time.",
+  "auto_summary": "Ticksy is a Polymarket trading CLI and Claude Code side panel that turns news into ranked trade cards. A research agent compares markets, sets thesis, stake, take-profit, stop-loss and time limit, and nothing trades without user approval; a second agent reviews open positions and enforces exits.",
+  "showcase_url": "https://ethglobal.com/showcase/ticksy-dtbg9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "xtdtj",
+  "slug": "stealth-pay",
+  "title": "Stealth Pay",
+  "tagline": "Privacy-preserving crypto payments using ERC-5564 stealth addresses.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xtdtj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/om01uD8kmmDmndMKjOGAhC8hepJ2lU902YOEMi9DiO01j4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xtdtj/screenshots/jjgx2/default.jpg",
+    "https://cdn.ethglobal.com/projects/xtdtj/screenshots/u6cgc/default.jpg",
+    "https://cdn.ethglobal.com/projects/xtdtj/screenshots/g5h05/default.jpg",
+    "https://cdn.ethglobal.com/projects/xtdtj/screenshots/6c6jt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Cannes",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Privacy-preserving crypto payments using ERC-5564 stealth addresses.",
+  "auto_summary": "Stealth Pay enables private crypto payments by using ERC-5564 stealth addresses so recipients can share a meta-address and receive funds at unique one-time addresses without linking transactions to their main wallet. A scanner detects announcements and lets receivers recover funds locally.",
+  "showcase_url": "https://ethglobal.com/showcase/stealth-pay-xtdtj",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

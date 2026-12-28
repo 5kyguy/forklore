@@ -1,0 +1,35 @@
+{
+  "id": "9pqtk",
+  "slug": "inklink",
+  "title": "Inklink",
+  "tagline": "Privacy-first printing at local stationary: AI sets up the job, an agent pays it in USDC on Hedera.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9pqtk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nkfo7a6xyOHjN137pA8ry1HpQdMrdF7HG5NIVmlgXgg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9pqtk/screenshots/dvwxf/default.jpg",
+    "https://cdn.ethglobal.com/projects/9pqtk/screenshots/ozcso/default.jpg",
+    "https://cdn.ethglobal.com/projects/9pqtk/screenshots/0gy50/default.jpg",
+    "https://cdn.ethglobal.com/projects/9pqtk/screenshots/qvqd4/default.jpg",
+    "https://cdn.ethglobal.com/projects/9pqtk/screenshots/hvukn/default.jpg",
+    "https://cdn.ethglobal.com/projects/9pqtk/screenshots/wyqut/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "app Loading demo Inklink ETHGlobal Mumbai Hedera",
+      "placement": "3rd place",
+      "title": "AI Agents That Pay: x402 on Hedera Dates Nov 5–7, 2026 Format In person Category Payments & Settlement Website inklink-web-765131918851.asia-south1.run.app Source Danish26-dev/InkLink-ethglobal_mumbai Share More projects Partner with ETHGlobal At a glance Inklink lets customers edit documents by describing changes in natural language, then pay local print shops in USDC on Hedera. AI turns instructions into structured operations run by a deterministic engine, with 0G Private Computer for privacy and backend settlement checks before printing. Built from scratch MIT open source Project stack Protocols & networks 0G Ethereum Hedera Hedera Hashgraph Hedera Consensus Service (HCS) Hedera Mirror Node 0G Private Computer Codebase DNA TypeScript 62% Python 29% JavaScript 3% Shell 3% C++ 1% Other 2% Solidity Contracts & Web3 ethers.js Hardhat @hiero-ledger/sdk Frameworks & UI Figma FastAPI React.js Expo Node.js Tailwind CSS Vite Three.js Strands Agents SDK Data & cloud SQLite Docker Testing & tooling Vitest AI tools used Kiro Description Privacy-first printing at local stationary: AI sets up the job, an agent pays it in USDC on Hedera. Project overview Inklink is a privacy-aware intelligent printing infrastructure that unifies AI assisted document editing and processing, independent print shops, autonomous payments, and physical printing devices into a seamless end-to-end workflow for customers. Instead of manually sending documents over messaging applications and explaining edits to shopkeepers, customers can upload documents and describe modifications using natural language. Inklink's AI processing layer interprets these instructions into structured operations, which are validated and executed by a deterministic document engine. Customers can review and approve the resulting document before proceeding with a quotation and payment. Inklink integrates 0G Private Computer for privacy-aware AI computation and Hedera's x402 ecosystem for autonomous payment coordination. Payment settlement is verified by the backend before the workflow proceeds, rather than trusting a transaction initiation alone. The architecture also connects digital workflows to local printing infrastructure through a shop gateway and ESP32-S3 hardware interface. Blockchain-based verification and document-integrity records form part of the decentralized infrastructure, while sensitive document contents and personal information are kept off-chain. Inklink aims to transform traditional printing shops into intelligent, connected service points through privacy-aware AI, verifiable payments and locally executable infrastructure. How it’s made Inklink is built using a combination of AI agent orchestration, privacy-aware computation, blockchain payment infrastructure and embedded hardware. The frontend uses React, TypeScript and Tailwind CSS, with React Native and Expo for the mobile experience. The backend is built around Python FastAPI, with Firestore for cloud metadata and SQLite for local persistence. Strands Agent SDK orchestrates the intelligent document-processing workflow. One of our key architectural decisions was separating AI reasoning from document execution. Instead of allowing an LLM to directly modify documents, we use AI to interpret natural-language instructions and generate structured operations. These operations are validated and executed by a deterministic Python document engine. This makes document modifications more predictable and controlled. For privacy-aware AI computation, we integrated 0G Private Computer using the GLM-5.3 model, with Standard, Verified and Private processing modes. Sensitive document workflows can use the Private mode. For autonomous payments, Inklink integrates the Hedera x402 ecosystem with the Blocky402 facilitator. The backend handles payment state management and settlement verification, ensuring that a transaction is not considered complete merely because payment was initiated. We also developed an ESP32-S3 hardware interface using an OLED display, physical buttons, LEDs and a buzzer. It communicates with our deployed backend through authenticated HTTPS endpoints, sending device heartbeats and retrieving live job and payment information. Our notable engineering approach is the separation of responsibilities: AI interprets, deterministic code executes, blockchain infrastructure supports verifiability, the payment backend verifies settlement, and local hardware connects the digital workflow to physical printing. The result is an architecture that brings intelligent document processing, privacy-aware computation, autonomous payments and local printing infrastructure into one connected system. Show more Related projects Browse all showcase projects Faregate Policy-governed AI agents autonomously transact for onchain data with human-in-the-loop controls. ETHOnline 2026 Manifest HQ On the fly UI generation for analysis of private documents using private computer inference on 0G ETHGlobal Mumbai NIVASA Verifiable RWA lifecycle on Hedera with gated ATS issuance & 0G AI intelligence. ETHGlobal Mumbai Winner Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Privacy-first printing at local stationary: AI sets up the job, an agent pays it in USDC on Hedera.",
+  "auto_summary": "Inklink lets customers edit documents by describing changes in natural language, then pay local print shops in USDC on Hedera. AI turns instructions into structured operations run by a deterministic engine, with 0G Private Computer for privacy and backend settlement checks before printing.",
+  "showcase_url": "https://ethglobal.com/showcase/inklink-9pqtk",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

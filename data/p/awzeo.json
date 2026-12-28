@@ -1,0 +1,25 @@
+{
+  "id": "awzeo",
+  "slug": "bouncer",
+  "title": "Bouncer",
+  "tagline": "An AI money assistant whose account only pays people on its ENS guest list. Scammers can't get in.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/awzeo/banner/default.jpg",
+  "video_url": "https://stream.mux.com/KqIsJn9ItZiq8CHRzRAvUPJ3x6I8iu802TlptV7SblMw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/awzeo/screenshots/xn6yg/default.jpg",
+    "https://cdn.ethglobal.com/projects/awzeo/screenshots/c8yek/default.jpg",
+    "https://cdn.ethglobal.com/projects/awzeo/screenshots/j58p4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI money assistant whose account only pays people on its ENS guest list. Scammers can't get in.",
+  "auto_summary": "Bouncer lets families and teams pay by plain-language request while an on-chain allowlist, not the AI, decides recipients. Recipients are guardian-controlled ENS names; payments within limits run automatically, others need a signed approval, and Uniswap can convert currency in the same transaction.",
+  "showcase_url": "https://ethglobal.com/showcase/bouncer-awzeo",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

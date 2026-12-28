@@ -1,0 +1,25 @@
+{
+  "id": "k4mtg",
+  "slug": "argus",
+  "title": "Argus",
+  "tagline": "An AI treasury agent trades on Uniswap behind 11 code guardrails.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/k4mtg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/AaKI02JYa93o9UwCTvRozeBR7cSwgkWUB7hquFTok6T00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/k4mtg/screenshots/4oos3/default.jpg",
+    "https://cdn.ethglobal.com/projects/k4mtg/screenshots/zrrcz/default.jpg",
+    "https://cdn.ethglobal.com/projects/k4mtg/screenshots/p3m1b/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI treasury agent trades on Uniswap behind 11 code guardrails.",
+  "auto_summary": "Argus sits between an AI trading agent and the market: Claude proposes trades every 10 minutes, and 11 code guardrails check size, budget, and slippage before execution. Approved orders run as sliced Uniswap swaps on Base Sepolia, with x402 fees, ERC-8004 ratings, and SHA-256 hashed receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/argus-k4mtg",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

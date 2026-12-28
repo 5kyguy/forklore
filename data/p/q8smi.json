@@ -1,0 +1,32 @@
+{
+  "id": "q8smi",
+  "slug": "quantum-canary",
+  "title": "Quantum Canary",
+  "tagline": "An agent watches old Bitcoin coins move; a Uniswap v4 hook raises LP fees while the risk lasts",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/q8smi/banner/default.jpg",
+  "video_url": "https://stream.mux.com/KamR00ov9KQPou7y8uu8RGtYRet5Tez02sBYyzvzEPmn00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/q8smi/screenshots/fm2nc/default.jpg",
+    "https://cdn.ethglobal.com/projects/q8smi/screenshots/wxt6i/default.jpg",
+    "https://cdn.ethglobal.com/projects/q8smi/screenshots/hr2n9/default.jpg",
+    "https://cdn.ethglobal.com/projects/q8smi/screenshots/qb8ji/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Mumbai",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "An agent watches old Bitcoin coins move; a Uniswap v4 hook raises LP fees while the risk lasts",
+  "auto_summary": "Quantum Canary watches Bitcoin for spends of old P2PK outputs, classifies each move with fixed rules, and publishes a confidence level onchain. A Uniswap v4 hook on Base reads that feed per swap, raising LP fees from 0.05% to at most 1% and decaying as readings expire, with caps and fallbacks.",
+  "showcase_url": "https://ethglobal.com/showcase/quantum-canary-q8smi",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

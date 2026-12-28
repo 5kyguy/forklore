@@ -1,0 +1,28 @@
+{
+  "id": "7gqq9",
+  "slug": "spar",
+  "title": "Spar",
+  "tagline": "Red team for Uniswap v4 hooks: catches hooks that quote one price and charge another",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7gqq9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/MWZh29y1Hz02Z1BRBh5A00epzssw26NJpk3xEb93EOMoU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7gqq9/screenshots/jozk0/default.jpg",
+    "https://cdn.ethglobal.com/projects/7gqq9/screenshots/fdk0o/default.jpg",
+    "https://cdn.ethglobal.com/projects/7gqq9/screenshots/x6avw/default.jpg",
+    "https://cdn.ethglobal.com/projects/7gqq9/screenshots/1k2au/default.jpg",
+    "https://cdn.ethglobal.com/projects/7gqq9/screenshots/ojzzm/default.jpg",
+    "https://cdn.ethglobal.com/projects/7gqq9/screenshots/fxhpk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Red team for Uniswap v4 hooks: catches hooks that quote one price and charge another",
+  "auto_summary": "Uniswap v4 hooks can quote one price and charge another, misleading wallets and AI agents. Spar forks the chain, runs each swap as a quote and as a trade, varies signals to identify the trigger, and grades hooks PASS, WARN or FAIL. Signed verdicts and GuardedSwap block unsafe hooks at swap time.",
+  "showcase_url": "https://ethglobal.com/showcase/spar-7gqq9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pghnr",
+  "slug": "nametag",
+  "title": "Nametag",
+  "tagline": "A Uniswap v4 hook that prices each swap by the swapper's ENS agent identity and graded record.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pghnr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/vuJqEhxmdbN6J3hGe01BKhgMQfPnTG01htMTQksMfs8BU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pghnr/screenshots/a3otj/default.jpg",
+    "https://cdn.ethglobal.com/projects/pghnr/screenshots/o33bp/default.jpg",
+    "https://cdn.ethglobal.com/projects/pghnr/screenshots/xiig0/default.jpg",
+    "https://cdn.ethglobal.com/projects/pghnr/screenshots/kidmr/default.jpg",
+    "https://cdn.ethglobal.com/projects/pghnr/screenshots/xodb0/default.jpg",
+    "https://cdn.ethglobal.com/projects/pghnr/screenshots/2tg2a/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A Uniswap v4 hook that prices each swap by the swapper's ENS agent identity and graded record.",
+  "auto_summary": "Nametag is a Uniswap v4 hook that prices swaps by the swapper's ENS agent identity and graded record. Anonymous swaps pay 1.00% to LPs; enrolled agents start at 0.30%, and trades graded clean over five blocks earn 0.05%, while toxic trades lower the score and can block the name for good.",
+  "showcase_url": "https://ethglobal.com/showcase/nametag-pghnr",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

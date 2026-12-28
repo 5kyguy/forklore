@@ -1,0 +1,27 @@
+{
+  "id": "od3xn",
+  "slug": "unseen-shield",
+  "title": "Unseen Shield",
+  "tagline": "Check your wallet's risky approvals and balances privately: every read goes through Anon-RPC.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/od3xn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/x1nkY6y9Ou2ZG9VATTLoRr8012hCdPULvn1RTKhELW028.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/od3xn/screenshots/zbgu3/default.jpg",
+    "https://cdn.ethglobal.com/projects/od3xn/screenshots/uufmf/default.jpg",
+    "https://cdn.ethglobal.com/projects/od3xn/screenshots/3zmak/default.jpg",
+    "https://cdn.ethglobal.com/projects/od3xn/screenshots/bz6w9/default.jpg",
+    "https://cdn.ethglobal.com/projects/od3xn/screenshots/13w1r/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Check your wallet's risky approvals and balances privately: every read goes through Anon-RPC.",
+  "auto_summary": "Unseen Shield is a browser wallet checker that finds risky token approvals and balances without revealing the wallet's owner. It routes RPC reads through the Nym mixnet via Anon-RPC, uses Multicall3 and Chainlink feeds, double-checks providers, and lets users revoke approvals from their own wallet.",
+  "showcase_url": "https://ethglobal.com/showcase/unseen-shield-od3xn",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

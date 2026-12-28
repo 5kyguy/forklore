@@ -1,0 +1,25 @@
+{
+  "id": "javhz",
+  "slug": "sealedbook",
+  "title": "SealedBook",
+  "tagline": "DeFi agent whose guardrails are code, not prompts - every decision, refusals included, on chain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/javhz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ywJ8qZVloM9IS1RP1vrJTmR00LzFV6CO9ty5LDYBSIws.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/javhz/screenshots/dywq3/default.jpg",
+    "https://cdn.ethglobal.com/projects/javhz/screenshots/cg5t1/default.jpg",
+    "https://cdn.ethglobal.com/projects/javhz/screenshots/9g4xe/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "DeFi agent whose guardrails are code, not prompts - every decision, refusals included, on chain.",
+  "auto_summary": "SealedBook is an autonomous DeFi trading agent that separates decisions from risk controls so it cannot misreport actions. A redacted rules engine emits intents; Python policy checks and an immutable pool cap enforce limits, and every verdict, including refusals, is logged to Hedera with input hash.",
+  "showcase_url": "https://ethglobal.com/showcase/sealedbook-javhz",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

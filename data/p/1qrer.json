@@ -1,0 +1,28 @@
+{
+  "id": "1qrer",
+  "slug": "crash-lab",
+  "title": "crash lab",
+  "tagline": " Crash tests for robots: AI builds test worlds, and bounties pay engineers to fix what fails.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1qrer/banner/default.jpg",
+  "video_url": "https://stream.mux.com/imuBhIsFi1DMgoecQRNaUL015RpZQBVnNyQpxtDrt7FM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1qrer/screenshots/36ydn/default.jpg",
+    "https://cdn.ethglobal.com/projects/1qrer/screenshots/itkyp/default.jpg",
+    "https://cdn.ethglobal.com/projects/1qrer/screenshots/98iq3/default.jpg",
+    "https://cdn.ethglobal.com/projects/1qrer/screenshots/t44gw/default.jpg",
+    "https://cdn.ethglobal.com/projects/1qrer/screenshots/pdie3/default.jpg",
+    "https://cdn.ethglobal.com/projects/1qrer/screenshots/d51ky/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Crash tests for robots: AI builds test worlds, and bounties pay engineers to fix what fails.",
+  "auto_summary": "CrashLab crash-tests robots by having an AI build simulated test worlds from plain-language job descriptions, then running scenarios like wind, wet glass and obstacles. Failures can be fixed in code or posted as USDC bounties on Arc, paid to engineers whose fixes pass public and hidden worlds.",
+  "showcase_url": "https://ethglobal.com/showcase/crash-lab-1qrer",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "svxd4",
+  "slug": "whitepay",
+  "title": "whitepay",
+  "tagline": "You have USDT. You can't spend it. WhitePay fixes that — no WBT, one signature, zero gas fees.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/svxd4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/KK36N7Hb1EQCYPbLUES6TikSx594afYlc7vQhsXrxIc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/svxd4/screenshots/whu1n/default.jpg",
+    "https://cdn.ethglobal.com/projects/svxd4/screenshots/s5qqn/default.jpg",
+    "https://cdn.ethglobal.com/projects/svxd4/screenshots/aqpry/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "You have USDT. You can't spend it. WhitePay fixes that — no WBT, one signature, zero gas fees.",
+  "auto_summary": "WhitePay is a checkout SDK letting online merchants accept USDT on Whitechain without customers buying WBT for gas. Buyers sign one EIP-712 message; a relayer pays gas, and the signed fee prevents inflation or replay before atomic on-chain settlement and a verified merchant webhook.",
+  "showcase_url": "https://ethglobal.com/showcase/whitepay-svxd4",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

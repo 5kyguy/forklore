@@ -1,0 +1,28 @@
+{
+  "id": "y7h1x",
+  "slug": "dabbawala-protocol",
+  "title": "Dabbawala Protocol",
+  "tagline": "Infrastructure for autonomous robot fleets with scoped identities, auditable decisions and payments.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y7h1x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/gXT9bSnfaNoGFt9YoDQbPzvs00m8ot02SArG7zXDfMazM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y7h1x/screenshots/bar2r/default.jpg",
+    "https://cdn.ethglobal.com/projects/y7h1x/screenshots/qr40p/default.jpg",
+    "https://cdn.ethglobal.com/projects/y7h1x/screenshots/rxu4u/default.jpg",
+    "https://cdn.ethglobal.com/projects/y7h1x/screenshots/p0cfg/default.jpg",
+    "https://cdn.ethglobal.com/projects/y7h1x/screenshots/1xyku/default.jpg",
+    "https://cdn.ethglobal.com/projects/y7h1x/screenshots/bwrr6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Infrastructure for autonomous robot fleets with scoped identities, auditable decisions and payments.",
+  "auto_summary": "Dabbawala Protocol coordinates autonomous robot fleets by separating AI proposals from execution authority. Robots get ENSv2 identities with scoped rights, while 0G Compute suggests actions that a Policy Gate checks before execution; 0G Storage and Hedera x402 handle evidence and payments.",
+  "showcase_url": "https://ethglobal.com/showcase/dabbawala-protocol-y7h1x",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "hnvmx",
+  "slug": "angbao",
+  "title": "Angbao",
+  "tagline": "Angbao coordinates treasury orders and funds the research most likely to change a decision.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hnvmx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HybzLuBKXH7O0292jHnBSqaOyzy5Pk01sFQteAmWuXId8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hnvmx/screenshots/5d2hi/default.jpg",
+    "https://cdn.ethglobal.com/projects/hnvmx/screenshots/ekyvu/default.jpg",
+    "https://cdn.ethglobal.com/projects/hnvmx/screenshots/467x4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/ryanteoyx/Angbao-Agentic-Market-Eth-Global#partner-evidence",
+  "finalist": false,
+  "description": "Angbao coordinates treasury orders and funds the research most likely to change a decision.",
+  "auto_summary": "Angbao coordinates treasury orders and allocates a shared research budget using expected value of sample information. On Base and Hedera, it nets opposing USDC intentions under a mandate, funds research only when it can change a decision, and simulates FX conversion and settlement-window checks.",
+  "showcase_url": "https://ethglobal.com/showcase/angbao-hnvmx",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

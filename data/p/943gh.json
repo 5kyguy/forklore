@@ -1,0 +1,26 @@
+{
+  "id": "943gh",
+  "slug": "ishara",
+  "title": "IShara",
+  "tagline": "A buddy that points at what you ask about and do things for you live, and leaves a receipt as proof.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/943gh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/S3F00i9NepMIpb3V9UR7tbUeXMOzpsm02bU828oTfwmoU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/943gh/screenshots/i6kv5/default.jpg",
+    "https://cdn.ethglobal.com/projects/943gh/screenshots/ygxfz/default.jpg",
+    "https://cdn.ethglobal.com/projects/943gh/screenshots/w2fb1/default.jpg",
+    "https://cdn.ethglobal.com/projects/943gh/screenshots/o71uu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A buddy that points at what you ask about and do things for you live, and leaves a receipt as proof.",
+  "auto_summary": "Ishara is a screen tutor and assistant for Chrome and Mac: ask about what is on screen, get spoken explanations, a pointer to the right control, or guided task execution. Answers come from sealed 0G models, with signed receipts checked onchain and encrypted session logs stored on 0G Storage.",
+  "showcase_url": "https://ethglobal.com/showcase/ishara-943gh",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

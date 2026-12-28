@@ -1,0 +1,29 @@
+{
+  "id": "5fj92",
+  "slug": "agile-wallet",
+  "title": "Agile Wallet",
+  "tagline": "This wallet uses crypto agility to keep your funds safe during the quantum / AI age",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5fj92/banner/default.jpg",
+  "video_url": "https://stream.mux.com/vk1Dsb6wl2RZlp5MD002nuJRaXGb00XIAQJGMoSG1p7Ws.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5fj92/screenshots/c0ria/default.jpg",
+    "https://cdn.ethglobal.com/projects/5fj92/screenshots/p6zvb/default.jpg",
+    "https://cdn.ethglobal.com/projects/5fj92/screenshots/a358b/default.jpg",
+    "https://cdn.ethglobal.com/projects/5fj92/screenshots/2j4gx/default.jpg",
+    "https://cdn.ethglobal.com/projects/5fj92/screenshots/yk0h9/default.jpg",
+    "https://cdn.ethglobal.com/projects/5fj92/screenshots/bqrmg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/5fj92/p-5fj92-web-e3628f48ec65518a",
+  "finalist": false,
+  "description": "This wallet uses crypto agility to keep your funds safe during the quantum / AI age",
+  "auto_summary": "Agile Wallet is an Ethereum smart account requiring ECDSA plus post-quantum Falcon-512 and SPHINCS- signatures, with schemes swappable without changing the address. On-chain break signals add a backup scheme, and a mempool credits verifier gas so post-quantum validation fits the 100k-gas limit.",
+  "showcase_url": "https://ethglobal.com/showcase/agile-wallet-5fj92",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

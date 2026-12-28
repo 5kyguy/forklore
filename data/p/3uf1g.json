@@ -1,0 +1,34 @@
+{
+  "id": "3uf1g",
+  "slug": "ether8",
+  "title": "Ether8",
+  "tagline": "Agent asks for service and receives the provider for that intent, and pays for it in one transaction",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3uf1g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/T7WFeQ1F00iS5c02b1stB6I2Z9MdE14701VO4nmEwksslU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3uf1g/screenshots/qdq3o/default.jpg",
+    "https://cdn.ethglobal.com/projects/3uf1g/screenshots/445m4/default.jpg",
+    "https://cdn.ethglobal.com/projects/3uf1g/screenshots/niz6n/default.jpg",
+    "https://cdn.ethglobal.com/projects/3uf1g/screenshots/tzw12/default.jpg",
+    "https://cdn.ethglobal.com/projects/3uf1g/screenshots/ro0yr/default.jpg",
+    "https://cdn.ethglobal.com/projects/3uf1g/screenshots/gn32y/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Singapore",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Agent asks for service and receives the provider for that intent, and pays for it in one transaction",
+  "auto_summary": "Ether8 lets agents find and pay service providers by resolving an ENS name, returning the provider ranked by probe-verified reliability. Sponsored placement is auctioned on Uniswap only to providers above a quality floor, and purchases settle on-chain via a v4 hook that escrows payment.",
+  "showcase_url": "https://ethglobal.com/showcase/ether8-3uf1g",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

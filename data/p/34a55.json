@@ -1,0 +1,27 @@
+{
+  "id": "34a55",
+  "slug": "paidcheck",
+  "title": "paidcheck",
+  "tagline": "Payee identity for x402 agents on Hedera: an ENS name + ERC-8004, checked before every payment.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/34a55/banner/default.jpg",
+  "video_url": "https://stream.mux.com/LPkPeMA8Ve7YN0201lTrD3oWgp2NslT3d78TH7vbrKBiA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/34a55/screenshots/5itkt/default.jpg",
+    "https://cdn.ethglobal.com/projects/34a55/screenshots/4gqka/default.jpg",
+    "https://cdn.ethglobal.com/projects/34a55/screenshots/kkkr2/default.jpg",
+    "https://cdn.ethglobal.com/projects/34a55/screenshots/pa8uh/default.jpg",
+    "https://cdn.ethglobal.com/projects/34a55/screenshots/px0p5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Payee identity for x402 agents on Hedera: an ENS name + ERC-8004, checked before every payment.",
+  "auto_summary": "x402 buyers take payTo from a 402 response that intermediaries can rewrite, so they lack a trusted payee identity. paidcheck lets sellers mint an ENS name plus ERC-8004 agent on Hedera, then lets buyers check bound, mismatch, or unbound status before signing; the SDK refuses mismatches.",
+  "showcase_url": "https://ethglobal.com/showcase/paidcheck-34a55",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

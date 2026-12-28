@@ -1,0 +1,28 @@
+{
+  "id": "wetxc",
+  "slug": "syndicate",
+  "title": "Syndicate",
+  "tagline": "Non-custodial copy trading with encrypted signals, bot-free leaderboards, and auto-expiry.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wetxc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zrhF5jrWFHWKDeVgLhOYBOSosTY8KBkR4dmCq9qSsmM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wetxc/screenshots/hubgd/default.jpg",
+    "https://cdn.ethglobal.com/projects/wetxc/screenshots/43bjx/default.jpg",
+    "https://cdn.ethglobal.com/projects/wetxc/screenshots/v6m1j/default.jpg",
+    "https://cdn.ethglobal.com/projects/wetxc/screenshots/6dyan/default.jpg",
+    "https://cdn.ethglobal.com/projects/wetxc/screenshots/64m3d/default.jpg",
+    "https://cdn.ethglobal.com/projects/wetxc/screenshots/my5wc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Non-custodial copy trading with encrypted signals, bot-free leaderboards, and auto-expiry.",
+  "auto_summary": "Syndicate is a non-custodial copy-trading protocol on Base that addresses MEV exposure, bot-run leaderboards, and stale or unexecuted signals. It uses World ID personhood proofs, encrypted per-follower trade signals with 10-minute expiry, and committed order hashes before execution.",
+  "showcase_url": "https://ethglobal.com/showcase/syndicate-wetxc",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

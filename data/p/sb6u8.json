@@ -1,0 +1,28 @@
+{
+  "id": "sb6u8",
+  "slug": "tessera",
+  "title": "Tessera",
+  "tagline": "An open collective to empower fellow hobbyists. Shared compute, Shared freedom.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sb6u8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kYY9NUY01wq8D00XNsou00tRzSmQqqe00wDPY7RkLeB1QmU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sb6u8/screenshots/46coi/default.jpg",
+    "https://cdn.ethglobal.com/projects/sb6u8/screenshots/14na3/default.jpg",
+    "https://cdn.ethglobal.com/projects/sb6u8/screenshots/2htzy/default.jpg",
+    "https://cdn.ethglobal.com/projects/sb6u8/screenshots/cvnqm/default.jpg",
+    "https://cdn.ethglobal.com/projects/sb6u8/screenshots/gpxe5/default.jpg",
+    "https://cdn.ethglobal.com/projects/sb6u8/screenshots/sv62f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An open collective to empower fellow hobbyists. Shared compute, Shared freedom.",
+  "auto_summary": "{\"atAGlance\":\"Tessera lets hobbyists pool spare laptops to train ML models without trusting each other. Requesters lock a TOD budget; nodes train data slices, commit-reveal checkpoints, and verifiers replay a deterministic kernel to slash cheaters and pay honest nodes onchain. World ID limits one",
+  "showcase_url": "https://ethglobal.com/showcase/tessera-sb6u8",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

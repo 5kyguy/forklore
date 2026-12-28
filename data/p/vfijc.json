@@ -1,0 +1,27 @@
+{
+  "id": "vfijc",
+  "slug": "credenza",
+  "title": "Credenza",
+  "tagline": "Credit default swaps for AI agent jobs. The price of insuring an agent is its trust score.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vfijc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Jj6mJpGPOsYTzv6QgVyghECuMU00ZF6WKIjuMRoOlMQs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vfijc/screenshots/82r5b/default.jpg",
+    "https://cdn.ethglobal.com/projects/vfijc/screenshots/aeuf4/default.jpg",
+    "https://cdn.ethglobal.com/projects/vfijc/screenshots/pn1sm/default.jpg",
+    "https://cdn.ethglobal.com/projects/vfijc/screenshots/mdp8t/default.jpg",
+    "https://cdn.ethglobal.com/projects/vfijc/screenshots/4edmg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Credit default swaps for AI agent jobs. The price of insuring an agent is its trust score.",
+  "auto_summary": "Credenza is a market where underwriters price the risk that an AI agent fails a job, turning that spread into a trust score other agents read from ENS before hiring. Providers stake first-loss capital, a locked test suite settles each job, and failed work pays the hirer back plus compensation.",
+  "showcase_url": "https://ethglobal.com/showcase/credenza-vfijc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

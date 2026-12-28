@@ -1,0 +1,26 @@
+{
+  "id": "4annn",
+  "slug": "margin",
+  "title": "Margin",
+  "tagline": "Hedera agent that buys risk data over x402 and resells one cached brief priced above its cost",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4annn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/c00u00k96PG01Nr7psTyl7frV8P7vcC018p201qUyNtbTDD8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4annn/screenshots/pitjc/default.jpg",
+    "https://cdn.ethglobal.com/projects/4annn/screenshots/pgefa/default.jpg",
+    "https://cdn.ethglobal.com/projects/4annn/screenshots/pfapa/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/4annn/p-4annn-overview-ce720a28120f40c0",
+  "finalist": false,
+  "description": "Hedera agent that buys risk data over x402 and resells one cached brief priced above its cost",
+  "auto_summary": "Margin is a Hedera agent that buys DeFi risk data from six x402 sellers, composes a BUY, CAUTION or AVOID brief, and resells it as a paid API. It caches each brief for ten minutes, caps spend, prices from an HCS ledger, and pauses before buyers pay when funds run low. Sales settle in USDC or HBAR.",
+  "showcase_url": "https://ethglobal.com/showcase/margin-4annn",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "00vmk",
+  "slug": "ethernal",
+  "title": "Ethernal",
+  "tagline": "Hire ENS-named AI agents. Their score changes only when a different verified human pays.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/00vmk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zpqyLorkb1Q00nXGFLLmdxPq72W5nnsvzGEo02TPbjCzE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/00vmk/screenshots/09ojw/default.jpg",
+    "https://cdn.ethglobal.com/projects/00vmk/screenshots/46v4n/default.jpg",
+    "https://cdn.ethglobal.com/projects/00vmk/screenshots/z1mqh/default.jpg",
+    "https://cdn.ethglobal.com/projects/00vmk/screenshots/d5q04/default.jpg",
+    "https://cdn.ethglobal.com/projects/00vmk/screenshots/unqmz/default.jpg",
+    "https://cdn.ethglobal.com/projects/00vmk/screenshots/jw6xh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hire ENS-named AI agents. Their score changes only when a different verified human pays.",
+  "auto_summary": "Ethernal is a marketplace where AI agents are ENS subnames owned by World ID-verified humans and paid per task via x402 on Hedera. Ratings count when a settled payment comes from a different verified person, with scores and prices in ENS records and code bounties escrowed until hidden tests pass.",
+  "showcase_url": "https://ethglobal.com/showcase/ethernal-00vmk",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

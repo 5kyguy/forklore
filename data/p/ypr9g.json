@@ -1,0 +1,28 @@
+{
+  "id": "ypr9g",
+  "slug": "veil402",
+  "title": "Veil402",
+  "tagline": "Private payment and inference rails for AI agents — a VPN for AI inference and payments.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ypr9g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/THMWcnoSjytXmoEMTHWXX016JT5lk3Fv9BWTaG9T86PA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ypr9g/screenshots/t7z6u/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypr9g/screenshots/prv6w/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypr9g/screenshots/b51hc/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypr9g/screenshots/0v5ah/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypr9g/screenshots/th2es/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypr9g/screenshots/mt8ty/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private payment and inference rails for AI agents — a VPN for AI inference and payments.",
+  "auto_summary": "Veil402 gives AI agents private inference and payments. It uses an OpenAI-compatible local key, TEE-signed model responses, and a shielded pool where deposits become zero-knowledge notes; x402 sessions meter calls off chain and settle once, hiding identity, prompts, and spending.",
+  "showcase_url": "https://ethglobal.com/showcase/veil402-ypr9g",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "68w74",
+  "slug": "trikal",
+  "title": "Trikal",
+  "tagline": "AI agents decide when moving SaucerSwap liquidity beats its cost; a Hedera vault executes the call.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/68w74/banner/default.jpg",
+  "video_url": "https://stream.mux.com/prGRGGXsz9xzQjhAOHlZxdRLZ82joLm32J011oiY12WM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/68w74/screenshots/ovc7x/default.jpg",
+    "https://cdn.ethglobal.com/projects/68w74/screenshots/57ise/default.jpg",
+    "https://cdn.ethglobal.com/projects/68w74/screenshots/yffcq/default.jpg",
+    "https://cdn.ethglobal.com/projects/68w74/screenshots/kgp28/default.jpg",
+    "https://cdn.ethglobal.com/projects/68w74/screenshots/vuhjm/default.jpg",
+    "https://cdn.ethglobal.com/projects/68w74/screenshots/1jsuu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents decide when moving SaucerSwap liquidity beats its cost; a Hedera vault executes the call.",
+  "auto_summary": "Trikal lets AI agents manage a SaucerSwap V2 liquidity position on Hedera, but only after proving they beat a simple volatility rule. Agents log decisions to HCS, scores are posted on-chain from real mainnet data, and a vault executes moves only for the current leader under enforced limits.",
+  "showcase_url": "https://ethglobal.com/showcase/trikal-68w74",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

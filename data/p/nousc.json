@@ -1,0 +1,25 @@
+{
+  "id": "nousc",
+  "slug": "glasshouse",
+  "title": "Glasshouse",
+  "tagline": "An AI trader on Hedera you can audit: a contract enforces its limits and every decision is on HCS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/nousc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/smF01IaB1a2Zu00SO8cDqu6AQBp67wKQrv8BG01M3BwreU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/nousc/screenshots/behnp/default.jpg",
+    "https://cdn.ethglobal.com/projects/nousc/screenshots/mjri8/default.jpg",
+    "https://cdn.ethglobal.com/projects/nousc/screenshots/5zdq3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI trader on Hedera you can audit: a contract enforces its limits and every decision is on HCS.",
+  "auto_summary": "Glasshouse is an AI trading agent on Hedera whose owner's HBAR sits in a contract enforcing trade caps, daily budgets, token allowlists and approval thresholds. It reads prices, headlines and a paid brief, then buys, sells or holds; each decision and reason is logged on Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/glasshouse-nousc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

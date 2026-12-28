@@ -1,0 +1,35 @@
+{
+  "id": "p6oq0",
+  "slug": "noirwire",
+  "title": "Noirwire",
+  "tagline": "Private BTC perp maker on Solana, hedged on Hyperliquid and 1inch Aqua, backed by an Arc USDC vault.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p6oq0/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p6oq0/screenshots/2bp6d/default.jpg",
+    "https://cdn.ethglobal.com/projects/p6oq0/screenshots/0mhvo/default.jpg",
+    "https://cdn.ethglobal.com/projects/p6oq0/screenshots/mvz75/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "com Noirwire ETHGlobal Mumbai 1inch",
+      "placement": "1st place",
+      "title": "Build an Aqua App - Continuity Track Dates Nov 5–7, 2026 Format In person Category Trading & Markets Website noirwire.com Source Noirwire/ethglobal-noirwire Share More projects Partner with ETHGlobal At a glance Noirwire is a private Solana order book for BTC perpetuals where only fills are public. Its house maker hedges fills on Hyperliquid and through a 1inch Aqua offer on Arbitrum, with HedgeGuard limiting fills to risk-reducing trades; an Arc USDC epoch vault backs it and Chainlink CRE reports NAV. Live website Project stack Protocols & networks 1inch Arc Arbitrum Codebase DNA TypeScript 79% Solidity 19% Makefile 1% Shell 1% Contracts & Web3 ethers.js Foundry Viem Frameworks & UI Next.js React Tailwind CSS Zod Data & cloud Supabase Docker Testing & tooling pnpm Turborepo Vitest Description Private BTC perp maker on Solana, hedged on Hyperliquid and 1inch Aqua, backed by an Arc USDC vault. Project overview NoirWire is a private order book on Solana: resting orders, balances and positions stay hidden, and only fills are public. We offer a BTC perpetual with up to 10x leverage, and our house market maker takes the other side of every trade. That creates a problem every market maker has. Each fill leaves the maker with BTC exposure, and the money backing it sits on several chains at once. At this hackathon we built the system that hedges that risk and proves what it is worth. A trader buys BTC on the private book. The maker is now short BTC. Hedge 1: a hedger reads the maker's real position and buys the same BTC on Hyperliquid, inside a price band. If it cannot see a fresh position, it waits. Hedge 2: the maker posts a \"we buy BTC\" offer on Arbitrum with 1inch Aqua. 1inch traders sell BTC into it. Our HedgeGuard contract accepts only fills that reduce our risk and reverts the wrong way. Depositors back the maker through one USDC epoch vault on Arc. A Solana depositor sends USDC over Circle CCTP V2 with hook data, and our HookExecutor delivers it into the vault. A Chainlink CRE workflow reads the vault, the maker, the Hyperliquid account and the Aqua offer, computes the NAV and writes it onchain. If any source is missing or stale it writes nothing. The vault settles each epoch at that NAV. A stale report or a price jump is refused. Every number in the app carries a trust label (onchain, venue API or operator supplied), so depositors can see which parts are verified onchain and which they trust us for. Show more How it’s made A TypeScript and Solidity monorepo (pnpm, Turborepo), built on top of our existing Solana order book, simulator and trading terminal. Arc (Circle): ShareVault, NavReceiver and HookExecutor in Solidity with Foundry, deployed on Arc testnet. The vault is an async epoch vault, not ERC-4626: deposits and withdrawals are requests priced at the next close, with a report age limit, closeId replay protection, a price-move pause and an internal ledger so a direct transfer never moves NAV. USDC is Arc's gas token, so depositors never hold a second token. Solana deposits arrive over CCTP V2 with hook data, and only our HookExecutor can deliver them. 1inch Aqua: the official Aqua registry and AquaSwapVMRouter, unmodified, on a fork of Arbitrum One, because Aqua has no testnet deployment. HedgeGuard is an Extruction target: a fill must match the allowed direction, fit the remaining size, sit inside a price band and stay near a fresh Chainlink BTC/USD price. Strategies are built with the Aqua SDK. Chainlink CRE: a TypeScript workflow combines an EVM read of Arc with HTTP reads of the Hyperliquid info API, the maker and the Aqua inventory, then writes a NAV report through the forwarder into NavReceiver.onReport. A sources hash lets anyone recompute what was signed. It runs with cre workflow simulate. Hedger: a Node service that polls the maker's position, trades the BTC perp on Hyperliquid testnet with IOC orders, journals every order before sending it and stops trading when its data is stale. Frontend: our Next.js trading terminal, now with the BTC market and a maker funding page that connects any EIP-6963 wallet and deposits USDC into the Arc vault with a real approve and requestDeposit. The hackathon work is new code in the ethglobal-noirwire repo. The order book, simulator, terminal and wallet existed before the event. AI coding tools were used; the specs and prompts are in the repo. Show more Related projects Browse all showcase projects OddsFlow Bet on many prediction markets with one balance, spent only when someone takes the other side. ETHGlobal Tokyo 2026 Finalist Winner WalletDesk WalletDesk turns idle tokens in a wallet into Uniswap v4 liquidity without depositing them. ETHGlobal Mumbai TenorFi On-Chain Fixed Funding Rate for Perpetual Markets on Hyperliquid ETHGlobal New York 2026 Winner Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    },
+    {
+      "sponsor": "ETHGlobal Tokyo 2026",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Private BTC perp maker on Solana, hedged on Hyperliquid and 1inch Aqua, backed by an Arc USDC vault.",
+  "auto_summary": "Noirwire is a private Solana order book for BTC perpetuals where only fills are public. Its house maker hedges fills on Hyperliquid and through a 1inch Aqua offer on Arbitrum, with HedgeGuard limiting fills to risk-reducing trades; an Arc USDC epoch vault backs it and Chainlink CRE reports NAV.",
+  "showcase_url": "https://ethglobal.com/showcase/noirwire-p6oq0",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

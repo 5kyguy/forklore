@@ -1,0 +1,28 @@
+{
+  "id": "8kc7z",
+  "slug": "lpfy",
+  "title": "LPFY",
+  "tagline": "LPFY lets Uniswap LPs borrow USDC against their LP positions while continuing to earn trading fees.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8kc7z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7YfrS9Qh02OQWOqiC4UXyDPUQb6cM1scV2F7Gl257i7M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8kc7z/screenshots/qitb7/default.jpg",
+    "https://cdn.ethglobal.com/projects/8kc7z/screenshots/xd8oj/default.jpg",
+    "https://cdn.ethglobal.com/projects/8kc7z/screenshots/g7wye/default.jpg",
+    "https://cdn.ethglobal.com/projects/8kc7z/screenshots/91tiq/default.jpg",
+    "https://cdn.ethglobal.com/projects/8kc7z/screenshots/ix07i/default.jpg",
+    "https://cdn.ethglobal.com/projects/8kc7z/screenshots/63i44/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "LPFY lets Uniswap LPs borrow USDC against their LP positions while continuing to earn trading fees.",
+  "auto_summary": "LPFY lets Uniswap V3 and V4 liquidity providers borrow USDC against their LP positions without selling them, while earning trading fees. Lenders deposit USDC into ERC-4626 vaults; borrowers post their LP collateral valued via Chainlink feeds, with interest accrual and liquidation.",
+  "showcase_url": "https://ethglobal.com/showcase/lpfy-8kc7z",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

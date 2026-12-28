@@ -1,0 +1,28 @@
+{
+  "id": "p9o58",
+  "slug": "latent",
+  "title": "Latent",
+  "tagline": "Revocable sell offers on vault and collateral positions, managed by an AI agent and filled on-chain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p9o58/banner/default.jpg",
+  "video_url": "https://stream.mux.com/oi2hS9w01FFcKHiS1UwGx2yvpTExbNPpt01Npu3NAL023E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p9o58/screenshots/64jq7/default.jpg",
+    "https://cdn.ethglobal.com/projects/p9o58/screenshots/3drsh/default.jpg",
+    "https://cdn.ethglobal.com/projects/p9o58/screenshots/18t5b/default.jpg",
+    "https://cdn.ethglobal.com/projects/p9o58/screenshots/o7pzp/default.jpg",
+    "https://cdn.ethglobal.com/projects/p9o58/screenshots/cwbzd/default.jpg",
+    "https://cdn.ethglobal.com/projects/p9o58/screenshots/5mb8n/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Revocable sell offers on vault and collateral positions, managed by an AI agent and filled on-chain.",
+  "auto_summary": "Latent lets sellers publish revocable sell commitments for capital in lending vaults or loan collateral without withdrawing it, priced by opportunity cost. Solvers, AI agents, or a Uniswap v4 hook fill them on-chain; a registry prevents double-counting and an agent audits actions to Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/latent-p9o58",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

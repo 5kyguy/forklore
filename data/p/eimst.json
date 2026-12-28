@@ -1,0 +1,26 @@
+{
+  "id": "eimst",
+  "slug": "gensyn-evidence",
+  "title": "Gensyn evidence",
+  "tagline": " It finds dated, sourced, ppublic facts on Delphi markets, fact-checks them, submits them.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/eimst/banner/default.jpg",
+  "video_url": "https://stream.mux.com/uJWy7r1Xy0066PpDyUp02MGoLn01YUXmDpPHVJkmIMk00ZE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/eimst/screenshots/b3hw5/default.jpg",
+    "https://cdn.ethglobal.com/projects/eimst/screenshots/5fto0/default.jpg",
+    "https://cdn.ethglobal.com/projects/eimst/screenshots/qu8sq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/eimst/p-eimst-web-bd999e3ca86fb490",
+  "finalist": false,
+  "description": "It finds dated, sourced, ppublic facts on Delphi markets, fact-checks them, submits them.",
+  "auto_summary": "Gensyn evidence is an agent for Delphi's Evidence Mining competition. It scans Delphi markets for dated, sourced public facts, fact-checks them, submits evidence, and records verdicts and rewards. It syncs official rules and SDK, supports reviewed single-market cycles, and reports judge feedback.",
+  "showcase_url": "https://ethglobal.com/showcase/gensyn-evidence-eimst",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

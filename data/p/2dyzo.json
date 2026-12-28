@@ -1,0 +1,29 @@
+{
+  "id": "2dyzo",
+  "slug": "darwinism",
+  "title": "Darwinism",
+  "tagline": "A colony of AI trading agents that evolves: winners have children, losers die, every life on-chain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2dyzo/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ErqIVX5qhV3WK6WZx1LWyQVCHram01cko83O9QykhKAw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2dyzo/screenshots/x7uoa/default.jpg",
+    "https://cdn.ethglobal.com/projects/2dyzo/screenshots/v78zx/default.jpg",
+    "https://cdn.ethglobal.com/projects/2dyzo/screenshots/ppc3t/default.jpg",
+    "https://cdn.ethglobal.com/projects/2dyzo/screenshots/6uta8/default.jpg",
+    "https://cdn.ethglobal.com/projects/2dyzo/screenshots/v9cz2/default.jpg",
+    "https://cdn.ethglobal.com/projects/2dyzo/screenshots/43f75/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/chrsnikhil/darwinism",
+  "finalist": false,
+  "description": "A colony of AI trading agents that evolves: winners have children, losers die, every life on-chain.",
+  "auto_summary": "Darwinism lets the market decide which AI trading agents are worth keeping. Each agent is a Hedera account with genetic trading rules, pays rent, is scored against buy-and-hold, and is born or deleted by performance; births, deaths and laws are recorded on-chain, with governance on Sepolia.",
+  "showcase_url": "https://ethglobal.com/showcase/darwinism-2dyzo",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "8ubn9",
+  "slug": "blind-report",
+  "title": "Blind Report",
+  "tagline": "Blind Report: anonymous tips for journalists, powered by ENS, World ID and Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8ubn9/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8ubn9/screenshots/5yfmq/default.jpg",
+    "https://cdn.ethglobal.com/projects/8ubn9/screenshots/dqpt5/default.jpg",
+    "https://cdn.ethglobal.com/projects/8ubn9/screenshots/dcxym/default.jpg",
+    "https://cdn.ethglobal.com/projects/8ubn9/screenshots/90b0w/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Blind Report: anonymous tips for journalists, powered by ENS, World ID and Arkiv.",
+  "auto_summary": "Blind Report lets sources send encrypted tips to newsrooms without accounts, identity, or a wallet. Sources find a newsroom's key via ENS, encrypt locally, prove personhood with World ID for one monthly submission, and store ciphertext on Arkiv; ENS subnames gate journalist access.",
+  "showcase_url": "https://ethglobal.com/showcase/blind-report-8ubn9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

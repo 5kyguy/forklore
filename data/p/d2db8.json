@@ -1,0 +1,28 @@
+{
+  "id": "d2db8",
+  "slug": "taskroute-402",
+  "title": "TaskRoute 402",
+  "tagline": "One place for people and AI agents to buy finished work from x402 suppliers on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d2db8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/SEHSWu5Q02Tcax9Vp150225WYJRsDTJs1saxfYU195WSI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d2db8/screenshots/9zsbm/default.jpg",
+    "https://cdn.ethglobal.com/projects/d2db8/screenshots/cau7p/default.jpg",
+    "https://cdn.ethglobal.com/projects/d2db8/screenshots/n4f6h/default.jpg",
+    "https://cdn.ethglobal.com/projects/d2db8/screenshots/ywic1/default.jpg",
+    "https://cdn.ethglobal.com/projects/d2db8/screenshots/ga5wk/default.jpg",
+    "https://cdn.ethglobal.com/projects/d2db8/screenshots/oipq7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "One place for people and AI agents to buy finished work from x402 suppliers on Hedera.",
+  "auto_summary": "TaskRoute 402 lets people and AI agents buy finished work from x402 suppliers on Hedera. It quotes one price when a complete route through approved suppliers is verified; the buyer pays once, and a separate worker pays the supplier, checks the output, and returns the result with transaction links.",
+  "showcase_url": "https://ethglobal.com/showcase/taskroute-402-d2db8",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

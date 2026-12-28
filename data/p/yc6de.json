@@ -1,0 +1,25 @@
+{
+  "id": "yc6de",
+  "slug": "ghost-race",
+  "title": "ghost-race",
+  "tagline": "Race a ghost trader and verify its sealed ETH predictions on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/yc6de/banner/default.jpg",
+  "video_url": "https://stream.mux.com/g8BsFdvxd7geKX3kDwE7MQSbaYjGwKioJMW003h3IQSY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/yc6de/screenshots/nbp4s/default.jpg",
+    "https://cdn.ethglobal.com/projects/yc6de/screenshots/drads/default.jpg",
+    "https://cdn.ethglobal.com/projects/yc6de/screenshots/yp1vt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Race a ghost trader and verify its sealed ETH predictions on Hedera.",
+  "auto_summary": "Ghost Race is a five-minute ETH prediction game where players choose UP or DOWN against a trading agent whose move is sealed on Hedera before entries open. After settlement, the agent reveals its move, and anyone can verify SHA-256 commitment, Uniswap-based result, and ledger via Hedera Mirror Node.",
+  "showcase_url": "https://ethglobal.com/showcase/ghost-race-yc6de",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ias7p",
+  "slug": "usend",
+  "title": "USend",
+  "tagline": "A USDT wallet you dial. The phone number is the account. No app and no internet.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ias7p/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ias7p/screenshots/zw9tf/default.jpg",
+    "https://cdn.ethglobal.com/projects/ias7p/screenshots/ej4qh/default.jpg",
+    "https://cdn.ethglobal.com/projects/ias7p/screenshots/ockx8/default.jpg",
+    "https://cdn.ethglobal.com/projects/ias7p/screenshots/xiqdj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A USDT wallet you dial. The phone number is the account. No app and no internet.",
+  "auto_summary": "USend turns a phone number into a USDT wallet, usable from a feature phone with no app or internet. Dialing a USSD shortcode sets a 4-digit PIN, then lets users send, receive, and check balances; a custodied key and relayer handle gas and settlement in prize USDT on Whitechain Sepolia.",
+  "showcase_url": "https://ethglobal.com/showcase/usend-ias7p",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "cwu6p",
+  "slug": "dripmoney-zk-credit",
+  "title": "DripMoney: ZK credit",
+  "tagline": "Private cash advance for small shops, repaid from sales. ZK passes, World ID, Uniswap v4 hook.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cwu6p/banner/default.jpg",
+  "video_url": "https://stream.mux.com/t4WAdIzhPbZ02Scp021b4QVaxFrNa28Y22RiHT57csWPI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cwu6p/screenshots/8x42v/default.jpg",
+    "https://cdn.ethglobal.com/projects/cwu6p/screenshots/tuy9v/default.jpg",
+    "https://cdn.ethglobal.com/projects/cwu6p/screenshots/sk4ik/default.jpg",
+    "https://cdn.ethglobal.com/projects/cwu6p/screenshots/trpn6/default.jpg",
+    "https://cdn.ethglobal.com/projects/cwu6p/screenshots/mand3/default.jpg",
+    "https://cdn.ethglobal.com/projects/cwu6p/screenshots/hw5tn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private cash advance for small shops, repaid from sales. ZK passes, World ID, Uniswap v4 hook.",
+  "auto_summary": "DripMoney provides private cash advances to small shops in dollar-short economies, repaid automatically from a share of stablecoin sales. Merchants prove business activity with zkTLS and World ID, delegate limited draws to an agent, and build a private repayment record via Noir ZK passes.",
+  "showcase_url": "https://ethglobal.com/showcase/dripmoney-zk-credit-cwu6p",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

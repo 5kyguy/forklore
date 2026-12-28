@@ -1,0 +1,28 @@
+{
+  "id": "tjwio",
+  "slug": "dusk",
+  "title": "Dusk",
+  "tagline": "Unused 0G AI credits burn at midnight UTC. Dusk sells them as verifiable inference to anyone.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tjwio/banner/default.jpg",
+  "video_url": "https://stream.mux.com/A01cYNWjKWCkW9bT003T5S4tx59Cv72uLMYhPQcXYPELY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tjwio/screenshots/qx3to/default.jpg",
+    "https://cdn.ethglobal.com/projects/tjwio/screenshots/sgo3p/default.jpg",
+    "https://cdn.ethglobal.com/projects/tjwio/screenshots/yk0bi/default.jpg",
+    "https://cdn.ethglobal.com/projects/tjwio/screenshots/kqkrp/default.jpg",
+    "https://cdn.ethglobal.com/projects/tjwio/screenshots/jrhma/default.jpg",
+    "https://cdn.ethglobal.com/projects/tjwio/screenshots/9tvr7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Unused 0G AI credits burn at midnight UTC. Dusk sells them as verifiable inference to anyone.",
+  "auto_summary": "Dusk turns unused 0G AI credits, which reset daily at midnight UTC, into a spot market for verifiable inference. Holders list models and prices; buyers pay into escrow, released only when a worker commits an output hash matching the Swarm blob. MCP and OpenAI-compatible tools let agents trade.",
+  "showcase_url": "https://ethglobal.com/showcase/dusk-tjwio",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

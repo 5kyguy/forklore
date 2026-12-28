@@ -1,0 +1,34 @@
+{
+  "id": "vhsiv",
+  "slug": "insurable",
+  "title": "Insurable",
+  "tagline": "Agents and people say what they fear losing. Insurable answers with a price, or with a reason.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vhsiv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/smQLFfyEZgCIlD6J2sVUeh500E902pUsd4UrXM3NPXJ2M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vhsiv/screenshots/t2jgj/default.jpg",
+    "https://cdn.ethglobal.com/projects/vhsiv/screenshots/6zw52/default.jpg",
+    "https://cdn.ethglobal.com/projects/vhsiv/screenshots/38zea/default.jpg",
+    "https://cdn.ethglobal.com/projects/vhsiv/screenshots/74zs2/default.jpg",
+    "https://cdn.ethglobal.com/projects/vhsiv/screenshots/11bue/default.jpg",
+    "https://cdn.ethglobal.com/projects/vhsiv/screenshots/d1nbw/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Agents and people say what they fear losing. Insurable answers with a price, or with a reason.",
+  "auto_summary": "Insurable is an AI underwriter that turns any risk in plain words into a priced policy or a named refusal. Claude maps the request to a recipe; code runs seven checks, backtests the trigger and clamps the premium. Policies are Hedera NFT clones with payouts locked in and quotes logged on HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/insurable-vhsiv",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

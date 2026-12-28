@@ -1,0 +1,27 @@
+{
+  "id": "c8kec",
+  "slug": "latch",
+  "title": "Latch",
+  "tagline": "Lock a flight fare or exchange rate for a small fee; an AI agent pays USDC if the price moves.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/c8kec/banner/default.jpg",
+  "video_url": "https://stream.mux.com/OY4YfkAj8iq6u801jhTlEYnJuVnX19tmoqQHUCWZvc14.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/c8kec/screenshots/xkbpd/default.jpg",
+    "https://cdn.ethglobal.com/projects/c8kec/screenshots/xofet/default.jpg",
+    "https://cdn.ethglobal.com/projects/c8kec/screenshots/sdce0/default.jpg",
+    "https://cdn.ethglobal.com/projects/c8kec/screenshots/r35v0/default.jpg",
+    "https://cdn.ethglobal.com/projects/c8kec/screenshots/cwqp2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Lock a flight fare or exchange rate for a small fee; an AI agent pays USDC if the price moves.",
+  "auto_summary": "Latch sells price locks for flight fares and exchange rates: users pay a small premium, and an autonomous agent pays the difference in USDC if the price moves against them at expiry. Pricing and settlement are deterministic, payouts are reserved in a vault, and decisions are logged to Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/latch-c8kec",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

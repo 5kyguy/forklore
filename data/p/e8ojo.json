@@ -1,0 +1,26 @@
+{
+  "id": "e8ojo",
+  "slug": "verbaatim",
+  "title": "Verbaatim",
+  "tagline": "Guilty until proven verbatim: Ethereum refuses any transaction that isn’t the sentence you signed.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/e8ojo/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8WcFFvEl5Go2y9s02VHDtZkU5v00aAeC5100wUwPjEw6RI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/e8ojo/screenshots/dgekh/default.jpg",
+    "https://cdn.ethglobal.com/projects/e8ojo/screenshots/u3k2p/default.jpg",
+    "https://cdn.ethglobal.com/projects/e8ojo/screenshots/mk866/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/e8ojo/p-e8ojo-overview-c1122f21e773886f",
+  "finalist": false,
+  "description": "Guilty until proven verbatim: Ethereum refuses any transaction that isn’t the sentence you signed.",
+  "auto_summary": "Verbatim makes the chain check what signers read: owners sign a canonical sentence and its guarantees, not calldata. Validation re-renders that sentence from real calldata and rejects mismatches; execution enforces the guarantees, so tampered frontends cannot submit different transactions.",
+  "showcase_url": "https://ethglobal.com/showcase/verbaatim-e8ojo",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

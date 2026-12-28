@@ -1,0 +1,28 @@
+{
+  "id": "tj879",
+  "slug": "botbuffet",
+  "title": "BotBuffet",
+  "tagline": "Charge AI agents per new item from any JSON API, paid in USDC on Hedera via x402.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tj879/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zbf76p4uRV7hkhXg02ZtH6HPX2UcWLx2KVjn3pYUyAak.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tj879/screenshots/nk1rc/default.jpg",
+    "https://cdn.ethglobal.com/projects/tj879/screenshots/gm625/default.jpg",
+    "https://cdn.ethglobal.com/projects/tj879/screenshots/g1016/default.jpg",
+    "https://cdn.ethglobal.com/projects/tj879/screenshots/ivtou/default.jpg",
+    "https://cdn.ethglobal.com/projects/tj879/screenshots/udxf4/default.jpg",
+    "https://cdn.ethglobal.com/projects/tj879/screenshots/ogq58/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Charge AI agents per new item from any JSON API, paid in USDC on Hedera via x402.",
+  "auto_summary": "BotBuffet lets owners monetize any public JSON API for AI agents without API keys or monthly plans. Owners paste a URL; BotBuffet discovers items and serves a paid endpoint via x402, charging USDC on Hedera only for new items. Agents peek free, then pay per new item using a cursor.",
+  "showcase_url": "https://ethglobal.com/showcase/botbuffet-tj879",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

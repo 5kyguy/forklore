@@ -1,0 +1,33 @@
+{
+  "id": "8h05n",
+  "slug": "epu-chain-agent",
+  "title": "EPU Chain Agent",
+  "tagline": "Your Agent. Your Rules. Trade and LP on Uniswap by chat with your AI subs or a local model.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8h05n/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6gtI5pViJe01IW0162TyyMjVhYQoS2LwP1I62bDrSvl1Q.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8h05n/screenshots/jvs3r/default.jpg",
+    "https://cdn.ethglobal.com/projects/8h05n/screenshots/5wsiw/default.jpg",
+    "https://cdn.ethglobal.com/projects/8h05n/screenshots/adh30/default.jpg",
+    "https://cdn.ethglobal.com/projects/8h05n/screenshots/2p3s3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "PU Chain Agent Agentic Markets Uniswap Foundation",
+      "placement": "3rd place",
+      "title": "Build with Uniswap Dates Dec 3–10, 2026 Format Online Category Trading & Markets Website youtu.be Source hooftly/epu-chain-agent Share More projects Partner with ETHGlobal At a glance EPU Chain Agent lets users trade and provide liquidity on Uniswap by chat using existing Claude or Codex subscriptions, avoiding high API costs. It runs the official harnesses to respect terms, while an MCP server and secret stores restrict tools so agents cannot access keys and act within policy. Live website Built from scratch MIT open source Project stack Protocols & networks Uniswap Arbitrum Ethereum Codebase DNA TypeScript 94% Rust 4% CSS 2% Contracts & Web3 Alchemy Foundry Viem Frameworks & UI React.js Tauri Zod Data & cloud SQLite Testing & tooling GitHub Actions AI tools used Claude Code Description Your Agent. Your Rules. Trade and LP on Uniswap by chat with your AI subs or a local model. Project overview EPU Chain Agent is a simple way to interact onchain and with Uniswap using AI Agents using your EXISTING SUBSCRIPTIONS to Codex or Claude Code without breaking the Labs Terms of Services. The app uses secret stores and an MCP server to only use tools that we allow. Agents can never access keys and must act within set policy. How it’s made Using Claude/codex subs in apps is usually not allowed and can get your account suspended because they do not allow sub use on third party apps. We adhere to the ToS by using the official Claude and Codex harnesses in the background. This allows users to use their existing subs and avoid high API pricing. Related projects Browse all showcase projects TRECC Plug Claude or any agent into TRECC: swap on Uniswap, do DeFi with credit, inside safe guardrails Agentic Markets Aetheros MCP server connecting Claude to Hedera DeFi with 36 tools for analytics and transactions. ETHOnline 2025 Little John MCP Review onchain actions with interactive cards in your Claude Desktop or Codex conversation. Agentic Markets Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Your Agent. Your Rules. Trade and LP on Uniswap by chat with your AI subs or a local model.",
+  "auto_summary": "EPU Chain Agent lets users trade and provide liquidity on Uniswap by chat using existing Claude or Codex subscriptions, avoiding high API costs. It runs the official harnesses to respect terms, while an MCP server and secret stores restrict tools so agents cannot access keys and act within policy.",
+  "showcase_url": "https://ethglobal.com/showcase/epu-chain-agent-8h05n",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

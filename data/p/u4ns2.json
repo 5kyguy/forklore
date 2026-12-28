@@ -1,0 +1,28 @@
+{
+  "id": "u4ns2",
+  "slug": "sayless",
+  "title": "sayLess",
+  "tagline": "The wallet your AI agent can spend from: hard budget, World ID owner, public receipts.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u4ns2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/uhv0202daLNv4Tvf400Y29hw00z5hSm1vTFLtiOtjGNPa4w.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u4ns2/screenshots/mqjna/default.jpg",
+    "https://cdn.ethglobal.com/projects/u4ns2/screenshots/czwv5/default.jpg",
+    "https://cdn.ethglobal.com/projects/u4ns2/screenshots/ss3i2/default.jpg",
+    "https://cdn.ethglobal.com/projects/u4ns2/screenshots/ax49b/default.jpg",
+    "https://cdn.ethglobal.com/projects/u4ns2/screenshots/7synu/default.jpg",
+    "https://cdn.ethglobal.com/projects/u4ns2/screenshots/poftk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The wallet your AI agent can spend from: hard budget, World ID owner, public receipts.",
+  "auto_summary": "AI agents need to buy data, tools, and compute, but handing over keys risks unbounded loss. sayLess is a wallet where a World ID-verified owner approves each single-use agent plan, spending is capped by a hard per-task budget, and receipts are public on Arkiv with rules stored on ENS.",
+  "showcase_url": "https://ethglobal.com/showcase/sayless-u4ns2",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "9ht2n",
+  "slug": "voxpay",
+  "title": "VOXPAY",
+  "tagline": "Pay developers instantly in crypto for verified GitHub work  and contributions  using agent ",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9ht2n/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wcuIcJUrAWCbqeJ9e02009q7pX15RjidHvw5F6X1aoWZk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9ht2n/screenshots/ydsuk/default.jpg",
+    "https://cdn.ethglobal.com/projects/9ht2n/screenshots/g38fo/default.jpg",
+    "https://cdn.ethglobal.com/projects/9ht2n/screenshots/us4db/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pay developers instantly in crypto for verified GitHub work and contributions using agent",
+  "auto_summary": "VOXPAY is a contributor market board where organisers list GitHub bounties and workers claim them by matching skill tags. A signed receipt proves merged work, ENSv2 binds the payee, and a governed Sepolia account pays only allowlisted addresses while the payout agent holds no treasury keys.",
+  "showcase_url": "https://ethglobal.com/showcase/voxpay-9ht2n",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

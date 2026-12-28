@@ -1,0 +1,28 @@
+{
+  "id": "9t9jq",
+  "slug": "zowall",
+  "title": "Zowall",
+  "tagline": "Agents never get scammed - Institutional paywall for x402, using HCS and World ID on Whitechain",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9t9jq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/swIJRzGUVhHE7A4dkxdCRb1Hr9ILZ9AM00TBW22Vr7Ww.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9t9jq/screenshots/fvgxp/default.jpg",
+    "https://cdn.ethglobal.com/projects/9t9jq/screenshots/a1mgw/default.jpg",
+    "https://cdn.ethglobal.com/projects/9t9jq/screenshots/ckesh/default.jpg",
+    "https://cdn.ethglobal.com/projects/9t9jq/screenshots/yg3tw/default.jpg",
+    "https://cdn.ethglobal.com/projects/9t9jq/screenshots/v4px1/default.jpg",
+    "https://cdn.ethglobal.com/projects/9t9jq/screenshots/8se2i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agents never get scammed - Institutional paywall for x402, using HCS and World ID on Whitechain",
+  "auto_summary": "Zowall is a paywall and settlement layer for x402 endpoints and AI agents, verifying vendors' 402 responses before buyers pay. USDT payments require a human-raised order, three World ID roles, eleven checks, and a 2-of-3 attestor quorum on Whitechain; refusals are journaled on Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/zowall-9t9jq",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

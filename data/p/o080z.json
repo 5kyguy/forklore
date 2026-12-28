@@ -1,0 +1,26 @@
+{
+  "id": "o080z",
+  "slug": "framilier",
+  "title": "framilier",
+  "tagline": "Framilier gives wallets a fair turn when an alternative mempool verifies EIP-8141 transactions.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/o080z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/M5OYF2ENwWK02m7Wbh01nwKVz003drGmuCCoUNCSEfOWKw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/o080z/screenshots/en4v5/default.jpg",
+    "https://cdn.ethglobal.com/projects/o080z/screenshots/1r1n4/default.jpg",
+    "https://cdn.ethglobal.com/projects/o080z/screenshots/dtowx/default.jpg",
+    "https://cdn.ethglobal.com/projects/o080z/screenshots/inwbe/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Framilier gives wallets a fair turn when an alternative mempool verifies EIP-8141 transactions.",
+  "auto_summary": "Framilier tackles unfair admission in alternative mempools, where one wallet's burst of expensive EIP-8141 transactions can delay others. A TypeScript sender-rotation scheduler in an ethrex sidecar cuts the second wallet's 95th-percentile admission time from 678 ms to 238 ms in benchmarks.",
+  "showcase_url": "https://ethglobal.com/showcase/framilier-o080z",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

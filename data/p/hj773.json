@@ -1,0 +1,26 @@
+{
+  "id": "hj773",
+  "slug": "semantic-quorum",
+  "title": "semantic quorum",
+  "tagline": "A semantic consensus layer with onchain discovery and verifiable repuatation for Agent marketplaces",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hj773/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EK702MPv9khWvHub8mgyDfL9fKTjndSbSNRvI6KwzIZI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hj773/screenshots/kstob/default.jpg",
+    "https://cdn.ethglobal.com/projects/hj773/screenshots/oxcsh/default.jpg",
+    "https://cdn.ethglobal.com/projects/hj773/screenshots/tnpf6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/hj773/p-hj773-side-cdccc78324d66198",
+  "finalist": false,
+  "description": "A semantic consensus layer with onchain discovery and verifiable repuatation for Agent marketplaces",
+  "auto_summary": "Semantic Quorum lets agent marketplaces verify work. Independent models score each attempt against a shared rubric and sign results; Chainlink CRE applies quorum rules, releasing USDC escrow on Arc for accepted work, while ENSv2 profiles and settlement receipts support discovery and reputation.",
+  "showcase_url": "https://ethglobal.com/showcase/semantic-quorum-hj773",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

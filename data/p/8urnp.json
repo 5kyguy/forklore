@@ -1,0 +1,28 @@
+{
+  "id": "8urnp",
+  "slug": "verdict",
+  "title": "Verdict",
+  "tagline": "Tests a trading rule against 1,000 random twins. Only rules that beat luck may trade.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8urnp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/4zYIKxAnirFltLEJ8XYIRnzd00CNqtZV5XVSQtFzQFDQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8urnp/screenshots/4nhze/default.jpg",
+    "https://cdn.ethglobal.com/projects/8urnp/screenshots/tc2mm/default.jpg",
+    "https://cdn.ethglobal.com/projects/8urnp/screenshots/scxg5/default.jpg",
+    "https://cdn.ethglobal.com/projects/8urnp/screenshots/jxpdv/default.jpg",
+    "https://cdn.ethglobal.com/projects/8urnp/screenshots/hufid/default.jpg",
+    "https://cdn.ethglobal.com/projects/8urnp/screenshots/djitn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Tests a trading rule against 1,000 random twins. Only rules that beat luck may trade.",
+  "auto_summary": "Verdict tests whether a trading rule beats luck by ranking its backtest against 1,000 random twins with matching trade counts and holding lengths. Rules passing 95% get an on-chain verdict: an HCS timestamp, an ENS name, and a Uniswap v4 hook that only allows swaps for PASS rules.",
+  "showcase_url": "https://ethglobal.com/showcase/verdict-8urnp",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

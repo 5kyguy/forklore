@@ -1,0 +1,28 @@
+{
+  "id": "k41wx",
+  "slug": "supabrain",
+  "title": "SupaBrain",
+  "tagline": "Stops prompt injection between AI agents: each AI gets ENS rules, every handoff is signed on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/k41wx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/LH4JEvvBrR2ROvr8VS8BLG9syK8CSbbANyvgkxs2zU8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/k41wx/screenshots/hz32g/default.jpg",
+    "https://cdn.ethglobal.com/projects/k41wx/screenshots/vuik1/default.jpg",
+    "https://cdn.ethglobal.com/projects/k41wx/screenshots/6tsy7/default.jpg",
+    "https://cdn.ethglobal.com/projects/k41wx/screenshots/t9xa4/default.jpg",
+    "https://cdn.ethglobal.com/projects/k41wx/screenshots/qj2qo/default.jpg",
+    "https://cdn.ethglobal.com/projects/k41wx/screenshots/b0o6x/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Stops prompt injection between AI agents: each AI gets ENS rules, every handoff is signed on Arkiv.",
+  "auto_summary": "SupaBrain secures shared memory between AI agents by giving each AI ENS-based rules and signing every handoff on Arkiv. It blocks prompt-injection content, enforces write scopes, and records revocations so teams can trace which AI did what. ENS rules are read live and commits are signed on Arkiv.",
+  "showcase_url": "https://ethglobal.com/showcase/supabrain-k41wx",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "h6kqr",
+  "slug": "safelyfy-gwei-limo",
+  "title": "safelyfy.gwei.limo",
+  "tagline": "Simple CROPS tool for upgrading your vault setup and inviting new memers with their devices to it.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/h6kqr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/CT02nC2y6blceLROoT5sm601mA8B01UWgkSd3gol5I02D9U.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/h6kqr/screenshots/m2u4n/default.jpg",
+    "https://cdn.ethglobal.com/projects/h6kqr/screenshots/n7z44/default.jpg",
+    "https://cdn.ethglobal.com/projects/h6kqr/screenshots/bkf7p/default.jpg",
+    "https://cdn.ethglobal.com/projects/h6kqr/screenshots/n88vb/default.jpg",
+    "https://cdn.ethglobal.com/projects/h6kqr/screenshots/017gt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Simple CROPS tool for upgrading your vault setup and inviting new memers with their devices to it.",
+  "auto_summary": "Onboarding family members or devices to a Safe wallet is tedious and not new-user friendly. This local-first tool wraps Safe creation with connectors for adding signers, using anon-rpc for endpoint privacy and a Merkle trie plus URL hash to support ~57 signers, with no servers or intermediaries.",
+  "showcase_url": "https://ethglobal.com/showcase/safelyfy-gwei-limo-h6kqr",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

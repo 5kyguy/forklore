@@ -1,0 +1,28 @@
+{
+  "id": "re2ps",
+  "slug": "pitch402",
+  "title": "PITCH402",
+  "tagline": "AI agents pay Spotify curators in USDC over x402 for a review. Escrowed onchain; silence refunds.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/re2ps/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Oh402lDrXbh2YZGRvWHCdT2otMNPX1nxmWH9TFUWzD54.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/re2ps/screenshots/9g85w/default.jpg",
+    "https://cdn.ethglobal.com/projects/re2ps/screenshots/spjcy/default.jpg",
+    "https://cdn.ethglobal.com/projects/re2ps/screenshots/xub28/default.jpg",
+    "https://cdn.ethglobal.com/projects/re2ps/screenshots/jb1xs/default.jpg",
+    "https://cdn.ethglobal.com/projects/re2ps/screenshots/vjeto/default.jpg",
+    "https://cdn.ethglobal.com/projects/re2ps/screenshots/6n1xu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents pay Spotify curators in USDC over x402 for a review. Escrowed onchain; silence refunds.",
+  "auto_summary": "Pitch402 lets artists or AI agents pay Spotify curators in USDC over x402 for honest track feedback, escrowed on Base. Curators keep 90% whether they accept or decline, and silence past 72 hours triggers a permissionless refund. Feedback hashes are recorded onchain with the payout.",
+  "showcase_url": "https://ethglobal.com/showcase/pitch402-re2ps",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

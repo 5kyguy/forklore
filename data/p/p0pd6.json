@@ -1,0 +1,27 @@
+{
+  "id": "p0pd6",
+  "slug": "lowki",
+  "title": "lowki",
+  "tagline": "🌾 CROPS embedded wallets on Kohaku: a drop-in for Privy where users own their keys and privacy.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p0pd6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/qK3Tq91BLfQapV8ExKcu9l01eJmo5hOGy0000QfoOdIZKQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p0pd6/screenshots/k5qnu/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0pd6/screenshots/kme0u/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0pd6/screenshots/88t8g/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0pd6/screenshots/6k39p/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0pd6/screenshots/3jop5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "🌾 CROPS embedded wallets on Kohaku: a drop-in for Privy where users own their keys and privacy.",
+  "auto_summary": "Lowki is a CROPS wallet SDK on Kohaku that replaces Privy-style embedded wallets without a company holding user keys. It keeps keys in a passkey-locked Rust worker, gives each app a separate address, and adds stealth-name payments, browser Privacy Pools proofs, and private Anon-RPC.",
+  "showcase_url": "https://ethglobal.com/showcase/lowki-p0pd6",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

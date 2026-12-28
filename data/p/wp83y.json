@@ -1,0 +1,25 @@
+{
+  "id": "wp83y",
+  "slug": "nainokot-wallet",
+  "title": "Nainokot Wallet",
+  "tagline": "EIP-8141 privacy pool paymaster: a ZK proof pays your gas, so any account can transact privately",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wp83y/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wp83y/screenshots/879mb/default.jpg",
+    "https://cdn.ethglobal.com/projects/wp83y/screenshots/grk9w/default.jpg",
+    "https://cdn.ethglobal.com/projects/wp83y/screenshots/wwa2b/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/wp83y/p-wp83y-web-9111a49b38583c0c",
+  "finalist": false,
+  "description": "EIP-8141 privacy pool paymaster: a ZK proof pays your gas, so any account can transact privately",
+  "auto_summary": "Nainokot Wallet is a Chrome extension that keeps funds as private notes in a shielded pool and gives each site a fresh zero-ETH account. Transactions use EIP-8141 frames: an on-device ZK proof lets the pool pay gas, nullifiers prevent double spends and replay, and dapps can request atomic batches.",
+  "showcase_url": "https://ethglobal.com/showcase/nainokot-wallet-wp83y",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

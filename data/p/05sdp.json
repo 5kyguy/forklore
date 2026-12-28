@@ -1,0 +1,27 @@
+{
+  "id": "05sdp",
+  "slug": "agent-payguard",
+  "title": "Agent Payguard",
+  "tagline": "Policy gate for AI agents on Hedera: every spend checked against owner policy, audited on HCS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/05sdp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/r5mJcgn2pSu02ItAUBVPIVjfyhdn9CpAtNP6TlIJRRZ4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/05sdp/screenshots/svuhh/default.jpg",
+    "https://cdn.ethglobal.com/projects/05sdp/screenshots/y4kxh/default.jpg",
+    "https://cdn.ethglobal.com/projects/05sdp/screenshots/s1wks/default.jpg",
+    "https://cdn.ethglobal.com/projects/05sdp/screenshots/sbawk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/05sdp/p-05sdp-web-4d8ec1cb60b0f953",
+  "finalist": false,
+  "description": "Policy gate for AI agents on Hedera: every spend checked against owner policy, audited on HCS.",
+  "auto_summary": "Agent Payguard is a policy gate for AI agents spending on Hedera: each spend is proposed as an intent and checked against owner-set caps, allowlists, approval thresholds, and a kill switch. It approves, escalates to human review, or rejects, logging decisions to Hedera Consensus Service for audit.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-payguard-05sdp",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

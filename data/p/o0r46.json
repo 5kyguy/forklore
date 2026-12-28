@@ -1,0 +1,28 @@
+{
+  "id": "o0r46",
+  "slug": "popcorn",
+  "title": "Popcorn",
+  "tagline": "OpenZeppelin for frame transactions: reviewed building blocks, an SDK, an MCP and agent skills.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/o0r46/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Eorf1To6gU4W02lK77Bou02ph4GBIf9xOTUwPlTI6g4n8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/o0r46/screenshots/u6m9c/default.jpg",
+    "https://cdn.ethglobal.com/projects/o0r46/screenshots/2y0x2/default.jpg",
+    "https://cdn.ethglobal.com/projects/o0r46/screenshots/mmkcw/default.jpg",
+    "https://cdn.ethglobal.com/projects/o0r46/screenshots/vho43/default.jpg",
+    "https://cdn.ethglobal.com/projects/o0r46/screenshots/eqyr1/default.jpg",
+    "https://cdn.ethglobal.com/projects/o0r46/screenshots/3k4cd/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "OpenZeppelin for frame transactions: reviewed building blocks, an SDK, an MCP and agent skills.",
+  "auto_summary": "Popcorn is developer tooling for EIP-8141 frame transactions, where contracts validate and pay for transactions in code. It offers reviewed Solidity blocks, an SDK, an MCP server and agent skills to build frame-based apps safely. A simulator explains why transactions pass or fail.",
+  "showcase_url": "https://ethglobal.com/showcase/popcorn-o0r46",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

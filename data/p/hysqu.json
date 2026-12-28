@@ -1,0 +1,28 @@
+{
+  "id": "hysqu",
+  "slug": "q-epoch",
+  "title": "Q-EPOCH",
+  "tagline": "Open protocol that measures, migrates and enforces post-quantum readiness for AI agents.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hysqu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/vIOpHA4xtc00KjbBmBs4Q6PbQI65LusaLt8fbMHrl5Hw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hysqu/screenshots/4q3re/default.jpg",
+    "https://cdn.ethglobal.com/projects/hysqu/screenshots/m7zbi/default.jpg",
+    "https://cdn.ethglobal.com/projects/hysqu/screenshots/usrcr/default.jpg",
+    "https://cdn.ethglobal.com/projects/hysqu/screenshots/bn138/default.jpg",
+    "https://cdn.ethglobal.com/projects/hysqu/screenshots/uyeys/default.jpg",
+    "https://cdn.ethglobal.com/projects/hysqu/screenshots/brqkj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Open protocol that measures, migrates and enforces post-quantum readiness for AI agents.",
+  "auto_summary": "AI agents pay each other autonomously with classical keys that have no upgrade path, leaving them exposed to quantum attacks. Q-EPOCH scores ENS names and addresses for post-quantum readiness, rotates keys via signed epoch statements on Hedera, and gates payments to Q-READY agents on Sepolia.",
+  "showcase_url": "https://ethglobal.com/showcase/q-epoch-hysqu",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

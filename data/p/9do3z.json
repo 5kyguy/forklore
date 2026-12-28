@@ -1,0 +1,25 @@
+{
+  "id": "9do3z",
+  "slug": "kyx402",
+  "title": "kyx402",
+  "tagline": "A concept for compliance screening of x402 payments, with a working demo on Hedera testnet.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9do3z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/9V007v8jm5jCSA2IZNyeyGt3TU007lNQbnpMpkcSCHF100.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9do3z/screenshots/p7b3d/default.jpg",
+    "https://cdn.ethglobal.com/projects/9do3z/screenshots/hsojf/default.jpg",
+    "https://cdn.ethglobal.com/projects/9do3z/screenshots/ou2w4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A concept for compliance screening of x402 payments, with a working demo on Hedera testnet.",
+  "auto_summary": "kyx402 adds compliance screening to x402 payments, which today only verify payment validity. A self-hosted Hedera facilitator screens seller and buyer via Mirror Node, deny/allow lists, OFAC SDN, account heuristics, and a model layer, returning pass, review, or block before settlement.",
+  "showcase_url": "https://ethglobal.com/showcase/kyx402-9do3z",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

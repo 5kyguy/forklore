@@ -1,0 +1,26 @@
+{
+  "id": "qrtq7",
+  "slug": "palm-fi",
+  "title": "palm.fi",
+  "tagline": "Hack-proof vaults on Arc, compromised private key is no longer an empty treasury.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qrtq7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/16Xe345z4yQFV3kWeBvgwbymTf016hlD5Lw02o6H01Eb9E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qrtq7/screenshots/19q50/default.jpg",
+    "https://cdn.ethglobal.com/projects/qrtq7/screenshots/0yyv2/default.jpg",
+    "https://cdn.ethglobal.com/projects/qrtq7/screenshots/93hjk/default.jpg",
+    "https://cdn.ethglobal.com/projects/qrtq7/screenshots/6h0nc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hack-proof vaults on Arc, compromised private key is no longer an empty treasury.",
+  "auto_summary": "palm.fi protects USDC treasuries on Arc even if a signing key is compromised. Payments within a small rolling budget go out instantly; larger requests wait for Chainlink CRE anomaly scoring and majority wallet veto or fast-track votes, while an Orbital pool handles inter-org payments.",
+  "showcase_url": "https://ethglobal.com/showcase/palm-fi-qrtq7",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "fk5aw",
+  "slug": "payeelock",
+  "title": "PayeeLock",
+  "tagline": "PayeeLock lets AI pay invoices using only the wallet and amount finance approved.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fk5aw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/4ce1Mzhae8SDkVVGf1KkFIRg5QbXGt4Vx1IQjHgLakQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fk5aw/screenshots/nn93z/default.jpg",
+    "https://cdn.ethglobal.com/projects/fk5aw/screenshots/bjpgh/default.jpg",
+    "https://cdn.ethglobal.com/projects/fk5aw/screenshots/su8i1/default.jpg",
+    "https://cdn.ethglobal.com/projects/fk5aw/screenshots/4w1y4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "PayeeLock lets AI pay invoices using only the wallet and amount finance approved.",
+  "auto_summary": "PayeeLock lets finance authorize contractor installments on-chain, then lets an AI agent settle invoices only when the requested wallet, token, amount, and due time match. The agent extracts invoice details, flags mismatches, and the payout contract rejects wrong or duplicate payments.",
+  "showcase_url": "https://ethglobal.com/showcase/payeelock-fk5aw",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

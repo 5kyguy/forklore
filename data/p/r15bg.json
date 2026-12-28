@@ -1,0 +1,27 @@
+{
+  "id": "r15bg",
+  "slug": "cite-and-pay",
+  "title": "Cite & Pay",
+  "tagline": "An answer agent that pays the sources it actually used, in one Hedera transfer.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/r15bg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/xV01wLfVPVl248b5xvfK4nB02LzV8UYXCGg4OEIkGuiFg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/r15bg/screenshots/rc1nw/default.jpg",
+    "https://cdn.ethglobal.com/projects/r15bg/screenshots/fzo9k/default.jpg",
+    "https://cdn.ethglobal.com/projects/r15bg/screenshots/bmht9/default.jpg",
+    "https://cdn.ethglobal.com/projects/r15bg/screenshots/new02/default.jpg",
+    "https://cdn.ethglobal.com/projects/r15bg/screenshots/zqk44/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An answer agent that pays the sources it actually used, in one Hedera transfer.",
+  "auto_summary": "Cite & Pay is an answer agent that pays the sources it cites. Askers pay HBAR over x402; the agent reads sources, checks each sentence against them, then splits 60% of the fee by verified credit in one atomic Hedera transfer, with payouts and answers logged on HCS and source prices stored on ENS.",
+  "showcase_url": "https://ethglobal.com/showcase/cite-and-pay-r15bg",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

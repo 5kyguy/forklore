@@ -1,0 +1,25 @@
+{
+  "id": "7zmz6",
+  "slug": "confluence",
+  "title": "Confluence",
+  "tagline": "A Uniswap v4 hook whose pool depth comes from a maker's 1inch Aqua strategy, not locked liquidity.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7zmz6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Be4Xi01WUVHZwxqscY40200ZN4Ls02XBoIX00kTDJ7qg6sI8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7zmz6/screenshots/2er7b/default.jpg",
+    "https://cdn.ethglobal.com/projects/7zmz6/screenshots/x85q1/default.jpg",
+    "https://cdn.ethglobal.com/projects/7zmz6/screenshots/d5nut/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A Uniswap v4 hook whose pool depth comes from a maker's 1inch Aqua strategy, not locked liquidity.",
+  "auto_summary": "Confluence is a Uniswap v4 hook that deepens new token pools using a maker's 1inch Aqua strategy instead of locked liquidity. On each swap, the hook fills part of the trade through Aqua's SwapVM router while the pool curve fills the rest, with a 2% price-band check and fallback to pool-only fills.",
+  "showcase_url": "https://ethglobal.com/showcase/confluence-7zmz6",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

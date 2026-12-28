@@ -1,0 +1,26 @@
+{
+  "id": "qu00e",
+  "slug": "parlay-markets",
+  "title": "Parlay-markets",
+  "tagline": "On-chain parlays on 1inch Aqua: LMSR pricing, Chainlink CRE settlement, cross-chain buys via CCIP",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qu00e/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6bqn00vRIm2VAU8sNImD00nFqoWAidqq1018M2ds62RAAY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qu00e/screenshots/n710k/default.jpg",
+    "https://cdn.ethglobal.com/projects/qu00e/screenshots/8kg4i/default.jpg",
+    "https://cdn.ethglobal.com/projects/qu00e/screenshots/mk9gb/default.jpg",
+    "https://cdn.ethglobal.com/projects/qu00e/screenshots/utw78/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "On-chain parlays on 1inch Aqua: LMSR pricing, Chainlink CRE settlement, cross-chain buys via CCIP",
+  "auto_summary": "Parlay Markets lets users build 2–5 leg on-chain sports parlays on Ethereum Sepolia by staking USDC for an NFT ticket. LMSR prices each leg, 1inch Aqua supplies virtual payout liquidity, Chainlink CRE automates settlement, and CCIP enables cross-chain ticket purchases from Base Sepolia.",
+  "showcase_url": "https://ethglobal.com/showcase/parlay-markets-qu00e",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

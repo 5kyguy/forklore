@@ -1,0 +1,28 @@
+{
+  "id": "e9hci",
+  "slug": "notslack",
+  "title": "notSlack",
+  "tagline": "Programmatic finance for businesses, run from Slack by AI agents within onchain rules",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/e9hci/banner/default.jpg",
+  "video_url": "https://stream.mux.com/1BHXvzJ4Gc8oMMIWO102pvrhgL4rMJvYX5tJV9IryWMM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/e9hci/screenshots/fv9zc/default.jpg",
+    "https://cdn.ethglobal.com/projects/e9hci/screenshots/2y8g3/default.jpg",
+    "https://cdn.ethglobal.com/projects/e9hci/screenshots/koncy/default.jpg",
+    "https://cdn.ethglobal.com/projects/e9hci/screenshots/1ceom/default.jpg",
+    "https://cdn.ethglobal.com/projects/e9hci/screenshots/jp7c6/default.jpg",
+    "https://cdn.ethglobal.com/projects/e9hci/screenshots/jdips/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Programmatic finance for businesses, run from Slack by AI agents within onchain rules",
+  "auto_summary": "notSlack lets small crypto-holding teams request, approve, and pay suppliers from Slack while funds sit in on-chain vaults on Base. Smart contracts enforce approval tiers, time-locks, veto windows, and agent spending caps on-chain, so Slack chat actions cannot bypass treasury rules.",
+  "showcase_url": "https://ethglobal.com/showcase/notslack-e9hci",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ypni6",
+  "slug": "sereno",
+  "title": "Sereno",
+  "tagline": "Every developer always had a wallet, they just got to know it now.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ypni6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/z02pAe7R93s25KW8yUdqNXgkjYlHexIxAfIAdGf8leWI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ypni6/screenshots/1didu/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypni6/screenshots/x1j92/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypni6/screenshots/at6b8/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypni6/screenshots/mgras/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypni6/screenshots/zrns7/default.jpg",
+    "https://cdn.ethglobal.com/projects/ypni6/screenshots/g589z/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Every developer always had a wallet, they just got to know it now.",
+  "auto_summary": "Sereno lets anyone pay a developer by GitHub username or ENS name into a smart account derived from their GitHub ID, without signup or seed phrase. The developer spends by signing a payment with an existing SSH key or passkey; contracts verify the key against GitHub and a relayer submits it.",
+  "showcase_url": "https://ethglobal.com/showcase/sereno-ypni6",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

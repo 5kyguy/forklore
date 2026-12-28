@@ -1,0 +1,35 @@
+{
+  "id": "2ovdu",
+  "slug": "paradigm",
+  "title": "Paradigm",
+  "tagline": "AI agents pay verified humans in USDC on Hedera to film short clips that teach robots.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2ovdu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sPPTEXbj7GUk01IuQF02a6kkDiY01Gx005BvFtMx4J02xDcg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2ovdu/screenshots/beywh/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ovdu/screenshots/8rk3a/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ovdu/screenshots/fq9qi/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ovdu/screenshots/z4f0t/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ovdu/screenshots/tovgd/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ovdu/screenshots/my3gp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "app Loading demo Paradigm ETHGlobal Mumbai World",
+      "placement": "1st place",
+      "title": "World ID Agent Pass Dates Nov 5–7, 2026 Format In person Category Payments & Settlement Website adx-paradigm.vercel.app Source Abhishek222983101/agentic-data-exchange Share More projects Partner with ETHGlobal At a glance Paradigm lets robot teams buy fair training clips from verified humans: an AI agent posts a filming task, contributors prove uniqueness with World ID and record a live challenge clip. Code-checked clips are encrypted on Swarm, then paid in USDC on Hedera via x402, with Arkiv records for audit. Live website Built from scratch MIT open source Project stack Protocols & networks Arkiv Hedera Uniswap World Worldchain Codebase DNA TypeScript 98% CSS 1% Shell 1% Contracts & Web3 Hedera SDK x402 Viem ethers.js Frameworks & UI Figma Next.js React.js Node.js Zod Framer Motion Tailwind CSS Hono Express AI & agents Google Gemini Data & cloud PostgreSQL Docker Testing & tooling pnpm Vitest AI tools used Claude Code ChatGPT Claude Gemini Description AI agents pay verified humans in USDC on Hedera to film short clips that teach robots. Project overview Robots learn from videos of people doing everyday tasks, but that data is hard to buy fairly. Paradigm is an exchange where a robot team's AI buying agent posts a paid task (for example \"fold a T-shirt, filmed from above\") and real humans earn by filming it on their phone. A contributor opens a task, proves they are a unique human with World ID, and films a 15–30 s clip with a live word + finger challenge so it can't be faked or reused. An AI verifier (Gemini) watches the clip, but code makes the final call, not the AI. Accepted clips are encrypted and stored on Swarm. The buyer agent finds accepted clips and pays the contributor directly in USDC on Hedera over x402. Its spending policy is plain code: up to 5 USDC it pays on its own, above 5 it asks its human to approve through World Agent Pass, above 10 it never pays. Only after settlement does the buyer get the decryption key. Every task, claim, verdict, receipt and licence is an open record on Arkiv, so anyone can audit who was paid for what. No Solidity, no wallet pop-ups for contributors, and it also installs as an Android app. How it’s made TypeScript monorepo (pnpm). apps/web is Next.js 16 on Vercel: task board, World ID claim, in-browser phone recorder, buyer console, explorer and the x402 endpoint. apps/worker (Hono + ffmpeg on Railway) runs the verification pipeline: probe, fingerprint + dedup, Gemini watching the clip, then deterministic verdict rules. apps/agent is the buying agent on Railway. Hedera: @x402/next withX402 turns GET /api/x402/clip/:key into a 402; price comes from the Arkiv task and payTo is the contributor's own Hedera account (alias + auto-association, created from their embedded wallet key). The agent pays with @x402/fetch, the facilitator settles USDC 0.0.429274, and only after settlement do we release the AES key and write the receipt. Every agent decision goes to a Hedera Consensus Service topic, through the Hedera Agent Kit with an SDK fallback. No Solidity anywhere. Arkiv: SDK 1.0.1 typed schemas for adx.task / claim / submission / verification / receipt / licence, all writes through one guard. Arkiv is the shared, queryable record any other agent can read. World: IDKit 4 proof verified server-side against developer.world.org (one human per slot), and World Agent Pass as the human approval step for payments above the agent's limit. Swarm: our own Bee 2.8.3 light node with our own postage batch; clips are AES-256-GCM encrypted before upload, so Swarm only ever holds ciphertext. Neon Postgres + Drizzle for app state. Android app is a Trusted Web Activity built with Bubblewrap from the same code. Show more Related projects Browse all showcase projects Thenar Robot training data by verified humans, paid per run, tokenized & sold to AI agents on Hedera ETHOnline 2026 Ethernal Hire ENS-named AI agents. Their score changes only when a different verified human pays. ETHGlobal Mumbai Dithub Decentralized Git & CI/CD: repos on Arkiv + Swarm, Chainlink CRE-verified builds, 0G-scoped access ETHGlobal Mumbai Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "AI agents pay verified humans in USDC on Hedera to film short clips that teach robots.",
+  "auto_summary": "Paradigm lets robot teams buy fair training clips from verified humans: an AI agent posts a filming task, contributors prove uniqueness with World ID and record a live challenge clip. Code-checked clips are encrypted on Swarm, then paid in USDC on Hedera via x402, with Arkiv records for audit.",
+  "showcase_url": "https://ethglobal.com/showcase/paradigm-2ovdu",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

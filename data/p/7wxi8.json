@@ -1,0 +1,25 @@
+{
+  "id": "7wxi8",
+  "slug": "prooftrack",
+  "title": "ProofTrack",
+  "tagline": "Blockchain-powered product tracking with transparent, verifiable supply chain provenance.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7wxi8/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7wxi8/screenshots/c3qci/default.jpg",
+    "https://cdn.ethglobal.com/projects/7wxi8/screenshots/dcu9a/default.jpg",
+    "https://cdn.ethglobal.com/projects/7wxi8/screenshots/otwrn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/7wxi8/p-7wxi8-web-0f1c4fa484a56a06",
+  "finalist": false,
+  "description": "Blockchain-powered product tracking with transparent, verifiable supply chain provenance.",
+  "auto_summary": "ProofTrack uses Ethereum smart contracts to make product provenance verifiable, addressing fragmented, centralized supply chain records that are hard to trust. Products get unique IDs, and creation, ownership transfers, and location updates are recorded on-chain for independent tracing.",
+  "showcase_url": "https://ethglobal.com/showcase/prooftrack-7wxi8",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

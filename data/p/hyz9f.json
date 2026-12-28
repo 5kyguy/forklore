@@ -1,0 +1,28 @@
+{
+  "id": "hyz9f",
+  "slug": "lookout",
+  "title": "LookOut",
+  "tagline": "Check before you sign: a private, community-owned scam check for wallets and AI agents, on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hyz9f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/As2xmHpF16GvxSd7NKHBKyrGkZvwaN9F6h6bdpPENk4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hyz9f/screenshots/w6jw9/default.jpg",
+    "https://cdn.ethglobal.com/projects/hyz9f/screenshots/s7zjv/default.jpg",
+    "https://cdn.ethglobal.com/projects/hyz9f/screenshots/85m86/default.jpg",
+    "https://cdn.ethglobal.com/projects/hyz9f/screenshots/prpse/default.jpg",
+    "https://cdn.ethglobal.com/projects/hyz9f/screenshots/vt530/default.jpg",
+    "https://cdn.ethglobal.com/projects/hyz9f/screenshots/zrfrr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Check before you sign: a private, community-owned scam check for wallets and AI agents, on Arkiv.",
+  "auto_summary": "LookOut is a pre-sign scam check for wallets and AI agents that returns block, warn, or unknown with Arkiv-backed reasons. Community reports require escrow deposits and trusted-source confirmation, while two-server PIR keeps lookups private and the published root verifies answers.",
+  "showcase_url": "https://ethglobal.com/showcase/lookout-hyz9f",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "qr0pn",
+  "slug": "janus",
+  "title": "Janus",
+  "tagline": "Janus powers AI agents with onchain budgets, x402 payments, and checkpointed agent handoffs.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qr0pn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/GCrSV2uDkfXPedMdIsdH0161dhLHR01xqLAsjNALcOqpQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qr0pn/screenshots/2y2c4/default.jpg",
+    "https://cdn.ethglobal.com/projects/qr0pn/screenshots/rgfhk/default.jpg",
+    "https://cdn.ethglobal.com/projects/qr0pn/screenshots/wtx4p/default.jpg",
+    "https://cdn.ethglobal.com/projects/qr0pn/screenshots/jzkwq/default.jpg",
+    "https://cdn.ethglobal.com/projects/qr0pn/screenshots/c2ia8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Janus powers AI agents with onchain budgets, x402 payments, and checkpointed agent handoffs.",
+  "auto_summary": "Janus is a recovery layer for AI agent workflows, preventing worker failures from causing duplicate purchases, lost paid results, or uncontrolled spending. Task-owned budgets enforced by Solidity contracts, worker epochs, and durable purchase records let replacement agents reuse paid results.",
+  "showcase_url": "https://ethglobal.com/showcase/janus-qr0pn",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

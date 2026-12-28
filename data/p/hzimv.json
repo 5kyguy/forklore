@@ -1,0 +1,27 @@
+{
+  "id": "hzimv",
+  "slug": "anon-credit",
+  "title": "Anon Credit",
+  "tagline": "Prepaid RPC with no API key, login, or IP: buy credits, prove ownership in ZK, spend via Nox mixnet",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hzimv/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hzimv/screenshots/sthq5/default.jpg",
+    "https://cdn.ethglobal.com/projects/hzimv/screenshots/zczgv/default.jpg",
+    "https://cdn.ethglobal.com/projects/hzimv/screenshots/u3a88/default.jpg",
+    "https://cdn.ethglobal.com/projects/hzimv/screenshots/uoqoz/default.jpg",
+    "https://cdn.ethglobal.com/projects/hzimv/screenshots/ora01/default.jpg",
+    "https://cdn.ethglobal.com/projects/hzimv/screenshots/z9d2n/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Prepaid RPC with no API key, login, or IP: buy credits, prove ownership in ZK, spend via Nox mixnet",
+  "auto_summary": "Anon Credit is a prepaid RPC gateway that removes API keys, logins, and IP tracking. Users buy request batches on Sepolia, prove ownership with a browser zero-knowledge proof, and spend credits through the Nox mixnet, so the gateway sees only an Ed25519 session key and remaining units.",
+  "showcase_url": "https://ethglobal.com/showcase/anon-credit-hzimv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

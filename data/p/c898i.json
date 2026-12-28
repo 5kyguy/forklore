@@ -1,0 +1,28 @@
+{
+  "id": "c898i",
+  "slug": "guaranteeagent",
+  "title": "GuaranteeAgent",
+  "tagline": " Collateral-backed credit for agent fleets with capped guarantees and 3D risk replay",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/c898i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nhe8FPsMozNqQso2vPtc74te38H02ZWDZhGb6bGbz4dE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/c898i/screenshots/4c3jv/default.jpg",
+    "https://cdn.ethglobal.com/projects/c898i/screenshots/ruo93/default.jpg",
+    "https://cdn.ethglobal.com/projects/c898i/screenshots/v5um6/default.jpg",
+    "https://cdn.ethglobal.com/projects/c898i/screenshots/v7avv/default.jpg",
+    "https://cdn.ethglobal.com/projects/c898i/screenshots/oohzn/default.jpg",
+    "https://cdn.ethglobal.com/projects/c898i/screenshots/thn0t/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Collateral-backed credit for agent fleets with capped guarantees and 3D risk replay",
+  "auto_summary": "GuaranteeAgent helps autonomous agents finance jobs when their own collateral falls short, using capped guarantees from other agents and a prefunded lender vault. A dashboard runs mock-token funding, repayment, and default settlement, while a Risk Lab shows how claims and dependencies spread risk.",
+  "showcase_url": "https://ethglobal.com/showcase/guaranteeagent-c898i",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

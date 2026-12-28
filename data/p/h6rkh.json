@@ -1,0 +1,25 @@
+{
+  "id": "h6rkh",
+  "slug": "limbo",
+  "title": "Limbo",
+  "tagline": "A courier for your transactions that can't open the envelope: signed now, delivered when it's time. ",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/h6rkh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8fOMc2Kf8VM7Wua8K47sWzklYcU9f4uw02Oly01LIlwVw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/h6rkh/screenshots/0bft7/default.jpg",
+    "https://cdn.ethglobal.com/projects/h6rkh/screenshots/bgwpy/default.jpg",
+    "https://cdn.ethglobal.com/projects/h6rkh/screenshots/8v837/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A courier for your transactions that can't open the envelope: signed now, delivered when it's time.",
+  "auto_summary": "Ethereum mempools reject correct transactions that are simply early, forcing users to trust keepers. Limbo adds a PARK rule to the ERC-8421 alt mempool: a signed EIP-8141 frame transaction names an on-chain latch, and a node stores it, then broadcasts the exact signed bytes once that latch flips.",
+  "showcase_url": "https://ethglobal.com/showcase/limbo-h6rkh",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

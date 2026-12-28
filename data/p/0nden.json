@@ -1,0 +1,28 @@
+{
+  "id": "0nden",
+  "slug": "truce",
+  "title": "Truce",
+  "tagline": "Invoices a buyer can verify before paying, then pay gaslessly in USDT on Whitechain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0nden/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5kvpX2P8RdcXHZNjixeI65Lnf6olUsjcLrxOqJCy7NU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0nden/screenshots/eomnk/default.jpg",
+    "https://cdn.ethglobal.com/projects/0nden/screenshots/zgf89/default.jpg",
+    "https://cdn.ethglobal.com/projects/0nden/screenshots/s2orx/default.jpg",
+    "https://cdn.ethglobal.com/projects/0nden/screenshots/do0k6/default.jpg",
+    "https://cdn.ethglobal.com/projects/0nden/screenshots/ee2j7/default.jpg",
+    "https://cdn.ethglobal.com/projects/0nden/screenshots/oohuv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Invoices a buyer can verify before paying, then pay gaslessly in USDT on Whitechain.",
+  "auto_summary": "Truce prevents payment-redirection fraud: merchants publish a domain file listing signing and payout wallets, and invoices are EIP-712 signed. Buyers run ten checks, then sign a gasless USDT EIP-3009 authorization that a relayer submits to a contract verifying and settling the signed payout once.",
+  "showcase_url": "https://ethglobal.com/showcase/truce-0nden",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

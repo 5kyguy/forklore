@@ -1,0 +1,25 @@
+{
+  "id": "ct2fg",
+  "slug": "zerobeacon",
+  "title": "ZeroBeacon",
+  "tagline": "Verification API so AI agents can pay per call and get a signed receipt for every verdict.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ct2fg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5CtqGEbwT9tjw8AlYTqYqZal4UQAc5ybAXgos00fDTOo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ct2fg/screenshots/gpegj/default.jpg",
+    "https://cdn.ethglobal.com/projects/ct2fg/screenshots/bhv7g/default.jpg",
+    "https://cdn.ethglobal.com/projects/ct2fg/screenshots/pn7c0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Verification API so AI agents can pay per call and get a signed receipt for every verdict.",
+  "auto_summary": "ZeroBeacon verifies AI claims before deployment via Python MCP and REST endpoints. Each claim is gated: verified verdicts get signed, replayable receipts, while unmeasured claims are refused by name. Stripe metering and pay-per-call access let agents pay per request without keys or subscriptions.",
+  "showcase_url": "https://ethglobal.com/showcase/zerobeacon-ct2fg",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

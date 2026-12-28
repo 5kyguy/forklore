@@ -1,0 +1,26 @@
+{
+  "id": "tvqvu",
+  "slug": "seawall",
+  "title": "SeaWall",
+  "tagline": "Aqua-powered ETH downside insurance: fully collateralized puts, SwapVM-enforced settlement.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tvqvu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00o7Zyfy8kJDtLFnymNJxlo2QVHXnrZzyGEtMulnL8Q8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tvqvu/screenshots/vbc3z/default.jpg",
+    "https://cdn.ethglobal.com/projects/tvqvu/screenshots/3899i/default.jpg",
+    "https://cdn.ethglobal.com/projects/tvqvu/screenshots/u7gkf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/tvqvu/p-tvqvu-web-b7af4d2f223b35d0",
+  "finalist": false,
+  "description": "Aqua-powered ETH downside insurance: fully collateralized puts, SwapVM-enforced settlement.",
+  "auto_summary": "SeaWall lets ETH holders buy fully collateralized put options for downside protection without selling their ETH. Liquidity providers reserve USDC through Aqua, and a SwapVM router enforces pricing, opening, exercise, settlement, and expiry on-chain with strict live collateral checks.",
+  "showcase_url": "https://ethglobal.com/showcase/seawall-tvqvu",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

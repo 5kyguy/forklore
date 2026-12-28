@@ -1,0 +1,28 @@
+{
+  "id": "f766t",
+  "slug": "briefmint",
+  "title": "BriefMint",
+  "tagline": "An interactive DAO workspace turning private ideas into owner approved, onchain opportunities.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/f766t/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ItmEZ00V75NhvGK582cx01t1IgZuLWflSuSPLLLlobfMw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/f766t/screenshots/06xqo/default.jpg",
+    "https://cdn.ethglobal.com/projects/f766t/screenshots/q3tqf/default.jpg",
+    "https://cdn.ethglobal.com/projects/f766t/screenshots/pu6rn/default.jpg",
+    "https://cdn.ethglobal.com/projects/f766t/screenshots/tg5xm/default.jpg",
+    "https://cdn.ethglobal.com/projects/f766t/screenshots/f5auh/default.jpg",
+    "https://cdn.ethglobal.com/projects/f766t/screenshots/gv93i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An interactive DAO workspace turning private ideas into owner approved, onchain opportunities.",
+  "auto_summary": "BriefMint helps DAOs turn scattered private notes into clear public contributor opportunities. It uses 0G Compute to draft deliverables and acceptance criteria, lets organizers approve the exact payload, then publishes wallet-owned, indexed records to Arkiv for independent discovery.",
+  "showcase_url": "https://ethglobal.com/showcase/briefmint-f766t",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

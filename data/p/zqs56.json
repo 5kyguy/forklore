@@ -1,0 +1,35 @@
+{
+  "id": "zqs56",
+  "slug": "countersignn",
+  "title": "Countersignn",
+  "tagline": "AI agents pay USDT within on-chain budgets, with human approval for larger payments",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zqs56/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5JMXkEbyoai6VqKr7IVUFAaIB02EEfpa5c4J00fWI3vOA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zqs56/screenshots/wzkbt/default.jpg",
+    "https://cdn.ethglobal.com/projects/zqs56/screenshots/jbpgn/default.jpg",
+    "https://cdn.ethglobal.com/projects/zqs56/screenshots/fgapf/default.jpg",
+    "https://cdn.ethglobal.com/projects/zqs56/screenshots/v35dd/default.jpg",
+    "https://cdn.ethglobal.com/projects/zqs56/screenshots/paxpy/default.jpg",
+    "https://cdn.ethglobal.com/projects/zqs56/screenshots/gf5o7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ing demo Countersignn ETHGlobal Mumbai Whitechain",
+      "placement": "2nd place",
+      "title": "Scale · Payments Nobody Notices Dates Nov 5–7, 2026 Format In person Category Payments & Settlement Website countersign.someshtalligeri12.workers.dev Source SomeshTalligeriDEV/Countersign Share More projects Partner with ETHGlobal At a glance Countersignn lets AI agents pay USDT under owner-set budgets and merchant rules, requiring human approval above a threshold. A Solidity mandate enforces signed payment intents, while a relayer sponsors gas, World ID verifies approvals, and live ENS records check policy on Whitechain. Live website Built from scratch Deployed onchain Project stack Protocols & networks ENS Ethereum Whitechain World World ID Codebase DNA JavaScript 44% TypeScript 18% TeX 13% Solidity 9% Python 8% Other 8% Tailwind CSS Contracts & Web3 Foundry OpenZeppelin SDK OpenZeppelin Frameworks & UI Next.js React.js Node.js Websocket Data & cloud SQLite Docker Cloudflare Workers Testing & tooling Playwright GitHub Actions pnpm AI tools used ChatGPT Claude Description AI agents pay USDT within on-chain budgets, with human approval for larger payments Project overview How do you let an AI agent buy something on your behalf and still decide how much it can spend? With Countersign, you give the agent a spending mandate. You choose its budget, which merchants it can pay, and when it needs your approval. A smart contract enforces those rules when USDT moves. In our Whitechain Sepolia demo, an agent paid 0.50 USDT for an API resource on its own. A 1.50 USDT purchase reached the approval threshold and paused until the owner signed in through the World ID Agent Pass sandbox and approved that exact payment with their wallet. We also tested a stale sign-in, which the system rejected before any transaction was sent. The agent held zero USDT and zero WBT throughout. It signed the payment terms, the relayer paid for gas, and the merchant received USDT directly from the owner’s wallet. The agent’s ENSv2 name, \"agent1.countersign.eth\", publishes its endpoint and spending policy. The app compares supported policy records with the live Whitechain mandate and flags discrepancies. How it’s made The agent signs an EIP-712 intent for an exact amount, merchant, and order. Our Solidity \"Mandate\" contract checks that signature againhe owner’s spending rules and verifies the merchant’s payout address through \"MerchantRegistry\". It checks the nonce, order ID, expiry, and mandate epoch to block replay and reject outdated approvals. If the checks pass, the contract transfers USDT from the owner’s allowance directly to the merchant on Whitechain Sepolia. For payments at or above the approval threshold, our Node.js API starts a fresh World ID Agent Pass sandbox sign-in using OIDC and PKCE. It checks the token’s signature and freshness server-side and confirms the World account belongs to the owner bound to the mandate. A separate attestor then signs the approval. The contract requires both the attestor and the owner to sign off on the same payment. We built GasGuard because sponsoring transactions gives the relayer its own budget to protect. It simulates each payment, sponsors only the Mandate’s \"pay\" function, and reserves gas against per-mandate and global budgets in SQLite before broadcasting. After three confirmations, the chain observer marks the payment settled. The merchant SDK handles payment requests and signed webhook verification, and the Next.js app provides the approval page and receipts. On ENSv2, we gave \"agent1.countersign.eth\" its own \"PermissionedResolver\". The agent can update its ENSIP-26 endpoint and context records, while the owner controls the spending policy records. The app reads both testnets live to check whether the published policy matches the contract that enforces it. Show more Related projects Browse all showcase projects EnsWhite Hire AI personnel and get them an ENS name and using USDT on Whitechain without gas costs. ETHGlobal Mumbai Winner GraphPay AI agents with ENS identities check a GraphQL Arkiv, then pay USDT on Whitechain, Web2-easy. ETHGlobal Mumbai Winner PayGuard An on-chain vault for AI agent payments: auto-pay small bills, ask for big ones, block the rest. ETHGlobal Tokyo 2026 Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "AI agents pay USDT within on-chain budgets, with human approval for larger payments",
+  "auto_summary": "Countersignn lets AI agents pay USDT under owner-set budgets and merchant rules, requiring human approval above a threshold. A Solidity mandate enforces signed payment intents, while a relayer sponsors gas, World ID verifies approvals, and live ENS records check policy on Whitechain.",
+  "showcase_url": "https://ethglobal.com/showcase/countersignn-zqs56",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "iumit",
+  "slug": "social-trade-w-flash",
+  "title": "Social Trade w/Flash",
+  "tagline": "Flash limit and market orders straight from askRoger’s X-powered token leaderboard.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/iumit/banner/default.jpg",
+  "video_url": "https://stream.mux.com/rs4EZIpl4TRiyYNwdM4Zv1n15qFHJz02S4fen8zAEJTg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/iumit/screenshots/0vka4/default.jpg",
+    "https://cdn.ethglobal.com/projects/iumit/screenshots/woy5s/default.jpg",
+    "https://cdn.ethglobal.com/projects/iumit/screenshots/r752c/default.jpg",
+    "https://cdn.ethglobal.com/projects/iumit/screenshots/v7bze/default.jpg",
+    "https://cdn.ethglobal.com/projects/iumit/screenshots/attnd/default.jpg",
+    "https://cdn.ethglobal.com/projects/iumit/screenshots/krbdo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Flash limit and market orders straight from askRoger’s X-powered token leaderboard.",
+  "auto_summary": "askRoger ranks tokens by X social signals but had no trading. A Trade with Flash button now lets users buy Base and Arbitrum tokens with USDC via market or limit orders, signing in-wallet while Definitive's Flash API executes and pays gas; orders are tracked, cancellable, and fee-monetised.",
+  "showcase_url": "https://ethglobal.com/showcase/social-trade-w-flash-iumit",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

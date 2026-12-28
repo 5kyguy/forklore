@@ -1,0 +1,28 @@
+{
+  "id": "oxkkc",
+  "slug": "breakpoint",
+  "title": "Breakpoint",
+  "tagline": "Real bounties on keys nobody was given, and an agent that sells what breaks as signed evidence",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/oxkkc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/z401IBdUHNOzYDX1ptdQKNALqtXCo7d01Ew2yRy2oSkYU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/oxkkc/screenshots/yh93d/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxkkc/screenshots/2r25z/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxkkc/screenshots/7uw7v/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxkkc/screenshots/19px2/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxkkc/screenshots/3qdet/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxkkc/screenshots/nysfs/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Real bounties on keys nobody was given, and an agent that sells what breaks as signed evidence",
+  "auto_summary": "Breakpoint is an evidence market for crypto-breaking risk. A Hedera contract holds HBAR bounties on 15 small elliptic-curve keys and pays solver agents for verified commit-reveal solutions. An underwriter agent sells signed, HCS-logged reports over x402, repricing only on verified solves.",
+  "showcase_url": "https://ethglobal.com/showcase/breakpoint-oxkkc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "xa9te",
+  "slug": "reputed",
+  "title": "Reputed",
+  "tagline": "Human-backed reputation for AI agents on Hedera. One World ID human, one creator record, no resets.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xa9te/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QYR6kfASLQedJZLxUzRw02qXQLGdRsWKZrZhHlBhrf004.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xa9te/screenshots/w9ik6/default.jpg",
+    "https://cdn.ethglobal.com/projects/xa9te/screenshots/brwm5/default.jpg",
+    "https://cdn.ethglobal.com/projects/xa9te/screenshots/82kae/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Human-backed reputation for AI agents on Hedera. One World ID human, one creator record, no resets.",
+  "auto_summary": "Reputed ties AI agent reputation to a World ID-verified human creator, so agents cannot reset under new wallets. Creators register once on Hedera, agents register in ERC-8004 and get frozen human-backed credentials, while payment-backed reviews and confirmed misconduct adjust scores.",
+  "showcase_url": "https://ethglobal.com/showcase/reputed-xa9te",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

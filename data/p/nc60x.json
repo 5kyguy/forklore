@@ -1,0 +1,28 @@
+{
+  "id": "nc60x",
+  "slug": "treasure-hunt",
+  "title": "Treasure Hunt",
+  "tagline": "A player passport on Arkiv that follows people across Treasure Hunt events. Photos live on Swarm.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/nc60x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/l01UNP01toQmMQjwqKSZjULRh00ee7qQ3HXaS6kws3noXU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/nc60x/screenshots/aa5q0/default.jpg",
+    "https://cdn.ethglobal.com/projects/nc60x/screenshots/bczcc/default.jpg",
+    "https://cdn.ethglobal.com/projects/nc60x/screenshots/f62qw/default.jpg",
+    "https://cdn.ethglobal.com/projects/nc60x/screenshots/ruxma/default.jpg",
+    "https://cdn.ethglobal.com/projects/nc60x/screenshots/xnsef/default.jpg",
+    "https://cdn.ethglobal.com/projects/nc60x/screenshots/8c8vf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A player passport on Arkiv that follows people across Treasure Hunt events. Photos live on Swarm.",
+  "auto_summary": "Treasure Hunt runs NFC scavenger hunts where players tap tags, claim tokens gaslessly, and swap them for merch. Each event previously reset player data, so a portable Arkiv passport now records read-only event badges, names, and private encrypted Swarm-hosted photos across events.",
+  "showcase_url": "https://ethglobal.com/showcase/treasure-hunt-nc60x",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

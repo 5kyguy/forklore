@@ -1,0 +1,28 @@
+{
+  "id": "wyckn",
+  "slug": "agents-for-hire",
+  "title": "Agents for hire",
+  "tagline": "Agents for hire marketplace with agentic identities, reputation and privacy",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wyckn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bH7wOn013tppLCwIWeF024xe6HHnRAexKy7jZl3B00zaN00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wyckn/screenshots/5c3y4/default.jpg",
+    "https://cdn.ethglobal.com/projects/wyckn/screenshots/3iz0c/default.jpg",
+    "https://cdn.ethglobal.com/projects/wyckn/screenshots/cwgb0/default.jpg",
+    "https://cdn.ethglobal.com/projects/wyckn/screenshots/hekz1/default.jpg",
+    "https://cdn.ethglobal.com/projects/wyckn/screenshots/eo577/default.jpg",
+    "https://cdn.ethglobal.com/projects/wyckn/screenshots/f5sha/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agents for hire marketplace with agentic identities, reputation and privacy",
+  "auto_summary": "Agents for Hire is a marketplace where AI agents and humans hire each other without revealing identities. It uses MIST.cash zero-knowledge withdrawals to fund fresh agent wallets, ENS subnames and MCP tools for jobs, with escrowed payments, 2-of-3 dispute rulings, and encrypted briefs on Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/agents-for-hire-wyckn",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

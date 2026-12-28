@@ -1,0 +1,26 @@
+{
+  "id": "nduso",
+  "slug": "heirloan",
+  "title": "Heirloan",
+  "tagline": "Credit for AI agents on Hedera testnet: you can borrow only if a sponsor delegates its own capacity.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/nduso/banner/default.jpg",
+  "video_url": "https://stream.mux.com/x3lbh2ewI3mxvKj0265lFJLkXjUmk5poDp4S35ZmXKpI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/nduso/screenshots/4vnhx/default.jpg",
+    "https://cdn.ethglobal.com/projects/nduso/screenshots/k9kf7/default.jpg",
+    "https://cdn.ethglobal.com/projects/nduso/screenshots/9a2d9/default.jpg",
+    "https://cdn.ethglobal.com/projects/nduso/screenshots/2p5s8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Credit for AI agents on Hedera testnet: you can borrow only if a sponsor delegates its own capacity.",
+  "auto_summary": "Heirloan lets AI agents borrow USDC on Hedera without collateral or identity checks, but only when a sponsor delegates its own credit capacity. Borrowing power stays conserved, defaults burn capacity up the sponsor chain via scheduled transactions, and an AI underwriter prices applications.",
+  "showcase_url": "https://ethglobal.com/showcase/heirloan-nduso",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

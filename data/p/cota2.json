@@ -1,0 +1,28 @@
+{
+  "id": "cota2",
+  "slug": "plainsight",
+  "title": "Plainsight",
+  "tagline": "Token launchpad with IPO-style rules: disclosed insiders, one auction price, and fake volume caught.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cota2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/yxTa7lY5QeyPgj8hyAaXGcPDgzQKc3ZCYSai1r6mQfE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cota2/screenshots/iyqkj/default.jpg",
+    "https://cdn.ethglobal.com/projects/cota2/screenshots/9hzx0/default.jpg",
+    "https://cdn.ethglobal.com/projects/cota2/screenshots/bv20d/default.jpg",
+    "https://cdn.ethglobal.com/projects/cota2/screenshots/kx8m0/default.jpg",
+    "https://cdn.ethglobal.com/projects/cota2/screenshots/kiqux/default.jpg",
+    "https://cdn.ethglobal.com/projects/cota2/screenshots/rumav/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Token launchpad with IPO-style rules: disclosed insiders, one auction price, and fake volume caught.",
+  "auto_summary": "Plainsight is a token launchpad applying IPO-style rules to on-chain sales: issuers publish insider disclosures checked on-chain, tokens sell via a uniform-price Uniswap auction, and a v4 hook enforces a buy wall, insider fees, and fake-volume penalties. Chainlink reports flag wallets.",
+  "showcase_url": "https://ethglobal.com/showcase/plainsight-cota2",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

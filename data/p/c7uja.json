@@ -1,0 +1,26 @@
+{
+  "id": "c7uja",
+  "slug": "hundiiii",
+  "title": "Hundiiii",
+  "tagline": "Sell unpaid invoices to verified investors for USDT, atomically.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/c7uja/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EHoip02tQWP9ZKSlY5UM2Z30001kuMG00r39N7A1nB511pM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/c7uja/screenshots/6xavb/default.jpg",
+    "https://cdn.ethglobal.com/projects/c7uja/screenshots/u60d9/default.jpg",
+    "https://cdn.ethglobal.com/projects/c7uja/screenshots/ztnpw/default.jpg",
+    "https://cdn.ethglobal.com/projects/c7uja/screenshots/ucvc6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Sell unpaid invoices to verified investors for USDT, atomically.",
+  "auto_summary": "Hundii lets exporters sell unpaid invoices to verified investors for USDT on Whitechain. A verifier approves parties, the importer confirms the invoice, and one contract atomically swaps the claim for cash and routes repayment to current holders. Partial sales and resale are supported.",
+  "showcase_url": "https://ethglobal.com/showcase/hundiiii-c7uja",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

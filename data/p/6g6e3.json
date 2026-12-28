@@ -1,0 +1,25 @@
+{
+  "id": "6g6e3",
+  "slug": "skia",
+  "title": "Skia",
+  "tagline": "Agent settlement protocol: commit-reveal swaps, Uniswap v3 fallback, capital-state registry",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6g6e3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ZAyEuCEvmAD9Ob8CIs00QaD02xgyVU2v6JKMKZiN7vFEc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6g6e3/screenshots/a408q/default.jpg",
+    "https://cdn.ethglobal.com/projects/6g6e3/screenshots/mper6/default.jpg",
+    "https://cdn.ethglobal.com/projects/6g6e3/screenshots/wc9rp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agent settlement protocol: commit-reveal swaps, Uniswap v3 fallback, capital-state registry",
+  "auto_summary": "Skia is settlement infrastructure for AI agents: quotes are committed under a hidden hash and revealed to settle, making swaps frontrun-resistant. An MCP server exposes it, while Poros falls back to read-only Uniswap v3 quotes when no maker can fill, and a capital-state registry records asset facts.",
+  "showcase_url": "https://ethglobal.com/showcase/skia-6g6e3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

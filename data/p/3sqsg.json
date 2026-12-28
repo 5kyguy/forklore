@@ -1,0 +1,28 @@
+{
+  "id": "3sqsg",
+  "slug": "hashchain402",
+  "title": "HashChain402",
+  "tagline": "AI agents pay per API call by revealing the next hash, not signing. x402 scheme, live on Bitcoin.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3sqsg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kZu8yoFd1ENTd7JQqLM1DNj74oDox5b5csJUpvpNPHU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3sqsg/screenshots/7h2f2/default.jpg",
+    "https://cdn.ethglobal.com/projects/3sqsg/screenshots/4voqq/default.jpg",
+    "https://cdn.ethglobal.com/projects/3sqsg/screenshots/dx37p/default.jpg",
+    "https://cdn.ethglobal.com/projects/3sqsg/screenshots/1pnei/default.jpg",
+    "https://cdn.ethglobal.com/projects/3sqsg/screenshots/fcy7i/default.jpg",
+    "https://cdn.ethglobal.com/projects/3sqsg/screenshots/yfyoh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents pay per API call by revealing the next hash, not signing. x402 scheme, live on Bitcoin.",
+  "auto_summary": "HashChain402 replaces per-call signatures in x402 payments with a hash chain: an agent locks a deposit, reveals one hash value per API call, and the seller settles all calls in one transaction. ENS names verify sellers, and a Winternitz-signature vault caps agent budgets and enables delegation.",
+  "showcase_url": "https://ethglobal.com/showcase/hashchain402-3sqsg",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

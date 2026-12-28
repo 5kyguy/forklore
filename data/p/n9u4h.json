@@ -1,0 +1,25 @@
+{
+  "id": "n9u4h",
+  "slug": "kakashi",
+  "title": "Kakashi",
+  "tagline": "Pre-trade token risk checks: an AI agent buys x402 checks on Hedera within a World ID mandate.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/n9u4h/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wDvzpp02Q1zvReMAW3W4YpScxUMq9VH5sTnuSRtx02uvQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/n9u4h/screenshots/krodv/default.jpg",
+    "https://cdn.ethglobal.com/projects/n9u4h/screenshots/b2xpq/default.jpg",
+    "https://cdn.ethglobal.com/projects/n9u4h/screenshots/9np1j/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pre-trade token risk checks: an AI agent buys x402 checks on Hedera within a World ID mandate.",
+  "auto_summary": "Kakashi helps traders avoid hidden Hedera token risks by having an AI agent buy x402 risk checks within a World ID-approved spending mandate. It collects quotes, uses sealed 0G inference to choose checks, pays in USDC on Hedera, and returns BUY, CAUTION or AVOID with a receipt for each purchase.",
+  "showcase_url": "https://ethglobal.com/showcase/kakashi-n9u4h",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

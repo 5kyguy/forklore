@@ -1,0 +1,27 @@
+{
+  "id": "uwi3t",
+  "slug": "thehro",
+  "title": "thehro",
+  "tagline": "Is a higher DeFi APY worth the switching fees? Find your break-even day, save it on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uwi3t/banner/default.jpg",
+  "video_url": "https://stream.mux.com/hI01b02hJdagRLAQYWVarlkyIO12joDkXyPYQV65w7mRY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uwi3t/screenshots/unbm7/default.jpg",
+    "https://cdn.ethglobal.com/projects/uwi3t/screenshots/5aodw/default.jpg",
+    "https://cdn.ethglobal.com/projects/uwi3t/screenshots/ux7dq/default.jpg",
+    "https://cdn.ethglobal.com/projects/uwi3t/screenshots/h00on/default.jpg",
+    "https://cdn.ethglobal.com/projects/uwi3t/screenshots/aauwd/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Is a higher DeFi APY worth the switching fees? Find your break-even day, save it on Arkiv.",
+  "auto_summary": "Thehro helps stablecoin holders decide whether moving to a higher-yield DeFi pool beats switching costs. It compares stay and move balances, calculates the break-even day, stress-tests live DeFiLlama pools, and saves expiring wallet-owned scenario receipts on Arkiv. It never moves funds.",
+  "showcase_url": "https://ethglobal.com/showcase/thehro-uwi3t",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

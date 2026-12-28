@@ -1,0 +1,25 @@
+{
+  "id": "1gz22",
+  "slug": "railbao",
+  "title": "RailBao",
+  "tagline": "Rust and in-browser Railgun wallet for private Ethereum transactions, signed on a Xous dabao device",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1gz22/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fbgSCI01km8tYA022xfjgZUfEmv01pD7FcaCWDG61webMc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1gz22/screenshots/uyoj1/default.jpg",
+    "https://cdn.ethglobal.com/projects/1gz22/screenshots/o37dn/default.jpg",
+    "https://cdn.ethglobal.com/projects/1gz22/screenshots/djhgi/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Rust and in-browser Railgun wallet for private Ethereum transactions, signed on a Xous dabao device",
+  "auto_summary": "RailBao is a Rust Railgun privacy wallet for private Ethereum transactions, run as a local daemon or in-browser WebAssembly. A Xous dabao signer stores Railgun keys, signs private transfers with Poseidon-EdDSA and public Ethereum transactions, and connects to the browser over WebHID using CBOR.",
+  "showcase_url": "https://ethglobal.com/showcase/railbao-1gz22",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

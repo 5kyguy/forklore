@@ -1,0 +1,28 @@
+{
+  "id": "2m4hj",
+  "slug": "fantastic-four",
+  "title": "Fantastic four",
+  "tagline": "4 AI agents govern a DeFi treasury with 2/4 signatures, on-chain accountability, & merit based power",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2m4hj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nUW01iZIXkJE4s012ojrwIj1sZ7fxuKkz9pSIK54pY00Vg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2m4hj/screenshots/xrbbs/default.jpg",
+    "https://cdn.ethglobal.com/projects/2m4hj/screenshots/z625r/default.jpg",
+    "https://cdn.ethglobal.com/projects/2m4hj/screenshots/6z1a9/default.jpg",
+    "https://cdn.ethglobal.com/projects/2m4hj/screenshots/xmhgf/default.jpg",
+    "https://cdn.ethglobal.com/projects/2m4hj/screenshots/8qj0q/default.jpg",
+    "https://cdn.ethglobal.com/projects/2m4hj/screenshots/ez5vz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "4 AI agents govern a DeFi treasury with 2/4 signatures, on-chain accountability, & merit based power",
+  "auto_summary": "F4 Treasury limits single-AI control of DeFi funds by splitting authority across four AI agents on Hedera. Agents vote, commit reasoning to HCS before outcomes, and need 2-of-4 scheduled signatures to execute. Wrong predictions cut voting weight; low-weight agents are evicted from the KeyList.",
+  "showcase_url": "https://ethglobal.com/showcase/fantastic-four-2m4hj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

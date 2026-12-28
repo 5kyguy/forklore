@@ -1,0 +1,28 @@
+{
+  "id": "ijaxi",
+  "slug": "i-was-here",
+  "title": "I was here",
+  "tagline": "Go there. Prove it. Keep it. Collect World ID-verified stamps for real places around the World",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ijaxi/banner/default.jpg",
+  "video_url": "https://stream.mux.com/PTBj86301mioLQk9XYvZcwCDegZcoKyl501rOY02wO9SYk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ijaxi/screenshots/xbbph/default.jpg",
+    "https://cdn.ethglobal.com/projects/ijaxi/screenshots/fn78d/default.jpg",
+    "https://cdn.ethglobal.com/projects/ijaxi/screenshots/mm3nn/default.jpg",
+    "https://cdn.ethglobal.com/projects/ijaxi/screenshots/gid9p/default.jpg",
+    "https://cdn.ethglobal.com/projects/ijaxi/screenshots/0b90s/default.jpg",
+    "https://cdn.ethglobal.com/projects/ijaxi/screenshots/i1hbx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Go there. Prove it. Keep it. Collect World ID-verified stamps for real places around the World",
+  "auto_summary": "wrld3 turns real places into collectible stamps: walk within a 20m radius, pass server-checked location and World ID checks, and mint a non-transferable ERC-1155 token on Sepolia. Sponsors fund stamps and run ads, while Arkiv expiry and contract windows stop stale or farmed claims.",
+  "showcase_url": "https://ethglobal.com/showcase/i-was-here-ijaxi",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

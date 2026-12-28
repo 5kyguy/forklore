@@ -1,0 +1,25 @@
+{
+  "id": "e1d43",
+  "slug": "nograos",
+  "title": "NograOS",
+  "tagline": "An autonomous desktop OS for local agents, auditable missions, and agentic commerce.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/e1d43/banner/default.jpg",
+  "video_url": "https://stream.mux.com/C901lzvL2ZAaUxLcBxlQquwVMpG01pThUETabocMgCxNA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/e1d43/screenshots/iwqbi/default.jpg",
+    "https://cdn.ethglobal.com/projects/e1d43/screenshots/1kwvn/default.jpg",
+    "https://cdn.ethglobal.com/projects/e1d43/screenshots/cc1sh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An autonomous desktop OS for local agents, auditable missions, and agentic commerce.",
+  "auto_summary": "NograOS is a local desktop OS for running autonomous agents under operator control. A supervisor assigns scoped tools, records evidence and checkpoints progress in SQLite, while a spending guard and Rust intake enforce order limits before HBAR payments. It publishes an A2A Agent Card for discovery.",
+  "showcase_url": "https://ethglobal.com/showcase/nograos-e1d43",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

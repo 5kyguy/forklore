@@ -1,0 +1,28 @@
+{
+  "id": "k9kpy",
+  "slug": "levly",
+  "title": "Levly",
+  "tagline": "Lowest-price guarantee for AI agent commerce, enforced on-chain through Hedera escrow.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/k9kpy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/tmT00cfGDvzWmkB3Gb9602z5GPxeDnyJa5jS8ElA3L4Zc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/k9kpy/screenshots/p1jjj/default.jpg",
+    "https://cdn.ethglobal.com/projects/k9kpy/screenshots/6enca/default.jpg",
+    "https://cdn.ethglobal.com/projects/k9kpy/screenshots/qct5v/default.jpg",
+    "https://cdn.ethglobal.com/projects/k9kpy/screenshots/xnvvz/default.jpg",
+    "https://cdn.ethglobal.com/projects/k9kpy/screenshots/2qu8b/default.jpg",
+    "https://cdn.ethglobal.com/projects/k9kpy/screenshots/vfq4q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Lowest-price guarantee for AI agent commerce, enforced on-chain through Hedera escrow.",
+  "auto_summary": "AI agents buying the same product can pay different prices without knowing. Levly routes sales through Hedera escrow and, when a lower signed quote appears within 15 minutes, automatically refunds buyers the difference and pays the poster a 10% finder fee. ENS names identify shops and products.",
+  "showcase_url": "https://ethglobal.com/showcase/levly-k9kpy",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

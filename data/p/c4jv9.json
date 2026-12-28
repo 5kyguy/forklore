@@ -1,0 +1,28 @@
+{
+  "id": "c4jv9",
+  "slug": "throttle",
+  "title": "Throttle",
+  "tagline": "TCP for AI agents' money: limits that grow with clean trades and halve on the agent's own faults.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/c4jv9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ETWh8laKYikSE9TXUYwDtRz9GjZFLs01YQ4Z00bOiPDh4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/c4jv9/screenshots/x1oft/default.jpg",
+    "https://cdn.ethglobal.com/projects/c4jv9/screenshots/ami7d/default.jpg",
+    "https://cdn.ethglobal.com/projects/c4jv9/screenshots/qhtvf/default.jpg",
+    "https://cdn.ethglobal.com/projects/c4jv9/screenshots/69hfz/default.jpg",
+    "https://cdn.ethglobal.com/projects/c4jv9/screenshots/b2ouv/default.jpg",
+    "https://cdn.ethglobal.com/projects/c4jv9/screenshots/848je/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "TCP for AI agents' money: limits that grow with clean trades and halve on the agent's own faults.",
+  "auto_summary": "Throttle gives AI trading agents limits that grow with clean trades and halve on their own faults, unlike fixed caps that treat good and hijacked agents alike. Uniswap v4 hooks check swaps against pool prices, while Bloxchain accounts and ENS/MCP lookups let agents query limits before trading.",
+  "showcase_url": "https://ethglobal.com/showcase/throttle-c4jv9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

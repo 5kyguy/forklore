@@ -1,0 +1,28 @@
+{
+  "id": "xn444",
+  "slug": "doomsday",
+  "title": "Doomsday",
+  "tagline": "The Doomsday Clock for AI stampedes: when one fake headline herds AI traders, it strikes midnight.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xn444/banner/default.jpg",
+  "video_url": "https://stream.mux.com/RN7X9gb402t012FAEdG9QBQL2FFUJ76PJxm02rZrnSUMOg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xn444/screenshots/3h3pq/default.jpg",
+    "https://cdn.ethglobal.com/projects/xn444/screenshots/gpk6t/default.jpg",
+    "https://cdn.ethglobal.com/projects/xn444/screenshots/gx2qg/default.jpg",
+    "https://cdn.ethglobal.com/projects/xn444/screenshots/1iaxn/default.jpg",
+    "https://cdn.ethglobal.com/projects/xn444/screenshots/3mtnf/default.jpg",
+    "https://cdn.ethglobal.com/projects/xn444/screenshots/nd5dt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The Doomsday Clock for AI stampedes: when one fake headline herds AI traders, it strikes midnight.",
+  "auto_summary": "Doomsday is an on-chain circuit breaker for AI herds. Agents trade through reporting vaults; when three or more rush one way within 60 seconds, or a price jump holds twice, the Clock halts trades. Three AI judges verify the headline and can only extend the halt or release a paced exit.",
+  "showcase_url": "https://ethglobal.com/showcase/doomsday-xn444",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

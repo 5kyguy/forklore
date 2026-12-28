@@ -1,0 +1,26 @@
+{
+  "id": "cezjw",
+  "slug": "beforecoin",
+  "title": "BeforeCoin",
+  "tagline": "AI agents can't trade or pay until independent checkers sign off. No signature, no transaction.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cezjw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01gWx017kGMqMgqRSSyz3kKhMlgGY1YbuO89xpkvXDmqE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cezjw/screenshots/3hq4k/default.jpg",
+    "https://cdn.ethglobal.com/projects/cezjw/screenshots/nr5bp/default.jpg",
+    "https://cdn.ethglobal.com/projects/cezjw/screenshots/0thmx/default.jpg",
+    "https://cdn.ethglobal.com/projects/cezjw/screenshots/1fgh5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents can't trade or pay until independent checkers sign off. No signature, no transaction.",
+  "auto_summary": "BeforeCoin stops hijacked AI agents from spending funds by requiring independent checker signatures before any swap or payment. Limits live on the agent's ENS name; two of three signatures are enforced via a Uniswap v4 hook and smart account, with World ID and Chainlink CRE for large trades.",
+  "showcase_url": "https://ethglobal.com/showcase/beforecoin-cezjw",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

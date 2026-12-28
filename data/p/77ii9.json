@@ -1,0 +1,28 @@
+{
+  "id": "77ii9",
+  "slug": "veyra",
+  "title": "Veyra",
+  "tagline": "An AI agent that pays creators in stablecoins on Hedera the moment their views are verified.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/77ii9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sC3VBU67nouguo01j4lpM7XSDWwwhIR3K5ggtDhhAmhY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/77ii9/screenshots/7ch4a/default.jpg",
+    "https://cdn.ethglobal.com/projects/77ii9/screenshots/x3bvp/default.jpg",
+    "https://cdn.ethglobal.com/projects/77ii9/screenshots/1ogur/default.jpg",
+    "https://cdn.ethglobal.com/projects/77ii9/screenshots/k0zr3/default.jpg",
+    "https://cdn.ethglobal.com/projects/77ii9/screenshots/1zku1/default.jpg",
+    "https://cdn.ethglobal.com/projects/77ii9/screenshots/a1s6i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent that pays creators in stablecoins on Hedera the moment their views are verified.",
+  "auto_summary": "Veyra is an autonomous settlement agent for creator payouts. It buys verified view data and routing decisions over x402, resolves creators via ENS payout preferences, then pays stablecoins on Hedera or swaps via Uniswap v4 on Unichain, writing signed receipts to Hedera for every run.",
+  "showcase_url": "https://ethglobal.com/showcase/veyra-77ii9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

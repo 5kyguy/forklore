@@ -1,0 +1,28 @@
+{
+  "id": "rppap",
+  "slug": "presettle",
+  "title": "PreSettle",
+  "tagline": "Decentralized infrastructure for OTC and premarket trading with secure on-chain settlement.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rppap/banner/default.jpg",
+  "video_url": "https://stream.mux.com/JrTF8wpd8DuX5srhddZ6NgbbEu02y5dFwOIFs01NvAhMg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rppap/screenshots/w2j7m/default.jpg",
+    "https://cdn.ethglobal.com/projects/rppap/screenshots/epwgd/default.jpg",
+    "https://cdn.ethglobal.com/projects/rppap/screenshots/2197b/default.jpg",
+    "https://cdn.ethglobal.com/projects/rppap/screenshots/ti3qm/default.jpg",
+    "https://cdn.ethglobal.com/projects/rppap/screenshots/8zts3/default.jpg",
+    "https://cdn.ethglobal.com/projects/rppap/screenshots/ggpng/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Decentralized infrastructure for OTC and premarket trading with secure on-chain settlement.",
+  "auto_summary": "PreSettle is a trustless marketplace for OTC and pre-launch token trades, replacing Telegram and centralized desks. Trades settle through Arc escrow contracts with on-chain pricing, collateral and default refunds, while listings and fills live on Arkiv as user-owned, expiring records.",
+  "showcase_url": "https://ethglobal.com/showcase/presettle-rppap",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

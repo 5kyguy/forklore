@@ -1,0 +1,27 @@
+{
+  "id": "q3w3f",
+  "slug": "h-a-r-b",
+  "title": "H.A.R.B",
+  "tagline": "Arbitrage bot on Hedera mainnet that trades SaucerSwap vs Binance, with an LLM supervisor",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/q3w3f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/b01NfiFf2u300yZwi7TstnixTf5j1vOFARYMnCnjKW3QM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/q3w3f/screenshots/ycxw7/default.jpg",
+    "https://cdn.ethglobal.com/projects/q3w3f/screenshots/q6j3o/default.jpg",
+    "https://cdn.ethglobal.com/projects/q3w3f/screenshots/vxaiq/default.jpg",
+    "https://cdn.ethglobal.com/projects/q3w3f/screenshots/04ymz/default.jpg",
+    "https://cdn.ethglobal.com/projects/q3w3f/screenshots/kcueb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Arbitrage bot on Hedera mainnet that trades SaucerSwap vs Binance, with an LLM supervisor",
+  "auto_summary": "H.A.R.B is a Hedera mainnet arbitrage bot that trades SaucerSwap against Binance, exploiting the one-to-two-second lag in HBAR price movement. A Claude Haiku supervisor reads logs and can re-approve, restart, or stop the bot, paying for its own inference via x402 and logging decisions to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/h-a-r-b-q3w3f",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

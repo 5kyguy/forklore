@@ -1,0 +1,29 @@
+{
+  "id": "3ozj6",
+  "slug": "proofline",
+  "title": "Proofline",
+  "tagline": "A creator rewards marketplace where brands fund campaigns and creators earn for verified performance",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3ozj6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QwTVfdNRqcP02zl9vjEC5aBI365EXjR7F0100Buia2Amgk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3ozj6/screenshots/j2hbn/default.jpg",
+    "https://cdn.ethglobal.com/projects/3ozj6/screenshots/aotyi/default.jpg",
+    "https://cdn.ethglobal.com/projects/3ozj6/screenshots/73c4t/default.jpg",
+    "https://cdn.ethglobal.com/projects/3ozj6/screenshots/r461m/default.jpg",
+    "https://cdn.ethglobal.com/projects/3ozj6/screenshots/jfwnv/default.jpg",
+    "https://cdn.ethglobal.com/projects/3ozj6/screenshots/d9uhj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/AvinashNayak27/proofline",
+  "finalist": false,
+  "description": "A creator rewards marketplace where brands fund campaigns and creators earn for verified performance",
+  "auto_summary": "Proofline is a creator rewards marketplace where brands fund campaigns with test USDC and set transparent payout rules. Creators verify with World ID, submit an X post, and encrypt private analytics in-browser; a Chainlink CRE workflow checks performance and the contract pays eligible rewards.",
+  "showcase_url": "https://ethglobal.com/showcase/proofline-3ozj6",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

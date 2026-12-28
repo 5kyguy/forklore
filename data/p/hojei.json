@@ -1,0 +1,28 @@
+{
+  "id": "hojei",
+  "slug": "mira",
+  "title": "MIRA",
+  "tagline": "MIRA autonomously acquires targeted training data, improves AI models and settles payments on Tachi.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hojei/banner/default.jpg",
+  "video_url": "https://stream.mux.com/R00XbICnly1u4oK9WdlLNYQp01WzNai202EG6l1OL5YBms.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hojei/screenshots/yn3gk/default.jpg",
+    "https://cdn.ethglobal.com/projects/hojei/screenshots/uifsu/default.jpg",
+    "https://cdn.ethglobal.com/projects/hojei/screenshots/suhka/default.jpg",
+    "https://cdn.ethglobal.com/projects/hojei/screenshots/nty7v/default.jpg",
+    "https://cdn.ethglobal.com/projects/hojei/screenshots/wq7ta/default.jpg",
+    "https://cdn.ethglobal.com/projects/hojei/screenshots/mdsmh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "MIRA autonomously acquires targeted training data, improves AI models and settles payments on Tachi.",
+  "auto_summary": "MIRA is an agent that finds where a machine learning model underperforms, compares data providers, and buys relevant training samples within a budget. It retrains and measures improvement, while Tachi smart contracts on Bitcoin Signet handle escrow, spending limits and performance-based payments.",
+  "showcase_url": "https://ethglobal.com/showcase/mira-hojei",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

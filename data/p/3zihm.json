@@ -1,0 +1,26 @@
+{
+  "id": "3zihm",
+  "slug": "ash",
+  "title": "Ash",
+  "tagline": "A physical seal that destroys the encryption key if the case is opened.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3zihm/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6vBy8RdrDqMnIBS5SFr7powNvXaL02a8700aVq02cX2vBo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3zihm/screenshots/m21cu/default.jpg",
+    "https://cdn.ethglobal.com/projects/3zihm/screenshots/ndek6/default.jpg",
+    "https://cdn.ethglobal.com/projects/3zihm/screenshots/ervi7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/3zihm/p-3zihm-related-31ed92079ea6f363-16jxh",
+  "finalist": false,
+  "description": "A physical seal that destroys the encryption key if the case is opened.",
+  "auto_summary": "Ash is a tamper-responsive seal for shipments: the payload key lives on the case's STM32U585, and cutting the loop erases it locally in under 2ms with no network. Ambiguous events query a 0G model that must answer hold or wipe within 5 seconds; unsealing needs World ID plus a 0G release decision.",
+  "showcase_url": "https://ethglobal.com/showcase/ash-3zihm",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

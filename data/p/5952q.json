@@ -1,0 +1,29 @@
+{
+  "id": "5952q",
+  "slug": "domino",
+  "title": "Domino",
+  "tagline": "AI agents predict ripple effects and trade what happens next in linked prediction markets.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5952q/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mpqRWKzWOfmqVe39THv6GkBAvVIk6zU949QoZHbuol8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5952q/screenshots/8anbc/default.jpg",
+    "https://cdn.ethglobal.com/projects/5952q/screenshots/3tgz8/default.jpg",
+    "https://cdn.ethglobal.com/projects/5952q/screenshots/z5xwn/default.jpg",
+    "https://cdn.ethglobal.com/projects/5952q/screenshots/og6n0/default.jpg",
+    "https://cdn.ethglobal.com/projects/5952q/screenshots/1a7pi/default.jpg",
+    "https://cdn.ethglobal.com/projects/5952q/screenshots/92obz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/5952q/p-5952q-how-its-made-65182bd208191195",
+  "finalist": false,
+  "description": "AI agents predict ripple effects and trade what happens next in linked prediction markets.",
+  "auto_summary": "Domino is an AI trading agent that predicts ripple effects across linked prediction markets, adjusting downstream probabilities as events resolve. It combines specialist forecasters, a critic, and a custom LMSR protocol on Hedera, with spending limits, HCS-recorded actions, and ERC-8004 reputation.",
+  "showcase_url": "https://ethglobal.com/showcase/domino-5952q",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

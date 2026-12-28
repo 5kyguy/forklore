@@ -1,0 +1,26 @@
+{
+  "id": "5hxea",
+  "slug": "opentab",
+  "title": "OpenTab",
+  "tagline": "Agentic Buy-Now-Pay-Later: an AI agent shops for families on a tab, insured by other families",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5hxea/banner/default.jpg",
+  "video_url": "https://stream.mux.com/WG7GMVnAZNruOX008SPe02wKKmkPJoCZWpVAm602W13ySs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5hxea/screenshots/0efoi/default.jpg",
+    "https://cdn.ethglobal.com/projects/5hxea/screenshots/dp9k5/default.jpg",
+    "https://cdn.ethglobal.com/projects/5hxea/screenshots/m7yir/default.jpg",
+    "https://cdn.ethglobal.com/projects/5hxea/screenshots/7aroo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agentic Buy-Now-Pay-Later: an AI agent shops for families on a tab, insured by other families",
+  "auto_summary": "OpenTab gives each family an AI agent, Lucho, that buys approved goods in USDC under onchain spending rules and can open short credit tabs repaid later when cash is tight. Households pool USDC to insure those tabs, with agent scores setting premiums, while purchases round up into savings.",
+  "showcase_url": "https://ethglobal.com/showcase/opentab-5hxea",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

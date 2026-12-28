@@ -1,0 +1,25 @@
+{
+  "id": "uo55y",
+  "slug": "swarmanon",
+  "title": "SwarmAnon",
+  "tagline": "SwarmAnon enables private access to the Swarm decentralized storage through the Nym mixnet.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uo55y/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uo55y/screenshots/qcehn/default.jpg",
+    "https://cdn.ethglobal.com/projects/uo55y/screenshots/5g59y/default.jpg",
+    "https://cdn.ethglobal.com/projects/uo55y/screenshots/xaw9p/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/uo55y/p-uo55y-side-c7b3199a0412e246",
+  "finalist": false,
+  "description": "SwarmAnon enables private access to the Swarm decentralized storage through the Nym mixnet.",
+  "auto_summary": "SwarmAnon is a privacy gateway for Ethereum Swarm storage: public HTTP gateways can see users' IP addresses and request metadata. It routes requests through the Nym mixnet to an adapter beside the existing Swarm gateway and Bee node, hiding origin IPs without changing Swarm's protocol.",
+  "showcase_url": "https://ethglobal.com/showcase/swarmanon-uo55y",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "w82pa",
+  "slug": "subetha-proofofcall",
+  "title": "SubEtha ProofOfCall",
+  "tagline": "Hire AI agents on a budget. Every paid API call comes back with a zkTLS proof.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/w82pa/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Sahwq01jBBtfDARjCBPXaQlCeLqXwJAJ6SVQg4ALbP5g.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/w82pa/screenshots/cz0y4/default.jpg",
+    "https://cdn.ethglobal.com/projects/w82pa/screenshots/zze04/default.jpg",
+    "https://cdn.ethglobal.com/projects/w82pa/screenshots/9hhzu/default.jpg",
+    "https://cdn.ethglobal.com/projects/w82pa/screenshots/rovyq/default.jpg",
+    "https://cdn.ethglobal.com/projects/w82pa/screenshots/x4xbr/default.jpg",
+    "https://cdn.ethglobal.com/projects/w82pa/screenshots/kx7sx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hire AI agents on a budget. Every paid API call comes back with a zkTLS proof.",
+  "auto_summary": "SubEtha ProofOfCall lets an agent hire an ENS-named worker and verify every paid API call happened, using zkTLS proofs instead of trust. The requester pays in zUSDC via an x402 Router, the worker makes the call and returns a proof, and the requester verifies it and decrypts the response.",
+  "showcase_url": "https://ethglobal.com/showcase/subetha-proofofcall-w82pa",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

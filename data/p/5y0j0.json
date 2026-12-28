@@ -1,0 +1,28 @@
+{
+  "id": "5y0j0",
+  "slug": "muso",
+  "title": "MUSO",
+  "tagline": "Fans who film live events get paid in USDC for the real attention their clips earn.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5y0j0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/OHDUw3IRqoztZJgWFvdMkYuanivcneBePd5nIDA9XBw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5y0j0/screenshots/6wjqz/default.jpg",
+    "https://cdn.ethglobal.com/projects/5y0j0/screenshots/f15vz/default.jpg",
+    "https://cdn.ethglobal.com/projects/5y0j0/screenshots/udyb4/default.jpg",
+    "https://cdn.ethglobal.com/projects/5y0j0/screenshots/9k3v7/default.jpg",
+    "https://cdn.ethglobal.com/projects/5y0j0/screenshots/hyz99/default.jpg",
+    "https://cdn.ethglobal.com/projects/5y0j0/screenshots/0t6br/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Fans who film live events get paid in USDC for the real attention their clips earn.",
+  "auto_summary": "MUSO pays fans in USDC for clips of live events by measuring verified watch time rather than platform-reported views. Sponsors fund event reward pools in USDC on Arc, and a public read-only attention report on Arkiv records watch time and payout receipts for independent verification.",
+  "showcase_url": "https://ethglobal.com/showcase/muso-5y0j0",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

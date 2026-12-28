@@ -1,0 +1,26 @@
+{
+  "id": "znro5",
+  "slug": "blast-radius",
+  "title": "Blast radius",
+  "tagline": "See which contract dependencies two positions share, with on-chain evidence stored in Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/znro5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/r8eXX01ViUh00wtpGlJcfOQ017Hy7lzhHcdvfXCOwJWmU8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/znro5/screenshots/bu0ta/default.jpg",
+    "https://cdn.ethglobal.com/projects/znro5/screenshots/nz34b/default.jpg",
+    "https://cdn.ethglobal.com/projects/znro5/screenshots/gba2g/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/znro5/p-znro5-side-3f4b8297ae82d793",
+  "finalist": false,
+  "description": "See which contract dependencies two positions share, with on-chain evidence stored in Arkiv.",
+  "auto_summary": "Blast Radius helps portfolio holders see whether two positions depend on the same contract implementation, since a single upgrade can affect both. It mirrors Aave Address Book data into Arkiv with on-chain proxy evidence, then uses a double bubble map to show shared and unique dependencies.",
+  "showcase_url": "https://ethglobal.com/showcase/blast-radius-znro5",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

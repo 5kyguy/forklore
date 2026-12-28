@@ -1,0 +1,28 @@
+{
+  "id": "azpha",
+  "slug": "rooted",
+  "title": "Rooted",
+  "tagline": "Rooted lets AI agents autonomously buy Ethereum block intelligence per request via x402 on Hedera",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/azpha/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EzMaes02NcZI7KbeROO5a02igS9TfqGB0102x64EDwOllOI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/azpha/screenshots/79ryt/default.jpg",
+    "https://cdn.ethglobal.com/projects/azpha/screenshots/qij12/default.jpg",
+    "https://cdn.ethglobal.com/projects/azpha/screenshots/iknok/default.jpg",
+    "https://cdn.ethglobal.com/projects/azpha/screenshots/wyiq9/default.jpg",
+    "https://cdn.ethglobal.com/projects/azpha/screenshots/iwwz7/default.jpg",
+    "https://cdn.ethglobal.com/projects/azpha/screenshots/znfgh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Rooted lets AI agents autonomously buy Ethereum block intelligence per request via x402 on Hedera",
+  "auto_summary": "Rooted is an agent-first Ethereum block intelligence service that analyzes Sepolia blocks and exposes X-ray reports through an x402-protected endpoint. Autonomous agents discover reports via MCP, receive a 402 quote, sign HBAR payment on Hedera, and verify settlement before receiving the report.",
+  "showcase_url": "https://ethglobal.com/showcase/rooted-azpha",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

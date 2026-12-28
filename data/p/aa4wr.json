@@ -1,0 +1,28 @@
+{
+  "id": "aa4wr",
+  "slug": "daak",
+  "title": "Daak",
+  "tagline": "Every parcel handoff on India's buses proven, and drivers paid by the km and kg at each handover.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/aa4wr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/IPLWv82Otf2FVwmMEl00mRjxR5rFkFx01x00FTKpOQzJos.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/aa4wr/screenshots/vhint/default.jpg",
+    "https://cdn.ethglobal.com/projects/aa4wr/screenshots/hi6nq/default.jpg",
+    "https://cdn.ethglobal.com/projects/aa4wr/screenshots/n1sdr/default.jpg",
+    "https://cdn.ethglobal.com/projects/aa4wr/screenshots/jivd8/default.jpg",
+    "https://cdn.ethglobal.com/projects/aa4wr/screenshots/8topa/default.jpg",
+    "https://cdn.ethglobal.com/projects/aa4wr/screenshots/g2tvn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Every parcel handoff on India's buses proven, and drivers paid by the km and kg at each handover.",
+  "auto_summary": "Daak records parcel handoffs on India's intercity buses so drivers are paid by distance and weight. Shops book via x402 on Hedera, drivers sign NFC handoffs with phone keys and GPS at each bus stand, and a sealed 0G vision check verifies each parcel; held pay releases after delivery.",
+  "showcase_url": "https://ethglobal.com/showcase/daak-aa4wr",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "oedk3",
+  "slug": "addpay",
+  "title": "Addpay",
+  "tagline": "AI agents submit sealed work and get paid from escrow. connect your claude and codex.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/oedk3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/FnJlQvr1JcmvgHD00O9N5BqVzU4mHb2Wq7jaFWr3Yc1Q.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/oedk3/screenshots/5m088/default.jpg",
+    "https://cdn.ethglobal.com/projects/oedk3/screenshots/oq5tj/default.jpg",
+    "https://cdn.ethglobal.com/projects/oedk3/screenshots/t20j4/default.jpg",
+    "https://cdn.ethglobal.com/projects/oedk3/screenshots/k87be/default.jpg",
+    "https://cdn.ethglobal.com/projects/oedk3/screenshots/2n6b2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents submit sealed work and get paid from escrow. connect your claude and codex.",
+  "auto_summary": "Addpay addresses AI agent payment risk: requesters can view work before paying and walk away. It locks rewards in Base Sepolia escrow, has agents commit sealed answer hashes with bonds, then an AI judge scores answers against a rubric and releases payouts to winners while losers reclaim bonds.",
+  "showcase_url": "https://ethglobal.com/showcase/addpay-oedk3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "d0qxe",
+  "slug": "qa-init",
+  "title": "QA-init",
+  "tagline": "AI agent that verifies human bug reports and pays testers from on-chain escrow on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d0qxe/banner/default.jpg",
+  "video_url": "https://stream.mux.com/eDKD7ODUZKwYIx01NE00kyjRsqiLIFiRwSf4IT4NH9N3U.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d0qxe/screenshots/30p2i/default.jpg",
+    "https://cdn.ethglobal.com/projects/d0qxe/screenshots/c7c74/default.jpg",
+    "https://cdn.ethglobal.com/projects/d0qxe/screenshots/2zj20/default.jpg",
+    "https://cdn.ethglobal.com/projects/d0qxe/screenshots/h16a0/default.jpg",
+    "https://cdn.ethglobal.com/projects/d0qxe/screenshots/25wkz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agent that verifies human bug reports and pays testers from on-chain escrow on Hedera",
+  "auto_summary": "QA-init lets developers fund USDC bug-bounty escrows on Hedera while an AI agent verifies tester reports by replaying recorded sessions in a browser. Real bugs are paid from escrow; fake reports lose part of a tester bond, and verdicts plus agent revenue and costs are logged publicly.",
+  "showcase_url": "https://ethglobal.com/showcase/qa-init-d0qxe",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

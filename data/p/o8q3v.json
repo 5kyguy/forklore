@@ -1,0 +1,28 @@
+{
+  "id": "o8q3v",
+  "slug": "licensr",
+  "title": "Licensr",
+  "tagline": "Open certification for AI agents: experts sign certificates on EAS, any service can verify them.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/o8q3v/banner/default.jpg",
+  "video_url": "https://stream.mux.com/VSpcYqyC6MAvLkwCgR63MeID01oZvvrjo01ej5yv00Fok00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/o8q3v/screenshots/6j3qd/default.jpg",
+    "https://cdn.ethglobal.com/projects/o8q3v/screenshots/u5grc/default.jpg",
+    "https://cdn.ethglobal.com/projects/o8q3v/screenshots/vt3j1/default.jpg",
+    "https://cdn.ethglobal.com/projects/o8q3v/screenshots/zefc7/default.jpg",
+    "https://cdn.ethglobal.com/projects/o8q3v/screenshots/k9zw3/default.jpg",
+    "https://cdn.ethglobal.com/projects/o8q3v/screenshots/qdb78/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Open certification for AI agents: experts sign certificates on EAS, any service can verify them.",
+  "auto_summary": "Licensr is certification infrastructure for AI agents on Base. Accredited experts assess an agent against a methodology and issue EAS certificates bound to its ERC-8004 identity and manifest hash, so any service can verify the accreditation chain, expiry, and revocation onchain before trusting it.",
+  "showcase_url": "https://ethglobal.com/showcase/licensr-o8q3v",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

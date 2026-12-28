@@ -1,0 +1,28 @@
+{
+  "id": "w1b3g",
+  "slug": "mitrai",
+  "title": "MitrAi",
+  "tagline": "MitrAI is an AI companion that grows with you and carries its public memory on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/w1b3g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ESWVPNSUmwTLG7wNvAhZZrn9HFGcrHvmMSDS7eKPNUw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/w1b3g/screenshots/vq4sf/default.jpg",
+    "https://cdn.ethglobal.com/projects/w1b3g/screenshots/hkni1/default.jpg",
+    "https://cdn.ethglobal.com/projects/w1b3g/screenshots/bq7pm/default.jpg",
+    "https://cdn.ethglobal.com/projects/w1b3g/screenshots/i2q87/default.jpg",
+    "https://cdn.ethglobal.com/projects/w1b3g/screenshots/vb80v/default.jpg",
+    "https://cdn.ethglobal.com/projects/w1b3g/screenshots/5au4q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "MitrAI is an AI companion that grows with you and carries its public memory on Arkiv.",
+  "auto_summary": "MitrAI is an AI companion whose personality, voice, and memories evolve through conversation, with private chats kept private and approved public memories stored on Arkiv. Owners can publish a character's story, accept offers, and transfer ownership by wallet, though payments are not yet built in.",
+  "showcase_url": "https://ethglobal.com/showcase/mitrai-w1b3g",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

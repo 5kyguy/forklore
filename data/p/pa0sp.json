@@ -1,0 +1,28 @@
+{
+  "id": "pa0sp",
+  "slug": "sekisho",
+  "title": "Sekisho",
+  "tagline": "Agents pay per read on Hedera to learn about you. Your rules decide; one tap revokes.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pa0sp/banner/default.jpg",
+  "video_url": "https://stream.mux.com/enoLgF6CojrTwpKWw00veeaYQK5RZ0200M7laEpo9IrxDE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pa0sp/screenshots/tmy43/default.jpg",
+    "https://cdn.ethglobal.com/projects/pa0sp/screenshots/dsyx1/default.jpg",
+    "https://cdn.ethglobal.com/projects/pa0sp/screenshots/yxv11/default.jpg",
+    "https://cdn.ethglobal.com/projects/pa0sp/screenshots/aeiao/default.jpg",
+    "https://cdn.ethglobal.com/projects/pa0sp/screenshots/m6hof/default.jpg",
+    "https://cdn.ethglobal.com/projects/pa0sp/screenshots/6j00s/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agents pay per read on Hedera to learn about you. Your rules decide; one tap revokes.",
+  "auto_summary": "Sekisho is an HTTP 402 payment gate on Hedera that lets outside AI agents pay per read for facts about a user, with the owner's per-topic rules (share, ask, refuse) deciding what is shared. Payments in HBAR are verified via the Mirror Node, and the owner can revoke an agent with one tap.",
+  "showcase_url": "https://ethglobal.com/showcase/sekisho-pa0sp",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

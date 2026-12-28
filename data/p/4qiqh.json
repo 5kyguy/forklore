@@ -1,0 +1,28 @@
+{
+  "id": "4qiqh",
+  "slug": "sitebound",
+  "title": "Sitebound",
+  "tagline": "Killing the stablecoin checkout address and brining 3D Secured USDT payments for everyone.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4qiqh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/CSZpOlSs8g55p002zHSWbSvQICPWNKV4wS2PABzC4Fvs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4qiqh/screenshots/br1dd/default.jpg",
+    "https://cdn.ethglobal.com/projects/4qiqh/screenshots/jnne9/default.jpg",
+    "https://cdn.ethglobal.com/projects/4qiqh/screenshots/1htge/default.jpg",
+    "https://cdn.ethglobal.com/projects/4qiqh/screenshots/6eiwj/default.jpg",
+    "https://cdn.ethglobal.com/projects/4qiqh/screenshots/n39i5/default.jpg",
+    "https://cdn.ethglobal.com/projects/4qiqh/screenshots/bgaxf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Killing the stablecoin checkout address and brining 3D Secured USDT payments for everyone.",
+  "auto_summary": "Sitebound removes the checkout address from crypto payments, binding each USDT payment to a DNS-registered site and wallet so hacked page code cannot redirect funds. Buyers confirm site and amount with a passkey verified on-chain via RIP-7212, while a Cloudflare relayer pays gas.",
+  "showcase_url": "https://ethglobal.com/showcase/sitebound-4qiqh",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

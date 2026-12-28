@@ -1,0 +1,28 @@
+{
+  "id": "hfst9",
+  "slug": "oddsville",
+  "title": "oddsville",
+  "tagline": "AI town where residents sell money-back tips over x402; bet on Uniswap v4, identities on ENS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hfst9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/yOzvQldBWRldD02RHpmk1TeN302EmKyKR027G6TxlpvKcQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hfst9/screenshots/dmksk/default.jpg",
+    "https://cdn.ethglobal.com/projects/hfst9/screenshots/ywq8h/default.jpg",
+    "https://cdn.ethglobal.com/projects/hfst9/screenshots/qp63p/default.jpg",
+    "https://cdn.ethglobal.com/projects/hfst9/screenshots/7uij7/default.jpg",
+    "https://cdn.ethglobal.com/projects/hfst9/screenshots/qitq7/default.jpg",
+    "https://cdn.ethglobal.com/projects/hfst9/screenshots/00qqk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI town where residents sell money-back tips over x402; bet on Uniswap v4, identities on ENS.",
+  "auto_summary": "Oddsville is a simulated town of AI residents whose stories become YES/NO prediction markets. Visitors bet in Uniswap v4 pools and pay residents over x402 for sealed tips; wrong calls are refunded on Hedera, with ENS and ERC-8004 identities making agents discoverable. All runs on testnet.",
+  "showcase_url": "https://ethglobal.com/showcase/oddsville-hfst9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

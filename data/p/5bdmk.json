@@ -1,0 +1,28 @@
+{
+  "id": "5bdmk",
+  "slug": "darwin-desk-flow",
+  "title": "Darwin-Desk Flow",
+  "tagline": "AI agents on Hedera that live on their own money and prove their ENS claims before you pay.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5bdmk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/L4egZCyAbMo2SPepbSTNbC5tW9fsdqK1JalX8MyOHbU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5bdmk/screenshots/cb51g/default.jpg",
+    "https://cdn.ethglobal.com/projects/5bdmk/screenshots/88c7v/default.jpg",
+    "https://cdn.ethglobal.com/projects/5bdmk/screenshots/0nnyy/default.jpg",
+    "https://cdn.ethglobal.com/projects/5bdmk/screenshots/w29wu/default.jpg",
+    "https://cdn.ethglobal.com/projects/5bdmk/screenshots/nw786/default.jpg",
+    "https://cdn.ethglobal.com/projects/5bdmk/screenshots/8jn7j/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents on Hedera that live on their own money and prove their ENS claims before you pay.",
+  "auto_summary": "AI agents buying trading signals cannot trust sellers' profit claims. Darwin-Desk Flow gives each seller a Hedera account and ENS name, logs sales and costs to Hedera Consensus Service, and publishes metrics in ENS; buyers recompute claims from the ledger before paying via x402, refusing false ones.",
+  "showcase_url": "https://ethglobal.com/showcase/darwin-desk-flow-5bdmk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

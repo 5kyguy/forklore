@@ -1,0 +1,27 @@
+{
+  "id": "s9rrv",
+  "slug": "buyspace",
+  "title": "BuySpace",
+  "tagline": "Air rights NFTs on Hedera. Time-bound leases that expire on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/s9rrv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Z01XeFXqKSf2IXt00GbLuWYK96PvzGk009GDpTp02IDjxpI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/s9rrv/screenshots/cspdq/default.jpg",
+    "https://cdn.ethglobal.com/projects/s9rrv/screenshots/ajn3q/default.jpg",
+    "https://cdn.ethglobal.com/projects/s9rrv/screenshots/prdid/default.jpg",
+    "https://cdn.ethglobal.com/projects/s9rrv/screenshots/zw663/default.jpg",
+    "https://cdn.ethglobal.com/projects/s9rrv/screenshots/cjxt4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Air rights NFTs on Hedera. Time-bound leases that expire on Arkiv.",
+  "auto_summary": "BuySpace tokenizes urban air rights above a property as Hedera NFTs, letting owners lease views or vertical space for a fixed term while keeping title. Buyers pay HBAR for a Lease NFT, and listings are indexed on Arkiv with expirations matching the term so stale offers disappear automatically.",
+  "showcase_url": "https://ethglobal.com/showcase/buyspace-s9rrv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

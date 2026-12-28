@@ -1,0 +1,27 @@
+{
+  "id": "m157g",
+  "slug": "wardfi",
+  "title": "WardFi",
+  "tagline": "AI guardian that rescues your DeFi loan before liquidation, within limits a contract enforces.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/m157g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/J58NZwg4H2rOSNaaol5nUFbBq7LUmd1us69zPmRcPP8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/m157g/screenshots/8jrff/default.jpg",
+    "https://cdn.ethglobal.com/projects/m157g/screenshots/97vey/default.jpg",
+    "https://cdn.ethglobal.com/projects/m157g/screenshots/xosqr/default.jpg",
+    "https://cdn.ethglobal.com/projects/m157g/screenshots/uzezu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/AssiaTahi/wardfi",
+  "finalist": false,
+  "description": "AI guardian that rescues your DeFi loan before liquidation, within limits a contract enforces.",
+  "auto_summary": "Borrowers can lose funds to DeFi liquidation penalties. WardFi uses an AI agent to monitor a loan and choose a rescue, while an on-chain Policy Vault limits it to repaying or selling collateral under fixed rules; decisions are logged to Hedera. A deterministic rule acts below health factor 1.02.",
+  "showcase_url": "https://ethglobal.com/showcase/wardfi-m157g",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

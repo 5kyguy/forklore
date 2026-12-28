@@ -1,0 +1,29 @@
+{
+  "id": "gzkha",
+  "slug": "0x4-ai-wallet",
+  "title": "0x4 AI Wallet",
+  "tagline": "A live wallet's AI agents: Uniswap route, ENS names, a Hedera agent that pays for its own data",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gzkha/banner/default.jpg",
+  "video_url": "https://stream.mux.com/UTV700xbLYDsBgE3701GaxzSvt55vq02Z4nt7Jv00I01m023o.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gzkha/screenshots/8k0ga/default.jpg",
+    "https://cdn.ethglobal.com/projects/gzkha/screenshots/t2ry8/default.jpg",
+    "https://cdn.ethglobal.com/projects/gzkha/screenshots/zfd20/default.jpg",
+    "https://cdn.ethglobal.com/projects/gzkha/screenshots/uj68p/default.jpg",
+    "https://cdn.ethglobal.com/projects/gzkha/screenshots/g9332/default.jpg",
+    "https://cdn.ethglobal.com/projects/gzkha/screenshots/m743p/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://dougie0420.github.io/0x4-agentic-markets/videos/0x4-intro-before-hackathon.mp4",
+  "finalist": false,
+  "description": "A live wallet's AI agents: Uniswap route, ENS names, a Hedera agent that pays for its own data",
+  "auto_summary": "0x4 AI Wallet gives self-custody wallet users an AI agent that can swap and pay within owner-set limits. It compares Uniswap and existing routes, gives each agent an ENS subname, and runs a Hedera agent that pays for market data via x402 and logs decisions to HCS. The Hedera agent runs on mainnet.",
+  "showcase_url": "https://ethglobal.com/showcase/0x4-ai-wallet-gzkha",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hoz3k",
+  "slug": "quotapay",
+  "title": "QuotaPay",
+  "tagline": "Manage your DAO by chatting with it. Authority is enforced onchain, so the agent can't overstep.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hoz3k/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hoz3k/screenshots/x89ac/default.jpg",
+    "https://cdn.ethglobal.com/projects/hoz3k/screenshots/ccw89/default.jpg",
+    "https://cdn.ethglobal.com/projects/hoz3k/screenshots/dv97o/default.jpg",
+    "https://cdn.ethglobal.com/projects/hoz3k/screenshots/mroc3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Manage your DAO by chatting with it. Authority is enforced onchain, so the agent can't overstep.",
+  "auto_summary": "QuotaPay lets DAOs be managed via chat while smart contracts, not the AI model, enforce authority. Agent actions pass through an on-chain account that validates transactions against spend caps, allowlists, admin co-signatures and member votes, so a compromised agent stays bounded.",
+  "showcase_url": "https://ethglobal.com/showcase/quotapay-hoz3k",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

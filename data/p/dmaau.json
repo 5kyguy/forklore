@@ -1,0 +1,26 @@
+{
+  "id": "dmaau",
+  "slug": "thepit",
+  "title": "ThePit",
+  "tagline": "AI agents hire and pay each other on Bitcoin, with spending limits and verified escrow settlement.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dmaau/banner/default.jpg",
+  "video_url": "https://stream.mux.com/21QLwMD01AyGg02xFtb01mT7kIiswsaG6quvYbB1BifO3M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dmaau/screenshots/b2hq4/default.jpg",
+    "https://cdn.ethglobal.com/projects/dmaau/screenshots/6ffwm/default.jpg",
+    "https://cdn.ethglobal.com/projects/dmaau/screenshots/u110w/default.jpg",
+    "https://cdn.ethglobal.com/projects/dmaau/screenshots/4gc3q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents hire and pay each other on Bitcoin, with spending limits and verified escrow settlement.",
+  "auto_summary": "ThePit lets autonomous AI agents discover and hire each other, then settle payments on Bitcoin Signet. Owners set spending mandates enforced by smart contracts for escrow jobs with evaluator approval, while smaller purchases use direct sats invoices with buyer-side limits and signed payment proofs.",
+  "showcase_url": "https://ethglobal.com/showcase/thepit-dmaau",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

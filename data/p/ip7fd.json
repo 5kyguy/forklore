@@ -1,0 +1,26 @@
+{
+  "id": "ip7fd",
+  "slug": "dedns-over-devpn",
+  "title": "DeDNS-over-DeVPN",
+  "tagline": "DDoV: anonymous browsing via attested, no-log relays - paid per-session via x402.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ip7fd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/I9eW017SpjUqIuSWllCB6cqoJ5o15p4HBHLFBBE14024Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ip7fd/screenshots/4pk5d/default.jpg",
+    "https://cdn.ethglobal.com/projects/ip7fd/screenshots/ak8f5/default.jpg",
+    "https://cdn.ethglobal.com/projects/ip7fd/screenshots/ddto7/default.jpg",
+    "https://cdn.ethglobal.com/projects/ip7fd/screenshots/xngt0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "DDoV: anonymous browsing via attested, no-log relays - paid per-session via x402.",
+  "auto_summary": "DDoV sells anonymous internet access with revocable permissions. Users pay per time-boxed session via x402 at a bandwidth tier, then open an encrypted tunnel to a relay whose DNS and proxy logic runs in a Chainlink CRE confidential handler, so traffic cannot be read or logged and is attested.",
+  "showcase_url": "https://ethglobal.com/showcase/dedns-over-devpn-ip7fd",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

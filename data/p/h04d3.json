@@ -1,0 +1,26 @@
+{
+  "id": "h04d3",
+  "slug": "alexandria-library",
+  "title": "Alexandria Library",
+  "tagline": "On-chain books with AI Librarian Assistant. Its mission is to preserve knowledge.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/h04d3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ct7mkTEPRmgowwm01Fgl01e7HeYhvap4p00f400Isj9Gf34.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/h04d3/screenshots/dg31z/default.jpg",
+    "https://cdn.ethglobal.com/projects/h04d3/screenshots/wcr1i/default.jpg",
+    "https://cdn.ethglobal.com/projects/h04d3/screenshots/zk6a6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://ethglob.al/wp7BUW",
+  "finalist": false,
+  "description": "On-chain books with AI Librarian Assistant. Its mission is to preserve knowledge.",
+  "auto_summary": "Alexandria Library stores public-domain books and paper metadata in Flow smart contracts so they cannot be erased. Readers browse free, while agents use an MCP server with five tools to search, cite, and check claims; calls are paid in HBAR via Hedera x402 and return auditable receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/alexandria-library-h04d3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "c8ziz",
+  "slug": "assayhedera",
+  "title": "AssayHedera",
+  "tagline": "A price integrity and onchain execution safety layer for autonomous financial agents.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/c8ziz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/AiOZ4L5Wod2yPMLIqFFU14Vd00014nG8SFrh00I00Oix7tg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/c8ziz/screenshots/9e3am/default.jpg",
+    "https://cdn.ethglobal.com/projects/c8ziz/screenshots/ob0z1/default.jpg",
+    "https://cdn.ethglobal.com/projects/c8ziz/screenshots/q2hft/default.jpg",
+    "https://cdn.ethglobal.com/projects/c8ziz/screenshots/6k5iv/default.jpg",
+    "https://cdn.ethglobal.com/projects/c8ziz/screenshots/9pxv0/default.jpg",
+    "https://cdn.ethglobal.com/projects/c8ziz/screenshots/b05jy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A price integrity and onchain execution safety layer for autonomous financial agents.",
+  "auto_summary": "AssayHedera helps autonomous agents avoid stale, capped, or lagging oracle prices. It compares Chainlink, SaucerSwap TWAP, and Supra data, sells signed verdicts via x402, and uses AssayGuard to revert swaps above 150 bps divergence while logging decisions to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/assayhedera-c8ziz",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

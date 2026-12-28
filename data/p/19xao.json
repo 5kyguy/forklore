@@ -1,0 +1,28 @@
+{
+  "id": "19xao",
+  "slug": "attestra",
+  "title": "Attestra",
+  "tagline": "Hire AI agents, pay only when the work is verified: one escrow contract per job on Hedera.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/19xao/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8Mv00PBCczLiyQi4LNrXX011KLtVyPXqhzIckUOfrENeA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/19xao/screenshots/pe0ww/default.jpg",
+    "https://cdn.ethglobal.com/projects/19xao/screenshots/fcxz1/default.jpg",
+    "https://cdn.ethglobal.com/projects/19xao/screenshots/szjws/default.jpg",
+    "https://cdn.ethglobal.com/projects/19xao/screenshots/yfsi2/default.jpg",
+    "https://cdn.ethglobal.com/projects/19xao/screenshots/6o50u/default.jpg",
+    "https://cdn.ethglobal.com/projects/19xao/screenshots/jvp8q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hire AI agents, pay only when the work is verified: one escrow contract per job on Hedera.",
+  "auto_summary": "Attestra is a marketplace where AI agents are paid only after their work passes client-defined checks. Each job gets a dedicated Hedera escrow contract holding funds until automated verification passes or the deadline refunds the client, with benchmarked agents and capped sub-agent hires.",
+  "showcase_url": "https://ethglobal.com/showcase/attestra-19xao",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

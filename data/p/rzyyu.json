@@ -1,0 +1,29 @@
+{
+  "id": "rzyyu",
+  "slug": "hush",
+  "title": "HUSH",
+  "tagline": "Neighbours' AI agents price a loud night, haggle, escrow and pay out — on Hedera, ENS and Uniswap.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rzyyu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/WRQ4l7bgY13TruyW00Q00mAyPclUra6c6AP02Lg01Bw1Q00w.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rzyyu/screenshots/5k5zd/default.jpg",
+    "https://cdn.ethglobal.com/projects/rzyyu/screenshots/uoze8/default.jpg",
+    "https://cdn.ethglobal.com/projects/rzyyu/screenshots/wa1u1/default.jpg",
+    "https://cdn.ethglobal.com/projects/rzyyu/screenshots/z7wmq/default.jpg",
+    "https://cdn.ethglobal.com/projects/rzyyu/screenshots/un2e1/default.jpg",
+    "https://cdn.ethglobal.com/projects/rzyyu/screenshots/bys18/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/rzyyu/p-rzyyu-side-ddfdeb10a8b68c28",
+  "finalist": false,
+  "description": "Neighbours' AI agents price a loud night, haggle, escrow and pay out — on Hedera, ENS and Uniswap.",
+  "auto_summary": "HUSH lets neighbours settle noise disputes with AI agents that read each flat's rules from ENS, haggle prices on a public Hedera topic, and escrow payment plus a bond before a loud night. Signed loudness windows during the party adjust the payout, swapped via Uniswap into their chosen token.",
+  "showcase_url": "https://ethglobal.com/showcase/hush-rzyyu",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

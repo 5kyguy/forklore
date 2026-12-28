@@ -1,0 +1,28 @@
+{
+  "id": "kamab",
+  "slug": "herdr",
+  "title": "Herdr",
+  "tagline": "Self-hosted AI fund on Hedera: the AI can trade but never withdraw, every decision is logged on HCS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kamab/banner/default.jpg",
+  "video_url": "https://stream.mux.com/SaxP7aqu1v9DHiAQZhnny3F02XVyou584Fa4sIzNvTMA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kamab/screenshots/rwhg5/default.jpg",
+    "https://cdn.ethglobal.com/projects/kamab/screenshots/aqdux/default.jpg",
+    "https://cdn.ethglobal.com/projects/kamab/screenshots/sc9uf/default.jpg",
+    "https://cdn.ethglobal.com/projects/kamab/screenshots/7zj0t/default.jpg",
+    "https://cdn.ethglobal.com/projects/kamab/screenshots/zrw6i/default.jpg",
+    "https://cdn.ethglobal.com/projects/kamab/screenshots/0o8zr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Self-hosted AI fund on Hedera: the AI can trade but never withdraw, every decision is logged on HCS.",
+  "auto_summary": "Herdr is a self-hosted AI trading desk for small funds on Hedera. Investors deposit into a vault where AI agents can trade but cannot withdraw, while a deterministic risk gate checks every proposal and all decisions are logged on HCS for verification. A committee of LLM agents proposes trades.",
+  "showcase_url": "https://ethglobal.com/showcase/herdr-kamab",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

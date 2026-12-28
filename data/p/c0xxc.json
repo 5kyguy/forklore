@@ -1,0 +1,28 @@
+{
+  "id": "c0xxc",
+  "slug": "lifeboat-pq",
+  "title": "Lifeboat PQ",
+  "tagline": "Move an exposed Ethereum account to quantum-safe keys in one free, all-or-nothing transaction",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/c0xxc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/GkIj4eVHIsSk02eWpOauiTjPaNNhK802XHU49uuCr3ePk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/c0xxc/screenshots/kp6sw/default.jpg",
+    "https://cdn.ethglobal.com/projects/c0xxc/screenshots/iac65/default.jpg",
+    "https://cdn.ethglobal.com/projects/c0xxc/screenshots/hx8h6/default.jpg",
+    "https://cdn.ethglobal.com/projects/c0xxc/screenshots/d5hjx/default.jpg",
+    "https://cdn.ethglobal.com/projects/c0xxc/screenshots/hrj2o/default.jpg",
+    "https://cdn.ethglobal.com/projects/c0xxc/screenshots/5zbg0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Move an exposed Ethereum account to quantum-safe keys in one free, all-or-nothing transaction",
+  "auto_summary": "Lifeboat PQ moves funds from an Ethereum account whose public key is already exposed to a quantum-safe account in one sponsored, atomic transaction. It checks exposure privately via Anon-RPC over Nym or Tor, then uses hash-based signatures and an EIP-8141 frame account on the alt mempool.",
+  "showcase_url": "https://ethglobal.com/showcase/lifeboat-pq-c0xxc",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

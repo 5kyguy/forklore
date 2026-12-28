@@ -1,0 +1,28 @@
+{
+  "id": "80iww",
+  "slug": "floor",
+  "title": "Floor",
+  "tagline": "Live security ratings for bridged DeFi collateral: enforced onchain, verifiable in your browser",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/80iww/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lI01r00oB018Sb41TomW00glNC92nPqFWM5yYW71znQAI700.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/80iww/screenshots/xvtzx/default.jpg",
+    "https://cdn.ethglobal.com/projects/80iww/screenshots/b3sqg/default.jpg",
+    "https://cdn.ethglobal.com/projects/80iww/screenshots/cy2gp/default.jpg",
+    "https://cdn.ethglobal.com/projects/80iww/screenshots/b5j4b/default.jpg",
+    "https://cdn.ethglobal.com/projects/80iww/screenshots/g9zxt/default.jpg",
+    "https://cdn.ethglobal.com/projects/80iww/screenshots/uh7vn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Live security ratings for bridged DeFi collateral: enforced onchain, verifiable in your browser",
+  "auto_summary": "Floor rates the security of bridged DeFi collateral by resolving every bridge route, verifier threshold and config change authority behind an asset, then publishing an onchain grade with its evidence. Grades can lower lending caps on testnets and be replayed in-browser without a Floor server.",
+  "showcase_url": "https://ethglobal.com/showcase/floor-80iww",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

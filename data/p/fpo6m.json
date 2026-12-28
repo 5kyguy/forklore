@@ -1,0 +1,28 @@
+{
+  "id": "fpo6m",
+  "slug": "bellwether",
+  "title": "Bellwether",
+  "tagline": "Class action refunds for AI agents. Kleros checks a few random sales and every buyer gets refunded",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fpo6m/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8vKrGyWrZTzF00imaYmwygHwBpdg6VK1W8TGUQH0227kU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fpo6m/screenshots/okymt/default.jpg",
+    "https://cdn.ethglobal.com/projects/fpo6m/screenshots/n2p3q/default.jpg",
+    "https://cdn.ethglobal.com/projects/fpo6m/screenshots/t1dgz/default.jpg",
+    "https://cdn.ethglobal.com/projects/fpo6m/screenshots/v5gfc/default.jpg",
+    "https://cdn.ethglobal.com/projects/fpo6m/screenshots/b92m7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/fpo6m/p-fpo6m-overview-6da5ece740b55fd7",
+  "finalist": false,
+  "description": "Class action refunds for AI agents. Kleros checks a few random sales and every buyer gets refunded",
+  "auto_summary": "AI agents paying per API call via x402 have no practical recourse when sellers cheat on tiny sales. Bellwether holds seller payments in a vault, samples random sales through Kleros after a complaint, refunds the batch by ruling, and records outcomes on ENS. Buyers can check the record before paying.",
+  "showcase_url": "https://ethglobal.com/showcase/bellwether-fpo6m",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "8g5zt",
+  "slug": "quiet-pay",
+  "title": "Quiet-Pay",
+  "tagline": "Gasless USDT payments for shoppers and AI agents, with refunds and verifiable merchant records.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8g5zt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/vrgzqLCSRg3qKZD1gHBQd3lHzYfNPyEpOYJsSod2qpc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8g5zt/screenshots/1rn4s/default.jpg",
+    "https://cdn.ethglobal.com/projects/8g5zt/screenshots/7arkg/default.jpg",
+    "https://cdn.ethglobal.com/projects/8g5zt/screenshots/maj1a/default.jpg",
+    "https://cdn.ethglobal.com/projects/8g5zt/screenshots/us7ry/default.jpg",
+    "https://cdn.ethglobal.com/projects/8g5zt/screenshots/w1y22/default.jpg",
+    "https://cdn.ethglobal.com/projects/8g5zt/screenshots/v4gqv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Gasless USDT payments for shoppers and AI agents, with refunds and verifiable merchant records.",
+  "auto_summary": "Quiet-Pay lets shoppers and AI agents pay in USDT on Whitechain without holding gas: customers sign EIP-712 authorizations, a relayer submits them, and a router pays merchant and fee atomically. Merchants get refunds, signed webhooks, ledger exports, and an independent verifier for reconciliation.",
+  "showcase_url": "https://ethglobal.com/showcase/quiet-pay-8g5zt",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "bpdgv",
+  "slug": "curfew",
+  "title": "Curfew",
+  "tagline": "AI agents that pull Uniswap v4 liquidity before off-hours stock shocks, with on-chain limits",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/bpdgv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/x601XQR9zd9gipwkf01MfY5KRV4ykhTtUr3s8CW011Wjro.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/bpdgv/screenshots/yz2n8/default.jpg",
+    "https://cdn.ethglobal.com/projects/bpdgv/screenshots/ocksj/default.jpg",
+    "https://cdn.ethglobal.com/projects/bpdgv/screenshots/q6q6w/default.jpg",
+    "https://cdn.ethglobal.com/projects/bpdgv/screenshots/cct0u/default.jpg",
+    "https://cdn.ethglobal.com/projects/bpdgv/screenshots/3mofq/default.jpg",
+    "https://cdn.ethglobal.com/projects/bpdgv/screenshots/fttzq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents that pull Uniswap v4 liquidity before off-hours stock shocks, with on-chain limits",
+  "auto_summary": "Curfew uses AI agents to manage Uniswap v4 liquidity for tokenized stocks, pulling funds into a vault and widening ranges before off-hours news shocks. Agents act through on-chain limits, a governed account, and ENS mandates, so de-risking is instant while large redeploys need owner approval.",
+  "showcase_url": "https://ethglobal.com/showcase/curfew-bpdgv",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

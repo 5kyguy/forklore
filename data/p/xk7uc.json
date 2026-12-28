@@ -1,0 +1,28 @@
+{
+  "id": "xk7uc",
+  "slug": "anonfolio",
+  "title": "anonfolio",
+  "tagline": "Ethereum portfolio tracking with Tor privacy, verified balances, and Uniswap price estimates.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xk7uc/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xk7uc/screenshots/6k1w1/default.jpg",
+    "https://cdn.ethglobal.com/projects/xk7uc/screenshots/3thk9/default.jpg",
+    "https://cdn.ethglobal.com/projects/xk7uc/screenshots/k3i9b/default.jpg",
+    "https://cdn.ethglobal.com/projects/xk7uc/screenshots/en0u2/default.jpg",
+    "https://cdn.ethglobal.com/projects/xk7uc/screenshots/1ch8s/default.jpg",
+    "https://cdn.ethglobal.com/projects/xk7uc/screenshots/11oeu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/xk7uc/p-xk7uc-side-0fab219c2454738f",
+  "finalist": false,
+  "description": "Ethereum portfolio tracking with Tor privacy, verified balances, and Uniswap price estimates.",
+  "auto_summary": "Anonfolio is a browser-based Ethereum portfolio tracker for checking addresses without connecting a wallet or account. It stores data locally, routes RPC requests through Tor with per-address isolation, verifies balances via Helios proofs, and estimates values from verified Uniswap v3 TWAPs.",
+  "showcase_url": "https://ethglobal.com/showcase/anonfolio-xk7uc",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

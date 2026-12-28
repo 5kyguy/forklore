@@ -1,0 +1,26 @@
+{
+  "id": "t9yg3",
+  "slug": "crypto-glance-hedera",
+  "title": "Crypto Glance Hedera",
+  "tagline": "Crypto digest for Even Realities G2 glasses, extended with a Hedera DeFi agent on SaucerSwap.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/t9yg3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/b3FzgMhvFRrRbk34On9zKrq3yFgPMJbyf02sLuDyOf58.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/t9yg3/screenshots/um5m8/default.jpg",
+    "https://cdn.ethglobal.com/projects/t9yg3/screenshots/0k64b/default.jpg",
+    "https://cdn.ethglobal.com/projects/t9yg3/screenshots/npnrd/default.jpg",
+    "https://cdn.ethglobal.com/projects/t9yg3/screenshots/yeppi/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Crypto digest for Even Realities G2 glasses, extended with a Hedera DeFi agent on SaucerSwap.",
+  "auto_summary": "Crypto Glance Hedera adds a Hedera DeFi agent to a crypto digest for Even Realities G2 glasses. The agent reads market data, chooses BUY, SELL, or HOLD under limits (10 HBAR per trade, 20 HBAR floor, 2 trades/day, 1% slippage, 5-minute deadline), and executes on Hedera testnet via SaucerSwap.",
+  "showcase_url": "https://ethglobal.com/showcase/crypto-glance-hedera-t9yg3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

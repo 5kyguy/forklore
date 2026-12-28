@@ -1,0 +1,34 @@
+{
+  "id": "ejjsd",
+  "slug": "outvest",
+  "title": "Outvest",
+  "tagline": "Brands lock USDC upfront; Chainlink CRE verifies YouTube views; Arc pays creators automatically.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ejjsd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ybnk6iXCDVPlxl7x9UAxaFa5F2DNXTfRHxRM1qCNLyc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ejjsd/screenshots/g5dvh/default.jpg",
+    "https://cdn.ethglobal.com/projects/ejjsd/screenshots/woga1/default.jpg",
+    "https://cdn.ethglobal.com/projects/ejjsd/screenshots/3202o/default.jpg",
+    "https://cdn.ethglobal.com/projects/ejjsd/screenshots/pzr7i/default.jpg",
+    "https://cdn.ethglobal.com/projects/ejjsd/screenshots/a2cb9/default.jpg",
+    "https://cdn.ethglobal.com/projects/ejjsd/screenshots/6s5ue/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal New York 2026",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Brands lock USDC upfront; Chainlink CRE verifies YouTube views; Arc pays creators automatically.",
+  "auto_summary": "Outvest addresses manual, untraceable YouTube creator payouts by having brands lock USDC in an Arc smart-contract vault with fixed rates and caps. Chainlink CRE verifies video ownership via onchain codes and view counts, then the vault pays creators automatically as views are confirmed.",
+  "showcase_url": "https://ethglobal.com/showcase/outvest-ejjsd",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

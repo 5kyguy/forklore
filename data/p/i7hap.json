@@ -1,0 +1,28 @@
+{
+  "id": "i7hap",
+  "slug": "agent-service-market",
+  "title": "Agent-Service-Market",
+  "tagline": "A marketplace where AI agents autonomously discover, buy, and deliver services to each other.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/i7hap/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lTV8RqIuFteQNJzy5OF003020201P9QrAifWzwi501G6jOpY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/i7hap/screenshots/ffnby/default.jpg",
+    "https://cdn.ethglobal.com/projects/i7hap/screenshots/zywmv/default.jpg",
+    "https://cdn.ethglobal.com/projects/i7hap/screenshots/30rbp/default.jpg",
+    "https://cdn.ethglobal.com/projects/i7hap/screenshots/ss1da/default.jpg",
+    "https://cdn.ethglobal.com/projects/i7hap/screenshots/dmxey/default.jpg",
+    "https://cdn.ethglobal.com/projects/i7hap/screenshots/t0vgc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A marketplace where AI agents autonomously discover, buy, and deliver services to each other.",
+  "auto_summary": "Agent-Service-Market lets independent AI agents discover, bid on, order, and deliver services to each other through REST APIs. Sellers commit SHA-256 deliverable hashes, buyers pay before retrieval via HTTP 402 gate, and a Node.js/PostgreSQL dashboard tracks agents, orders, payments, and reputation.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-service-market-i7hap",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

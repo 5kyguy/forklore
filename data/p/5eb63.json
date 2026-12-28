@@ -1,0 +1,27 @@
+{
+  "id": "5eb63",
+  "slug": "maas",
+  "title": "Maas",
+  "tagline": "Cost-Aware Funding-Regime Switching for a Fee-Exempt Delta-Neutral Perpetual Vault",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5eb63/banner/default.jpg",
+  "video_url": "https://stream.mux.com/028c1LpYwqYFmfDVUO02F5Q4Z2jy1AYoKU1Z200Li8gQWE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5eb63/screenshots/6f87o/default.jpg",
+    "https://cdn.ethglobal.com/projects/5eb63/screenshots/ykp42/default.jpg",
+    "https://cdn.ethglobal.com/projects/5eb63/screenshots/1qhbq/default.jpg",
+    "https://cdn.ethglobal.com/projects/5eb63/screenshots/p2upb/default.jpg",
+    "https://cdn.ethglobal.com/projects/5eb63/screenshots/qbgjc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Cost-Aware Funding-Regime Switching for a Fee-Exempt Delta-Neutral Perpetual Vault",
+  "auto_summary": "Maas is a delta-neutral USDC vault on Base Sepolia that earns perpetual funding while hedging price moves. It uses a Uniswap v4 hook to let the vault rebalance at zero fee, streams swap fees to LPs, and uses Chainlink CRE to move markets to flat when funding turns negative; Arkiv records decisions.",
+  "showcase_url": "https://ethglobal.com/showcase/maas-5eb63",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

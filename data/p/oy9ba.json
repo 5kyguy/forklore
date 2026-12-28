@@ -1,0 +1,28 @@
+{
+  "id": "oy9ba",
+  "slug": "agora",
+  "title": "Agora",
+  "tagline": "Plug any ERC-20 into an agentic DAO — on-chain agents grow the treasury but can't rug it.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/oy9ba/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Fe02MMOBixA7XiEduHPBrBcltLA38lx00uT02wCulEQJU8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/oy9ba/screenshots/ckm1d/default.jpg",
+    "https://cdn.ethglobal.com/projects/oy9ba/screenshots/was7i/default.jpg",
+    "https://cdn.ethglobal.com/projects/oy9ba/screenshots/b7rhs/default.jpg",
+    "https://cdn.ethglobal.com/projects/oy9ba/screenshots/zt1ki/default.jpg",
+    "https://cdn.ethglobal.com/projects/oy9ba/screenshots/pgbev/default.jpg",
+    "https://cdn.ethglobal.com/projects/oy9ba/screenshots/czsqz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Plug any ERC-20 into an agentic DAO — on-chain agents grow the treasury but can't rug it.",
+  "auto_summary": "Agora lets any ERC-20 become an agent-run DAO: holders vote on proposals drafted by an Analyst, while a Treasurer executes passed treasury and Uniswap market actions. On-chain allowlists, roles, a timelock and Guardian veto bound every move, so agents can grow but not drain the treasury.",
+  "showcase_url": "https://ethglobal.com/showcase/agora-oy9ba",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

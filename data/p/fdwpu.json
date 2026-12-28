@@ -1,0 +1,26 @@
+{
+  "id": "fdwpu",
+  "slug": "vol-aware-dca-agent",
+  "title": "Vol-Aware DCA Agent",
+  "tagline": "Multi-model AI agent that DCAs into HBAR on SaucerSwap, sized by live volatility, logged on HCS",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fdwpu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bvuos8MeExhuXs9S6phpf02eS2UyhVNORL2AmHUaBlSA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fdwpu/screenshots/390sg/default.jpg",
+    "https://cdn.ethglobal.com/projects/fdwpu/screenshots/7tfeg/default.jpg",
+    "https://cdn.ethglobal.com/projects/fdwpu/screenshots/nw7px/default.jpg",
+    "https://cdn.ethglobal.com/projects/fdwpu/screenshots/yp4xx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Multi-model AI agent that DCAs into HBAR on SaucerSwap, sized by live volatility, logged on HCS",
+  "auto_summary": "Vol-Aware DCA Agent automates HBAR dollar-cost averaging on SaucerSwap, sizing buys from live volatility. An analyst LLM writes a brief, a tool-less decider returns a JSON buy or hold, and a risk guard caps or rejects it before the swap; each cycle is logged to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/vol-aware-dca-agent-fdwpu",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

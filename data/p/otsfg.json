@@ -1,0 +1,28 @@
+{
+  "id": "otsfg",
+  "slug": "unforged",
+  "title": "Unforged",
+  "tagline": "Trust the source, not the server: a Firefox extension that blocks dapp code nobody rebuilt.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/otsfg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/aj00FLXepDm1GrPlIJa7EAYgSBhNQ5w8G01F11fxvWheA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/otsfg/screenshots/thmmd/default.jpg",
+    "https://cdn.ethglobal.com/projects/otsfg/screenshots/hvc5n/default.jpg",
+    "https://cdn.ethglobal.com/projects/otsfg/screenshots/ux4rk/default.jpg",
+    "https://cdn.ethglobal.com/projects/otsfg/screenshots/v5seu/default.jpg",
+    "https://cdn.ethglobal.com/projects/otsfg/screenshots/mbdn1/default.jpg",
+    "https://cdn.ethglobal.com/projects/otsfg/screenshots/m5srp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Trust the source, not the server: a Firefox extension that blocks dapp code nobody rebuilt.",
+  "auto_summary": "Unforged is a Firefox extension that blocks dapp front-end code unless independent builders have rebuilt and signed the exact files. It hashes every response, checks a k-of-n Arkiv attestation, and blocks mismatches before transactions can run. Attestations live on Arkiv, so no server is trusted.",
+  "showcase_url": "https://ethglobal.com/showcase/unforged-otsfg",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "wwnce",
+  "slug": "ghostwitness",
+  "title": "Ghostwitness",
+  "tagline": "Film it, lose the phone, keep the video: nearby phones carry encrypted shards to Swarm and Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wwnce/banner/default.jpg",
+  "video_url": "https://stream.mux.com/vBgvvylsW2YYv02uVMYiadMH3MS01yUyuHLM1Psj95uq00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wwnce/screenshots/71xtm/default.jpg",
+    "https://cdn.ethglobal.com/projects/wwnce/screenshots/inek2/default.jpg",
+    "https://cdn.ethglobal.com/projects/wwnce/screenshots/ftjmc/default.jpg",
+    "https://cdn.ethglobal.com/projects/wwnce/screenshots/pov2p/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Film it, lose the phone, keep the video: nearby phones carry encrypted shards to Swarm and Arkiv.",
+  "auto_summary": "GhostWitness is an Android app for preserving video if a phone is seized or destroyed. While recording, it encrypts 2-second segments, splits them into shards, and sends encrypted shards to nearby phones, which upload them to Swarm and index them on Arkiv for wallet-based recovery.",
+  "showcase_url": "https://ethglobal.com/showcase/ghostwitness-wwnce",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

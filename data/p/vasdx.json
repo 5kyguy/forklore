@@ -1,0 +1,28 @@
+{
+  "id": "vasdx",
+  "slug": "nexora",
+  "title": "Nexora",
+  "tagline": "An agent with its own Hedera account that sells user testing, pays its testers and keeps the margin.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vasdx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00xbyTBEHP02kTDjf6jw004WsvWREkAZQrjP2oVjyNQMhs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vasdx/screenshots/6z1fc/default.jpg",
+    "https://cdn.ethglobal.com/projects/vasdx/screenshots/x9k54/default.jpg",
+    "https://cdn.ethglobal.com/projects/vasdx/screenshots/ucnd8/default.jpg",
+    "https://cdn.ethglobal.com/projects/vasdx/screenshots/hhxs4/default.jpg",
+    "https://cdn.ethglobal.com/projects/vasdx/screenshots/zegnh/default.jpg",
+    "https://cdn.ethglobal.com/projects/vasdx/screenshots/eefwi/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An agent with its own Hedera account that sells user testing, pays its testers and keeps the margin.",
+  "auto_summary": "Nexora is an autonomous Hedera agent selling user-testing runs: builders pay HBAR escrow, and it recruits human and AI testers, grades reports with Claude, and pays accepted testers. A deterministic policy sets payouts, while HCS, HFS and a Base Sepolia Bloxchain account keep an auditable ledger.",
+  "showcase_url": "https://ethglobal.com/showcase/nexora-vasdx",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

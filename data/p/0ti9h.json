@@ -1,0 +1,26 @@
+{
+  "id": "0ti9h",
+  "slug": "flowvault",
+  "title": "FlowVault",
+  "tagline": "A named agent fleet that trades within your allowance and records every decision on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0ti9h/banner/default.jpg",
+  "video_url": "https://stream.mux.com/KjOJaJRfCC8Jfpv661w8373F01eeOCo9orSBQCvW5xv8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0ti9h/screenshots/9jr6b/default.jpg",
+    "https://cdn.ethglobal.com/projects/0ti9h/screenshots/3syg2/default.jpg",
+    "https://cdn.ethglobal.com/projects/0ti9h/screenshots/g6zrm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/0ti9h/p-0ti9h-how-its-made-e4c9b163a3cef064",
+  "finalist": false,
+  "description": "A named agent fleet that trades within your allowance and records every decision on Hedera.",
+  "auto_summary": "FlowVault lets owners run a named fleet of trading agents, each with a limited allowance and its own Hedera account. Deterministic strategies trade within owner-set limits, while every decision and outcome is recorded on Hedera Consensus Service and scored against a simple DCA benchmark.",
+  "showcase_url": "https://ethglobal.com/showcase/flowvault-0ti9h",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

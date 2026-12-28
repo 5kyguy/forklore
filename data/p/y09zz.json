@@ -1,0 +1,28 @@
+{
+  "id": "y09zz",
+  "slug": "fairdrop",
+  "title": "FairDrop",
+  "tagline": "FairDrop: Human-verified Web3 ticketing that fights bots and makes ticket distribution fairer.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y09zz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/yWfiUt9jeO0200LjYHISdGvU00qhKeqLlib3PRw02n9GIOE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y09zz/screenshots/1yf08/default.jpg",
+    "https://cdn.ethglobal.com/projects/y09zz/screenshots/ky9xj/default.jpg",
+    "https://cdn.ethglobal.com/projects/y09zz/screenshots/k7s8q/default.jpg",
+    "https://cdn.ethglobal.com/projects/y09zz/screenshots/5xavj/default.jpg",
+    "https://cdn.ethglobal.com/projects/y09zz/screenshots/f6c31/default.jpg",
+    "https://cdn.ethglobal.com/projects/y09zz/screenshots/3u7iv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "FairDrop: Human-verified Web3 ticketing that fights bots and makes ticket distribution fairer.",
+  "auto_summary": "FairDrop is a Web3 ticketing platform that prevents bots and Sybil attacks from hoarding tickets. Users connect an EVM wallet and verify with World ID Proof of Human, so the backend enforces one claim per verified person per event, while Arkiv stores public data and Arc with USDC handles payments.",
+  "showcase_url": "https://ethglobal.com/showcase/fairdrop-y09zz",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

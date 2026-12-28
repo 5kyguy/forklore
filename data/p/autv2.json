@@ -1,0 +1,28 @@
+{
+  "id": "autv2",
+  "slug": "tryaspen-ai",
+  "title": "tryAspen.ai",
+  "tagline": "An MCP that gives AI agents live market commentary from X & YouTube as scored trading signals",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/autv2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8eIktUY3PUOFtSFcRrbr00P5rQZCeJ2ZrWV9jY02vwQ8w.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/autv2/screenshots/6bhy5/default.jpg",
+    "https://cdn.ethglobal.com/projects/autv2/screenshots/7f7hy/default.jpg",
+    "https://cdn.ethglobal.com/projects/autv2/screenshots/rhidb/default.jpg",
+    "https://cdn.ethglobal.com/projects/autv2/screenshots/6j4z0/default.jpg",
+    "https://cdn.ethglobal.com/projects/autv2/screenshots/1pn84/default.jpg",
+    "https://cdn.ethglobal.com/projects/autv2/screenshots/22n90/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An MCP that gives AI agents live market commentary from X & YouTube as scored trading signals",
+  "auto_summary": "Aspen MCP gives AI trading agents live market commentary from about 130 X, YouTube and web sources, converted into scored long/short signals with per-source track records. Agents query it through 10 read-only MCP tools covering the feed, sources, Hyperliquid markets and user positioning.",
+  "showcase_url": "https://ethglobal.com/showcase/tryaspen-ai-autv2",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

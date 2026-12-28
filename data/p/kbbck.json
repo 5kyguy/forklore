@@ -1,0 +1,28 @@
+{
+  "id": "kbbck",
+  "slug": "smile",
+  "title": "Smile",
+  "tagline": "Decentralized Options Marketplace made possible by Agentic Market Makers",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kbbck/banner/default.jpg",
+  "video_url": "https://stream.mux.com/NaGsxZLR8E0000wO2LJXqXxuVdy502Gn02zOhu00dQ7BypOE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kbbck/screenshots/s9pqb/default.jpg",
+    "https://cdn.ethglobal.com/projects/kbbck/screenshots/8svsr/default.jpg",
+    "https://cdn.ethglobal.com/projects/kbbck/screenshots/rqffk/default.jpg",
+    "https://cdn.ethglobal.com/projects/kbbck/screenshots/1wk8f/default.jpg",
+    "https://cdn.ethglobal.com/projects/kbbck/screenshots/4g570/default.jpg",
+    "https://cdn.ethglobal.com/projects/kbbck/screenshots/h0hbw/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Decentralized Options Marketplace made possible by Agentic Market Makers",
+  "auto_summary": "Smile is an on-chain options marketplace where AI agents act as market makers. It solves fragmented liquidity and locked capital by pricing many strikes and expiries from one volatility surface, with non-custodial collateral pulled just in time and agent quotes constrained on-chain.",
+  "showcase_url": "https://ethglobal.com/showcase/smile-kbbck",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

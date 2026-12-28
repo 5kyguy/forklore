@@ -1,0 +1,28 @@
+{
+  "id": "0v5a0",
+  "slug": "mandate",
+  "title": "Mandate",
+  "tagline": "A treasury agent on Hedera that takes its orders from its ENS name.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0v5a0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EtewM6bNbyN3bXgFZAmZM4JYUd4Q3gjaDaDfBIjjfyk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0v5a0/screenshots/fjexp/default.jpg",
+    "https://cdn.ethglobal.com/projects/0v5a0/screenshots/29sht/default.jpg",
+    "https://cdn.ethglobal.com/projects/0v5a0/screenshots/y0n5b/default.jpg",
+    "https://cdn.ethglobal.com/projects/0v5a0/screenshots/2bw89/default.jpg",
+    "https://cdn.ethglobal.com/projects/0v5a0/screenshots/jj7vd/default.jpg",
+    "https://cdn.ethglobal.com/projects/0v5a0/screenshots/1zuhk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A treasury agent on Hedera that takes its orders from its ENS name.",
+  "auto_summary": "Mandate is a Hedera treasury agent for small businesses and DAOs holding USDC. Owner-written ENS text records set cash, pool, and risk limits; every three minutes Gemini proposes a SaucerSwap move, fixed checks enforce the ENS rules, and decisions are logged to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/mandate-0v5a0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

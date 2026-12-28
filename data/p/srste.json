@@ -1,0 +1,28 @@
+{
+  "id": "srste",
+  "slug": "udhaar",
+  "title": "Udhaar",
+  "tagline": "Invoices become Hedera tokens: suppliers get paid today and pay their own suppliers with them",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/srste/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01VRhdHHm2oypBTula6oP01SuRiwRHbLtsX02kSVK008kRo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/srste/screenshots/sqhsc/default.jpg",
+    "https://cdn.ethglobal.com/projects/srste/screenshots/th9wj/default.jpg",
+    "https://cdn.ethglobal.com/projects/srste/screenshots/ky5am/default.jpg",
+    "https://cdn.ethglobal.com/projects/srste/screenshots/gy2x4/default.jpg",
+    "https://cdn.ethglobal.com/projects/srste/screenshots/959nq/default.jpg",
+    "https://cdn.ethglobal.com/projects/srste/screenshots/f4ofk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Invoices become Hedera tokens: suppliers get paid today and pay their own suppliers with them",
+  "auto_summary": "Udhaar turns unpaid MSME invoices into discounted Hedera ATS bonds, so suppliers get paid today while buyers confirm debts on-chain. Suppliers can also pay their own vendors with the same tokens, extending financing down the supply chain. HCS logs invoice fingerprints and buyer confirmations.",
+  "showcase_url": "https://ethglobal.com/showcase/udhaar-srste",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

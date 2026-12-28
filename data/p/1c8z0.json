@@ -1,0 +1,26 @@
+{
+  "id": "1c8z0",
+  "slug": "setpay-agent",
+  "title": "SetPay Agent",
+  "tagline": "Recurring crypto subscriptions settled in any token via Uniswap, paid by ENS name.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1c8z0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/VgcF7KQnXARX19sPoGnY02EFekKvrrxoLrja7R4n3LRA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1c8z0/screenshots/1cp9g/default.jpg",
+    "https://cdn.ethglobal.com/projects/1c8z0/screenshots/s9jcs/default.jpg",
+    "https://cdn.ethglobal.com/projects/1c8z0/screenshots/zn0dt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://masboyalexandria.github.io/setpay/",
+  "finalist": false,
+  "description": "Recurring crypto subscriptions settled in any token via Uniswap, paid by ENS name.",
+  "auto_summary": "SetPay Agent lets users create recurring crypto subscriptions from a plain-language instruction, paying by ENS name and settling in any token through Uniswap. It enforces per-instalment, daily/Permit2 ceilings plus allowlists and a kill switch; Hedera schedules triggers and logs decisions on-chain.",
+  "showcase_url": "https://ethglobal.com/showcase/setpay-agent-1c8z0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

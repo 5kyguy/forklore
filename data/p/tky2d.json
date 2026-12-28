@@ -1,0 +1,28 @@
+{
+  "id": "tky2d",
+  "slug": "vowfi",
+  "title": "Vowfi",
+  "tagline": "Token launchpad where creators can't dump: their share sells only under a public, enforced plan.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tky2d/banner/default.jpg",
+  "video_url": "https://stream.mux.com/VbisYIEtruNDVS2wOtaik5IjdpvvF5QH4jH39z01KGN8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tky2d/screenshots/e6a4n/default.jpg",
+    "https://cdn.ethglobal.com/projects/tky2d/screenshots/pngx6/default.jpg",
+    "https://cdn.ethglobal.com/projects/tky2d/screenshots/h52ni/default.jpg",
+    "https://cdn.ethglobal.com/projects/tky2d/screenshots/9v5n1/default.jpg",
+    "https://cdn.ethglobal.com/projects/tky2d/screenshots/pd2e9/default.jpg",
+    "https://cdn.ethglobal.com/projects/tky2d/screenshots/fyria/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Token launchpad where creators can't dump: their share sells only under a public, enforced plan.",
+  "auto_summary": "Vowfi is a token launchpad that enforces creator selling rules in contracts instead of trust. Creator shares sit in an ownerless vault and can only be sold under a public plan with caps, notice, and paced sales, while liquidity is locked and fees go to creators. Buyers can verify rules on-chain.",
+  "showcase_url": "https://ethglobal.com/showcase/vowfi-tky2d",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

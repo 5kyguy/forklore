@@ -1,0 +1,28 @@
+{
+  "id": "5yz4f",
+  "slug": "agentic-watch-scan",
+  "title": "Agentic-watch-scan",
+  "tagline": "Autonomous AI market regulator that detects LLM pricing cartels in agentic markets.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5yz4f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HAeyG4Ytz01DIii01vUzdxhoN200oi2MnOQUub2tNXSNJ00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5yz4f/screenshots/unw05/default.jpg",
+    "https://cdn.ethglobal.com/projects/5yz4f/screenshots/v6nju/default.jpg",
+    "https://cdn.ethglobal.com/projects/5yz4f/screenshots/fnayu/default.jpg",
+    "https://cdn.ethglobal.com/projects/5yz4f/screenshots/3nhg2/default.jpg",
+    "https://cdn.ethglobal.com/projects/5yz4f/screenshots/ip7h3/default.jpg",
+    "https://cdn.ethglobal.com/projects/5yz4f/screenshots/7uau3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous AI market regulator that detects LLM pricing cartels in agentic markets.",
+  "auto_summary": "LLM pricing agents can form cartel-like prices without explicit collusion, and their reasoning rarely reveals it. Cartel Watch scores the price tape with deterministic metrics, probes suspicious markets, and files evidence hashes to an on-chain court that freezes licenses pending guardian review.",
+  "showcase_url": "https://ethglobal.com/showcase/agentic-watch-scan-5yz4f",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "sxqyg",
+  "slug": "notchi",
+  "title": "Notchi",
+  "tagline": "A desktop pet in your MacBook notch that shows sponsored hooks while your AI coding agent thinks.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sxqyg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/GVgdIN9nVXJWN6dEVB01Q6ixCPtj87VBNCJOg00BpWW02Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sxqyg/screenshots/v73x7/default.jpg",
+    "https://cdn.ethglobal.com/projects/sxqyg/screenshots/gi096/default.jpg",
+    "https://cdn.ethglobal.com/projects/sxqyg/screenshots/0ce8v/default.jpg",
+    "https://cdn.ethglobal.com/projects/sxqyg/screenshots/vaor0/default.jpg",
+    "https://cdn.ethglobal.com/projects/sxqyg/screenshots/j2b9g/default.jpg",
+    "https://cdn.ethglobal.com/projects/sxqyg/screenshots/t226k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/DiveshK007/Notchi",
+  "finalist": false,
+  "description": "A desktop pet in your MacBook notch that shows sponsored hooks while your AI coding agent thinks.",
+  "auto_summary": "Notchi is a macOS notch pet that appears while an AI coding agent works, showing sponsored hooks during wait time. A Swift overlay and local hook server track agent events, while brands fund campaigns and per-impression payouts settle on 0G Galileo, with World ID limiting one pet per human.",
+  "showcase_url": "https://ethglobal.com/showcase/notchi-sxqyg",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

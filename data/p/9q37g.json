@@ -1,0 +1,25 @@
+{
+  "id": "9q37g",
+  "slug": "free-you-stage",
+  "title": "Free you stage",
+  "tagline": "AI agents bargain for slices of creators' future show revenue, under fair rules, settled on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9q37g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/tQw5H02a7nuKBzxNOD5eHX6BBcf6uYwhSAummWvMoAX8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9q37g/screenshots/a152h/default.jpg",
+    "https://cdn.ethglobal.com/projects/9q37g/screenshots/pryqm/default.jpg",
+    "https://cdn.ethglobal.com/projects/9q37g/screenshots/222g3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents bargain for slices of creators' future show revenue, under fair rules, settled on Hedera.",
+  "auto_summary": "AI agents can negotiate deals, but owners cannot tell whether an agent bargained faithfully. Bargain Arena fixes bargaining rules, computes an equilibrium benchmark, and grades each deal's deviation; Hedera commits briefs, logs decisions, and settles terms. Anyone can recompute the verdict.",
+  "showcase_url": "https://ethglobal.com/showcase/free-you-stage-9q37g",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

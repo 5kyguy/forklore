@@ -1,0 +1,25 @@
+{
+  "id": "pus9k",
+  "slug": "lifeboat-pq-vault",
+  "title": "Lifeboat: PQ Vault",
+  "tagline": "Post-quantum secure vault, using Frame transactions, ENSv2 & WorldID Kit",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pus9k/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pus9k/screenshots/hg6s3/default.jpg",
+    "https://cdn.ethglobal.com/projects/pus9k/screenshots/8bfv1/default.jpg",
+    "https://cdn.ethglobal.com/projects/pus9k/screenshots/wxa2y/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/AnirudhSingh07/Lifeboat",
+  "finalist": false,
+  "description": "Post-quantum secure vault, using Frame transactions, ENSv2 & WorldID Kit",
+  "auto_summary": "Lifeboat is a post-quantum vault that limits a compromised ECDSA key to timelocked withdrawals, while a hash-based WOTS+/XMSS key can veto, move funds instantly, or revoke it. PQ vetoes go out as EIP-8141 frame transactions via the alt mempool, and root rotation requires a World ID proof.",
+  "showcase_url": "https://ethglobal.com/showcase/lifeboat-pq-vault-pus9k",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

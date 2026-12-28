@@ -1,0 +1,28 @@
+{
+  "id": "sz3a9",
+  "slug": "topi",
+  "title": "Topi",
+  "tagline": "True on-chain financial privacy engineered to survive the quantum era.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sz3a9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Gscj00rVt01HHWTjPm6UiigtK7QCC4J00JZJDjeSL8uPuA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sz3a9/screenshots/ao3mz/default.jpg",
+    "https://cdn.ethglobal.com/projects/sz3a9/screenshots/6jwij/default.jpg",
+    "https://cdn.ethglobal.com/projects/sz3a9/screenshots/9s922/default.jpg",
+    "https://cdn.ethglobal.com/projects/sz3a9/screenshots/otqhv/default.jpg",
+    "https://cdn.ethglobal.com/projects/sz3a9/screenshots/quhab/default.jpg",
+    "https://cdn.ethglobal.com/projects/sz3a9/screenshots/hvyoq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "True on-chain financial privacy engineered to survive the quantum era.",
+  "auto_summary": "Topi is a post-quantum private payment system on Ethereum for depositing and withdrawing ETH without exposing transaction history, network location, or wallet identity. It replaces elliptic-curve cryptography with hash-based and lattice proofs, routes through a mixnet, settling via EIP-8141 frames.",
+  "showcase_url": "https://ethglobal.com/showcase/topi-sz3a9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

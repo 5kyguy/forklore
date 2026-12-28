@@ -1,0 +1,26 @@
+{
+  "id": "vdoc8",
+  "slug": "runwayy",
+  "title": "Runwayy",
+  "tagline": "RUNWAY helps treasuries spot cash shortfalls and decide what to sell before bills come due.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vdoc8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Dj2VpU00g5mExinp33He025kcd41T1zNRvEJfwnsv7ixE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vdoc8/screenshots/w4544/default.jpg",
+    "https://cdn.ethglobal.com/projects/vdoc8/screenshots/fj5ry/default.jpg",
+    "https://cdn.ethglobal.com/projects/vdoc8/screenshots/h28tr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/vdoc8/p-vdoc8-how-its-made-57ea0f00b8a3fadd",
+  "finalist": false,
+  "description": "RUNWAY helps treasuries spot cash shortfalls and decide what to sell before bills come due.",
+  "auto_summary": "RUNWAY helps treasuries decide how much crypto to sell to cover upcoming stablecoin bills. Strategist and Adversary agents propose and stress-test trade sizes; a deterministic simulator ranks them against balances, deadlines, limits. Approved swaps execute on Hedera with a replayable audit trail.",
+  "showcase_url": "https://ethglobal.com/showcase/runwayy-vdoc8",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "6v902",
+  "slug": "humdrop-fairdrop",
+  "title": "Humdrop[Fairdrop]",
+  "tagline": "FairDrop: Walletless, proof-of-humanity claims for fair event merchandise distribution.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6v902/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BbxHvCmHlc9Vh3ynkfmK5BDAyevDfhWnedMz963G4xE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6v902/screenshots/2ww08/default.jpg",
+    "https://cdn.ethglobal.com/projects/6v902/screenshots/yoijv/default.jpg",
+    "https://cdn.ethglobal.com/projects/6v902/screenshots/x1z7w/default.jpg",
+    "https://cdn.ethglobal.com/projects/6v902/screenshots/g6mds/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/6v902/p-6v902-web-23a4f7a642cdc42d",
+  "finalist": false,
+  "description": "FairDrop: Walletless, proof-of-humanity claims for fair event merchandise distribution.",
+  "auto_summary": "FairDrop makes limited event merchandise distribution fair by using World ID to verify each attendee is a unique human without a crypto wallet. Organizers set campaign supply and claim windows; a relayer pays gas while smart contracts enforce one claim per person, supply limits, and timing.",
+  "showcase_url": "https://ethglobal.com/showcase/humdrop-fairdrop-6v902",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

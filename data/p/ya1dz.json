@@ -1,0 +1,28 @@
+{
+  "id": "ya1dz",
+  "slug": "rentanllm",
+  "title": "RentAnLLM",
+  "tagline": "Rent open LLMs running on people's own machines. AI agents pay per request in USDC. ",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ya1dz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7UJ01RHUBpox9J1dt99NFMdmAaKlcOkaTxweoWg4BPEE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ya1dz/screenshots/b3vw3/default.jpg",
+    "https://cdn.ethglobal.com/projects/ya1dz/screenshots/1223p/default.jpg",
+    "https://cdn.ethglobal.com/projects/ya1dz/screenshots/qwxb4/default.jpg",
+    "https://cdn.ethglobal.com/projects/ya1dz/screenshots/01cgi/default.jpg",
+    "https://cdn.ethglobal.com/projects/ya1dz/screenshots/ob0oe/default.jpg",
+    "https://cdn.ethglobal.com/projects/ya1dz/screenshots/jngc1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Rent open LLMs running on people's own machines. AI agents pay per request in USDC.",
+  "auto_summary": "RentAnLLM lets people sell open models running on their own machines and lets AI agents buy inference per request in USDC on Hedera via x402. Gateway quotes the cheapest online seller, the agent signs a payment, and the seller answers before settlement, with budgets and World ID approvals enforced.",
+  "showcase_url": "https://ethglobal.com/showcase/rentanllm-ya1dz",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

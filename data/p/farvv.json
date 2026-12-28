@@ -1,0 +1,28 @@
+{
+  "id": "farvv",
+  "slug": "octane",
+  "title": "Octane",
+  "tagline": "An open gas market: makers compete to pay your gas, and you pay one fee in stablecoins.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/farvv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kXMLEtSyQqKpc7fjdiMsqfAI00uWuTbTH01SxJDmi2b2Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/farvv/screenshots/urh4c/default.jpg",
+    "https://cdn.ethglobal.com/projects/farvv/screenshots/bzb7i/default.jpg",
+    "https://cdn.ethglobal.com/projects/farvv/screenshots/d5cqa/default.jpg",
+    "https://cdn.ethglobal.com/projects/farvv/screenshots/aekjq/default.jpg",
+    "https://cdn.ethglobal.com/projects/farvv/screenshots/c5d3s/default.jpg",
+    "https://cdn.ethglobal.com/projects/farvv/screenshots/f04yg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An open gas market: makers compete to pay your gas, and you pay one fee in stablecoins.",
+  "auto_summary": "Octane replaces single-relayer stablecoin gas payment with an open market where independent makers compete to pay gas. Payers sign once and pay one stablecoin fee in the same transaction, with quotes, bids, fills and reputation stored on Arkiv. It runs on testnets with test tokens.",
+  "showcase_url": "https://ethglobal.com/showcase/octane-farvv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

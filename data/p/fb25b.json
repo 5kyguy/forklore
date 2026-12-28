@@ -1,0 +1,28 @@
+{
+  "id": "fb25b",
+  "slug": "paper-seal",
+  "title": "Paper Seal",
+  "tagline": "Leak-proof exam papers: no single person can see or unlock the paper before the exam starts.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fb25b/banner/default.jpg",
+  "video_url": "https://stream.mux.com/WMCGDMYUbBhPCYd1HX6CtvF3EC7Zbu4n01ru7k7DSEZ4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fb25b/screenshots/x2eqq/default.jpg",
+    "https://cdn.ethglobal.com/projects/fb25b/screenshots/ucq8x/default.jpg",
+    "https://cdn.ethglobal.com/projects/fb25b/screenshots/5v3cz/default.jpg",
+    "https://cdn.ethglobal.com/projects/fb25b/screenshots/f6p8a/default.jpg",
+    "https://cdn.ethglobal.com/projects/fb25b/screenshots/kf5r2/default.jpg",
+    "https://cdn.ethglobal.com/projects/fb25b/screenshots/9vq6o/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Leak-proof exam papers: no single person can see or unlock the paper before the exam starts.",
+  "auto_summary": "Paper Seal prevents exam leaks by routing questions into a Google Confidential Space TEE that builds the paper unseen, then encrypts it under a key split between a drand time-lock and 8-of-10 Shamir shares. An on-chain registry, ENS names, Arkiv logs, and Swarm backups let anyone verify release.",
+  "showcase_url": "https://ethglobal.com/showcase/paper-seal-fb25b",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

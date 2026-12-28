@@ -1,0 +1,28 @@
+{
+  "id": "iq7fs",
+  "slug": "pata",
+  "title": "Pata",
+  "tagline": "Your door, shared only by consent: expiring, revocable ENS grants to your exact address",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/iq7fs/banner/default.jpg",
+  "video_url": "https://stream.mux.com/NUZhW1c01mlodtfIsSNIbxcdLc7nQMhx601008Ao301NWQc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/iq7fs/screenshots/n48t6/default.jpg",
+    "https://cdn.ethglobal.com/projects/iq7fs/screenshots/2fj1x/default.jpg",
+    "https://cdn.ethglobal.com/projects/iq7fs/screenshots/1y22r/default.jpg",
+    "https://cdn.ethglobal.com/projects/iq7fs/screenshots/vqy2t/default.jpg",
+    "https://cdn.ethglobal.com/projects/iq7fs/screenshots/w5zwr/default.jpg",
+    "https://cdn.ethglobal.com/projects/iq7fs/screenshots/a9gto/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your door, shared only by consent: expiring, revocable ENS grants to your exact address",
+  "auto_summary": "Pata turns a home address into a revocable ENS permission on ENSv2: households publish only area and PIN code, while exact door details stay encrypted in Arkiv. Shops and couriers request time-limited grants, delivered as expiring subname links that reveal the door only while live, with no wallet.",
+  "showcase_url": "https://ethglobal.com/showcase/pata-iq7fs",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

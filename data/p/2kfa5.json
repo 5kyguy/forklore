@@ -1,0 +1,28 @@
+{
+  "id": "2kfa5",
+  "slug": "invoice-agent",
+  "title": "Invoice Agent",
+  "tagline": "Invoice financing paid by an AI agent inside on-chain limits a verified human controls.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2kfa5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kS66LsWmXltmTsOQAtE02uOPCLBnpuSP9YBMUAOvAsnQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2kfa5/screenshots/56j66/default.jpg",
+    "https://cdn.ethglobal.com/projects/2kfa5/screenshots/qy668/default.jpg",
+    "https://cdn.ethglobal.com/projects/2kfa5/screenshots/oui2g/default.jpg",
+    "https://cdn.ethglobal.com/projects/2kfa5/screenshots/f63yv/default.jpg",
+    "https://cdn.ethglobal.com/projects/2kfa5/screenshots/r0h57/default.jpg",
+    "https://cdn.ethglobal.com/projects/2kfa5/screenshots/uyrsn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Invoice financing paid by an AI agent inside on-chain limits a verified human controls.",
+  "auto_summary": "Invoice Agent lets small suppliers finance unpaid invoices when an AI buyer agent accepts and pays them within human-set on-chain vault limits. Investors fund at a discount and receive Hedera bond tokens, while ENS publishes agent rules and World ID approval gates payments above threshold.",
+  "showcase_url": "https://ethglobal.com/showcase/invoice-agent-2kfa5",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

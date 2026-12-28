@@ -1,0 +1,25 @@
+{
+  "id": "b62m7",
+  "slug": "context402",
+  "title": "Context402",
+  "tagline": "Pay-per-query context layer for AI agents, with HBAR settlement and on-chain receipts",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/b62m7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fFGXdP2TWmeexpOb9OW026Mn9l32nEzQWXBGhLz019UYo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/b62m7/screenshots/nwige/default.jpg",
+    "https://cdn.ethglobal.com/projects/b62m7/screenshots/ho9oe/default.jpg",
+    "https://cdn.ethglobal.com/projects/b62m7/screenshots/hym87/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pay-per-query context layer for AI agents, with HBAR settlement and on-chain receipts",
+  "auto_summary": "Context402 lets owners publish tagged context slices and lets AI agents pay per query in HBAR to use them. It handles retrieval, access checks before charging, metering, refunds and owner payouts, while ENS names expose endpoints and roles and Hedera receipts record each paid query.",
+  "showcase_url": "https://ethglobal.com/showcase/context402-b62m7",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

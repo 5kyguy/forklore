@@ -1,0 +1,28 @@
+{
+  "id": "48tqq",
+  "slug": "skill-guard",
+  "title": "Skill-Guard",
+  "tagline": "On-chain runtime firewall blocking poisoned AI agent skills with ENSv2, Bloxchain & Uniswap v4.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/48tqq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XzoV5rP5fITW2taOU5tZumACG5aB01m8lMJraINK01Ga8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/48tqq/screenshots/dvnwn/default.jpg",
+    "https://cdn.ethglobal.com/projects/48tqq/screenshots/62707/default.jpg",
+    "https://cdn.ethglobal.com/projects/48tqq/screenshots/zy0s0/default.jpg",
+    "https://cdn.ethglobal.com/projects/48tqq/screenshots/zw3yc/default.jpg",
+    "https://cdn.ethglobal.com/projects/48tqq/screenshots/6fmiw/default.jpg",
+    "https://cdn.ethglobal.com/projects/48tqq/screenshots/6boyc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "On-chain runtime firewall blocking poisoned AI agent skills with ENSv2, Bloxchain & Uniswap v4.",
+  "auto_summary": "SkillGuard addresses prompt-injection risks in third-party AI agent skill packages by enforcing least privilege on-chain. Proposed agent actions pass through ENSv2/ERC-8004 identity checks, a Bloxchain vault with deny-by-default RBAC and timelock, and a Uniswap v4 hook capping swaps and cooldowns.",
+  "showcase_url": "https://ethglobal.com/showcase/skill-guard-48tqq",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

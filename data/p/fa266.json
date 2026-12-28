@@ -1,0 +1,25 @@
+{
+  "id": "fa266",
+  "slug": "xirgabby-sentinel",
+  "title": "Xirgabby-Sentinel",
+  "tagline": "An AI agent that trades on Uniswap from plain-English rules, inside hard guardrails.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fa266/banner/default.jpg",
+  "video_url": "https://stream.mux.com/uCpxSXmrvS99sgt027TZTErBZgv8br869Av4dphBSZjw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fa266/screenshots/8qqav/default.jpg",
+    "https://cdn.ethglobal.com/projects/fa266/screenshots/no4qq/default.jpg",
+    "https://cdn.ethglobal.com/projects/fa266/screenshots/1i7hy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent that trades on Uniswap from plain-English rules, inside hard guardrails.",
+  "auto_summary": "Sentinel lets users set Uniswap v3 trading rules in plain English, then watches the WETH/USDC pool hourly against its 24h TWAP. Before any swap, code-enforced guardrails check per-trade and trade-count caps, an allowlist, slippage, and a kill switch, logging decisions and tx hash to a dashboard.",
+  "showcase_url": "https://ethglobal.com/showcase/xirgabby-sentinel-fa266",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

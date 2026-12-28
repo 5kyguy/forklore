@@ -1,0 +1,28 @@
+{
+  "id": "uozkn",
+  "slug": "pinesign",
+  "title": "pinesign",
+  "tagline": "Prove you sent something and the other party downloaded it. ",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uozkn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Jrllr18z9AxkuKn9AfhHPNrXYTEUKvGeJvt023lHuQUg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uozkn/screenshots/e6cba/default.jpg",
+    "https://cdn.ethglobal.com/projects/uozkn/screenshots/423bc/default.jpg",
+    "https://cdn.ethglobal.com/projects/uozkn/screenshots/ny48y/default.jpg",
+    "https://cdn.ethglobal.com/projects/uozkn/screenshots/0a2di/default.jpg",
+    "https://cdn.ethglobal.com/projects/uozkn/screenshots/q4tom/default.jpg",
+    "https://cdn.ethglobal.com/projects/uozkn/screenshots/7a2wp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Prove you sent something and the other party downloaded it.",
+  "auto_summary": "Pinesign proves a file was delivered: Alice posts a signed invite on Arkiv, Bob accepts by email, and an EIP-8141 transaction verifies his DKIM signature on-chain to release the decryption key. Files are encrypted on-device, stored on Swarm, and passkeys derive keys in the browser.",
+  "showcase_url": "https://ethglobal.com/showcase/pinesign-uozkn",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

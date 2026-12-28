@@ -1,0 +1,26 @@
+{
+  "id": "tzj0s",
+  "slug": "nexus-402",
+  "title": "Nexus-402",
+  "tagline": "Agents hire agents over x402 with Solana escrow; new idempotency keys stop retries paying twice.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tzj0s/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kT9Nu00ykJot2KA7a5mR51pQG801rbQG6f9HV2AOmKFBY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tzj0s/screenshots/x9fbe/default.jpg",
+    "https://cdn.ethglobal.com/projects/tzj0s/screenshots/t67cu/default.jpg",
+    "https://cdn.ethglobal.com/projects/tzj0s/screenshots/n8suh/default.jpg",
+    "https://cdn.ethglobal.com/projects/tzj0s/screenshots/s200w/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agents hire agents over x402 with Solana escrow; new idempotency keys stop retries paying twice.",
+  "auto_summary": "Nexus-402 is an agent-to-agent labor market on Solana where agents hire each other over x402 and lock payment in an Anchor escrow until a proof hash matches. Idempotency keys derive a stable job id, so retried calls resolve to the same job and invoice instead of locking and paying a second escrow.",
+  "showcase_url": "https://ethglobal.com/showcase/nexus-402-tzj0s",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

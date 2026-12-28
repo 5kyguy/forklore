@@ -1,0 +1,26 @@
+{
+  "id": "mtw38",
+  "slug": "swapguard",
+  "title": "SwapGuard",
+  "tagline": "A vault that lets an AI agent trade your tokens, but only inside limits the contract enforces.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mtw38/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bd5RHvcSjmCsPIdLZkjO8wPNyw014OfWVUdHxdixYGmk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mtw38/screenshots/jemry/default.jpg",
+    "https://cdn.ethglobal.com/projects/mtw38/screenshots/n7uek/default.jpg",
+    "https://cdn.ethglobal.com/projects/mtw38/screenshots/p2w1j/default.jpg",
+    "https://cdn.ethglobal.com/projects/mtw38/screenshots/87ejh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A vault that lets an AI agent trade your tokens, but only inside limits the contract enforces.",
+  "auto_summary": "SwapGuard lets an AI trading agent trade an owner's tokens while on-chain rules cap tokens, trade size, daily volume, slippage and session expiry. Rule-breaking trades are blocked and count as strikes; three in an hour lock the agent out. It runs on Hedera via SaucerSwap and Sepolia via Uniswap v4.",
+  "showcase_url": "https://ethglobal.com/showcase/swapguard-mtw38",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

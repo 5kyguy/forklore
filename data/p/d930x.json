@@ -1,0 +1,27 @@
+{
+  "id": "d930x",
+  "slug": "herald",
+  "title": "Herald",
+  "tagline": "Unified Agentic Payment Layer. Reach more buyers by accepting payments on any chain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d930x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Y1gwfm6xPr9lvFEef01PFp3xFkPwC8g61e5oTf02UqlKc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d930x/screenshots/bbjp1/default.jpg",
+    "https://cdn.ethglobal.com/projects/d930x/screenshots/x775e/default.jpg",
+    "https://cdn.ethglobal.com/projects/d930x/screenshots/i3175/default.jpg",
+    "https://cdn.ethglobal.com/projects/d930x/screenshots/h3dd2/default.jpg",
+    "https://cdn.ethglobal.com/projects/d930x/screenshots/98w6x/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Unified Agentic Payment Layer. Reach more buyers by accepting payments on any chain.",
+  "auto_summary": "Herald lets AI agents accept x402 USDC payments on any chain without per-chain wallets or facilitators. Buyers pay on their own chain with no gas; providers see one balance and withdraw into one token on one chain via Uniswap swaps and bridges, with funds self-custodied in provider's smart accounts.",
+  "showcase_url": "https://ethglobal.com/showcase/herald-d930x",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

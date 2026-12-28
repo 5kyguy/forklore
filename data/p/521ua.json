@@ -1,0 +1,28 @@
+{
+  "id": "521ua",
+  "slug": "framegas",
+  "title": "FrameGas",
+  "tagline": "Pay gas in any ERC20, natively. EIP-8141 paymaster priced on Uniswap v4, via the alt mempool.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/521ua/banner/default.jpg",
+  "video_url": "https://stream.mux.com/1hC9rgueJ6ZpgsbkqzuQo4yKTQegJ3kn021uPuLvveXI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/521ua/screenshots/wcpzq/default.jpg",
+    "https://cdn.ethglobal.com/projects/521ua/screenshots/32m0g/default.jpg",
+    "https://cdn.ethglobal.com/projects/521ua/screenshots/ooo59/default.jpg",
+    "https://cdn.ethglobal.com/projects/521ua/screenshots/6p1u0/default.jpg",
+    "https://cdn.ethglobal.com/projects/521ua/screenshots/akyit/default.jpg",
+    "https://cdn.ethglobal.com/projects/521ua/screenshots/1if3f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pay gas in any ERC20, natively. EIP-8141 paymaster priced on Uniswap v4, via the alt mempool.",
+  "auto_summary": "FrameGas lets accounts holding only an ERC20 pay Ethereum gas without ETH. A signed EIP-8141 frame transaction validates a Uniswap v4 token price and cap, swaps the token for ETH, pays gas, runs the call, and refunds unused tokens atomically through a staked paymaster in the ERC-8421 alt mempool.",
+  "showcase_url": "https://ethglobal.com/showcase/framegas-521ua",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

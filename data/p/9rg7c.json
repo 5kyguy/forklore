@@ -1,0 +1,26 @@
+{
+  "id": "9rg7c",
+  "slug": "idlecash",
+  "title": "Idlecash",
+  "tagline": "Self-custodial control panel for 1inch Aqua: sign, ship and dock LP strategies, verified on-chain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9rg7c/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fSrD6Sx9OdPan3KNKUXtRmC401fZMBDHYB4d00I4dF8LU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9rg7c/screenshots/rpk61/default.jpg",
+    "https://cdn.ethglobal.com/projects/9rg7c/screenshots/v89ia/default.jpg",
+    "https://cdn.ethglobal.com/projects/9rg7c/screenshots/vr5fc/default.jpg",
+    "https://cdn.ethglobal.com/projects/9rg7c/screenshots/8dttk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Self-custodial control panel for 1inch Aqua: sign, ship and dock LP strategies, verified on-chain.",
+  "auto_summary": "IdleCash is a self-custodial mobile control panel for 1inch Aqua, letting makers ship and dock liquidity strategies without handing over funds. A Flutter app and TypeScript backend use official Aqua and SwapVM SDKs to build approvals and calldata, while the wallet signs and receipts confirm status.",
+  "showcase_url": "https://ethglobal.com/showcase/idlecash-9rg7c",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

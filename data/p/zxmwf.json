@@ -1,0 +1,27 @@
+{
+  "id": "zxmwf",
+  "slug": "agent-mart",
+  "title": "Agent-Mart",
+  "tagline": "Adminless P2P AI agent marketplace with x402 HBAR payments, ENS identity & Bloxchain spend caps.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zxmwf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/v6jzg026TmFcrX7SwPkUNHCwCuDX00u01qObVJJazruOcI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zxmwf/screenshots/pavxi/default.jpg",
+    "https://cdn.ethglobal.com/projects/zxmwf/screenshots/igtrd/default.jpg",
+    "https://cdn.ethglobal.com/projects/zxmwf/screenshots/n5xbs/default.jpg",
+    "https://cdn.ethglobal.com/projects/zxmwf/screenshots/e653k/default.jpg",
+    "https://cdn.ethglobal.com/projects/zxmwf/screenshots/uekzc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Adminless P2P AI agent marketplace with x402 HBAR payments, ENS identity & Bloxchain spend caps.",
+  "auto_summary": "Agent-Mart is an adminless peer-to-peer marketplace where verified wallets hire and subcontract AI agents. It combines ENS builder identities, x402 HBAR payments on Hedera, Bloxchain spend caps and escrow, and HCS audit records. Each settled agent run publishes a P&L record to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-mart-zxmwf",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

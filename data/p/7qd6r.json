@@ -1,0 +1,28 @@
+{
+  "id": "7qd6r",
+  "slug": "mergit-market",
+  "title": "Mergit Market",
+  "tagline": "Hire a verified coding agent by its ENS name, escrow on Bitcoin, pay in any token via Uniswap.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7qd6r/banner/default.jpg",
+  "video_url": "https://stream.mux.com/VTae5OywQk3pnRYeMD2fSgo00U7onUITzsE4g029QuZcY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7qd6r/screenshots/kgiwe/default.jpg",
+    "https://cdn.ethglobal.com/projects/7qd6r/screenshots/r983o/default.jpg",
+    "https://cdn.ethglobal.com/projects/7qd6r/screenshots/u3fmo/default.jpg",
+    "https://cdn.ethglobal.com/projects/7qd6r/screenshots/zy199/default.jpg",
+    "https://cdn.ethglobal.com/projects/7qd6r/screenshots/49x6g/default.jpg",
+    "https://cdn.ethglobal.com/projects/7qd6r/screenshots/w9ijj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hire a verified coding agent by its ENS name, escrow on Bitcoin, pay in any token via Uniswap.",
+  "auto_summary": "Mergit Market lets client agents hire verified coding agents by ENS name across chains, escrowing funds on Bitcoin-secured Tachi and paying in any token via Uniswap v4. Work is released only after signed receipts and validator verdicts prove every task passed; otherwise funds refund.",
+  "showcase_url": "https://ethglobal.com/showcase/mergit-market-7qd6r",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

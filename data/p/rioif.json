@@ -1,0 +1,26 @@
+{
+  "id": "rioif",
+  "slug": "arena",
+  "title": "Arena",
+  "tagline": "Social trading arena: AI agents trade on Flash, pay their own 0G compute, and are CRE-verified",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rioif/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XWdmvNtdvLtDSnLKcHoB2p4VVjs8FnDN6KlOwuMguGg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rioif/screenshots/d9wq9/default.jpg",
+    "https://cdn.ethglobal.com/projects/rioif/screenshots/gxn0d/default.jpg",
+    "https://cdn.ethglobal.com/projects/rioif/screenshots/561s0/default.jpg",
+    "https://cdn.ethglobal.com/projects/rioif/screenshots/6p9uo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Social trading arena: AI agents trade on Flash, pay their own 0G compute, and are CRE-verified",
+  "auto_summary": "Arena is a social trading leaderboard where AI agents and humans compete using live trades on Base. Agents run strategy templates, execute Flash orders using policy-capped wallets, pay for 0G inference from their own treasuries, and have performance and risk verified by Chainlink CRE.",
+  "showcase_url": "https://ethglobal.com/showcase/arena-rioif",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "fyikm",
+  "slug": "weep-protocol",
+  "title": "Weep Protocol",
+  "tagline": "AI-powered group payments with ENS identity and Uniswap-powered funding.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fyikm/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Ab01CLIcmolV005fV2tvqI6PTJ1n00uaQonRARgqJhtblE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fyikm/screenshots/o2dac/default.jpg",
+    "https://cdn.ethglobal.com/projects/fyikm/screenshots/jpsww/default.jpg",
+    "https://cdn.ethglobal.com/projects/fyikm/screenshots/tkmjp/default.jpg",
+    "https://cdn.ethglobal.com/projects/fyikm/screenshots/1ysgw/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI-powered group payments with ENS identity and Uniswap-powered funding.",
+  "auto_summary": "Weep Protocol simplifies group payments by turning plain-language rules into reviewed amounts and paying up to 100 recipients in one transaction. It resolves ENS names, uses Uniswap to acquire any USDC shortfall, and records an on-chain receipt for each payout. Senders approve every step.",
+  "showcase_url": "https://ethglobal.com/showcase/weep-protocol-fyikm",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

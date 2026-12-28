@@ -1,0 +1,27 @@
+{
+  "id": "5re4m",
+  "slug": "privora",
+  "title": "Privora",
+  "tagline": "Your swaps are public. Your queries don't have to be. Uniswap V2 with every read via Anon-RPC.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5re4m/banner/default.jpg",
+  "video_url": "https://stream.mux.com/t47QMjiOXNraXExPuZIGQ500L8TqgtTV101fa2O2IpHx8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5re4m/screenshots/mav8o/default.jpg",
+    "https://cdn.ethglobal.com/projects/5re4m/screenshots/1n8it/default.jpg",
+    "https://cdn.ethglobal.com/projects/5re4m/screenshots/eo0tk/default.jpg",
+    "https://cdn.ethglobal.com/projects/5re4m/screenshots/ufcuh/default.jpg",
+    "https://cdn.ethglobal.com/projects/5re4m/screenshots/eh5h8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your swaps are public. Your queries don't have to be. Uniswap V2 with every read via Anon-RPC.",
+  "auto_summary": "Uniswap interfaces leak wallet and token lookups to RPC providers, linking IPs to addresses before any transaction. Privora is a non-custodial Uniswap V2 interface that routes every read through Anon-RPC's mixnet, fails closed if privacy is unavailable, and keeps swaps wallet-signed.",
+  "showcase_url": "https://ethglobal.com/showcase/privora-5re4m",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "dnyju",
+  "slug": "zyura",
+  "title": "Zyura",
+  "tagline": "Blockchain-based flight protection with parametric payouts and on-chain settlement.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dnyju/banner/default.jpg",
+  "video_url": "https://stream.mux.com/aO45ew24xLNnkVChu02qZ2qIuHDX4ADvhfnkbx9ayCWY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dnyju/screenshots/ego9r/default.jpg",
+    "https://cdn.ethglobal.com/projects/dnyju/screenshots/61nxn/default.jpg",
+    "https://cdn.ethglobal.com/projects/dnyju/screenshots/qde8s/default.jpg",
+    "https://cdn.ethglobal.com/projects/dnyju/screenshots/wueea/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Blockchain-based flight protection with parametric payouts and on-chain settlement.",
+  "auto_summary": "Zyura offers parametric flight protection on Whitechain: travelers buy fixed-premium policies that pay out when flights are cancelled or delayed past set thresholds. Chainlink CRE workflows evaluate flight data, and automated settlement sends direct onchain USDT payouts without claims.",
+  "showcase_url": "https://ethglobal.com/showcase/zyura-dnyju",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

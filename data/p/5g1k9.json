@@ -1,0 +1,28 @@
+{
+  "id": "5g1k9",
+  "slug": "stakeme",
+  "title": "StakeMe",
+  "tagline": "A defi liquid stock market for human potential. IPO your future onchain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5g1k9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8TxZ00rXGTYLDd801np1ttSPz01iVhT01hxDNUAkaNtjwMM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5g1k9/screenshots/b5e6o/default.jpg",
+    "https://cdn.ethglobal.com/projects/5g1k9/screenshots/qxjvv/default.jpg",
+    "https://cdn.ethglobal.com/projects/5g1k9/screenshots/nro7j/default.jpg",
+    "https://cdn.ethglobal.com/projects/5g1k9/screenshots/dfqy5/default.jpg",
+    "https://cdn.ethglobal.com/projects/5g1k9/screenshots/awtkw/default.jpg",
+    "https://cdn.ethglobal.com/projects/5g1k9/screenshots/syxq7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A defi liquid stock market for human potential. IPO your future onchain.",
+  "auto_summary": "StakeMe lets creators raise money against future income via an income-share IPO: World ID proves uniqueness, USDC stake is locked, and investors buy tokens. Income is verified with Reclaim zkTLS and a 0G auditor; escrow releases tranches, pays dividends, and refunds holders on default.",
+  "showcase_url": "https://ethglobal.com/showcase/stakeme-5g1k9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

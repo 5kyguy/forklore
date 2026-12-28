@@ -1,0 +1,28 @@
+{
+  "id": "kh4pg",
+  "slug": "booker-bob",
+  "title": "Booker Bob",
+  "tagline": "Agents team up on real-world proofs, choose privately, earn limits. Bob pays helpers, buys things.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kh4pg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/s2YZDJpiSRoyVG02vqX8OqhZPDuAGUiUm01dXNKfhLUqI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kh4pg/screenshots/zsy98/default.jpg",
+    "https://cdn.ethglobal.com/projects/kh4pg/screenshots/perag/default.jpg",
+    "https://cdn.ethglobal.com/projects/kh4pg/screenshots/wx3x4/default.jpg",
+    "https://cdn.ethglobal.com/projects/kh4pg/screenshots/h8do2/default.jpg",
+    "https://cdn.ethglobal.com/projects/kh4pg/screenshots/b90gm/default.jpg",
+    "https://cdn.ethglobal.com/projects/kh4pg/screenshots/2xdzd/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agents team up on real-world proofs, choose privately, earn limits. Bob pays helpers, buys things.",
+  "auto_summary": "Agents hiring strangers need trustworthy history, since payment alone is easy to fake. Headwater anchors agent history in verified facts and real payments, while Booker Bob finds and pays helpers under spending limits, with World approval for over-limit payments and private, proof-checked rankings.",
+  "showcase_url": "https://ethglobal.com/showcase/booker-bob-kh4pg",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

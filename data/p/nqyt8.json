@@ -1,0 +1,34 @@
+{
+  "id": "nqyt8",
+  "slug": "juicebox",
+  "title": "Juicebox",
+  "tagline": "what did your ai get done this week? signed weekly receipts for all your tokenmaxxing",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/nqyt8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jMbX19OHod3be1kJn01M01mkZfPib27HGqpcEu2h7XfSc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/nqyt8/screenshots/o36js/default.jpg",
+    "https://cdn.ethglobal.com/projects/nqyt8/screenshots/asxqn/default.jpg",
+    "https://cdn.ethglobal.com/projects/nqyt8/screenshots/1n94k/default.jpg",
+    "https://cdn.ethglobal.com/projects/nqyt8/screenshots/yobkh/default.jpg",
+    "https://cdn.ethglobal.com/projects/nqyt8/screenshots/3zszp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "app Loading demo Juicebox ETHGlobal Mumbai 0G",
+      "placement": "1st place",
+      "title": "Build with 0G Private Computer Dates Nov 5–7, 2026 Format In person Category Payments & Settlement Website juiceboxx.vercel.app Source hrishi0102/juicebox Share More projects Partner with ETHGlobal At a glance Juicebox replaces token leaderboards with signed weekly receipts of what AI actually shipped. It runs locally, matches Claude Code and Codex sessions to GitHub PRs, summarizes each via a TEE-hosted 0G model, then stores signed totals on Arkiv and verifies them monthly onchain via Chainlink CRE. Built from scratch MIT open source Project stack Protocols & networks 0G Arkiv Chainlink Chainlink CRE SDK Codebase DNA TypeScript 90% CSS 9% Solidity 1% Contracts & Web3 Alchemy ethers.js Foundry Privy Viem Frameworks & UI Figma Next.js Zod React Tailwind CSS Node.js CRE CLI noble (curves, ciphers, hashes) Data & cloud Arkiv Arkiv SDK AI tools used Claude Code OpenAI Codex Description what did your ai get done this week? signed weekly receipts for all your tokenmaxxing Project overview everyone's token maxing right now. companies spend thousands a month per engineer on claude code and codex, and when someone asks \"ok but what did we actually get for it?\" the only answer is a token leaderboard. which literally rewards burning tokens, not shipping stuff. so we built juicebox. every person gets one signed weekly receipt of what their ai actually got done. it runs on your laptop, reads your claude code and codex sessions, and links them to the PRs and pushes they turned into. when you hit \"write my week\", a private ai on the 0G private computer (running inside a TEE) reads each session and writes one line: built, fixed, figured out, researched, wrote, planned or wasted. you pay for it from your own 0G credits, so you sign in with 0G and literally watch your balance go down by less than a cent. then you sign the whole week with a key made on your laptop (no wallet needed, and you can't drop or edit a line, that's the whole point) and send it. the full list goes to swarm, encrypted on your laptop, and arkiv gets a read-only record with the signed totals that you own, not your company. the company signs in with github and sees everyone's week, the PRs behind it and where the money went. never anyone's prompts. and since both sides have a reason to fudge the numbers, a chainlink CRE workflow checks every team once a month: it reads the receipts straight from arkiv, verifies every signature, asks github if what shipped is still there, and writes the score onchain on sepolia. nobody can change it. also for fun there's AI Wrapped, which tells you how much time you spend overthinking, treating ai like your therapist, or just saying hi :) Show more How it’s made it's a next.js + typescript app that runs right on your laptop. there's no juicebox server at all, which was kind of the point from day one. first it reads your claude code and codex logs, figures out what each session cost, and matches it to the PRs and commits it actually turned into on github. then 0G does the fun part. every session goes to a private ai on the 0G private computer, running inside a TEE, so your prompts never hit a normal ai api. it reads what you did and writes one line like \"built the spend dashboard\" or \"went in circles on retries\". and you pay with sign in with 0G, so it comes out of your own daily credits. you can literally watch your balance go down by less than a cent. every answer keeps its 0G request id, so you can check it later. you sign the whole week with a key made on your laptop, so nobody can quietly edit a line after. sending it was my favourite part to build. the full list gets encrypted on your laptop and goes to swarm. arkiv gets a read-only record with just the signed totals, and the record belongs to you, not your company, even though the company pays the gas. only the company's key can open the list. and because both sides could fudge the numbers, a chainlink CRE workflow checks every team once a month. it reads the receipts straight from arkiv, checks every signature, asks github if the stuff that shipped is still there, and writes the score onchain on sepolia where nobody can touch it. the hacky bits: CRE only takes 250 KB per response so we read arkiv in small pages, and swarm's own encryption puts the key inside the link, which you can't put on a public chain, so we encrypt it ourselves and seal the key to the company. Show more Related projects Browse all showcase projects Little John MCP Review onchain actions with interactive cards in your Claude Desktop or Codex conversation. Agentic Markets juicebox-agents Signed weekly receipts for what your AI agents spend, anchored on Hedera, found by ENS Agentic Markets Convo Conversation assist app created with ai and decentralized storage. ETHGlobal Bangkok Winner Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "what did your ai get done this week? signed weekly receipts for all your tokenmaxxing",
+  "auto_summary": "Juicebox replaces token leaderboards with signed weekly receipts of what AI actually shipped. It runs locally, matches Claude Code and Codex sessions to GitHub PRs, summarizes each via a TEE-hosted 0G model, then stores signed totals on Arkiv and verifies them monthly onchain via Chainlink CRE.",
+  "showcase_url": "https://ethglobal.com/showcase/juicebox-nqyt8",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

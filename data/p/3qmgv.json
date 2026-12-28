@@ -1,0 +1,25 @@
+{
+  "id": "3qmgv",
+  "slug": "cinevest",
+  "title": "Cinevest",
+  "tagline": "Fund independent films with milestone escrow, then pay only for the parts you watch.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3qmgv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jUp6Y3EQhB3amY9iDgD1tg700TIC004JygtjPUUHzltbI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3qmgv/screenshots/hse3z/default.jpg",
+    "https://cdn.ethglobal.com/projects/3qmgv/screenshots/gd9zm/default.jpg",
+    "https://cdn.ethglobal.com/projects/3qmgv/screenshots/52oga/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Fund independent films with milestone escrow, then pay only for the parts you watch.",
+  "auto_summary": "Cinevest helps independent filmmakers raise funds through milestone-based USDC escrow and lets viewers pay only for the five-second blocks they watch, capped at full-film price. Backers can reclaim missed goals, while revenue is shared under campaign terms and unused viewing balances are refundable.",
+  "showcase_url": "https://ethglobal.com/showcase/cinevest-3qmgv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

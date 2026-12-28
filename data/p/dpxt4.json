@@ -1,0 +1,27 @@
+{
+  "id": "dpxt4",
+  "slug": "grantscope",
+  "title": "GrantScope",
+  "tagline": "GrantScope privately scans, analyzes, and revokes risky Web3 token permissions using Anon-RPC.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dpxt4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/e7Ur9LV01Mp5pYVLGn8fx4lNVcvPS9200GWHbTEjajqYU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dpxt4/screenshots/h5fqk/default.jpg",
+    "https://cdn.ethglobal.com/projects/dpxt4/screenshots/tib03/default.jpg",
+    "https://cdn.ethglobal.com/projects/dpxt4/screenshots/uysiy/default.jpg",
+    "https://cdn.ethglobal.com/projects/dpxt4/screenshots/4ghce/default.jpg",
+    "https://cdn.ethglobal.com/projects/dpxt4/screenshots/nw4fo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "GrantScope privately scans, analyzes, and revokes risky Web3 token permissions using Anon-RPC.",
+  "auto_summary": "GrantScope helps Ethereum users find and revoke risky token approvals, including layered ERC-20 and Permit2 permissions, without connecting a wallet to scan. It routes blockchain reads through Ethereum Foundation Anon-RPC, assesses allowances, and verifies revocations after signed transactions.",
+  "showcase_url": "https://ethglobal.com/showcase/grantscope-dpxt4",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

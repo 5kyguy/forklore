@@ -1,0 +1,27 @@
+{
+  "id": "a9toj",
+  "slug": "proof-before-payout",
+  "title": "Proof Before Payout",
+  "tagline": "Agents get paid only after deterministic proof of correct work: HBAR escrow, fixed tests, HCS audit.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/a9toj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8ew1H9rAt00jvbXqLjVy2sgUJsS601mCL7xKKw4iZSm3g.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/a9toj/screenshots/atxwu/default.jpg",
+    "https://cdn.ethglobal.com/projects/a9toj/screenshots/n6h04/default.jpg",
+    "https://cdn.ethglobal.com/projects/a9toj/screenshots/oxkqz/default.jpg",
+    "https://cdn.ethglobal.com/projects/a9toj/screenshots/sx8dm/default.jpg",
+    "https://cdn.ethglobal.com/projects/a9toj/screenshots/7wfin/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agents get paid only after deterministic proof of correct work: HBAR escrow, fixed tests, HCS audit.",
+  "auto_summary": "Proof Before Payout solves agent payment trust by escrowing HBAR until work is verifiably correct. A worker submits only a code hash; a verifier runs fixed tests and the contract samples outputs, paying on pass, allowing one repair, or refunding. HCS logs every step and ENS anchors identities.",
+  "showcase_url": "https://ethglobal.com/showcase/proof-before-payout-a9toj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

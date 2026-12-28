@@ -1,0 +1,28 @@
+{
+  "id": "jt6fz",
+  "slug": "naira-shield",
+  "title": "Naira Shield",
+  "tagline": "An AI agent that saves your naira into dollars, with rules it can't break.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jt6fz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/UfmsAyg01hVkdhe02rk02tWc2LYWG00XOW7hMdM02F4rIOG00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jt6fz/screenshots/85s83/default.jpg",
+    "https://cdn.ethglobal.com/projects/jt6fz/screenshots/von73/default.jpg",
+    "https://cdn.ethglobal.com/projects/jt6fz/screenshots/vi8qs/default.jpg",
+    "https://cdn.ethglobal.com/projects/jt6fz/screenshots/9kn9c/default.jpg",
+    "https://cdn.ethglobal.com/projects/jt6fz/screenshots/pg6pq/default.jpg",
+    "https://cdn.ethglobal.com/projects/jt6fz/screenshots/8ry5j/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent that saves your naira into dollars, with rules it can't break.",
+  "auto_summary": "Naira Shield helps Nigerians dollar-save without manually timing P2P rates. A daily AI agent reads the saver's ENS-stored plan, checks Quidax and Uniswap prices, applies budget, cap, price-agreement and PIN guards, then swaps tNGN to tUSDC on Hedera and logs each decision to an HCS log.",
+  "showcase_url": "https://ethglobal.com/showcase/naira-shield-jt6fz",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

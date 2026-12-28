@@ -1,0 +1,28 @@
+{
+  "id": "mt7eb",
+  "slug": "ghosty-xyz",
+  "title": "ghosty.xyz",
+  "tagline": "Ghost on every app. Ghosty keeps your onchain actions private on the apps you already use.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mt7eb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Spb9m00WzeZQpRewZodhvgQhKZGIPXoZSt2pehvW8b1E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mt7eb/screenshots/8rgnh/default.jpg",
+    "https://cdn.ethglobal.com/projects/mt7eb/screenshots/8yh61/default.jpg",
+    "https://cdn.ethglobal.com/projects/mt7eb/screenshots/14iyr/default.jpg",
+    "https://cdn.ethglobal.com/projects/mt7eb/screenshots/nmib5/default.jpg",
+    "https://cdn.ethglobal.com/projects/mt7eb/screenshots/rtijh/default.jpg",
+    "https://cdn.ethglobal.com/projects/mt7eb/screenshots/7953x/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Ghost on every app. Ghosty keeps your onchain actions private on the apps you already use.",
+  "auto_summary": "Ethereum activity is public, so bots copy trades and a second wallet still links back to you. Ghosty is a browser extension that appears in existing apps' wallet lists, funds each app from an unlinked proxy account, and returns leftovers to a shielded Railgun or Privacy Pools balance.",
+  "showcase_url": "https://ethglobal.com/showcase/ghosty-xyz-mt7eb",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

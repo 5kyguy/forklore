@@ -1,0 +1,25 @@
+{
+  "id": "6n3yf",
+  "slug": "fairtown",
+  "title": "Fairtown",
+  "tagline": "An onchain auction market for perishables: AI agents and people bid, sellers get paid in stages.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6n3yf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XRZNalXQ601ZFLiNS9iIlU7HzVr01icKZP00x02la74geNk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6n3yf/screenshots/uf8x9/default.jpg",
+    "https://cdn.ethglobal.com/projects/6n3yf/screenshots/89250/default.jpg",
+    "https://cdn.ethglobal.com/projects/6n3yf/screenshots/1ofcr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An onchain auction market for perishables: AI agents and people bid, sellers get paid in stages.",
+  "auto_summary": "Fairtown is an onchain auction market for goods that expire at a known time, such as fish, empty trucks, or idle GPU hours. Sellers list lots, people and AI agents bid in Uniswap clearing auctions on Base, and staged settlement pays sellers an advance with the rest released by QR handover.",
+  "showcase_url": "https://ethglobal.com/showcase/fairtown-6n3yf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

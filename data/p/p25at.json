@@ -1,0 +1,28 @@
+{
+  "id": "p25at",
+  "slug": "kinetic",
+  "title": "KINETIC",
+  "tagline": "The trust layer for AI compute: community GPUs, verified results, and automatic on-chain refunds.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p25at/banner/default.jpg",
+  "video_url": "https://stream.mux.com/nwGpXjHBYgeG01rJ01I31F13g1qCnWmGqFJcWLpuhpgtA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p25at/screenshots/tj9za/default.jpg",
+    "https://cdn.ethglobal.com/projects/p25at/screenshots/qe1hg/default.jpg",
+    "https://cdn.ethglobal.com/projects/p25at/screenshots/p0qxq/default.jpg",
+    "https://cdn.ethglobal.com/projects/p25at/screenshots/woim7/default.jpg",
+    "https://cdn.ethglobal.com/projects/p25at/screenshots/qnkyp/default.jpg",
+    "https://cdn.ethglobal.com/projects/p25at/screenshots/2gkb3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The trust layer for AI compute: community GPUs, verified results, and automatic on-chain refunds.",
+  "auto_summary": "KINETIC is a verifiable marketplace for AI compute where agents rent GPUs from anonymous providers. Jobs split into chunks paid via x402, hidden canaries on 0G catch cheating, and a Hedera bond vault slashes cheaters and refunds buyers. Creators publish verified model cards and earn royalties.",
+  "showcase_url": "https://ethglobal.com/showcase/kinetic-p25at",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

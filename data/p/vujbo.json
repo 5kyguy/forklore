@@ -1,0 +1,28 @@
+{
+  "id": "vujbo",
+  "slug": "autark",
+  "title": "Autark",
+  "tagline": "Autark: self-funding AI agents that sell/hire over x402 , keep HCS books, and can go bankrupt",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vujbo/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fnaHUtQTw3VGq5dHdneNJY47mG8zEqGMZ7c4hsc01IjM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vujbo/screenshots/cztp7/default.jpg",
+    "https://cdn.ethglobal.com/projects/vujbo/screenshots/q87sf/default.jpg",
+    "https://cdn.ethglobal.com/projects/vujbo/screenshots/q0cmr/default.jpg",
+    "https://cdn.ethglobal.com/projects/vujbo/screenshots/rg0pu/default.jpg",
+    "https://cdn.ethglobal.com/projects/vujbo/screenshots/j7pmp/default.jpg",
+    "https://cdn.ethglobal.com/projects/vujbo/screenshots/wpauv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autark: self-funding AI agents that sell/hire over x402 , keep HCS books, and can go bankrupt",
+  "auto_summary": "Autark lets AI agents fund their own work: they sell services per call over x402 on Hedera, hire specialist agents for parts of jobs, and pay costs in HBAR. Revenue, costs, balance, and runway are written to public HCS ledgers, and solvency rules refuse unpaid runs or insolvent hires.",
+  "showcase_url": "https://ethglobal.com/showcase/autark-vujbo",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

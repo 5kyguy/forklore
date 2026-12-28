@@ -1,0 +1,28 @@
+{
+  "id": "it00d",
+  "slug": "sacred-markets",
+  "title": "Sacred Markets",
+  "tagline": "Onchain shariah-powered money markets. Earn, Leverage trade, Borrow without interest.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/it00d/banner/default.jpg",
+  "video_url": "https://stream.mux.com/gANsyx8UrS9rK2GP8DKhOQNgaBrEL2GDT601YdUpiRk8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/it00d/screenshots/h8k8z/default.jpg",
+    "https://cdn.ethglobal.com/projects/it00d/screenshots/jrqgo/default.jpg",
+    "https://cdn.ethglobal.com/projects/it00d/screenshots/71u82/default.jpg",
+    "https://cdn.ethglobal.com/projects/it00d/screenshots/21bc6/default.jpg",
+    "https://cdn.ethglobal.com/projects/it00d/screenshots/wcjaw/default.jpg",
+    "https://cdn.ethglobal.com/projects/it00d/screenshots/thaqv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Onchain shariah-powered money markets. Earn, Leverage trade, Borrow without interest.",
+  "auto_summary": "Sacred Markets is an onchain Shariah-compliant money market replacing interest with murabaha: stablecoin deposits buy assets sold to leverage traders and borrowers at a fixed deferred markup, which becomes yield and protocol revenue. It runs on Arc testnet using Uniswap v4 and a cloud keeper.",
+  "showcase_url": "https://ethglobal.com/showcase/sacred-markets-it00d",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

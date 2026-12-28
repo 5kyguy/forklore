@@ -1,0 +1,35 @@
+{
+  "id": "7r8ye",
+  "slug": "recall",
+  "title": "Recall",
+  "tagline": "Preserve public webpages and code snapshots with evidence anyone can inspect.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7r8ye/banner/default.jpg",
+  "video_url": "https://stream.mux.com/b00001N02K7OPumMc1JmkdDHKADJ00012TW0176F01oImU1Py8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7r8ye/screenshots/8pnvh/default.jpg",
+    "https://cdn.ethglobal.com/projects/7r8ye/screenshots/8q354/default.jpg",
+    "https://cdn.ethglobal.com/projects/7r8ye/screenshots/o6gxe/default.jpg",
+    "https://cdn.ethglobal.com/projects/7r8ye/screenshots/sso3q/default.jpg",
+    "https://cdn.ethglobal.com/projects/7r8ye/screenshots/ze9fz/default.jpg",
+    "https://cdn.ethglobal.com/projects/7r8ye/screenshots/72giq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "demo Recall ETHGlobal Mumbai Ethereum Foundation",
+      "placement": "2nd place",
+      "title": "Best CROPS App: Censorship Resistant, Open Source, Private, Secure Dates Nov 5–7, 2026 Format In person Category Security Website recallapp.eth.limo Source localhostwastaken/Recall Share More projects Partner with ETHGlobal At a glance Recall preserves webpages and code snapshots for inspection after the live page changes or disappears. A browser extension captures HTTPS responses with a TLSNotary witness, stores evidence on Swarm, and makes records discoverable via Arkiv, with integrity and signature checks in a React reader. Live website Built from scratch MIT open source Project stack Protocols & networks Arkiv ENS Ethereum Gnosis Codebase DNA TypeScript 87% Rust 6% CSS 5% JavaScript 1% Shell 1% Bash/Shell HTML/CSS Contracts & Web3 Foundry Viem Frameworks & UI React.js Vite TLSNotary Data & cloud Arkiv Rabdi testnet (chain ID 7794095) Swarm Docker Testing & tooling Playwright Vitest GitHub Actions pnpm AI tools used Claude Code OpenAI Codex Description Preserve public webpages and code snapshots with evidence anyone can inspect. Project overview Recall helps people preserve a version of a public webpage and inspect it after the live page changes or disappears. A student can retain an earlier deadline, a journalist can cite a saved notice, and a developer can keep a snapshot of an open-source repository. The browser extension captures supported public HTTPS responses with a witness. The reader shows saved content, compares captured text versions, and reports separate integrity and signature checks. Evidence can be downloaded and checked locally, including offline with the reader already loaded. Evidence lives on Swarm, while Arkiv makes records discoverable. Anyone can help retain eligible records and storage through keep-alive payments. Verification relies on the witness key the reader trusts; capture times remain witness claims, and storage lasts while it is paid for. How it’s made Recall is a TypeScript monorepo with a React/Vite reader and a Chrome extension adapted from TLSNotary’s open-source extension. A Rust witness participates in the MPC-TLS session, checks server identity and the revealed request and response, then signs a statement containing their hashes using EIP-712. The reader checks transcript hashes, HTTP structure, and signatures against its configured trusted witnesses. It does not independently verify a portable TLS proof. We use Arkiv’s SDK on the Rabdi testnet to write and query wallet-owned, expiring capture, confirmation, witness, and repository-attachment entities. New records are created read-only, with permissionless expiry extension, so readers can help retain them. Owners can still delete or transfer records; earlier demo records predate the read-only flag. Swarm stores evidence and repository tarballs. The extension stamps paid uploads locally, while Gnosis contracts handle postage payments and top-ups. The frontend is also hosted on Swarm. The ENS name recallapp.eth points to its Swarm feed manifest, providing a stable address across app updates. For repository captures, the small GitHub branch API response goes through MPC-TLS. We download the code tarball separately, recompute its Git tree, and require it to match the tree named in the checked response. Claude Code helped write end-to-end integration tests covering TLSNotary capture, witness signatures, and submission to Arkiv Rabdi. Codex assisted with frontend implementation, documentation, and submission assets. Upstream TLSNotary code and licences are credited in the repository. Show more Related projects Browse all showcase projects Second-Witness Check the code in your browser against what independent witnesses recorded, before you sign. ETHGlobal Mumbai Unforged Trust the source, not the server: a Firefox extension that blocks dapp code nobody rebuilt. ETHGlobal Mumbai HexFence Your Safe refuses to pay a lookalike of a supplier you approved. Open evidence on Arkiv. ETHGlobal Mumbai Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Preserve public webpages and code snapshots with evidence anyone can inspect.",
+  "auto_summary": "Recall preserves webpages and code snapshots for inspection after the live page changes or disappears. A browser extension captures HTTPS responses with a TLSNotary witness, stores evidence on Swarm, and makes records discoverable via Arkiv, with integrity and signature checks in a React reader.",
+  "showcase_url": "https://ethglobal.com/showcase/recall-7r8ye",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

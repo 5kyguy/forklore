@@ -1,0 +1,27 @@
+{
+  "id": "bp25o",
+  "slug": "atlas-assistant",
+  "title": "Atlas Assistant",
+  "tagline": "A wearable agent that listens, remembers, nudges you and moves hardware. Its brain runs on 0G.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/bp25o/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5vGC8dD4yx6Oo3DcynXmM00kF7utZ00bac8aV3PbUPlZ8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/bp25o/screenshots/hhb2y/default.jpg",
+    "https://cdn.ethglobal.com/projects/bp25o/screenshots/j78jz/default.jpg",
+    "https://cdn.ethglobal.com/projects/bp25o/screenshots/81coy/default.jpg",
+    "https://cdn.ethglobal.com/projects/bp25o/screenshots/dqhvx/default.jpg",
+    "https://cdn.ethglobal.com/projects/bp25o/screenshots/dz1sp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A wearable agent that listens, remembers, nudges you and moves hardware. Its brain runs on 0G.",
+  "auto_summary": "Atlas Assistant is a wearable voice agent that remembers conversations, sends reminders, and controls desk hardware. Audio from an ESP32 mic is filtered, transcribed and interpreted by 0G models into ordered actions, with each decision hashed and anchored on 0G Chain for verification.",
+  "showcase_url": "https://ethglobal.com/showcase/atlas-assistant-bp25o",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

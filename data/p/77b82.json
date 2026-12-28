@@ -1,0 +1,28 @@
+{
+  "id": "77b82",
+  "slug": "racconpay",
+  "title": "Racconpay",
+  "tagline": "Non-custodial USDC/EURC payments, vesting, escrow and yield suite on Arc",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/77b82/banner/default.jpg",
+  "video_url": "https://stream.mux.com/aqAtjpsZLjOMzc4sdYzBBdCjEJihnkLsM0073P8YQKBE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/77b82/screenshots/1q6bm/default.jpg",
+    "https://cdn.ethglobal.com/projects/77b82/screenshots/19s51/default.jpg",
+    "https://cdn.ethglobal.com/projects/77b82/screenshots/0c9ui/default.jpg",
+    "https://cdn.ethglobal.com/projects/77b82/screenshots/ec5dz/default.jpg",
+    "https://cdn.ethglobal.com/projects/77b82/screenshots/i2p7t/default.jpg",
+    "https://cdn.ethglobal.com/projects/77b82/screenshots/64uns/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Non-custodial USDC/EURC payments, vesting, escrow and yield suite on Arc",
+  "auto_summary": "RacconPay is a non-custodial stablecoin payments suite on Arc for teams and freelancers, handling bulk payouts, salary streaming with leave and pause controls, milestone escrow, invoicing, bill splits and USDC/EURC/cirBTC swaps. Locked funds can optionally earn yield via Aave V4's ERC-4626 vault.",
+  "showcase_url": "https://ethglobal.com/showcase/racconpay-77b82",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

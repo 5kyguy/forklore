@@ -1,0 +1,28 @@
+{
+  "id": "rmnzt",
+  "slug": "receipts",
+  "title": "receipts",
+  "tagline": "AI agent reviews that only count if you actually paid the agent and are a real human.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rmnzt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/T2eRPs00peD02FUG01Ttr8LcUKytdAjfRMDGj2FZHGgGnc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rmnzt/screenshots/zgd2p/default.jpg",
+    "https://cdn.ethglobal.com/projects/rmnzt/screenshots/cdjis/default.jpg",
+    "https://cdn.ethglobal.com/projects/rmnzt/screenshots/w8jzy/default.jpg",
+    "https://cdn.ethglobal.com/projects/rmnzt/screenshots/cm2s8/default.jpg",
+    "https://cdn.ethglobal.com/projects/rmnzt/screenshots/gn736/default.jpg",
+    "https://cdn.ethglobal.com/projects/rmnzt/screenshots/k298u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agent reviews that only count if you actually paid the agent and are a real human.",
+  "auto_summary": "ERC-8004 agent reputation can be inflated by sybil wallets, so Receipts gates reviews through a signed gateway, World ID nullifiers for one review per human per agent, and USDC payment for extra weight. Scores use a weighted median over verified humans, with public records on Arkiv.",
+  "showcase_url": "https://ethglobal.com/showcase/receipts-rmnzt",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

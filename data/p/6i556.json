@@ -1,0 +1,25 @@
+{
+  "id": "6i556",
+  "slug": "monolith",
+  "title": "Monolith",
+  "tagline": "Privacy crash tests for Web3 apps to catch RPC leaks, fix routing, and verify the repair.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6i556/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7FUa7PAcIsSkMw2V6023b1r01xtN4f8Nj008TZowPR5ew00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6i556/screenshots/4rotp/default.jpg",
+    "https://cdn.ethglobal.com/projects/6i556/screenshots/qoo5s/default.jpg",
+    "https://cdn.ethglobal.com/projects/6i556/screenshots/pag6c/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Privacy crash tests for Web3 apps to catch RPC leaks, fix routing, and verify the repair.",
+  "auto_summary": "Monolith is a privacy regression testing toolkit for Web3 apps. It detects widgets or retries that bypass a protected RPC route, reproduces leaks in a Leak Lab, and verifies bounded routing repairs with Chromium traces, Nym/Anon-RPC, and Arkiv endpoint metadata with provenance checks.",
+  "showcase_url": "https://ethglobal.com/showcase/monolith-6i556",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

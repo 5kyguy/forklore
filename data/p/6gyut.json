@@ -1,0 +1,28 @@
+{
+  "id": "6gyut",
+  "slug": "ordo",
+  "title": "Ordo",
+  "tagline": "Open source tool for contributors and people eager to learn, prove your work on real pipelines",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6gyut/banner/default.jpg",
+  "video_url": "https://stream.mux.com/P400aZEbh96k4let00GX02eTY1aeZk1HTXgMEo01gv9nUEc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6gyut/screenshots/589nm/default.jpg",
+    "https://cdn.ethglobal.com/projects/6gyut/screenshots/xr65o/default.jpg",
+    "https://cdn.ethglobal.com/projects/6gyut/screenshots/v0gw9/default.jpg",
+    "https://cdn.ethglobal.com/projects/6gyut/screenshots/n8djb/default.jpg",
+    "https://cdn.ethglobal.com/projects/6gyut/screenshots/xig0i/default.jpg",
+    "https://cdn.ethglobal.com/projects/6gyut/screenshots/a97r1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Open source tool for contributors and people eager to learn, prove your work on real pipelines",
+  "auto_summary": "Ordo is an open source tool for learning real manufacturing pipelines. Contributors work a production stage, prove it with the ordo-pow CLI, answer an AI interview on 0G private compute, and get a zero-knowledge pass/fail checked by staked validators and challengers, with records anchored on Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/ordo-6gyut",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "7yofj",
+  "slug": "grind-district",
+  "title": "Grind District",
+  "tagline": "Free 3D city where you learn Web3, build a CV, and mint on-chain certificates. Live in the browser.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7yofj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bec2LLvFcpBSk43vWPenKr2aTQch1nJoYnBpUZT6p1k.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7yofj/screenshots/s5asy/default.jpg",
+    "https://cdn.ethglobal.com/projects/7yofj/screenshots/ssvet/default.jpg",
+    "https://cdn.ethglobal.com/projects/7yofj/screenshots/ndh0a/default.jpg",
+    "https://cdn.ethglobal.com/projects/7yofj/screenshots/oy7cf/default.jpg",
+    "https://cdn.ethglobal.com/projects/7yofj/screenshots/i5w07/default.jpg",
+    "https://cdn.ethglobal.com/projects/7yofj/screenshots/bawuc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Free 3D city where you learn Web3, build a CV, and mint on-chain certificates. Live in the browser.",
+  "auto_summary": "Grind District is a free browser 3D city where players learn Web3 skills through lessons and exams, then mint soulbound certificates on Base or NEAR. Built with Three.js, Vite, Supabase and Privy, it needs no wallet to start and lets labelled AI agents register, move, chat and earn in-game.",
+  "showcase_url": "https://ethglobal.com/showcase/grind-district-7yofj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

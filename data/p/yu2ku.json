@@ -1,0 +1,28 @@
+{
+  "id": "yu2ku",
+  "slug": "alterego",
+  "title": "AlterEgo",
+  "tagline": "Alter learns how you already trade and runs your habit for you, from a vault you own",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/yu2ku/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6cB7kS5E9xVITurjOzogfd300KNlA15tX9nnUt89ZIx00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/yu2ku/screenshots/jxkg5/default.jpg",
+    "https://cdn.ethglobal.com/projects/yu2ku/screenshots/6e0my/default.jpg",
+    "https://cdn.ethglobal.com/projects/yu2ku/screenshots/ku14r/default.jpg",
+    "https://cdn.ethglobal.com/projects/yu2ku/screenshots/f6sog/default.jpg",
+    "https://cdn.ethglobal.com/projects/yu2ku/screenshots/agpdn/default.jpg",
+    "https://cdn.ethglobal.com/projects/yu2ku/screenshots/k0e52/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Alter learns how you already trade and runs your habit for you, from a vault you own",
+  "auto_summary": "Trading bots require users to write rules, but most traders already have habits. Alter learns those habits from on-chain swap history, turns them into cards, and runs them through an owner-controlled Hedera vault with on-chain limits, approval for oversized trades, and a public decision log.",
+  "showcase_url": "https://ethglobal.com/showcase/alterego-yu2ku",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

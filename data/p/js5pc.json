@@ -1,0 +1,27 @@
+{
+  "id": "js5pc",
+  "slug": "web3mcp",
+  "title": "Web3MCP",
+  "tagline": "Let AI agents use any smart contract by its ENS name. You sign every write in your own wallet.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/js5pc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00O02RqWiVoQ3OMD8GD5e6p02LlhLSkBB01lA6CV8E1JJlA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/js5pc/screenshots/1t4ro/default.jpg",
+    "https://cdn.ethglobal.com/projects/js5pc/screenshots/zod4t/default.jpg",
+    "https://cdn.ethglobal.com/projects/js5pc/screenshots/o2ige/default.jpg",
+    "https://cdn.ethglobal.com/projects/js5pc/screenshots/2i1s4/default.jpg",
+    "https://cdn.ethglobal.com/projects/js5pc/screenshots/z2tsx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Let AI agents use any smart contract by its ENS name. You sign every write in your own wallet.",
+  "auto_summary": "AI agents can only use smart contracts when someone writes a custom integration. Web3MCP lets protocols publish tool manifests in ENS text records, so agents can discover contracts via ENS or Arkiv, simulate and prepare transactions, and have users sign every write in their own wallet.",
+  "showcase_url": "https://ethglobal.com/showcase/web3mcp-js5pc",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

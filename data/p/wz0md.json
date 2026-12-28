@@ -1,0 +1,28 @@
+{
+  "id": "wz0md",
+  "slug": "stocks-0nchain",
+  "title": "Stocks 0nchain",
+  "tagline": "Find the best venue for any tokenized stock. Swap on Uniswap; agents use it via MCP and x402",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wz0md/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mVWGzBsIiCyZMDicxxcQbn9iPlbWqNdaWA8XllBx5G00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wz0md/screenshots/ui9ic/default.jpg",
+    "https://cdn.ethglobal.com/projects/wz0md/screenshots/g0ews/default.jpg",
+    "https://cdn.ethglobal.com/projects/wz0md/screenshots/99b7j/default.jpg",
+    "https://cdn.ethglobal.com/projects/wz0md/screenshots/v89id/default.jpg",
+    "https://cdn.ethglobal.com/projects/wz0md/screenshots/djj7n/default.jpg",
+    "https://cdn.ethglobal.com/projects/wz0md/screenshots/24rmq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Find the best venue for any tokenized stock. Swap on Uniswap; agents use it via MCP and x402",
+  "auto_summary": "Tokenized stocks are fragmented across issuers and chains, so buyers cannot easily tell where an order will net the most shares. Stocks 0nchain indexes deployments and DEX pools, ranks venues by post-fee proceeds, and routes swaps through Uniswap or Jupiter; agents use MCP and x402 APIs.",
+  "showcase_url": "https://ethglobal.com/showcase/stocks-0nchain-wz0md",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

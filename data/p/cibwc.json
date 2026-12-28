@@ -1,0 +1,25 @@
+{
+  "id": "cibwc",
+  "slug": "evertrust",
+  "title": "EverTrust",
+  "tagline": "A governed agent that funds USDC reserves for crypto inheritance claim expenses.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cibwc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/9S01fjVW5h011grNT3eF01ZuPQVqLJaoFVvg6pLUYyPjNU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cibwc/screenshots/2hmag/default.jpg",
+    "https://cdn.ethglobal.com/projects/cibwc/screenshots/2kck6/default.jpg",
+    "https://cdn.ethglobal.com/projects/cibwc/screenshots/6nkd3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A governed agent that funds USDC reserves for crypto inheritance claim expenses.",
+  "auto_summary": "EverTrust lets inheritance vault owners set a USDC reserve target, fixed expense recipient, and ETH cap so claimants can cover fees. A watcher compares Uniswap quotes, queues a swap via Bloxchain for owner approval, and the reserve enforces finalized Starknet claim-window messages on Ethereum.",
+  "showcase_url": "https://ethglobal.com/showcase/evertrust-cibwc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

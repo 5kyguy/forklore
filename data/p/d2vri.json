@@ -1,0 +1,25 @@
+{
+  "id": "d2vri",
+  "slug": "lookout-arkiv",
+  "title": "Lookout-Arkiv!",
+  "tagline": "Health verdict, expiry-aware disk forecast and phone alerts for Arkiv node operators",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d2vri/banner/default.jpg",
+  "video_url": "https://stream.mux.com/UFMQJouBd9XylFIwr01400HQNRqhyg65pC00zup641HUF4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d2vri/screenshots/b5uun/default.jpg",
+    "https://cdn.ethglobal.com/projects/d2vri/screenshots/ojxjx/default.jpg",
+    "https://cdn.ethglobal.com/projects/d2vri/screenshots/4ge1m/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Health verdict, expiry-aware disk forecast and phone alerts for Arkiv node operators",
+  "auto_summary": "Arkiv node operators lack visibility into entity storage, expiry, RPC failures and disk growth. Lookout runs beside a node, polling Prometheus, JSON-RPC, Lighthouse and disk data to produce a health verdict, expiry-aware disk forecast, traffic and pool views, plus alerts via ntfy, Slack or Discord.",
+  "showcase_url": "https://ethglobal.com/showcase/lookout-arkiv-d2vri",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

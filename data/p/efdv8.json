@@ -1,0 +1,26 @@
+{
+  "id": "efdv8",
+  "slug": "splash",
+  "title": "Splash",
+  "tagline": "Cross-border Stablecoins payments released by travel-rule proof. No proof, no fee.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/efdv8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6GeV9KJoG7SLkud1Iuw00QuPYaLjGNuqVa00UqoN6Ae6A.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/efdv8/screenshots/jjhv5/default.jpg",
+    "https://cdn.ethglobal.com/projects/efdv8/screenshots/8y295/default.jpg",
+    "https://cdn.ethglobal.com/projects/efdv8/screenshots/wz7p0/default.jpg",
+    "https://cdn.ethglobal.com/projects/efdv8/screenshots/3xvju/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Cross-border Stablecoins payments released by travel-rule proof. No proof, no fee.",
+  "auto_summary": "Splash is a B2B stablecoin payment network for Southeast Asian trade corridors. It commits each payment's travel-rule record as a salted hash, then uses Chainlink CCIP and an Arc USDC escrow to release funds and charge fees only when the beneficiary's proof matches on public testnets.",
+  "showcase_url": "https://ethglobal.com/showcase/splash-efdv8",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

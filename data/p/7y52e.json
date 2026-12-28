@@ -1,0 +1,28 @@
+{
+  "id": "7y52e",
+  "slug": "recourse",
+  "title": "Recourse",
+  "tagline": "Provable fault for AI shopping agents: a fixed rule, a Kleros court, and a deposit that pays shops.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7y52e/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jBewx5hgtdxXyNvkcBrQJ52r1Q78WKq5UVH35FQ7tP4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7y52e/screenshots/zd1u5/default.jpg",
+    "https://cdn.ethglobal.com/projects/7y52e/screenshots/yugc7/default.jpg",
+    "https://cdn.ethglobal.com/projects/7y52e/screenshots/kqhym/default.jpg",
+    "https://cdn.ethglobal.com/projects/7y52e/screenshots/kj619/default.jpg",
+    "https://cdn.ethglobal.com/projects/7y52e/screenshots/m5ub2/default.jpg",
+    "https://cdn.ethglobal.com/projects/7y52e/screenshots/ox1kx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Provable fault for AI shopping agents: a fixed rule, a Kleros court, and a deposit that pays shops.",
+  "auto_summary": "AI shopping agents can pay shops directly, but wrong orders leave no provable fault, so shops absorb losses. Recourse records each order step on Hedera, applies a published fixed rule to assign fault, and pays shops from agent-company deposits; contested claims go to Kleros on Arbitrum.",
+  "showcase_url": "https://ethglobal.com/showcase/recourse-7y52e",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

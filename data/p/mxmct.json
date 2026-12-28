@@ -1,0 +1,28 @@
+{
+  "id": "mxmct",
+  "slug": "lookout",
+  "title": "Lookout",
+  "tagline": "Proactive agents watch markets, buy answers from peers and act within on-chain rules you set",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mxmct/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00u00uDHqVHm8SQAfFAoERgBsei8oiGDyzRMyDrvo102yc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mxmct/screenshots/kv75c/default.jpg",
+    "https://cdn.ethglobal.com/projects/mxmct/screenshots/eteir/default.jpg",
+    "https://cdn.ethglobal.com/projects/mxmct/screenshots/mk4jn/default.jpg",
+    "https://cdn.ethglobal.com/projects/mxmct/screenshots/xc4ab/default.jpg",
+    "https://cdn.ethglobal.com/projects/mxmct/screenshots/f1k8e/default.jpg",
+    "https://cdn.ethglobal.com/projects/mxmct/screenshots/xbhr1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Proactive agents watch markets, buy answers from peers and act within on-chain rules you set",
+  "auto_summary": "Lookout runs cloud agents that monitor markets, wallets, and news after the owner disconnects, then notify via Telegram when action is needed. Agents can pay peers for specialist knowledge and execute trades through governed wallets with on-chain spending caps and permission rules.",
+  "showcase_url": "https://ethglobal.com/showcase/lookout-mxmct",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

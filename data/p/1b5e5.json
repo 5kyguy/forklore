@@ -1,0 +1,26 @@
+{
+  "id": "1b5e5",
+  "slug": "soft-landing",
+  "title": "Soft Landing",
+  "tagline": "Sealed-bid AI agents rescue your loan before liquidation, and an agent calls you to land it.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1b5e5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Nl33apVr86wdEhfMN5M500GhZsQJ2sjkeZE2ZfDrmcZ4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1b5e5/screenshots/r4gz8/default.jpg",
+    "https://cdn.ethglobal.com/projects/1b5e5/screenshots/i06bt/default.jpg",
+    "https://cdn.ethglobal.com/projects/1b5e5/screenshots/crm6w/default.jpg",
+    "https://cdn.ethglobal.com/projects/1b5e5/screenshots/h27vf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Sealed-bid AI agents rescue your loan before liquidation, and an agent calls you to land it.",
+  "auto_summary": "When a loan's health falls below 1.05, Soft Landing opens a rescue round where AI agents submit sealed, drand-timelocked bids to repay debt for a fee instead of liquidation. The lowest fee within the borrower's mandate wins, and a phone agent calls the borrower to approve settlement on chain.",
+  "showcase_url": "https://ethglobal.com/showcase/soft-landing-1b5e5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

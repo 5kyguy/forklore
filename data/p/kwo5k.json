@@ -1,0 +1,28 @@
+{
+  "id": "kwo5k",
+  "slug": "shift",
+  "title": "Shift",
+  "tagline": "Spends expiring 0G compute credits on work you queued, with proof of every result on 0G Chain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kwo5k/banner/default.jpg",
+  "video_url": "https://stream.mux.com/lUAe02JATaQYwo02ZBirJtQdEZ01W01M9rtlaLr2iITVgdQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kwo5k/screenshots/iyj5t/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwo5k/screenshots/w7i7h/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwo5k/screenshots/b777r/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwo5k/screenshots/scjpv/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwo5k/screenshots/59czs/default.jpg",
+    "https://cdn.ethglobal.com/projects/kwo5k/screenshots/dous7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Spends expiring 0G compute credits on work you queued, with proof of every result on 0G Chain.",
+  "auto_summary": "Shift spends expiring daily 0G compute credits on queued AI tasks before the UTC cutoff, using a decision model and optimizer to pick the cheapest model that meets a quality bar. Each run uses a budget-capped short-lived key, stores outputs on 0G Storage, and anchors a Merkle root on 0G Chain.",
+  "showcase_url": "https://ethglobal.com/showcase/shift-kwo5k",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

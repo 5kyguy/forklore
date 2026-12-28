@@ -1,0 +1,27 @@
+{
+  "id": "ju8vg",
+  "slug": "credits",
+  "title": "Credits",
+  "tagline": "The credit score for AI agents on Ethereum, built into agent payments and enforced onchain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ju8vg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pXLAtnWzr7jtwzjb4zJza3ovlP6jy0000006RQrX01m8W9M.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ju8vg/screenshots/u72v3/default.jpg",
+    "https://cdn.ethglobal.com/projects/ju8vg/screenshots/hq8bu/default.jpg",
+    "https://cdn.ethglobal.com/projects/ju8vg/screenshots/5trny/default.jpg",
+    "https://cdn.ethglobal.com/projects/ju8vg/screenshots/2iwdn/default.jpg",
+    "https://cdn.ethglobal.com/projects/ju8vg/screenshots/ts7xh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The credit score for AI agents on Ethereum, built into agent payments and enforced onchain.",
+  "auto_summary": "AI agents can pay each other over x402, but buyers lack a reliable way to know which listed services deliver. Credits scans ERC-8004 agents and x402 endpoints without paying, assigns A-F grades, posts them onchain on Base, and CreditGate enforces a minimum grade before USDC is released.",
+  "showcase_url": "https://ethglobal.com/showcase/credits-ju8vg",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

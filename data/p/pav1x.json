@@ -1,0 +1,26 @@
+{
+  "id": "pav1x",
+  "slug": "cosign",
+  "title": "Cosign",
+  "tagline": "Hedera treasury agent: judges signals, buys and sells alone in ledger caps; bigger moves need owner.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pav1x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/LAW3G8pI26hZmATkgwhcq8L02fRpvH01hHDabSCTNQwik.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pav1x/screenshots/aiwa9/default.jpg",
+    "https://cdn.ethglobal.com/projects/pav1x/screenshots/f7819/default.jpg",
+    "https://cdn.ethglobal.com/projects/pav1x/screenshots/43af1/default.jpg",
+    "https://cdn.ethglobal.com/projects/pav1x/screenshots/3mdp4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hedera treasury agent: judges signals, buys and sells alone in ledger caps; bigger moves need owner.",
+  "auto_summary": "Cosign is a Hedera treasury agent for small businesses that reads market signals every 30 minutes and trades within network-capped allowances. Small buys and sells run on its own key; larger moves require the owner's 2-of-2 co-signature, with every decision and reconciliation recorded on HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/cosign-pav1x",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

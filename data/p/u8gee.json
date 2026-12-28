@@ -1,0 +1,28 @@
+{
+  "id": "u8gee",
+  "slug": "hellopie",
+  "title": "HelloPie",
+  "tagline": "AI agents that pay from governed accounts: on-chain limits, Uniswap EUR payouts, ENS names.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u8gee/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XxdOzXCs00s7vJV7qkj01ZuHezbbtBsd3NNr7tMH4g4bM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u8gee/screenshots/2wdeh/default.jpg",
+    "https://cdn.ethglobal.com/projects/u8gee/screenshots/apgtg/default.jpg",
+    "https://cdn.ethglobal.com/projects/u8gee/screenshots/0v02i/default.jpg",
+    "https://cdn.ethglobal.com/projects/u8gee/screenshots/rh74e/default.jpg",
+    "https://cdn.ethglobal.com/projects/u8gee/screenshots/7zubt/default.jpg",
+    "https://cdn.ethglobal.com/projects/u8gee/screenshots/bocf0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents that pay from governed accounts: on-chain limits, Uniswap EUR payouts, ENS names.",
+  "auto_summary": "HelloPie lets AI agents pay for data and services from governed Bloxchain accounts on Base, with agent keys limited to four whitelisted contracts and functions and large transfers needing owner approval. It swaps USDC to EURC via Uniswap v3 for European suppliers and gives each agent an ENS name.",
+  "showcase_url": "https://ethglobal.com/showcase/hellopie-u8gee",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

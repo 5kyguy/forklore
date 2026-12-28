@@ -1,0 +1,27 @@
+{
+  "id": "xbr0f",
+  "slug": "tijori",
+  "title": "Tijori",
+  "tagline": "Tijori enables object-based authentication and physical presence in a multisig vault.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xbr0f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/862SYjo01yyFVq3ttsI024ifDobwlfeec8HokNC2023Jns.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xbr0f/screenshots/yr898/default.jpg",
+    "https://cdn.ethglobal.com/projects/xbr0f/screenshots/81toc/default.jpg",
+    "https://cdn.ethglobal.com/projects/xbr0f/screenshots/9kaz4/default.jpg",
+    "https://cdn.ethglobal.com/projects/xbr0f/screenshots/22nke/default.jpg",
+    "https://cdn.ethglobal.com/projects/xbr0f/screenshots/g1ums/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Tijori enables object-based authentication and physical presence in a multisig vault.",
+  "auto_summary": "Tijori adds physical-world checks to multisig treasuries: members verify identity with an enrolled object via browser visual matching and confirm presence through device-to-device audio. Its SDK combines Safe vaults on Whitechain, encrypted Arkiv state, and a verifier attestation guard for payouts.",
+  "showcase_url": "https://ethglobal.com/showcase/tijori-xbr0f",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

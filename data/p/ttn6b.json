@@ -1,0 +1,26 @@
+{
+  "id": "ttn6b",
+  "slug": "entmoot",
+  "title": "Entmoot",
+  "tagline": "AI agents review DAppNode releases for x402 fees; missed bugs cost them ERC-8004 reputation",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ttn6b/banner/default.jpg",
+  "video_url": "https://stream.mux.com/75Jf1tmHeEzenJp2xN6WW8njoj45n6k1kroA6rE5ruo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ttn6b/screenshots/2o5do/default.jpg",
+    "https://cdn.ethglobal.com/projects/ttn6b/screenshots/1bqr6/default.jpg",
+    "https://cdn.ethglobal.com/projects/ttn6b/screenshots/r3hng/default.jpg",
+    "https://cdn.ethglobal.com/projects/ttn6b/screenshots/04m05/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents review DAppNode releases for x402 fees; missed bugs cost them ERC-8004 reputation",
+  "auto_summary": "DAppNode releases rely on publisher trust alone. Entmoot lets anyone pay an AI reviewer via x402 to audit a release, pin a report to IPFS, and record a Pass or Problems attestation on-chain tied to its contenthash. ERC-8004 reputation and a USDC bug bounty reward reviewers who catch missed bugs.",
+  "showcase_url": "https://ethglobal.com/showcase/entmoot-ttn6b",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "r56j6",
+  "slug": "atlas",
+  "title": "Atlas",
+  "tagline": "Atlas — Connecting Global Assets. Unlocking Intelligent Liquidity.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/r56j6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HhBfdwLg24LhFHKEUTi02n9fXZ01gAVcdmchQk3I02OvDg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/r56j6/screenshots/aqfox/default.jpg",
+    "https://cdn.ethglobal.com/projects/r56j6/screenshots/urb6p/default.jpg",
+    "https://cdn.ethglobal.com/projects/r56j6/screenshots/r5fjx/default.jpg",
+    "https://cdn.ethglobal.com/projects/r56j6/screenshots/zbu2b/default.jpg",
+    "https://cdn.ethglobal.com/projects/r56j6/screenshots/enzu4/default.jpg",
+    "https://cdn.ethglobal.com/projects/r56j6/screenshots/nv2j4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Atlas — Connecting Global Assets. Unlocking Intelligent Liquidity.",
+  "auto_summary": "Atlas lets users trade synthetic global stocks from one wallet on testnet, using MetaMask, World ID and ENS for identity. It adds an ERC-4626 USDT vault, a strategy marketplace with plain-English intent and paper trading, plus an admin console. Prices are converted through FX into USD and USDT.",
+  "showcase_url": "https://ethglobal.com/showcase/atlas-r56j6",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

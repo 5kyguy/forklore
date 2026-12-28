@@ -1,0 +1,28 @@
+{
+  "id": "qij3n",
+  "slug": "accepted",
+  "title": "Accepted",
+  "tagline": "AI agents that verify, finance and auto-collect invoices on Hedera, with ENS mandates and Bloxchain",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qij3n/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00YVQqKlpASnj02kLZCECedKTAf3xCqbRHkzZbF7rG2HY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qij3n/screenshots/d8io9/default.jpg",
+    "https://cdn.ethglobal.com/projects/qij3n/screenshots/tebo9/default.jpg",
+    "https://cdn.ethglobal.com/projects/qij3n/screenshots/xm2ex/default.jpg",
+    "https://cdn.ethglobal.com/projects/qij3n/screenshots/tzgbn/default.jpg",
+    "https://cdn.ethglobal.com/projects/qij3n/screenshots/2wuwd/default.jpg",
+    "https://cdn.ethglobal.com/projects/qij3n/screenshots/dvcxu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents that verify, finance and auto-collect invoices on Hedera, with ENS mandates and Bloxchain",
+  "auto_summary": "Accepted is an invoice-financing protocol where buyer-signed acceptance anchors trust. ENS records hold spend mandates and payout accounts, Hedera Consensus Service logs invoice terms and lender memos, and PolicyGuard enforces exposure caps before atomic funding and scheduled collection.",
+  "showcase_url": "https://ethglobal.com/showcase/accepted-qij3n",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "w84zy",
+  "slug": "ai-pod-fund",
+  "title": "AI Pod Fund",
+  "tagline": "AI hedge fund: pods run by agents, live P&L on real-money Polymarket bets and audit trail on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/w84zy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/UGrjpu9lDMFzK5isu4g02eTg02Ec8o01M02Zz39QhvhFWZE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/w84zy/screenshots/0p4dz/default.jpg",
+    "https://cdn.ethglobal.com/projects/w84zy/screenshots/s00ak/default.jpg",
+    "https://cdn.ethglobal.com/projects/w84zy/screenshots/igaak/default.jpg",
+    "https://cdn.ethglobal.com/projects/w84zy/screenshots/54mrk/default.jpg",
+    "https://cdn.ethglobal.com/projects/w84zy/screenshots/aug0j/default.jpg",
+    "https://cdn.ethglobal.com/projects/w84zy/screenshots/h0s34/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI hedge fund: pods run by agents, live P&L on real-money Polymarket bets and audit trail on Hedera",
+  "auto_summary": "AI Pod Fund runs an AI hedge fund as independent trading pods under one risk desk. Agents trade real money on Polymarket and provide Hedera liquidity, while code-enforced limits cap orders and every decision is hash-chained on Hedera before execution. A live page rebuilds P&L from that topic.",
+  "showcase_url": "https://ethglobal.com/showcase/ai-pod-fund-w84zy",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

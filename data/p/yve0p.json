@@ -1,0 +1,27 @@
+{
+  "id": "yve0p",
+  "slug": "vouch",
+  "title": "Vouch",
+  "tagline": "Self-funding AI agent selling cross-checked, signed market data to other agents over x402 on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/yve0p/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HWcabSvskWTk640001Rd34nzzGKZvPnatmNHeP024DOqeo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/yve0p/screenshots/tctbq/default.jpg",
+    "https://cdn.ethglobal.com/projects/yve0p/screenshots/kq44s/default.jpg",
+    "https://cdn.ethglobal.com/projects/yve0p/screenshots/t694m/default.jpg",
+    "https://cdn.ethglobal.com/projects/yve0p/screenshots/hoke5/default.jpg",
+    "https://cdn.ethglobal.com/projects/yve0p/screenshots/nvyfc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Self-funding AI agent selling cross-checked, signed market data to other agents over x402 on Hedera",
+  "auto_summary": "Vouch is a self-funding AI agent that sells cross-checked market data to other agents, flagging outliers across up to five price sources and using a 2-of-3 quorum for news signals. Answers are paid per call over x402 in USDC on Hedera, signed and anchored on HCS for browser verification.",
+  "showcase_url": "https://ethglobal.com/showcase/vouch-yve0p",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

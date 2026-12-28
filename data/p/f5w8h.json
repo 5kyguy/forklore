@@ -1,0 +1,24 @@
+{
+  "id": "f5w8h",
+  "slug": "klyro",
+  "title": "Klyro",
+  "tagline": "Klyro: Evidence-based smart contract analysis, monitoring and verification for Uniswap v4 hooks.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/f5w8h/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/f5w8h/screenshots/d1ccz/default.jpg",
+    "https://cdn.ethglobal.com/projects/f5w8h/screenshots/i6894/default.jpg",
+    "https://cdn.ethglobal.com/projects/f5w8h/screenshots/89mek/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Klyro: Evidence-based smart contract analysis, monitoring and verification for Uniswap v4 hooks.",
+  "auto_summary": "Klyro analyzes Uniswap v4 hooks to make contract risk and capability transparent. It decodes all 14 hook permissions, inspects proxies and dependencies, and produces deterministic, evidence-linked findings, snapshot comparisons, and hash-based Hook Passports for ongoing monitoring.",
+  "showcase_url": "https://ethglobal.com/showcase/klyro-f5w8h",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

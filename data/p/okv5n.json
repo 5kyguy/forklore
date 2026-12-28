@@ -1,0 +1,26 @@
+{
+  "id": "okv5n",
+  "slug": "halo2-privacy-frames",
+  "title": "Halo2 Privacy Frames",
+  "tagline": "Private withdrawals that pay their own gas, with Halo2 proofs in EIP-8141 frame transactions",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/okv5n/banner/default.jpg",
+  "video_url": "https://stream.mux.com/xpyfupB3ORs1XqQ2LA7MLquo4H3G8O9oircYmEEDLKw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/okv5n/screenshots/d6xzu/default.jpg",
+    "https://cdn.ethglobal.com/projects/okv5n/screenshots/en3ht/default.jpg",
+    "https://cdn.ethglobal.com/projects/okv5n/screenshots/scejg/default.jpg",
+    "https://cdn.ethglobal.com/projects/okv5n/screenshots/21ek5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private withdrawals that pay their own gas, with Halo2 proofs in EIP-8141 frame transactions",
+  "auto_summary": "Halo2 Privacy Frames is an ETH privacy pool whose withdrawals pay their own gas. On an EIP-8141 devnet, the pool contract sends and funds each withdrawal, using a browser-generated Halo2 proof instead of a signature, so no relayer or gas top-up links deposit and recipient. There is no backend.",
+  "showcase_url": "https://ethglobal.com/showcase/halo2-privacy-frames-okv5n",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

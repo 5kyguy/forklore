@@ -1,0 +1,35 @@
+{
+  "id": "7xcax",
+  "slug": "zk-seal",
+  "title": "zk-seal",
+  "tagline": "Hide faces, keep proof: zkSeal edits, World ID names on ENS, records on Arkiv, pictures on Swarm.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7xcax/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7ZDpiCWO4LduprNDoEq1wTDdgodrCeyheROJHvmHKmU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7xcax/screenshots/yjqxv/default.jpg",
+    "https://cdn.ethglobal.com/projects/7xcax/screenshots/aivxh/default.jpg",
+    "https://cdn.ethglobal.com/projects/7xcax/screenshots/gj9wx/default.jpg",
+    "https://cdn.ethglobal.com/projects/7xcax/screenshots/zn7wv/default.jpg",
+    "https://cdn.ethglobal.com/projects/7xcax/screenshots/wrz3r/default.jpg",
+    "https://cdn.ethglobal.com/projects/7xcax/screenshots/noj7j/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "seal ETHGlobal Mumbai ENS",
+      "placement": "2nd place",
+      "title": "Best Integration of ENSv2 into an Existing Project World [Cont] Best Use of IDKit Dates Nov 5–7, 2026 Format In person Category Identity & Credentials Website zk-seal.eth.limo Source ZK-Seal/mumbai Share More projects Partner with ETHGlobal At a glance zkSeal lets people publish signed photos with faces masked while proving nothing else changed, and ties each poster to one World ID-backed ENS name. Photos go to Swarm, read-only records to Arkiv, and a serverless gallery at zk-seal.eth.limo lets anyone count distinct names behind an event. Live website MIT open source Project stack Protocols & networks Arkiv ENS World Ethereum ENSv2, World ID IDKit, Arkiv SDK, Swarm, eth.limo, Vercel, SwiftUI. Codebase DNA HTML 43% TypeScript 31% Swift 14% Solidity 11% CSS 1% JavaScript Python Contracts & Web3 Foundry Viem Frameworks & UI Next.js React.js Data & cloud Arkiv AI tools used Claude Code Description Hide faces, keep proof: zkSeal edits, World ID names on ENS, records on Arkiv, pictures on Swarm. Project overview A photo is easy to fake, and AI makes it easier. Cameras can now sign photos at capture (C2PA), but that signature has two gaps. Any edit breaks it, even covering a stranger's face. And it says nothing about who posted the photo, so one person with fifty accounts can look like fifty witnesses. zkSeal is a working demo of how to close both gaps, with real names on Ethereum mainnet. Seal. You take a photo and mark the faces. zkSeal turns those areas grey and makes a proof that nothing else changed from the signed original. The app draws a mask or mosaic over the grey. Name. You pass World ID once and get a username like alice.users.zk-seal.eth. One World ID, one name. Publish. You scan your event badge and approve the photo with World ID. The picture goes to Swarm, a public read-only record goes to Arkiv, and the photo gets its own ENS name, like image1.ethglobal.events.zk-seal.eth. Check. Open zk-seal.eth.limo. The gallery reads ENS, Arkiv and Swarm from the browser, with no server of ours, and shows each event as folders of names and photos. Anyone can count the distinct names behind an event. Why these partners: ENSv2 puts every person, event and photo in one tree of real names. Arkiv makes the records public, read-only and open to anyone's query. Swarm holds the pictures. World ID answers the one question we need, whether this is one person, with no passport data. What is true in this demo: our test key signs in place of a camera. World IDs are test identities. The sealing service is closed. The cover is drawn by the app and not proved. Our server holds the address keys, acts as the registrar, and takes the seal's hash from the app without checking it. Show more How it’s made zkSeal is an existing private product that proves how an edited photo follows from a signed original. It stays closed. Everything below is new at ETHGlobal Mumbai and in the public repo, except closed service around that product. Seal: the app sends each photo to that closed service, which uses zkSeal to turn the marked areas grey and make the proof that nothing else changed. Phone app: Swift for iOS, with World's IDKit Swift package. It covers faces with a mask or mosaic, scans the event badge, and runs the World step for each photo. Tonight it talks to our server over a cable. Web server: Next.js and TypeScript. It checks World proofs on the server and acts as the registrar. A read-only copy runs on Vercel with no keys. ENS: we use ENSv2 on Ethereum mainnet. Under zk-seal.eth we built a tree: users.zk-seal.eth for people and events.zk-seal.eth for events, with each photo as its own name. The photo's contenthash points to its picture on Swarm, and text records name the seal and the user. Each person's address has their username as its primary name. Arkiv: four kinds of read-only record on the Rabdi testnet, written with the Arkiv SDK: users, seals, pictures and names. Every read filters on the wallet that created the row, so a fake row handed to our wallet does not pass. Swarm: pictures go through the public gateway. We own no batch, so nobody promises how long files stay. The gallery itself is also on Swarm. Gallery: one HTML file with no server, opened at zk-seal.eth.limo. It reads Arkiv, ENS and Swarm directly from the browser. Hacky parts: World allows one proof per person and action, so each photo gets its own action, and a session ties it to the username. Arkiv has no unique field, so we keep the earliest row as the real one. We also wrote registrar contracts and tested them on a fork, but they are not wired in: tonight the registrar is our server. Show more Related projects Browse all showcase projects Treasure Hunt A player passport on Arkiv that follows people across Treasure Hunt events. Photos live on Swarm. ETHGlobal Mumbai Tremor Mesh Residents' phones become a tamper-proof vibration witness: a tremor counts only when many agree. ETHGlobal Mumbai Paper Seal Leak-proof exam papers: no single person can see or unlock the paper before the exam starts. ETHGlobal Mumbai Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Hide faces, keep proof: zkSeal edits, World ID names on ENS, records on Arkiv, pictures on Swarm.",
+  "auto_summary": "zkSeal lets people publish signed photos with faces masked while proving nothing else changed, and ties each poster to one World ID-backed ENS name. Photos go to Swarm, read-only records to Arkiv, and a serverless gallery at zk-seal.eth.limo lets anyone count distinct names behind an event.",
+  "showcase_url": "https://ethglobal.com/showcase/zk-seal-7xcax",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

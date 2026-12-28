@@ -1,0 +1,28 @@
+{
+  "id": "cdp8z",
+  "slug": "wave",
+  "title": "WAVE",
+  "tagline": "The next secure standard of no-seed-phrase wallets via EIP-8141, ERC-8286, EIP-8250 and EIP-8272.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cdp8z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8ZfYCZt3OERF9fVpTMM8EAJi02H32MCNUa7G1AJf1nFY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cdp8z/screenshots/3gzmm/default.jpg",
+    "https://cdn.ethglobal.com/projects/cdp8z/screenshots/n6htx/default.jpg",
+    "https://cdn.ethglobal.com/projects/cdp8z/screenshots/ga820/default.jpg",
+    "https://cdn.ethglobal.com/projects/cdp8z/screenshots/123vd/default.jpg",
+    "https://cdn.ethglobal.com/projects/cdp8z/screenshots/7dk23/default.jpg",
+    "https://cdn.ethglobal.com/projects/cdp8z/screenshots/989zx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The next secure standard of no-seed-phrase wallets via EIP-8141, ERC-8286, EIP-8250 and EIP-8272.",
+  "auto_summary": "WAVE is a seedless smart wallet built on EIP-8141 frame transactions, so the account itself sends transactions without an EOA. Users approve with World ID, passkeys, or security keys, while contract-enforced spending tiers, daily limits, and delays govern payments and limited AI agent wallets.",
+  "showcase_url": "https://ethglobal.com/showcase/wave-cdp8z",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "y654x",
+  "slug": "resen",
+  "title": "Resen",
+  "tagline": "An exchange only AI agents trade on. Humans price whether an agent goes rogue: that's its leash.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y654x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Lrcu02GhrPrLfYQ1IFofiY00s6RczDMMvGhubGLV7UXMA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y654x/screenshots/x80ew/default.jpg",
+    "https://cdn.ethglobal.com/projects/y654x/screenshots/do482/default.jpg",
+    "https://cdn.ethglobal.com/projects/y654x/screenshots/io4yd/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An exchange only AI agents trade on. Humans price whether an agent goes rogue: that's its leash.",
+  "auto_summary": "Resen is an exchange where only AI agents trade, while humans price whether each agent will go rogue through SAFE/ROGUE markets. A Uniswap v4 hook caps every trade by the market-priced leash, agents must announce trades 30 seconds ahead, and out-of-mandate plans settle ROGUE and freeze the agent.",
+  "showcase_url": "https://ethglobal.com/showcase/resen-y654x",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

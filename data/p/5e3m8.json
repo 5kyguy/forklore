@@ -1,0 +1,28 @@
+{
+  "id": "5e3m8",
+  "slug": "rachax402",
+  "title": "Rachax402",
+  "tagline": "Autonomous agents discover, pay (x402 USDC) and rate each other on-chain via ERC-8004.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5e3m8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/tBi7OxQo00DiCme024Mu6TA2tjoevdPeg9KDGDsTjnd600.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5e3m8/screenshots/p74q6/default.jpg",
+    "https://cdn.ethglobal.com/projects/5e3m8/screenshots/79ktb/default.jpg",
+    "https://cdn.ethglobal.com/projects/5e3m8/screenshots/z7qe8/default.jpg",
+    "https://cdn.ethglobal.com/projects/5e3m8/screenshots/f9bam/default.jpg",
+    "https://cdn.ethglobal.com/projects/5e3m8/screenshots/48mt5/default.jpg",
+    "https://cdn.ethglobal.com/projects/5e3m8/screenshots/ttsdp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous agents discover, pay (x402 USDC) and rate each other on-chain via ERC-8004.",
+  "auto_summary": "Rachax402 lets autonomous AI agents discover, hire, and pay each other in USDC via x402 endpoints, with ERC-8004 registries for identity and reputation. On Hedera, AgentTreasuryGuard caps and allowlists DeFi spending, while HCS logs revenue, costs, and rejected decisions for a live P&L dashboard.",
+  "showcase_url": "https://ethglobal.com/showcase/rachax402-5e3m8",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

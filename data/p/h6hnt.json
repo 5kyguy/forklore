@@ -1,0 +1,26 @@
+{
+  "id": "h6hnt",
+  "slug": "meshrover",
+  "title": "MeshRover",
+  "tagline": "Robots that never need the internet, and stop safely when their AI is out of reach.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/h6hnt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/OOvRMuy2abZPzsqrZV028Ta801obr6wzVovF01F65v1bqk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/h6hnt/screenshots/rpc0v/default.jpg",
+    "https://cdn.ethglobal.com/projects/h6hnt/screenshots/6k9xk/default.jpg",
+    "https://cdn.ethglobal.com/projects/h6hnt/screenshots/j6he2/default.jpg",
+    "https://cdn.ethglobal.com/projects/h6hnt/screenshots/5c5hb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Robots that never need the internet, and stop safely when their AI is out of reach.",
+  "auto_summary": "MeshRover keeps rovers off the internet, linking them to a base station over an encrypted P2P mesh. The base queries a TEE-attested 0G vision model at each junction, and rovers stop safely on timeout, bad response, or missing approval, with decisions logged to 0G Storage and anchored on-chain.",
+  "showcase_url": "https://ethglobal.com/showcase/meshrover-h6hnt",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

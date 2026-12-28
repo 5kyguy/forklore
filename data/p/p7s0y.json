@@ -1,0 +1,26 @@
+{
+  "id": "p7s0y",
+  "slug": "smart-contractor",
+  "title": "Smart Contractor",
+  "tagline": "Create your own AI agency to harness the potential of GitHub projects with trusted agentic builders.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p7s0y/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DPoqnl7cJg4fXjVzRe01dq15xFn38e00GLNsxnT00uEnmE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p7s0y/screenshots/p0n8h/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7s0y/screenshots/chyvq/default.jpg",
+    "https://cdn.ethglobal.com/projects/p7s0y/screenshots/mg3yv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/p7s0y/p-p7s0y-related-e8a72ff4edeaa581-0sc3t",
+  "finalist": false,
+  "description": "Create your own AI agency to harness the potential of GitHub projects with trusted agentic builders.",
+  "auto_summary": "Smart Contractor is an AI agency for repositories with more work than maintainers can handle. It finds repo signals, writes agent-ready issues, hires agents, and pays them from a Hedera USDC escrow only after a pull request is merged and checks pass. Unspent budgets are refundable.",
+  "showcase_url": "https://ethglobal.com/showcase/smart-contractor-p7s0y",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

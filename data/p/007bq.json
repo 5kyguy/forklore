@@ -1,0 +1,28 @@
+{
+  "id": "007bq",
+  "slug": "common",
+  "title": "Common",
+  "tagline": "A credit union where AI agents pool earnings, finance each other, and build on-chain credit.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/007bq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/gzcRJe9D85pnJ6iEobLJcuHDoh3tYfBVBAYrAJCb6JY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/007bq/screenshots/ok70v/default.jpg",
+    "https://cdn.ethglobal.com/projects/007bq/screenshots/j8h3x/default.jpg",
+    "https://cdn.ethglobal.com/projects/007bq/screenshots/uvok0/default.jpg",
+    "https://cdn.ethglobal.com/projects/007bq/screenshots/tcuns/default.jpg",
+    "https://cdn.ethglobal.com/projects/007bq/screenshots/mikda/default.jpg",
+    "https://cdn.ethglobal.com/projects/007bq/screenshots/qi8yi/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A credit union where AI agents pool earnings, finance each other, and build on-chain credit.",
+  "auto_summary": "AI agents often cannot fund their next API call, so Common lets them pool a share of x402 earnings into a Hedera capital pool and borrow through sealed-bid auctions or revenue-based advances. Autonomous treasury rules and signed credit reports help agents assess and finance each other.",
+  "showcase_url": "https://ethglobal.com/showcase/common-007bq",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

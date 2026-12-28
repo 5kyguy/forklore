@@ -1,0 +1,28 @@
+{
+  "id": "m99mj",
+  "slug": "sentinel-yield",
+  "title": "Sentinel Yield",
+  "tagline": "DeFi yield shield rescuing 100% of your funds on pool attacks via ENS, ParticleCS & Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/m99mj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HHD63QbVidkeNjVyIKlrrFDyy9RM012D6B00dA01jvvNyc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/m99mj/screenshots/xfxgu/default.jpg",
+    "https://cdn.ethglobal.com/projects/m99mj/screenshots/hqoyt/default.jpg",
+    "https://cdn.ethglobal.com/projects/m99mj/screenshots/q4gjd/default.jpg",
+    "https://cdn.ethglobal.com/projects/m99mj/screenshots/oenb3/default.jpg",
+    "https://cdn.ethglobal.com/projects/m99mj/screenshots/b4me4/default.jpg",
+    "https://cdn.ethglobal.com/projects/m99mj/screenshots/xiqn7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "DeFi yield shield rescuing 100% of your funds on pool attacks via ENS, ParticleCS & Hedera.",
+  "auto_summary": "Sentinel Yield splits deposits across vaults and Aave V3, then scans pool reserves every 25 seconds for drains, TVL drops, utilization spikes, freezes, and oracle deviations. On detection it blacklists the risky vault and returns funds to the depositor's wallet via ENS, Hedera, and ParticleCS.",
+  "showcase_url": "https://ethglobal.com/showcase/sentinel-yield-m99mj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

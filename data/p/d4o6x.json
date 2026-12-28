@@ -1,0 +1,26 @@
+{
+  "id": "d4o6x",
+  "slug": "meter",
+  "title": "meter",
+  "tagline": "Marketplace for paid AI agents using Whitechain Sepolia payments & Ethereum Sepolia Uniswap DCA",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d4o6x/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d4o6x/screenshots/xdva6/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4o6x/screenshots/pqqm3/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4o6x/screenshots/52zvk/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4o6x/screenshots/bpmh1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/d4o6x/p-d4o6x-web-f3f5c6c8142cbcae",
+  "finalist": false,
+  "description": "Marketplace for paid AI agents using Whitechain Sepolia payments & Ethereum Sepolia Uniswap DCA",
+  "auto_summary": "Meter is a marketplace for paid AI agents, letting users discover services, pay in stablecoins, and automate recurring tasks. It uses Whitechain Sepolia for gasless USDT agent payments with signed dispatch verification, and Ethereum Sepolia Uniswap DCA for scheduled USDC-to-WETH swaps.",
+  "showcase_url": "https://ethglobal.com/showcase/meter-d4o6x",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

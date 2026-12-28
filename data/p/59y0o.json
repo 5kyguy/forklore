@@ -1,0 +1,25 @@
+{
+  "id": "59y0o",
+  "slug": "framefuzz",
+  "title": "FrameFuzz",
+  "tagline": "FrameFuzz: AI-powered EIP-8141 admission testing across Ethereum mempools.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/59y0o/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Kb00n1562Zkm02KFU029EhEpPHZKfcoqq68zs4IP8SixzA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/59y0o/screenshots/yyrqe/default.jpg",
+    "https://cdn.ethglobal.com/projects/59y0o/screenshots/mdbyv/default.jpg",
+    "https://cdn.ethglobal.com/projects/59y0o/screenshots/vwehf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "FrameFuzz: AI-powered EIP-8141 admission testing across Ethereum mempools.",
+  "auto_summary": "FrameFuzz tests whether EIP-8141 frame transactions are admitted differently across Ethereum mempools. It uses AI agents to analyze Solidity and propose mutations, then compares canonical ethrex and Skandha admission paths, capturing RPC responses, receipts, and Arkiv-published regression evidence.",
+  "showcase_url": "https://ethglobal.com/showcase/framefuzz-59y0o",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

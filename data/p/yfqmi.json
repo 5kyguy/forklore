@@ -1,0 +1,28 @@
+{
+  "id": "yfqmi",
+  "slug": "aftershock",
+  "title": "Aftershock",
+  "tagline": "Stateful testing for EIP-8141 Frame Transactions and the Alternative Mempool.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/yfqmi/banner/default.jpg",
+  "video_url": "https://stream.mux.com/oU8Mcae00KBbof6VJE22qVt2sqYS5HZ8Ktr85qB4D6vs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/yfqmi/screenshots/p14b3/default.jpg",
+    "https://cdn.ethglobal.com/projects/yfqmi/screenshots/dhnok/default.jpg",
+    "https://cdn.ethglobal.com/projects/yfqmi/screenshots/dijcn/default.jpg",
+    "https://cdn.ethglobal.com/projects/yfqmi/screenshots/p0kk3/default.jpg",
+    "https://cdn.ethglobal.com/projects/yfqmi/screenshots/41o0a/default.jpg",
+    "https://cdn.ethglobal.com/projects/yfqmi/screenshots/cwybf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Stateful testing for EIP-8141 Frame Transactions and the Alternative Mempool.",
+  "auto_summary": "Aftershock is a testing workbench for EIP-8141 Frame Transactions and the Alternative Mempool. It runs scenarios against isolated nodes to check payer balances, nonce conflicts, replacements and contract assertions, returning inspectable evidence for reproducing issues and catching regressions.",
+  "showcase_url": "https://ethglobal.com/showcase/aftershock-yfqmi",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

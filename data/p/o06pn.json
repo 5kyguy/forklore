@@ -1,0 +1,28 @@
+{
+  "id": "o06pn",
+  "slug": "restaker",
+  "title": "restaker",
+  "tagline": " Non-custodial Hedera staking agent: it spots lost rewards, you sign the move, it earns on success",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/o06pn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wHE01PuMMrRw01hw1Zh5GYCDnW9lhX02Trq6uX7RxuiaWM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/o06pn/screenshots/w1uhh/default.jpg",
+    "https://cdn.ethglobal.com/projects/o06pn/screenshots/tvxe0/default.jpg",
+    "https://cdn.ethglobal.com/projects/o06pn/screenshots/mx4kd/default.jpg",
+    "https://cdn.ethglobal.com/projects/o06pn/screenshots/xzqhm/default.jpg",
+    "https://cdn.ethglobal.com/projects/o06pn/screenshots/fjsrz/default.jpg",
+    "https://cdn.ethglobal.com/projects/o06pn/screenshots/viz1r/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Non-custodial Hedera staking agent: it spots lost rewards, you sign the move, it earns on success",
+  "auto_summary": "Restaker finds Hedera accounts staked to nodes that no longer exist or have no room, so they earn little or nothing. A daily agent calculates a better node and prepares a staking update the holder signs in their own wallet; it never holds keys or HBAR and takes 15% only of extra rewards earned.",
+  "showcase_url": "https://ethglobal.com/showcase/restaker-o06pn",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "62seb",
+  "slug": "playbook",
+  "title": "PlayBook",
+  "tagline": "Copy trading as playbooks: apply a trader's entry, TP & SL in one tap, executed onchain by Flash.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/62seb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XkFCZfksHs6scwxUJAJukE396ruF6lxHbV7aXvZQaIQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/62seb/screenshots/mwu38/default.jpg",
+    "https://cdn.ethglobal.com/projects/62seb/screenshots/4zck7/default.jpg",
+    "https://cdn.ethglobal.com/projects/62seb/screenshots/cja71/default.jpg",
+    "https://cdn.ethglobal.com/projects/62seb/screenshots/9oo2t/default.jpg",
+    "https://cdn.ethglobal.com/projects/62seb/screenshots/uos8h/default.jpg",
+    "https://cdn.ethglobal.com/projects/62seb/screenshots/1m4w6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/62seb/p-62seb-web-e73f09c03e30e797",
+  "finalist": false,
+  "description": "Copy trading as playbooks: apply a trader's entry, TP & SL in one tap, executed onchain by Flash.",
+  "auto_summary": "Playbook is a mobile social trading app where traders publish complete plans—entry, take-profit, stop-loss, fee—instead of signals. Followers apply one with a tap from a self-custodial wallet, and Definitive Flash executes the bracket onchain on Base or Solana. No custodian holds funds.",
+  "showcase_url": "https://ethglobal.com/showcase/playbook-62seb",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

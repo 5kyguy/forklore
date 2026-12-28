@@ -1,0 +1,28 @@
+{
+  "id": "hyv5s",
+  "slug": "tripwire",
+  "title": "Tripwire",
+  "tagline": "Assume your AI agent is hacked. Tripwire benchmarks which onchain monitor councils stop the theft.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hyv5s/banner/default.jpg",
+  "video_url": "https://stream.mux.com/1oVzF7HFQh8G9JiqcaeIN0100CDK401ynf7y2Oe5akYfzE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hyv5s/screenshots/y7djj/default.jpg",
+    "https://cdn.ethglobal.com/projects/hyv5s/screenshots/uvoua/default.jpg",
+    "https://cdn.ethglobal.com/projects/hyv5s/screenshots/m6an1/default.jpg",
+    "https://cdn.ethglobal.com/projects/hyv5s/screenshots/zwd2e/default.jpg",
+    "https://cdn.ethglobal.com/projects/hyv5s/screenshots/bayfj/default.jpg",
+    "https://cdn.ethglobal.com/projects/hyv5s/screenshots/z60g6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Assume your AI agent is hacked. Tripwire benchmarks which onchain monitor councils stop the theft.",
+  "auto_summary": "Tripwire assumes an AI payment agent is compromised and benchmarks onchain monitor councils that can stop theft. The agent can only request InvoiceVault.pay; monitors check payees, history and emails, then vote or cancel. Across 35 scenarios, cheap model panels hit 95% accuracy at 0.1¢ per trial.",
+  "showcase_url": "https://ethglobal.com/showcase/tripwire-hyv5s",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

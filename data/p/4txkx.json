@@ -1,0 +1,28 @@
+{
+  "id": "4txkx",
+  "slug": "the-public-ledger",
+  "title": "The Public Ledger",
+  "tagline": "An agent that acts only on strong evidence, and publishes every refusal on ENS",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4txkx/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pymYFWdAjkn74x4yZhd01gS3gbmICubTjA8Zmxkx6EIE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4txkx/screenshots/4tnuv/default.jpg",
+    "https://cdn.ethglobal.com/projects/4txkx/screenshots/6gcoa/default.jpg",
+    "https://cdn.ethglobal.com/projects/4txkx/screenshots/d1pb7/default.jpg",
+    "https://cdn.ethglobal.com/projects/4txkx/screenshots/17mtj/default.jpg",
+    "https://cdn.ethglobal.com/projects/4txkx/screenshots/hu1or/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/4txkx/p-4txkx-side-53e51f1c731655f8",
+  "finalist": false,
+  "description": "An agent that acts only on strong evidence, and publishes every refusal on ENS",
+  "auto_summary": "The Public Ledger predicts hourly ETH direction with an 80% bootstrap interval and abstains unless the lower bound clears 0.50. Every cycle is logged, and its identity and scorecard are published as ENS text records on Sepolia. A manual Sepolia swap via the Uniswap Trading API proved execution.",
+  "showcase_url": "https://ethglobal.com/showcase/the-public-ledger-4txkx",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

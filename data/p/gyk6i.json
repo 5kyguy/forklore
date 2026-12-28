@@ -1,0 +1,28 @@
+{
+  "id": "gyk6i",
+  "slug": "arkyon",
+  "title": "Arkyon",
+  "tagline": "Agentic market intelligence terminal for Hedera DeFi: verified on-chain data over 115M records.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gyk6i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/JCKBjkIFUQlW4UTYCpN9M02Zez2ZOzjm0102otgZsJgwrQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gyk6i/screenshots/39vew/default.jpg",
+    "https://cdn.ethglobal.com/projects/gyk6i/screenshots/3mh3p/default.jpg",
+    "https://cdn.ethglobal.com/projects/gyk6i/screenshots/uu20j/default.jpg",
+    "https://cdn.ethglobal.com/projects/gyk6i/screenshots/v05s0/default.jpg",
+    "https://cdn.ethglobal.com/projects/gyk6i/screenshots/grq3k/default.jpg",
+    "https://cdn.ethglobal.com/projects/gyk6i/screenshots/ndwsx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agentic market intelligence terminal for Hedera DeFi: verified on-chain data over 115M records.",
+  "auto_summary": "AI agents querying Hedera DeFi data must interpret schemas and compute financial metrics, risking latency and errors. Arkyon provides a governed semantic layer over 115M verified records, with deterministic calculations, an AI Copilot, and an MCP server exposing 47 tools to external agents.",
+  "showcase_url": "https://ethglobal.com/showcase/arkyon-gyk6i",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

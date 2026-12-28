@@ -1,0 +1,28 @@
+{
+  "id": "g89s2",
+  "slug": "askonly",
+  "title": "AskOnly",
+  "tagline": "Answer the question. Never send the file — the permission is killed by the network, not a promise.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/g89s2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BjsCPfY00QRQ29kUrQpSumiPjmCz6HwF6tP02yPKqhzQA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/g89s2/screenshots/c4n9r/default.jpg",
+    "https://cdn.ethglobal.com/projects/g89s2/screenshots/icota/default.jpg",
+    "https://cdn.ethglobal.com/projects/g89s2/screenshots/6r78q/default.jpg",
+    "https://cdn.ethglobal.com/projects/g89s2/screenshots/xr6uc/default.jpg",
+    "https://cdn.ethglobal.com/projects/g89s2/screenshots/ki4kj/default.jpg",
+    "https://cdn.ethglobal.com/projects/g89s2/screenshots/tvf7x/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Answer the question. Never send the file — the permission is killed by the network, not a promise.",
+  "auto_summary": "AskOnly lets a tenant prove a single fact, like monthly income, without sending the payslip. Documents are AES-GCM-256 encrypted in the browser and stored on Arkiv with an expiring EIP-712 permission; a 0G enclave answers questions locally, and the reviewer never holds the file or key.",
+  "showcase_url": "https://ethglobal.com/showcase/askonly-g89s2",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

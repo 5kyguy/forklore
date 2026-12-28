@@ -1,0 +1,26 @@
+{
+  "id": "f7ux9",
+  "slug": "boomerang",
+  "title": "Boomerang",
+  "tagline": "An on-chain security protocol for tokens, built for the day you or your agent slips up.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/f7ux9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/T01H9dEkwJWsZ2ikS7seD39Gsal00hcM3U02AZnBFL8MOY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/f7ux9/screenshots/6c2ou/default.jpg",
+    "https://cdn.ethglobal.com/projects/f7ux9/screenshots/p9js6/default.jpg",
+    "https://cdn.ethglobal.com/projects/f7ux9/screenshots/j7e64/default.jpg",
+    "https://cdn.ethglobal.com/projects/f7ux9/screenshots/har07/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An on-chain security protocol for tokens, built for the day you or your agent slips up.",
+  "auto_summary": "Boomerang wraps assets 1:1 into protected tokens and routes every payment or swap through a policy enforcing daily budgets and trusted ENS recipients. Untrusted payments and cash-outs are held and can be cancelled by the owner or a watcher, so a stolen key cannot move funds quietly.",
+  "showcase_url": "https://ethglobal.com/showcase/boomerang-f7ux9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

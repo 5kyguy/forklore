@@ -1,0 +1,25 @@
+{
+  "id": "60vnt",
+  "slug": "depthcommit",
+  "title": "DepthCommit",
+  "tagline": "Guaranteed Uniswap v4 liquidity for treasury trades, via bonded LP auctions.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/60vnt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/TqiCy00e02cQNk02O2lPCptPnNCFEcpqBuN02rZaECE4rIc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/60vnt/screenshots/msjj2/default.jpg",
+    "https://cdn.ethglobal.com/projects/60vnt/screenshots/q3xh8/default.jpg",
+    "https://cdn.ethglobal.com/projects/60vnt/screenshots/0b0ew/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Guaranteed Uniswap v4 liquidity for treasury trades, via bonded LP auctions.",
+  "auto_summary": "{\"atAGlance\":\"DepthCommit lets treasuries move trades into a new Uniswap v4 pool with liquidity guaranteed in advance. A treasury funds an auction where LPs bid to lock a position; the winner deposits the position NFT in a vault before volume-capped router trades, or forfeits the bond and",
+  "showcase_url": "https://ethglobal.com/showcase/depthcommit-60vnt",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

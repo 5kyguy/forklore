@@ -1,0 +1,28 @@
+{
+  "id": "uo4o9",
+  "slug": "openbox",
+  "title": "Openbox",
+  "tagline": "Pay on proof: USDT checkout that pays sellers only when the right box is verified at your door.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uo4o9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sF4NdSa9Z7g2Mx7cBhrkRK01SFTseJUiVQR00CXNJwWqw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uo4o9/screenshots/hkpo3/default.jpg",
+    "https://cdn.ethglobal.com/projects/uo4o9/screenshots/hb42b/default.jpg",
+    "https://cdn.ethglobal.com/projects/uo4o9/screenshots/kdj9n/default.jpg",
+    "https://cdn.ethglobal.com/projects/uo4o9/screenshots/kemig/default.jpg",
+    "https://cdn.ethglobal.com/projects/uo4o9/screenshots/sovkq/default.jpg",
+    "https://cdn.ethglobal.com/projects/uo4o9/screenshots/g5hdz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pay on proof: USDT checkout that pays sellers only when the right box is verified at your door.",
+  "auto_summary": "OpenBox is a USDT checkout that holds buyer funds in escrow until delivery is verified at the door. Couriers prove identity with World ID, an AI agent pays an inspector via x402 on Hedera, and one settle call on Whitechain pays the seller and courier, refunds the buyer, or repays a lender.",
+  "showcase_url": "https://ethglobal.com/showcase/openbox-uo4o9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

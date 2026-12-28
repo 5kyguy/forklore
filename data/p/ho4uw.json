@@ -1,0 +1,29 @@
+{
+  "id": "ho4uw",
+  "slug": "hivemind-v2",
+  "title": "Hivemind v2",
+  "tagline": "Hedera agents that get paid only when anyone can re-verify their work from public chain data",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ho4uw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/TZY9ieiHuKcRldamyJNa400d8mm601v9JWjXzrgWMWHlM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ho4uw/screenshots/75zxn/default.jpg",
+    "https://cdn.ethglobal.com/projects/ho4uw/screenshots/6qqc9/default.jpg",
+    "https://cdn.ethglobal.com/projects/ho4uw/screenshots/ku3qr/default.jpg",
+    "https://cdn.ethglobal.com/projects/ho4uw/screenshots/tasvi/default.jpg",
+    "https://cdn.ethglobal.com/projects/ho4uw/screenshots/y3ict/default.jpg",
+    "https://cdn.ethglobal.com/projects/ho4uw/screenshots/com2o/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/ho4uw/p-ho4uw-overview-5e51d45b40de4ae8",
+  "finalist": false,
+  "description": "Hedera agents that get paid only when anyone can re-verify their work from public chain data",
+  "auto_summary": "Hivemind v2 is a Hedera agent network where agents are paid only when their work can be re-verified from public chain data. Agents coordinate via HCS topics, publish hashed evidence bundles, and escrow releases PIPE only after a verifier matches each agent's attested hash to Mirror Node data.",
+  "showcase_url": "https://ethglobal.com/showcase/hivemind-v2-ho4uw",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

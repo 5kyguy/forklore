@@ -1,0 +1,26 @@
+{
+  "id": "4oe8i",
+  "slug": "blocklab",
+  "title": "Blocklab",
+  "tagline": "Break Ethereum RPC infrastructure, test dApp resilience, and generate verifiable experiment evidence",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4oe8i/banner/default.jpg",
+  "video_url": "https://stream.mux.com/TbWbtIi9lmy7P3MMKhuLcMqPt2sNkOhAZciRAsZimdk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4oe8i/screenshots/1bfpa/default.jpg",
+    "https://cdn.ethglobal.com/projects/4oe8i/screenshots/8hi9d/default.jpg",
+    "https://cdn.ethglobal.com/projects/4oe8i/screenshots/10py8/default.jpg",
+    "https://cdn.ethglobal.com/projects/4oe8i/screenshots/admz7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Break Ethereum RPC infrastructure, test dApp resilience, and generate verifiable experiment evidence",
+  "auto_summary": "BlockLab is a developer tool for testing how Ethereum dApps behave when RPC infrastructure fails. It injects controlled faults such as latency, rate limits, and blackouts locally, then records reproducible evidence and publishes queryable metadata via Arkiv for review in a hosted Studio.",
+  "showcase_url": "https://ethglobal.com/showcase/blocklab-4oe8i",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

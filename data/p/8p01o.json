@@ -1,0 +1,28 @@
+{
+  "id": "8p01o",
+  "slug": "qday",
+  "title": "QDay",
+  "tagline": "Post-quantum hardware wallet for Ethereum: XMSS & ML-DSA signing, EIP-8141 accounts, no ECDSA",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8p01o/banner/default.jpg",
+  "video_url": "https://stream.mux.com/rJwCFQn3a5bzLk9auWYz92cqIaUpCxUp200m4Q00Kk1Ik.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8p01o/screenshots/wjgq5/default.jpg",
+    "https://cdn.ethglobal.com/projects/8p01o/screenshots/k60ym/default.jpg",
+    "https://cdn.ethglobal.com/projects/8p01o/screenshots/i0exw/default.jpg",
+    "https://cdn.ethglobal.com/projects/8p01o/screenshots/vvz6g/default.jpg",
+    "https://cdn.ethglobal.com/projects/8p01o/screenshots/a70hv/default.jpg",
+    "https://cdn.ethglobal.com/projects/8p01o/screenshots/n9dxx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Post-quantum hardware wallet for Ethereum: XMSS & ML-DSA signing, EIP-8141 accounts, no ECDSA",
+  "auto_summary": "QDay is a quantum-safe Ethereum hardware wallet that avoids ECDSA keys, since exposed secp256k1 keys could be recovered by quantum computers. An ESP32-S3 device signs with XMSS or ML-DSA-44 from one seed, and EIP-8141 smart accounts verify those signatures on-chain and pay their own gas.",
+  "showcase_url": "https://ethglobal.com/showcase/qday-8p01o",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "b5du3",
+  "slug": "ethcraft",
+  "title": "ETHCraft",
+  "tagline": "A Minecraft city where AI agents gather, craft and build, powered by a Uniswap CITY-token economy.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/b5du3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/oa5p102iGAaJtq02wV01MJ007sgJQRELx02MozQApWzBLGUI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/b5du3/screenshots/dozsp/default.jpg",
+    "https://cdn.ethglobal.com/projects/b5du3/screenshots/kp3g7/default.jpg",
+    "https://cdn.ethglobal.com/projects/b5du3/screenshots/hoecy/default.jpg",
+    "https://cdn.ethglobal.com/projects/b5du3/screenshots/g077e/default.jpg",
+    "https://cdn.ethglobal.com/projects/b5du3/screenshots/ipssn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/RudraBhaskar9439/EthCraft",
+  "prizes": [
+    {
+      "sponsor": "demo ETHCraft ETHGlobal Mumbai Uniswap Foundation",
+      "placement": "2nd place",
+      "title": "Build with Uniswap Dates Nov 5–7, 2026 Format In person Category Developer Tools Website RudraBhaskar9439/EthCraft Source RudraBhaskar9439/EthCraft Share More projects Partner with ETHGlobal At a glance ETHCraft lets players give AI agents natural-language goals in a Minecraft city, where agents gather, craft, build, and report progress. A Uniswap v4 test-USDC/CITY marketplace lets players buy resources through Privy wallets, while Arkiv makes agent progress publicly queryable on Unichain Sepolia. Live website Built from scratch Project stack Protocols & networks 0G Arkiv Uniswap Ethereum Codebase DNA Java 52% JavaScript 32% Python 13% C++ 2% Solidity 1% Contracts & Web3 Foundry Viem OpenZeppelin Frameworks & UI React.js Data & cloud Arkiv PostgreSQL Testing & tooling GitHub Actions AI tools used OpenAI Codex ChatGPT Whisper MiniMax Description A Minecraft city where AI agents gather, craft and build, powered by a Uniswap CITY-token economy. Project overview ETHCraft brings AI agents and an on-chain resource marketplace into Minecraft. Players explore a Mumbai-inspired city and give agents natural-language objectives, such as gathering materials, crafting items, constructing supported structures and delivering supplies. Agents act through game tools, observe their results and report progress. The marketplace connects this activity to a Uniswap v4 test-USDC/CITY pool. Players can acquire CITY and purchase stocked resources through Privy-managed game wallets, with approvals and checkout inside Minecraft. Arkiv makes selected agent progress publicly queryable and supports handoffs between workers. ETHCraft explores how games can make AI coordination and blockchain interactions understandable through familiar actions: requesting work, collecting resources and buying useful items. The current prototype uses test tokens on Unichain Sepolia. How it’s made ETHCraft combines a Java Paper plugin, Mineflayer agents and a Node.js backend. The plugin handles physical world interactions, inventory changes and player permissions. PostgreSQL and durable execution journals preserve identities and task history. Discord connects a player’s account to their Minecraft session, while Privy-managed wallets handle authorized testnet transactions. An orchestration layer routes decisions between economy and advanced models according to task complexity. 0G provides inference and work assessments. An optional voice pipeline connects 0G Whisper transcription to the same agent tools, then uses MiniMax speech synthesis for replies. Server-side policies enforce permissions and receiving-tool checks. Our Solidity integration uses Uniswap v4 on Unichain Sepolia. A custom hook applies elapsed-time price checks, liquidity requirements, trade limits and circuit breakers. Confirmed payment receipts are reconciled with native item delivery to prevent duplicate releases during retries. These controls reduce specific risks without claiming manipulation immunity or zero LVR. Arkiv stores structured, expiring progress snapshots that power the public dashboard and inform owner-requested agent handoffs. Minecraft remains authoritative for physical actions. The project extends earlier AgentCity code and uses attributed Arnis/OpenStreetMap map assets. Related projects Browse all showcase projects CRUND Tip creators instantly with PYUSD and verify every payment on Blockscout ETHOnline 2025 OpenDND Turn your real-life goals into AI-powered D&D quests in your city, onchain ETHGlobal Cannes 2026 BESTEX Autonomous agents compete to execute DeFi swaps. BestEx verifies execution Agentic Markets Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "A Minecraft city where AI agents gather, craft and build, powered by a Uniswap CITY-token economy.",
+  "auto_summary": "ETHCraft lets players give AI agents natural-language goals in a Minecraft city, where agents gather, craft, build, and report progress. A Uniswap v4 test-USDC/CITY marketplace lets players buy resources through Privy wallets, while Arkiv makes agent progress publicly queryable on Unichain Sepolia.",
+  "showcase_url": "https://ethglobal.com/showcase/ethcraft-b5du3",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

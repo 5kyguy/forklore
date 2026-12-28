@@ -1,0 +1,28 @@
+{
+  "id": "pwi65",
+  "slug": "strike",
+  "title": "Strike",
+  "tagline": "5 second USDC rounds on Arc.. every result public on Arkiv and provable on Arc",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pwi65/banner/default.jpg",
+  "video_url": "https://stream.mux.com/P1GFlgU6omA00vQpC63F4zjPrwEvI002poxVYNwcYkOvY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pwi65/screenshots/2hqs7/default.jpg",
+    "https://cdn.ethglobal.com/projects/pwi65/screenshots/noki7/default.jpg",
+    "https://cdn.ethglobal.com/projects/pwi65/screenshots/99rt5/default.jpg",
+    "https://cdn.ethglobal.com/projects/pwi65/screenshots/asgmi/default.jpg",
+    "https://cdn.ethglobal.com/projects/pwi65/screenshots/onn7m/default.jpg",
+    "https://cdn.ethglobal.com/projects/pwi65/screenshots/1nqpo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "5 second USDC rounds on Arc.. every result public on Arkiv and provable on Arc",
+  "auto_summary": "Strike is a binary options app on Arc where users bet higher or lower on crypto, forex, stocks and metals in 5-second to 1-minute USDC or EURC rounds. Bets and settled rounds are recorded on Arkiv and batched into Merkle roots kept by an Arc vault, with Swarm proof files for public payout checks.",
+  "showcase_url": "https://ethglobal.com/showcase/strike-pwi65",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

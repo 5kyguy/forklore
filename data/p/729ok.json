@@ -1,0 +1,27 @@
+{
+  "id": "729ok",
+  "slug": "steal-eth",
+  "title": "steal-eth",
+  "tagline": "Rob nearby players’ staked ETH over ultrasound, then run before they catch you. On-chain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/729ok/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ru5hScxASaY67OQkEFCItJ6cj6Gf1Cz3xigMo02RcEDc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/729ok/screenshots/dky9n/default.jpg",
+    "https://cdn.ethglobal.com/projects/729ok/screenshots/cbgzm/default.jpg",
+    "https://cdn.ethglobal.com/projects/729ok/screenshots/b5dd9/default.jpg",
+    "https://cdn.ethglobal.com/projects/729ok/screenshots/4e19t/default.jpg",
+    "https://cdn.ethglobal.com/projects/729ok/screenshots/ynxyz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Rob nearby players’ staked ETH over ultrasound, then run before they catch you. On-chain.",
+  "auto_summary": "steal-eth is a real-world heist game on Base Sepolia where players stake test ETH in a shared contract. Nearby thieves use inaudible ultrasound to request a signed ticket, locking 5–25% of a victim's stake in escrow; the victim then has 60 seconds to find the thief and cancel on-chain.",
+  "showcase_url": "https://ethglobal.com/showcase/steal-eth-729ok",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

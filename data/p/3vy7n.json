@@ -1,0 +1,25 @@
+{
+  "id": "3vy7n",
+  "slug": "aegis",
+  "title": "Aegis",
+  "tagline": "Audited MCP agent: every tool call passes a 12-rule security audit, anchored on Hedera HCS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3vy7n/banner/default.jpg",
+  "video_url": "https://stream.mux.com/TjOOv5Oq7cW01rvh2OVs02y3TJBWMNWn5xO3soCxHBvKg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3vy7n/screenshots/cy13p/default.jpg",
+    "https://cdn.ethglobal.com/projects/3vy7n/screenshots/rrixs/default.jpg",
+    "https://cdn.ethglobal.com/projects/3vy7n/screenshots/7eez8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Audited MCP agent: every tool call passes a 12-rule security audit, anchored on Hedera HCS.",
+  "auto_summary": "Aegis gates MCP tool calls: each call passes a deterministic 12-rule audit for prompt injection, credential exfiltration, fund-drain patterns, stale oracles and size limits before execution. Decisions are hash-chained locally and anchored on Hedera Consensus Service; anyone can verify on HashScan.",
+  "showcase_url": "https://ethglobal.com/showcase/aegis-3vy7n",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

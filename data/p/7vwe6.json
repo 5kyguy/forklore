@@ -1,0 +1,26 @@
+{
+  "id": "7vwe6",
+  "slug": "instifi",
+  "title": "Instifi",
+  "tagline": "Autonomous lender agents that decide, price and settle credit on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7vwe6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/767HDrN8WOQACkirkrtvGXhL83Y76z5wBEqcZnsCHhg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7vwe6/screenshots/e923m/default.jpg",
+    "https://cdn.ethglobal.com/projects/7vwe6/screenshots/7ewoa/default.jpg",
+    "https://cdn.ethglobal.com/projects/7vwe6/screenshots/76c56/default.jpg",
+    "https://cdn.ethglobal.com/projects/7vwe6/screenshots/f1hcj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous lender agents that decide, price and settle credit on Hedera.",
+  "auto_summary": "Instifi is a collateralized credit marketplace on Hedera where autonomous lender agents price and publish installment loan offers. Each agent's APR and collateral decisions are bounded by an on-chain policy hash, signed, and anchored to HCS, while vault capital stays under operator custody.",
+  "showcase_url": "https://ethglobal.com/showcase/instifi-7vwe6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

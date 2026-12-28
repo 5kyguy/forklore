@@ -1,0 +1,28 @@
+{
+  "id": "3w86f",
+  "slug": "asm-endersift",
+  "title": "ASM-Endersift",
+  "tagline": "An AI agent that finds data sellers via ENS, pays them on Hedera and analyses the results on 0G.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3w86f/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6vtdhcy0202KTNrJ022h3yL4y02OEIHsbmybpkcuiGK300AQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3w86f/screenshots/xv418/default.jpg",
+    "https://cdn.ethglobal.com/projects/3w86f/screenshots/77sc3/default.jpg",
+    "https://cdn.ethglobal.com/projects/3w86f/screenshots/0raw5/default.jpg",
+    "https://cdn.ethglobal.com/projects/3w86f/screenshots/poo4g/default.jpg",
+    "https://cdn.ethglobal.com/projects/3w86f/screenshots/mzkdi/default.jpg",
+    "https://cdn.ethglobal.com/projects/3w86f/screenshots/kgp6u/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent that finds data sellers via ENS, pays them on Hedera and analyses the results on 0G.",
+  "auto_summary": "Endersift is a threat-intelligence agent that discovers data sellers through ENS records, pays per request in HBAR on Hedera via x402, and uses 0G models to plan purchases and analyse results. A deterministic spending firewall caps each payment, run and day, while HCS logs provide an audit trail.",
+  "showcase_url": "https://ethglobal.com/showcase/asm-endersift-3w86f",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

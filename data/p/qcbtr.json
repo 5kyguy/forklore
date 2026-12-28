@@ -1,0 +1,29 @@
+{
+  "id": "qcbtr",
+  "slug": "guardlink",
+  "title": "GuardLink",
+  "tagline": "Cooperative health protection with private claims, independent appeals and verifiable payouts.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qcbtr/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sBkiQPf02PVhYpWwwwcFuOptItIHnp2P24u3tSgDiIsY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qcbtr/screenshots/27ais/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcbtr/screenshots/o5bcm/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcbtr/screenshots/1iz3d/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcbtr/screenshots/hsgch/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcbtr/screenshots/1xafw/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcbtr/screenshots/k5oqy/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/qcbtr/p-qcbtr-how-its-made-496722affbfa6dc1",
+  "finalist": false,
+  "description": "Cooperative health protection with private claims, independent appeals and verifiable payouts.",
+  "auto_summary": "GuardLink is cooperative health protection for families facing stalled reimbursements. Members contribute test USDC on Arc, receive a policy NFT, submit private claims under one case ID, and get missing-document checks, human jury decisions, independent appeals, and verifiable payouts.",
+  "showcase_url": "https://ethglobal.com/showcase/guardlink-qcbtr",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

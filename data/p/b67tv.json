@@ -1,0 +1,28 @@
+{
+  "id": "b67tv",
+  "slug": "kneedeep",
+  "title": "KneeDeep",
+  "tagline": "AI agents pay per query for live Mumbai flood reports from verified humans; reporters get paid.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/b67tv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sOuQwkd2Xfe1j52TLgUh01hXUNdCPCTIEk763PzZM6Xc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/b67tv/screenshots/d95ua/default.jpg",
+    "https://cdn.ethglobal.com/projects/b67tv/screenshots/cfrz0/default.jpg",
+    "https://cdn.ethglobal.com/projects/b67tv/screenshots/fryxu/default.jpg",
+    "https://cdn.ethglobal.com/projects/b67tv/screenshots/2mafx/default.jpg",
+    "https://cdn.ethglobal.com/projects/b67tv/screenshots/pcjm8/default.jpg",
+    "https://cdn.ethglobal.com/projects/b67tv/screenshots/hhr2p/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents pay per query for live Mumbai flood reports from verified humans; reporters get paid.",
+  "auto_summary": "KneeDeep provides AI agents with paid, real-time street-level flood conditions in Mumbai from verified human reports. Agents pay 0.1 HBAR per query via x402 on Hedera, while a fusion engine combines independent corroborated reports into passability verdicts and pays contributors.",
+  "showcase_url": "https://ethglobal.com/showcase/kneedeep-b67tv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

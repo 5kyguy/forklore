@@ -1,0 +1,28 @@
+{
+  "id": "3v1pg",
+  "slug": "frogfarm-xyz",
+  "title": "FrogFarm.xyz",
+  "tagline": "User deployed vault that enables on chain agents with guardrails",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/3v1pg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01MAI1OFJK6f7STbPz588gQQ4LZsjREuwDSIikQQhgMc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/3v1pg/screenshots/gkxnv/default.jpg",
+    "https://cdn.ethglobal.com/projects/3v1pg/screenshots/rzmhk/default.jpg",
+    "https://cdn.ethglobal.com/projects/3v1pg/screenshots/p9rts/default.jpg",
+    "https://cdn.ethglobal.com/projects/3v1pg/screenshots/3pz4i/default.jpg",
+    "https://cdn.ethglobal.com/projects/3v1pg/screenshots/6cenf/default.jpg",
+    "https://cdn.ethglobal.com/projects/3v1pg/screenshots/nyx4r/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "User deployed vault that enables on chain agents with guardrails",
+  "auto_summary": "FrogFarm lets users deploy their own vault and grant an AI agent limited trading permission. On-chain rules cap tokens, routes, spend, frequency and expiry, while only the owner can withdraw or revoke access. Agents trade via approved adapters and price checks, with signed reports for each decision.",
+  "showcase_url": "https://ethglobal.com/showcase/frogfarm-xyz-3v1pg",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

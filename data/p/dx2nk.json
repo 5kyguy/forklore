@@ -1,0 +1,25 @@
+{
+  "id": "dx2nk",
+  "slug": "rebato",
+  "title": "Rebato",
+  "tagline": "AI agents pay per call inside an on-chain budget: exact price via Uniswap v4. Live on Base.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dx2nk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/rkDkywqnwno8K1WqSxfNtHRT9vjUq6jgvqIeAk9QkUE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dx2nk/screenshots/pmsu1/default.jpg",
+    "https://cdn.ethglobal.com/projects/dx2nk/screenshots/gzxvr/default.jpg",
+    "https://cdn.ethglobal.com/projects/dx2nk/screenshots/7gmcd/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents pay per call inside an on-chain budget: exact price via Uniswap v4. Live on Base.",
+  "auto_summary": "Rebato lets AI agents pay for API calls from an on-chain budget instead of server-side limits, with the agent wallet holding only gas. When a seller returns HTTP 402, the contract pays the exact price, swapping via Uniswap v4 if needed and refunding the unused amount. It is live on Base mainnet.",
+  "showcase_url": "https://ethglobal.com/showcase/rebato-dx2nk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

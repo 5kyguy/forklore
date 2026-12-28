@@ -1,0 +1,25 @@
+{
+  "id": "vs98u",
+  "slug": "kusari",
+  "title": "Kusari",
+  "tagline": "Onchain limits and an ENS kill switch for AI trading agents.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vs98u/banner/default.jpg",
+  "video_url": "https://stream.mux.com/NU0262XQwUXGPdC1DIe02h8vH2gS4lXLyHDuhG02gTLZbw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vs98u/screenshots/9ux8u/default.jpg",
+    "https://cdn.ethglobal.com/projects/vs98u/screenshots/wivz3/default.jpg",
+    "https://cdn.ethglobal.com/projects/vs98u/screenshots/byx13/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Onchain limits and an ENS kill switch for AI trading agents.",
+  "auto_summary": "Kusari lets AI trading agents propose trades while owners keep enforceable control: funds stay in an owner vault, and a Uniswap v4 hook checks each trade against an ENSv2 policy for authorization, spending caps, pool, price impact and minimum output. Revoking its ENS role blocks the next trade.",
+  "showcase_url": "https://ethglobal.com/showcase/kusari-vs98u",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

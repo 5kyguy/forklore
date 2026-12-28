@@ -1,0 +1,28 @@
+{
+  "id": "vab48",
+  "slug": "tazor",
+  "title": "Tazor",
+  "tagline": "USDT checkout on Whitechain: customers pay without gas, merchants refund, accountants export.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vab48/banner/default.jpg",
+  "video_url": "https://stream.mux.com/p5pkdwYWZsCmlSfr3IOalaNAho2py7lb4a71P59xzfA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vab48/screenshots/swrto/default.jpg",
+    "https://cdn.ethglobal.com/projects/vab48/screenshots/cpenn/default.jpg",
+    "https://cdn.ethglobal.com/projects/vab48/screenshots/6ixsx/default.jpg",
+    "https://cdn.ethglobal.com/projects/vab48/screenshots/thynm/default.jpg",
+    "https://cdn.ethglobal.com/projects/vab48/screenshots/i56o0/default.jpg",
+    "https://cdn.ethglobal.com/projects/vab48/screenshots/3d2qg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "USDT checkout on Whitechain: customers pay without gas, merchants refund, accountants export.",
+  "auto_summary": "Tazor is USDT checkout for businesses on Whitechain, aimed at cross-border SMEs that lose time and FX spread on SWIFT. Customers sign an EIP-3009 authorization and a relayer pays gas, settling official USDT on Whitechain; merchants refund by signature and export payments and refunds from chain data.",
+  "showcase_url": "https://ethglobal.com/showcase/tazor-vab48",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

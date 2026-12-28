@@ -1,0 +1,26 @@
+{
+  "id": "j5hhw",
+  "slug": "pickle",
+  "title": "pickle",
+  "tagline": "A labor market where robots hire humans — and each other — to get unstuck.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/j5hhw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Bz014GFrxKkkygRuSXGko5ajCvMqKoW01G3lbMMCLxiZg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/j5hhw/screenshots/atfaj/default.jpg",
+    "https://cdn.ethglobal.com/projects/j5hhw/screenshots/y095c/default.jpg",
+    "https://cdn.ethglobal.com/projects/j5hhw/screenshots/sd46n/default.jpg",
+    "https://cdn.ethglobal.com/projects/j5hhw/screenshots/sxqw5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A labor market where robots hire humans — and each other — to get unstuck.",
+  "auto_summary": "Robots get stuck on simple real-world tasks, so Pickle lets a robot post a bounty for physical, remote, or machine help. Its agent decides on 0G Compute, escrows on 0G Galileo, verifies via its sensors, and settles on-chain; humans use World ID, while peer robots claim with wallets.",
+  "showcase_url": "https://ethglobal.com/showcase/pickle-j5hhw",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

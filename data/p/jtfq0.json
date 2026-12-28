@@ -1,0 +1,28 @@
+{
+  "id": "jtfq0",
+  "slug": "wagewright",
+  "title": "Wagewright",
+  "tagline": "An AI agent on Hedera that wins paid jobs, pays its own costs and logs every profit on-chain",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jtfq0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/KtRA9dG1d4bCahUGPDCSj1cBY6i00NA01Tyd2ETtuLArI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jtfq0/screenshots/gnp27/default.jpg",
+    "https://cdn.ethglobal.com/projects/jtfq0/screenshots/0db2a/default.jpg",
+    "https://cdn.ethglobal.com/projects/jtfq0/screenshots/0g6o2/default.jpg",
+    "https://cdn.ethglobal.com/projects/jtfq0/screenshots/e6ohg/default.jpg",
+    "https://cdn.ethglobal.com/projects/jtfq0/screenshots/i1b15/default.jpg",
+    "https://cdn.ethglobal.com/projects/jtfq0/screenshots/sybhz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI agent on Hedera that wins paid jobs, pays its own costs and logs every profit on-chain",
+  "auto_summary": "Wagewright is an AI agent that bids for paid tasks on a Hedera task board, pays its own model and specialist costs in USDC, and logs income, costs and profit to public Hedera Consensus Service books. Sealed commit-reveal auctions and escrow payouts let anyone verify winners and profitability.",
+  "showcase_url": "https://ethglobal.com/showcase/wagewright-jtfq0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

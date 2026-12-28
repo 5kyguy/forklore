@@ -1,0 +1,26 @@
+{
+  "id": "2ny6y",
+  "slug": "quoted",
+  "title": "Quoted",
+  "tagline": "Autonomous market maker for long-tail HTS tokens on Hedera, with ENS-published rules.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2ny6y/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EgDpfHoQH02LxH01014n008PGp00HYlmH9EVqT02BrFFzWiPo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2ny6y/screenshots/4wdx1/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ny6y/screenshots/ejxut/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ny6y/screenshots/sb39o/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ny6y/screenshots/7fvbj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous market maker for long-tail HTS tokens on Hedera, with ENS-published rules.",
+  "auto_summary": "Quoted is an autonomous market maker for long-tail HTS tokens on Hedera, where small issuers often face wide spreads or no bid. It reads policy from an ENSv2 name, quotes from SaucerSwap V1 reserves, and holds, adds liquidity, or rebalances within a 20 HBAR budget, logging each decision to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/quoted-2ny6y",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

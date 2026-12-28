@@ -1,0 +1,28 @@
+{
+  "id": "68i4r",
+  "slug": "upfront",
+  "title": "Upfront",
+  "tagline": "Tokenized financing of future receivables: turn a signed contract into USDT funding on Whitechain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/68i4r/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HLzCeufBoK02XcQlxgu003fgxH1900a5EBrYelWuZulzsw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/68i4r/screenshots/h2ysh/default.jpg",
+    "https://cdn.ethglobal.com/projects/68i4r/screenshots/dtzvo/default.jpg",
+    "https://cdn.ethglobal.com/projects/68i4r/screenshots/f47gt/default.jpg",
+    "https://cdn.ethglobal.com/projects/68i4r/screenshots/yrc0c/default.jpg",
+    "https://cdn.ethglobal.com/projects/68i4r/screenshots/qq44o/default.jpg",
+    "https://cdn.ethglobal.com/projects/68i4r/screenshots/t57us/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Tokenized financing of future receivables: turn a signed contract into USDT funding on Whitechain.",
+  "auto_summary": "Upfront lets businesses turn a signed contract into immediate USDT by selling discounted units of future receivables to investors on Whitechain. Smart contracts enforce investor roles, caps, transfers and settlement onchain, while World ID limits participation to one wallet per human.",
+  "showcase_url": "https://ethglobal.com/showcase/upfront-68i4r",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

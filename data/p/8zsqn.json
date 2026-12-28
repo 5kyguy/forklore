@@ -1,0 +1,28 @@
+{
+  "id": "8zsqn",
+  "slug": "hookeeper",
+  "title": "hookeeper",
+  "tagline": "When price spikes, a coordinator on NEAR closes the gap and returns the profit to the pool.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8zsqn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6k7WVuRp2kTtxdiakjqUT4e6Ptc7ruQRNtGw9TJPmqA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8zsqn/screenshots/dst8i/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zsqn/screenshots/s3fow/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zsqn/screenshots/ke2n9/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zsqn/screenshots/btp1y/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zsqn/screenshots/ox86z/default.jpg",
+    "https://cdn.ethglobal.com/projects/8zsqn/screenshots/7zav2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "When price spikes, a coordinator on NEAR closes the gap and returns the profit to the pool.",
+  "auto_summary": "HooKeeper applies Nezlobin's directional fee law to LP rewards: flash-loan arbitrage profits form a shared pot, and pools whose price breaks from their 30-minute average take a cut sized by the move, up to 10%. Each pool has a Hedera vault owned by a NEAR coordinator via Chain Signatures.",
+  "showcase_url": "https://ethglobal.com/showcase/hookeeper-8zsqn",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

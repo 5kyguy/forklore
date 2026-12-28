@@ -1,0 +1,34 @@
+{
+  "id": "t5fh5",
+  "slug": "moonvault",
+  "title": "Moonvault",
+  "tagline": "Your cycle, decentralized: encrypted vault, private AI, and shares that expire on their own.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/t5fh5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/D02eUI5800QPA006miv6q9eKJAKHLMKH005m018N02AB02bfwA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/t5fh5/screenshots/fyv0r/default.jpg",
+    "https://cdn.ethglobal.com/projects/t5fh5/screenshots/o575q/default.jpg",
+    "https://cdn.ethglobal.com/projects/t5fh5/screenshots/ufvkz/default.jpg",
+    "https://cdn.ethglobal.com/projects/t5fh5/screenshots/qg8da/default.jpg",
+    "https://cdn.ethglobal.com/projects/t5fh5/screenshots/mw5mg/default.jpg",
+    "https://cdn.ethglobal.com/projects/t5fh5/screenshots/11c83/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Cannes",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Your cycle, decentralized: encrypted vault, private AI, and shares that expire on their own.",
+  "auto_summary": "Period trackers often store sensitive cycle data in readable form, exposing users to misuse or legal requests. Moonvault encrypts entries on-device, uses private AI and decentralized storage for insights and backups, and lets users share records via links that expire or can be revoked.",
+  "showcase_url": "https://ethglobal.com/showcase/moonvault-t5fh5",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

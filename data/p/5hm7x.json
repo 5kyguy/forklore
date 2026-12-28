@@ -1,0 +1,26 @@
+{
+  "id": "5hm7x",
+  "slug": "gerbangg",
+  "title": "Gerbangg",
+  "tagline": "Governed AI payment vault on Bloxchain v2: prompt-injected agents can only request, never drain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5hm7x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00WBdShWGbP003vjIR7v61TogZkCIORh1AeyFDi4Pb01g4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5hm7x/screenshots/1con3/default.jpg",
+    "https://cdn.ethglobal.com/projects/5hm7x/screenshots/zy6vu/default.jpg",
+    "https://cdn.ethglobal.com/projects/5hm7x/screenshots/m4j2n/default.jpg",
+    "https://cdn.ethglobal.com/projects/5hm7x/screenshots/0yt8s/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Governed AI payment vault on Bloxchain v2: prompt-injected agents can only request, never drain.",
+  "auto_summary": "AI agents paying invoices need wallet access, but prompt injections can drain funds. Gerbangg puts authority in a governed Bloxchain vault: the agent can only request payments, a policy guard auto-settles routine bills, suspicious ones hit a 24-hour timelock, and direct attacks revert on-chain.",
+  "showcase_url": "https://ethglobal.com/showcase/gerbangg-5hm7x",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

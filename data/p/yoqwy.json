@@ -1,0 +1,26 @@
+{
+  "id": "yoqwy",
+  "slug": "flasharb",
+  "title": "FLASHARB",
+  "tagline": "Flasharb executes atomic arbitrage between Uniswap v4 and 1inch Aqua using flash accounting",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/yoqwy/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/yoqwy/screenshots/qimrd/default.jpg",
+    "https://cdn.ethglobal.com/projects/yoqwy/screenshots/9r76o/default.jpg",
+    "https://cdn.ethglobal.com/projects/yoqwy/screenshots/mdqcc/default.jpg",
+    "https://cdn.ethglobal.com/projects/yoqwy/screenshots/6ft63/default.jpg",
+    "https://cdn.ethglobal.com/projects/yoqwy/screenshots/913pt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Flasharb executes atomic arbitrage between Uniswap v4 and 1inch Aqua using flash accounting",
+  "auto_summary": "FLASHARB executes atomic arbitrage between Uniswap v4 and 1inch Aqua without flash loans or capital. It uses v4 flash accounting for the first swap and Aqua plus SwapVM for the second, settling both atomically and reverting on failure. A bot finds price gaps and a dashboard tracks ERC-6909 profits.",
+  "showcase_url": "https://ethglobal.com/showcase/flasharb-yoqwy",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ibp8d",
+  "slug": "lea-sh",
+  "title": "Lea.sh",
+  "tagline": "Onchain spending limits for AI agents: even a tricked agent can't spend more than you allowed.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ibp8d/banner/default.jpg",
+  "video_url": "https://stream.mux.com/q2bSiSKXjxu01116MghwiTWtee007Nb7nxSv02X66PvyeI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ibp8d/screenshots/z1tpm/default.jpg",
+    "https://cdn.ethglobal.com/projects/ibp8d/screenshots/u3g1h/default.jpg",
+    "https://cdn.ethglobal.com/projects/ibp8d/screenshots/z02az/default.jpg",
+    "https://cdn.ethglobal.com/projects/ibp8d/screenshots/bo4cs/default.jpg",
+    "https://cdn.ethglobal.com/projects/ibp8d/screenshots/j0y3m/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Onchain spending limits for AI agents: even a tricked agent can't spend more than you allowed.",
+  "auto_summary": "Leash puts AI agent spending limits onchain so a tricked agent cannot overspend. Agents act through a vault enforcing per-trade, daily, cooldown and slippage rules; actions execute, queue for approval, or are rejected and logged onchain. Reasoning is hashed to Hedera and ENS names the agent.",
+  "showcase_url": "https://ethglobal.com/showcase/lea-sh-ibp8d",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

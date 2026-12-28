@@ -1,0 +1,28 @@
+{
+  "id": "9nkbh",
+  "slug": "0xpay",
+  "title": "0xpay",
+  "tagline": "A privacy wallet for proof-backed payments and private blockchain reads via Anon-RPC.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9nkbh/banner/default.jpg",
+  "video_url": "https://stream.mux.com/qyZJMqUwzCvkWRck4a5Etj9BX01ZKeSMB126tqW81878.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9nkbh/screenshots/xwzv0/default.jpg",
+    "https://cdn.ethglobal.com/projects/9nkbh/screenshots/wxvev/default.jpg",
+    "https://cdn.ethglobal.com/projects/9nkbh/screenshots/j3tcs/default.jpg",
+    "https://cdn.ethglobal.com/projects/9nkbh/screenshots/xvtxt/default.jpg",
+    "https://cdn.ethglobal.com/projects/9nkbh/screenshots/va24r/default.jpg",
+    "https://cdn.ethglobal.com/projects/9nkbh/screenshots/fgvxj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A privacy wallet for proof-backed payments and private blockchain reads via Anon-RPC.",
+  "auto_summary": "0xPay is a privacy wallet that hides which deposit funds a payment and keeps wallet reads off direct RPC. Users deposit into a pool with an encrypted note, then a browser Groth16 proof lets a fresh zero-ETH account submit the payment while the pool sponsors gas; reads route through Anon-RPC.",
+  "showcase_url": "https://ethglobal.com/showcase/0xpay-9nkbh",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

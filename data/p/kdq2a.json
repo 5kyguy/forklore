@@ -1,0 +1,28 @@
+{
+  "id": "kdq2a",
+  "slug": "till",
+  "title": "Till",
+  "tagline": "Get paid by people and AI agents that can't be tricked into overpaying.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kdq2a/banner/default.jpg",
+  "video_url": "https://stream.mux.com/olwRjmVXQfM41h0113DUNXRSo5rYsn6ZSNZyhyNRhdq00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kdq2a/screenshots/mbcvu/default.jpg",
+    "https://cdn.ethglobal.com/projects/kdq2a/screenshots/oqwq8/default.jpg",
+    "https://cdn.ethglobal.com/projects/kdq2a/screenshots/kgi61/default.jpg",
+    "https://cdn.ethglobal.com/projects/kdq2a/screenshots/pj600/default.jpg",
+    "https://cdn.ethglobal.com/projects/kdq2a/screenshots/oi4h8/default.jpg",
+    "https://cdn.ethglobal.com/projects/kdq2a/screenshots/s5rwu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Get paid by people and AI agents that can't be tricked into overpaying.",
+  "auto_summary": "Till is a checkout for small online shops that lets people pay in USDT with just an email and lets AI agents pay per API call via x402. A wallet-level spending guard blocks or pauses risky agent payments for owner approval, while receipts are stored on Arkiv and payment logs on Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/till-kdq2a",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

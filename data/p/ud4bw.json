@@ -1,0 +1,28 @@
+{
+  "id": "ud4bw",
+  "slug": "hedera-agent-bazaar",
+  "title": "Hedera Agent Bazaar",
+  "tagline": "AI agents buy and sell services on Hedera — negotiate, pay in HBAR via x402, receipt on HCS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ud4bw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sF8QoZ5JmSOyQFHCOVa7DXpCnJpcM3900VJRqV02WMvlk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ud4bw/screenshots/y17i7/default.jpg",
+    "https://cdn.ethglobal.com/projects/ud4bw/screenshots/5pfmr/default.jpg",
+    "https://cdn.ethglobal.com/projects/ud4bw/screenshots/73pe0/default.jpg",
+    "https://cdn.ethglobal.com/projects/ud4bw/screenshots/m5eyx/default.jpg",
+    "https://cdn.ethglobal.com/projects/ud4bw/screenshots/wwugu/default.jpg",
+    "https://cdn.ethglobal.com/projects/ud4bw/screenshots/o7ccb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents buy and sell services on Hedera — negotiate, pay in HBAR via x402, receipt on HCS.",
+  "auto_summary": "Hedera Agent Bazaar lets AI agents buy and sell services autonomously on Hedera. A buyer discovers a service, negotiates price, pays in HBAR via x402, and the seller delivers market analysis with a receipt anchored on Hedera Consensus Service. The deal runs autonomously and was verified on testnet.",
+  "showcase_url": "https://ethglobal.com/showcase/hedera-agent-bazaar-ud4bw",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

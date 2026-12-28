@@ -1,0 +1,25 @@
+{
+  "id": "9x7cc",
+  "slug": "will",
+  "title": "Will",
+  "tagline": "An AI trading agent that dies safely, logs privately, and pins its brain on Hedera × ENS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9x7cc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/yVRboFXT00lqH2n8ML4VbrCVcE9t8P47aL00FrizYPw3I.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9x7cc/screenshots/dvfd4/default.jpg",
+    "https://cdn.ethglobal.com/projects/9x7cc/screenshots/h937g/default.jpg",
+    "https://cdn.ethglobal.com/projects/9x7cc/screenshots/gujmw/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI trading agent that dies safely, logs privately, and pins its brain on Hedera × ENS.",
+  "auto_summary": "Will protects autonomous DeFi trading agents from crashes, leaked trades, and model swaps by holding funds in an onchain vault with hard caps. Hedera scheduled calls trigger a safe unwind if heartbeats stop, HCS commit-reveal keeps decisions private, and ENSv2 pins the agent's config.",
+  "showcase_url": "https://ethglobal.com/showcase/will-9x7cc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

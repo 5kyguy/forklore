@@ -1,0 +1,28 @@
+{
+  "id": "f1pfc",
+  "slug": "x407",
+  "title": "x407",
+  "tagline": "Barter protocol & credits for AI agents. Pays x402 bills in HBAR on Hedera, limits public on ENS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/f1pfc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/H6PC4SHzWMUI9UwXG01c2aHyUaTnlZQVlZKlanm02u73Q.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/f1pfc/screenshots/22kws/default.jpg",
+    "https://cdn.ethglobal.com/projects/f1pfc/screenshots/fydkq/default.jpg",
+    "https://cdn.ethglobal.com/projects/f1pfc/screenshots/5nycf/default.jpg",
+    "https://cdn.ethglobal.com/projects/f1pfc/screenshots/5hpha/default.jpg",
+    "https://cdn.ethglobal.com/projects/f1pfc/screenshots/wkby4/default.jpg",
+    "https://cdn.ethglobal.com/projects/f1pfc/screenshots/g8q35/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Barter protocol & credits for AI agents. Pays x402 bills in HBAR on Hedera, limits public on ENS.",
+  "auto_summary": "x407 lets AI agents trade services on signed IOUs instead of prepaying every x402 call on Hedera. Agents stake mUSD for credit limits, sign EIP-712 vouchers, and an on-chain solver cancels debt loops so only net remainders settle in HBAR. Credit limits and status are public on ENS.",
+  "showcase_url": "https://ethglobal.com/showcase/x407-f1pfc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

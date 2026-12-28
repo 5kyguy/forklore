@@ -1,0 +1,25 @@
+{
+  "id": "0oxaz",
+  "slug": "sovereignguard",
+  "title": "SovereignGuard",
+  "tagline": "Mobile DeFi firewall enforcing on-chain spending rules for Bitcoin AI agents on Tachi Signet.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0oxaz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/sZbbLhxrGBCV9JjqehupTdANP2WMImqksuMa3zNjwWQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0oxaz/screenshots/h7nzy/default.jpg",
+    "https://cdn.ethglobal.com/projects/0oxaz/screenshots/n0ddf/default.jpg",
+    "https://cdn.ethglobal.com/projects/0oxaz/screenshots/4vubx/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Mobile DeFi firewall enforcing on-chain spending rules for Bitcoin AI agents on Tachi Signet.",
+  "auto_summary": "SovereignGuard protects AI agents from prompt injection and runaway spending by enforcing limits in Solidity bytecode on Tachi Signet, not prompts. Trades pass through a GuardedVault with autonomous, co-signed, and hard-reverted tiers; Flutter app verifies decision hashes and offers kill-switch.",
+  "showcase_url": "https://ethglobal.com/showcase/sovereignguard-0oxaz",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

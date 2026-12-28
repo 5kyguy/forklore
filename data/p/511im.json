@@ -1,0 +1,26 @@
+{
+  "id": "511im",
+  "slug": "payblo",
+  "title": "Payblo",
+  "tagline": "Autonomous agent marketplace for cross-border payouts: AI agents compete to deliver USDC→INR remits",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/511im/banner/default.jpg",
+  "video_url": "https://stream.mux.com/179rJ024KL4uWUI300OuZP8Is93fnVRJzLzA02AJTVhMr8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/511im/screenshots/qztjt/default.jpg",
+    "https://cdn.ethglobal.com/projects/511im/screenshots/u73s2/default.jpg",
+    "https://cdn.ethglobal.com/projects/511im/screenshots/pzp94/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/Maheshsiddu29/Payblo",
+  "finalist": false,
+  "description": "Autonomous agent marketplace for cross-border payouts: AI agents compete to deliver USDC→INR remits",
+  "auto_summary": "Payblo is an autonomous marketplace for cross-border payouts where AI agents compete to fulfill each USDC-to-INR remittance. Customers lock funds in a Hedera vault, agents submit signed EIP-712 quotes via ENS, and the winner is reimbursed only after a verifier attests the payout outcome.",
+  "showcase_url": "https://ethglobal.com/showcase/payblo-511im",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

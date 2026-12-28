@@ -1,0 +1,26 @@
+{
+  "id": "01252",
+  "slug": "sisoul",
+  "title": "sisoul",
+  "tagline": "sisoul — ENS names for agents that already borrow LLMs and chat",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/01252/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kbSyArhgtDb00hy9La5M016RD32UibKRF02v9tcIH4NNC4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/01252/screenshots/v7gjd/default.jpg",
+    "https://cdn.ethglobal.com/projects/01252/screenshots/vc73a/default.jpg",
+    "https://cdn.ethglobal.com/projects/01252/screenshots/ywuo8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/akige/sisoul/blob/ethglobal-ens-identity/FEEDBACK.md",
+  "finalist": false,
+  "description": "sisoul — ENS names for agents that already borrow LLMs and chat",
+  "auto_summary": "sisoul is a serverless P2P protocol for personal AI agents that can borrow LLMs and chat encrypted. This entry adds live ENS discovery on Ethereum Sepolia so agents can find and add each other by name, resolving to did:key and daemon endpoints, plus a read-only Uniswap mainnet quote.",
+  "showcase_url": "https://ethglobal.com/showcase/sisoul-01252",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

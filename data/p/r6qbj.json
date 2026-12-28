@@ -1,0 +1,26 @@
+{
+  "id": "r6qbj",
+  "slug": "clearance",
+  "title": "Clearance",
+  "tagline": "Finds the guard a contract declares and never applies, then gates an agent's payment on it.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/r6qbj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/5hLUG7OBkgMOwYg9rb9C300UswbhnAEQjP65etx402t6I.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/r6qbj/screenshots/b6wwm/default.jpg",
+    "https://cdn.ethglobal.com/projects/r6qbj/screenshots/mo373/default.jpg",
+    "https://cdn.ethglobal.com/projects/r6qbj/screenshots/1pzcm/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/Selliksss/clearance-twin",
+  "finalist": false,
+  "description": "Finds the guard a contract declares and never applies, then gates an agent's payment on it.",
+  "auto_summary": "Clearance finds a guard declared on one path but missing on its twin where funds move, reading Solidity and OpenAPI source without a compiler and reporting only checkable verdicts. A Hedera certificate records findings; a Base gate reads ERC-8004 to pay the named address in x402 payments.",
+  "showcase_url": "https://ethglobal.com/showcase/clearance-r6qbj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

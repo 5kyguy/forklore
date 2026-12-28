@@ -1,0 +1,28 @@
+{
+  "id": "8yes5",
+  "slug": "hisaab",
+  "title": "हिsaab",
+  "tagline": "Verifiable invoicing on Whitechain with gasless USDT payments and QR-based receipts.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8yes5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/51zxADz01lu4P43yO1wIOD5jnsri5zTYpKzqVv4FPvd8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8yes5/screenshots/omfde/default.jpg",
+    "https://cdn.ethglobal.com/projects/8yes5/screenshots/pcigk/default.jpg",
+    "https://cdn.ethglobal.com/projects/8yes5/screenshots/g11ys/default.jpg",
+    "https://cdn.ethglobal.com/projects/8yes5/screenshots/ehu6b/default.jpg",
+    "https://cdn.ethglobal.com/projects/8yes5/screenshots/qm3yi/default.jpg",
+    "https://cdn.ethglobal.com/projects/8yes5/screenshots/qwtmo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Verifiable invoicing on Whitechain with gasless USDT payments and QR-based receipts.",
+  "auto_summary": "Hisaab helps freelancers and contractors issue tamper-evident invoices and receive USDT on Whitechain. Invoices are hashed onchain, clients can pay gaslessly via EIP-3009 and a relayer, and full settlement mints an NFT receipt with an onchain QR code for independent payment verification.",
+  "showcase_url": "https://ethglobal.com/showcase/hisaab-8yes5",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "oj9fc",
+  "slug": "warden",
+  "title": "Warden",
+  "tagline": "A DeFi agent on Hedera that trades HBAR only inside an onchain mandate its owner controls",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/oj9fc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/EToVMZg3UeC02FuYXgSRQZYj402oWIQtxKtD101SM5ogVw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/oj9fc/screenshots/jywt4/default.jpg",
+    "https://cdn.ethglobal.com/projects/oj9fc/screenshots/ajpot/default.jpg",
+    "https://cdn.ethglobal.com/projects/oj9fc/screenshots/b7dpo/default.jpg",
+    "https://cdn.ethglobal.com/projects/oj9fc/screenshots/6kb97/default.jpg",
+    "https://cdn.ethglobal.com/projects/oj9fc/screenshots/6dazq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A DeFi agent on Hedera that trades HBAR only inside an onchain mandate its owner controls",
+  "auto_summary": "Warden is a guarded DeFi agent on Hedera that trades HBAR only within an owner-controlled onchain mandate. The agent requests trades from price data, while a vault enforces per-trade caps, a 24-hour budget, allowlists and approvals, logging every decision to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/warden-oj9fc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

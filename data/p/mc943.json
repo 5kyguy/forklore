@@ -1,0 +1,25 @@
+{
+  "id": "mc943",
+  "slug": "arcline",
+  "title": "Arcline",
+  "tagline": "Arc DEX with auto-rebalancing USDC baskets, SIPs & Chainlink CRE risk guards. Built in Arc Studio.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mc943/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mc943/screenshots/6r2j8/default.jpg",
+    "https://cdn.ethglobal.com/projects/mc943/screenshots/0bpy2/default.jpg",
+    "https://cdn.ethglobal.com/projects/mc943/screenshots/kbitx/default.jpg",
+    "https://cdn.ethglobal.com/projects/mc943/screenshots/7ph5b/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Arc DEX with auto-rebalancing USDC baskets, SIPs & Chainlink CRE risk guards. Built in Arc Studio.",
+  "auto_summary": "Arcline is a spot exchange on Arc for USDC-settled portfolios. It turns target allocations into smart bucket accounts that auto-rebalance within drift, trade-size, slippage and on-chain cooldown limits, run recurring USDC buys, and block trades on stale or Chainlink CRE-flagged prices.",
+  "showcase_url": "https://ethglobal.com/showcase/arcline-mc943",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

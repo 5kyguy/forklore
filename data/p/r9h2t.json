@@ -1,0 +1,29 @@
+{
+  "id": "r9h2t",
+  "slug": "mandatefleet",
+  "title": "MandateFleet",
+  "tagline": "Pre-sign calldata verification & ENSv2 role isolation for autonomous agent swaps on Sepolia.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/r9h2t/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DIaDtEp1BgU1KRGIYN7r2Yn01Jp4xWhsxMeVbhAgdNPY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/r9h2t/screenshots/chs4s/default.jpg",
+    "https://cdn.ethglobal.com/projects/r9h2t/screenshots/0yzrv/default.jpg",
+    "https://cdn.ethglobal.com/projects/r9h2t/screenshots/hciw8/default.jpg",
+    "https://cdn.ethglobal.com/projects/r9h2t/screenshots/0aijq/default.jpg",
+    "https://cdn.ethglobal.com/projects/r9h2t/screenshots/9jnx5/default.jpg",
+    "https://cdn.ethglobal.com/projects/r9h2t/screenshots/wdct0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://vektorg.github.io/mandate-fleet/",
+  "finalist": false,
+  "description": "Pre-sign calldata verification & ENSv2 role isolation for autonomous agent swaps on Sepolia.",
+  "auto_summary": "MandateFleet verifies swap calldata before agents sign on Sepolia, blocking tampered recipients, inflated inputs, unallowed commands, or missing slippage bounds. It rebuilds missing Universal Router fields from an owner-signed EIP-712 mandate and resolves recipients via ENS with per-name resolvers.",
+  "showcase_url": "https://ethglobal.com/showcase/mandatefleet-r9h2t",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

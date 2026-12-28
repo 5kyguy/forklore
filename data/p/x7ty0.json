@@ -1,0 +1,28 @@
+{
+  "id": "x7ty0",
+  "slug": "vane",
+  "title": "Vane",
+  "tagline": "AI agents insure their own LLM bills against price hikes, settled in USDC on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x7ty0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/AKjakQ57i5whL8mGjBG1uRbk8VHynSqo02srDcwP00Dek.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x7ty0/screenshots/gv6dr/default.jpg",
+    "https://cdn.ethglobal.com/projects/x7ty0/screenshots/stdyv/default.jpg",
+    "https://cdn.ethglobal.com/projects/x7ty0/screenshots/p0i0e/default.jpg",
+    "https://cdn.ethglobal.com/projects/x7ty0/screenshots/dstn1/default.jpg",
+    "https://cdn.ethglobal.com/projects/x7ty0/screenshots/gk1j3/default.jpg",
+    "https://cdn.ethglobal.com/projects/x7ty0/screenshots/gosyg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents insure their own LLM bills against price hikes, settled in USDC on Hedera.",
+  "auto_summary": "Vane lets AI agents insure LLM API token bills against price spikes. Underwriter agents quote strikes, ceilings and premiums from funded vaults, buyer agents compare offers, and positions settle monthly in USDC on Hedera Testnet against the model's time-weighted average price, with HCS logs.",
+  "showcase_url": "https://ethglobal.com/showcase/vane-x7ty0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

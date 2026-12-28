@@ -1,0 +1,27 @@
+{
+  "id": "ddaq8",
+  "slug": "recharge",
+  "title": "Recharge",
+  "tagline": "Prove you’re human with World ID and a sponsor pays for your first 1GB of eSIM data.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ddaq8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ulE2FbM2leTQsZTjY1OtAbkiW7PeWfMvCYG67QH00yrs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ddaq8/screenshots/tkgtb/default.jpg",
+    "https://cdn.ethglobal.com/projects/ddaq8/screenshots/nyrvh/default.jpg",
+    "https://cdn.ethglobal.com/projects/ddaq8/screenshots/yz2r6/default.jpg",
+    "https://cdn.ethglobal.com/projects/ddaq8/screenshots/6chvq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/ddaq8/p-ddaq8-web-665d237358d3deb1",
+  "finalist": false,
+  "description": "Prove you’re human with World ID and a sponsor pays for your first 1GB of eSIM data.",
+  "auto_summary": "Recharge gates mobile eSIM data on proof of personhood: World ID verification unlocks a sponsor-funded 1GB bundle, while paid top-ups settle in USDC on Hedera via x402. Arkiv on Hedera stores expiring entitlements and receipts, and a daily-capped agent buys more data automatically.",
+  "showcase_url": "https://ethglobal.com/showcase/recharge-ddaq8",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

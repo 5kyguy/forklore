@@ -1,0 +1,28 @@
+{
+  "id": "mc952",
+  "slug": "neat-swap",
+  "title": "Neat Swap",
+  "tagline": "An AMM that adjusts its swap fee on every trade to undercut competing exchanges.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mc952/banner/default.jpg",
+  "video_url": "https://stream.mux.com/llcerx7l1JRTd8ecTVY3IWOR00OghFVaX02Ho6rY02qLE4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mc952/screenshots/nj1z7/default.jpg",
+    "https://cdn.ethglobal.com/projects/mc952/screenshots/i4cwi/default.jpg",
+    "https://cdn.ethglobal.com/projects/mc952/screenshots/h84bp/default.jpg",
+    "https://cdn.ethglobal.com/projects/mc952/screenshots/i8yjm/default.jpg",
+    "https://cdn.ethglobal.com/projects/mc952/screenshots/kugqp/default.jpg",
+    "https://cdn.ethglobal.com/projects/mc952/screenshots/jq93y/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AMM that adjusts its swap fee on every trade to undercut competing exchanges.",
+  "auto_summary": "Neat Swap is a token exchange on Base that sets a dynamic swap fee instead of a fixed one. Before each trade, an off-chain service checks competing exchanges, calculates a fee just below the lowest, and signs a quote that a Uniswap v4 hook applies to the pool; the quote service is currently trusted.",
+  "showcase_url": "https://ethglobal.com/showcase/neat-swap-mc952",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

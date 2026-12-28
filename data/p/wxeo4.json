@@ -1,0 +1,28 @@
+{
+  "id": "wxeo4",
+  "slug": "flashmob",
+  "title": "Flashmob",
+  "tagline": "Copy crypto traders in one tap or on autopilot, on web and Telegram, with real orders on Base.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wxeo4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Qz6jfHGGGX3hY4VnoQjKB8G3MVCT7xooHXXhSZ018o38.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wxeo4/screenshots/svj4t/default.jpg",
+    "https://cdn.ethglobal.com/projects/wxeo4/screenshots/7r2kx/default.jpg",
+    "https://cdn.ethglobal.com/projects/wxeo4/screenshots/7wbrj/default.jpg",
+    "https://cdn.ethglobal.com/projects/wxeo4/screenshots/o6w0k/default.jpg",
+    "https://cdn.ethglobal.com/projects/wxeo4/screenshots/wkrf4/default.jpg",
+    "https://cdn.ethglobal.com/projects/wxeo4/screenshots/53mh4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Copy crypto traders in one tap or on autopilot, on web and Telegram, with real orders on Base.",
+  "auto_summary": "Flashmob lets crypto traders copy real on-chain trades on Base instead of screenshots or signals. Followers get Telegram alerts or auto-copy with their own size and spending limits, and auto-copy follows sells and cancels; a Privy embedded wallet signs real orders on web and Telegram.",
+  "showcase_url": "https://ethglobal.com/showcase/flashmob-wxeo4",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

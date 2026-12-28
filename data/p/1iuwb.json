@@ -1,0 +1,26 @@
+{
+  "id": "1iuwb",
+  "slug": "poolwatch",
+  "title": "PoolWatch",
+  "tagline": "An autonomous agent that watches Uniswap pools 24/7 and briefs you in plain language.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1iuwb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XS9Qya3GBaO402XPVfj9QZowN5D2Gact6oRZ1TDr55fY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1iuwb/screenshots/e4aqg/default.jpg",
+    "https://cdn.ethglobal.com/projects/1iuwb/screenshots/76ksc/default.jpg",
+    "https://cdn.ethglobal.com/projects/1iuwb/screenshots/vqcym/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/1iuwb/p-1iuwb-side-d51b1a7b21b742c3",
+  "finalist": false,
+  "description": "An autonomous agent that watches Uniswap pools 24/7 and briefs you in plain language.",
+  "auto_summary": "PoolWatch is an agent that monitors Uniswap v3 pools on Ethereum mainnet, generating plain-language briefs from on-chain price and liquidity data, each hashed into a public ledger. On Sepolia it also runs a test pool, trading toward a market-mirrored target and publishing proofs to its ENS name.",
+  "showcase_url": "https://ethglobal.com/showcase/poolwatch-1iuwb",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

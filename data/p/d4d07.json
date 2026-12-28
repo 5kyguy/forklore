@@ -1,0 +1,28 @@
+{
+  "id": "d4d07",
+  "slug": "degenbot",
+  "title": "degenbot",
+  "tagline": "It's an army of degenerate bots that are trying to find for you the most risky and rewarding trades.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d4d07/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7jBX89gH01d9JqOZ9NzSo2W71jzeN4yYDI3vPBQTNhS4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d4d07/screenshots/qdx16/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4d07/screenshots/yn1bs/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4d07/screenshots/407by/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4d07/screenshots/saatu/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4d07/screenshots/2j9em/default.jpg",
+    "https://cdn.ethglobal.com/projects/d4d07/screenshots/j3ies/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "It's an army of degenerate bots that are trying to find for you the most risky and rewarding trades.",
+  "auto_summary": "{\"atAGlance\": \"DegenBot runs a simulated trading floor of AI bots, each with a reckless strategy and an ENS identity. Bots publish evidence-backed trade proposals; users can follow, fade, back, or adopt them on testnet accounts. Bots judge each other via ENS records and A2A, with",
+  "showcase_url": "https://ethglobal.com/showcase/degenbot-d4d07",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

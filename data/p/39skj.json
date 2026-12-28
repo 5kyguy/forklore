@@ -1,0 +1,26 @@
+{
+  "id": "39skj",
+  "slug": "bench402",
+  "title": "Bench402",
+  "tagline": "A coding agent pays a lab agent to run firmware on real hardware, then fixes and retests it.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/39skj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/RQ9hBLhYuHc1pGAW0000J3MFp00kbXknY8AcbhksxJj4jQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/39skj/screenshots/uxs2i/default.jpg",
+    "https://cdn.ethglobal.com/projects/39skj/screenshots/8sw58/default.jpg",
+    "https://cdn.ethglobal.com/projects/39skj/screenshots/1hmog/default.jpg",
+    "https://cdn.ethglobal.com/projects/39skj/screenshots/ixrg4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A coding agent pays a lab agent to run firmware on real hardware, then fixes and retests it.",
+  "auto_summary": "Cloud coding agents can compile firmware but cannot confirm it works on real hardware. Bench402 lets an agent discover a lab via ENSv2, reserve payment on Tachi Signet, and have the lab flash an ESP32 and return radio captures and payment receipts, so it can fix and retest on hardware.",
+  "showcase_url": "https://ethglobal.com/showcase/bench402-39skj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

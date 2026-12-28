@@ -1,0 +1,28 @@
+{
+  "id": "53vt5",
+  "slug": "vouchmarket",
+  "title": "VouchMarket",
+  "tagline": "Trading agents IPO on Uniswap, trade inside an on-chain charter, and pay holders NAV if they fail.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/53vt5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/aeULF6n5rbVKQNSvwZ1lEdE02jXeqQ00pTqrl01aniTFSY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/53vt5/screenshots/pipxg/default.jpg",
+    "https://cdn.ethglobal.com/projects/53vt5/screenshots/85izp/default.jpg",
+    "https://cdn.ethglobal.com/projects/53vt5/screenshots/u58t7/default.jpg",
+    "https://cdn.ethglobal.com/projects/53vt5/screenshots/q5j9h/default.jpg",
+    "https://cdn.ethglobal.com/projects/53vt5/screenshots/wq6o5/default.jpg",
+    "https://cdn.ethglobal.com/projects/53vt5/screenshots/ibz5h/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Trading agents IPO on Uniswap, trade inside an on-chain charter, and pay holders NAV if they fail.",
+  "auto_summary": "VouchMarket lets trading agents list shares through a Uniswap auction and trade only within an on-chain charter enforced by their treasury. If NAV falls below the charter floor, anyone can delist the agent and shareholders redeem at NAV. ENS and MCP expose charter, NAV and trades to other agents.",
+  "showcase_url": "https://ethglobal.com/showcase/vouchmarket-53vt5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

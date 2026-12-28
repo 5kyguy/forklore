@@ -1,0 +1,26 @@
+{
+  "id": "t7pab",
+  "slug": "ceasenet",
+  "title": "CeaseNet",
+  "tagline": "Recalls for AI agents: stop a bad agent or tool everywhere it runs, with public proof on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/t7pab/banner/default.jpg",
+  "video_url": "https://stream.mux.com/gBSYT00pNUnI00ZfK02Ah5RQvYiL008hjk3sFUvAvs00pHHQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/t7pab/screenshots/jaegd/default.jpg",
+    "https://cdn.ethglobal.com/projects/t7pab/screenshots/nipby/default.jpg",
+    "https://cdn.ethglobal.com/projects/t7pab/screenshots/5wgy5/default.jpg",
+    "https://cdn.ethglobal.com/projects/t7pab/screenshots/8f0th/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Recalls for AI agents: stop a bad agent or tool everywhere it runs, with public proof on Arkiv.",
+  "auto_summary": "CeaseNet is a public recall list for AI agents: a gate between agents and their tools reads Arkiv before every call. When an owner signs a STOP, the next call is refused, the tool process ends, and a public receipt is posted. It works with MCP tools in Claude Code, Cursor and VS Code.",
+  "showcase_url": "https://ethglobal.com/showcase/ceasenet-t7pab",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

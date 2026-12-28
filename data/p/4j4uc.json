@@ -1,0 +1,25 @@
+{
+  "id": "4j4uc",
+  "slug": "hook-guard",
+  "title": "Hook Guard",
+  "tagline": "Pre-swap check for AI agents: simulates Uniswap v4 hooks on a fork, pay-per-call via x402 on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4j4uc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/CcRtr1qhCoMMgDLB5FmKCImYh68cU1ZEATPXMWTZEa8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4j4uc/screenshots/fcykh/default.jpg",
+    "https://cdn.ethglobal.com/projects/4j4uc/screenshots/czkto/default.jpg",
+    "https://cdn.ethglobal.com/projects/4j4uc/screenshots/8z94r/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pre-swap check for AI agents: simulates Uniswap v4 hooks on a fork, pay-per-call via x402 on Hedera",
+  "auto_summary": "AI trading agents can swap into Uniswap v4 pools with malicious hooks that skim funds, spike fees, or block selling. Hook Guard simulates the exact swap on a fork, checks token deltas and sell-back behavior, and returns a signed ALLOW/WARN/BLOCK verdict paid per call via x402 on Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/hook-guard-4j4uc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

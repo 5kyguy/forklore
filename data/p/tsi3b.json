@@ -1,0 +1,27 @@
+{
+  "id": "tsi3b",
+  "slug": "ampere",
+  "title": "Ampere",
+  "tagline": "Flight recorder & frame admission diagnostics for Arkiv nodes & EIP-8141 alt-mempools.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tsi3b/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tsi3b/screenshots/b8imc/default.jpg",
+    "https://cdn.ethglobal.com/projects/tsi3b/screenshots/hmfny/default.jpg",
+    "https://cdn.ethglobal.com/projects/tsi3b/screenshots/barhp/default.jpg",
+    "https://cdn.ethglobal.com/projects/tsi3b/screenshots/uzj67/default.jpg",
+    "https://cdn.ethglobal.com/projects/tsi3b/screenshots/a1hfw/default.jpg",
+    "https://cdn.ethglobal.com/projects/tsi3b/screenshots/pxjim/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Flight recorder & frame admission diagnostics for Arkiv nodes & EIP-8141 alt-mempools.",
+  "auto_summary": "Ampere is a local diagnostic engine for Arkiv nodes and EIP-8141 alternative mempools. It records live node resource and RPC telemetry, forecasts disk storage exhaustion, traces EIP-8141 frame admission rules, and signs local canonical reports with Ed25519 for tamper-evident audits.",
+  "showcase_url": "https://ethglobal.com/showcase/ampere-tsi3b",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "1jxip",
+  "slug": "session",
+  "title": "session",
+  "tagline": "P2P battles win prompt credits inside your agentic session. ",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1jxip/banner/default.jpg",
+  "video_url": "https://stream.mux.com/j7jIEHeniaNDf7gUNasIeWD013402USmWNFl02ZxcIjT78.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1jxip/screenshots/ytru7/default.jpg",
+    "https://cdn.ethglobal.com/projects/1jxip/screenshots/593oq/default.jpg",
+    "https://cdn.ethglobal.com/projects/1jxip/screenshots/y9cxr/default.jpg",
+    "https://cdn.ethglobal.com/projects/1jxip/screenshots/3h0h5/default.jpg",
+    "https://cdn.ethglobal.com/projects/1jxip/screenshots/1u6qi/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "P2P battles win prompt credits inside your agentic session.",
+  "auto_summary": "It is a multiplayer layer inside coding-agent sessions, letting two developers play chess, flappy, or puzzles while their prompts run. Wins and solved boards earn USDC credits claimable once the agent finishes, with matches relayed over WebSocket and payouts settled on Base via a Solidity treasury.",
+  "showcase_url": "https://ethglobal.com/showcase/session-1jxip",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

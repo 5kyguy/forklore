@@ -1,0 +1,25 @@
+{
+  "id": "1d9c2",
+  "slug": "sidequest",
+  "title": "Sidequest",
+  "tagline": "An expiring, wallet-owned task board for builders to find collaborators and ship faster.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1d9c2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6qKxcKKhvkVGr5bfZjs6ieRydYtCItGjmOFVBhyi5zs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1d9c2/screenshots/ambak/default.jpg",
+    "https://cdn.ethglobal.com/projects/1d9c2/screenshots/m8p83/default.jpg",
+    "https://cdn.ethglobal.com/projects/1d9c2/screenshots/eyg8h/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An expiring, wallet-owned task board for builders to find collaborators and ship faster.",
+  "auto_summary": "Sidequest is an expiring, wallet-owned task board for hackathon builders who need collaborators. Builders publish focused requests with skills and expiry, others discover, claim and complete them; live records are public Arkiv entities, while a no-wallet Practice mode demonstrates the workflow.",
+  "showcase_url": "https://ethglobal.com/showcase/sidequest-1d9c2",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

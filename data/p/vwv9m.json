@@ -1,0 +1,28 @@
+{
+  "id": "vwv9m",
+  "slug": "aegis",
+  "title": "Aegis",
+  "tagline": "A personal AI agent that acts intelligently but keeps humans in control.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vwv9m/banner/default.jpg",
+  "video_url": "https://stream.mux.com/9te00d24ImWb8371b9hdTkhO8KrhrmCv0102CkBJfD02orE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vwv9m/screenshots/6xs2k/default.jpg",
+    "https://cdn.ethglobal.com/projects/vwv9m/screenshots/1pzhc/default.jpg",
+    "https://cdn.ethglobal.com/projects/vwv9m/screenshots/eomcj/default.jpg",
+    "https://cdn.ethglobal.com/projects/vwv9m/screenshots/g8w2f/default.jpg",
+    "https://cdn.ethglobal.com/projects/vwv9m/screenshots/407kc/default.jpg",
+    "https://cdn.ethglobal.com/projects/vwv9m/screenshots/onmxf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A personal AI agent that acts intelligently but keeps humans in control.",
+  "auto_summary": "Aegis is a human-in-the-loop control layer for personal AI agents, pausing sensitive actions until a user verifies them. It evaluates agent actions against user-defined autonomy policies, using 0G Private Computer for private inference and World ID Agent Pass for human authorization.",
+  "showcase_url": "https://ethglobal.com/showcase/aegis-vwv9m",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

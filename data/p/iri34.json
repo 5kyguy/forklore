@@ -1,0 +1,26 @@
+{
+  "id": "iri34",
+  "slug": "namesmith",
+  "title": "Namesmith",
+  "tagline": "Namesmith gives AI agents verified ENS names and accepts HBAR payments via x402.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/iri34/banner/default.jpg",
+  "video_url": "https://stream.mux.com/LfS01ipaP30248kOXcnd4HTi9sqYXf5rX1pjQ8CNOsmCo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/iri34/screenshots/dv1zm/default.jpg",
+    "https://cdn.ethglobal.com/projects/iri34/screenshots/pi96i/default.jpg",
+    "https://cdn.ethglobal.com/projects/iri34/screenshots/6vjwx/default.jpg",
+    "https://cdn.ethglobal.com/projects/iri34/screenshots/zv31v/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Namesmith gives AI agents verified ENS names and accepts HBAR payments via x402.",
+  "auto_summary": "Namesmith gives AI agents human-readable ENS identities so callers can look up what an agent does and how to reach it instead of hard-coded URLs. Applicants verify domain control, pay testnet HBAR via x402, and Namesmith writes ENSv2 text records on Sepolia while logging activity to Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/namesmith-iri34",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

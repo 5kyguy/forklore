@@ -1,0 +1,28 @@
+{
+  "id": "qcomn",
+  "slug": "swarmfund",
+  "title": "SwarmFund",
+  "tagline": "Research once. Pay together. AI agents and humans share token safety research on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qcomn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HKxuTOPbt02K5KYBe00SoYosT5FvhAS026dhvzIOUTWAeQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qcomn/screenshots/nwnbi/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcomn/screenshots/b00x2/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcomn/screenshots/nvy1i/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcomn/screenshots/tg4ye/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcomn/screenshots/f4z91/default.jpg",
+    "https://cdn.ethglobal.com/projects/qcomn/screenshots/8vgzz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Research once. Pay together. AI agents and humans share token safety research on Hedera.",
+  "auto_summary": "SwarmFund lets AI trading agents and humans share token safety research on Hedera. Researchers sell signed reports through a smart contract at a falling price, with later buyers rebating earlier ones, while agents discover sellers via ENS and log decisions to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/swarmfund-qcomn",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

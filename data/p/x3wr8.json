@@ -1,0 +1,35 @@
+{
+  "id": "x3wr8",
+  "slug": "ethereum-game-box",
+  "title": "Ethereum Game Box",
+  "tagline": "A tabletop console where friends tap NFC wallet badges to play for prizes on Ethereum.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x3wr8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mWyacMth27202XYvEpSokxW91fL01lsLpGFEh73njhW5o.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x3wr8/screenshots/rkunc/default.jpg",
+    "https://cdn.ethglobal.com/projects/x3wr8/screenshots/0u3kw/default.jpg",
+    "https://cdn.ethglobal.com/projects/x3wr8/screenshots/ofgv5/default.jpg",
+    "https://cdn.ethglobal.com/projects/x3wr8/screenshots/8s1qm/default.jpg",
+    "https://cdn.ethglobal.com/projects/x3wr8/screenshots/91ruk/default.jpg",
+    "https://cdn.ethglobal.com/projects/x3wr8/screenshots/nagbe/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "Agents with a Body ENS",
+      "placement": "1st place",
+      "title": "Best Use of ENSv2 Dates Nov 5–7, 2026 Format In person Category Gaming Website gamebox-names.pages.dev Source TaraxioT/ethereum-game-box Share More projects Partner with ETHGlobal At a glance Ethereum Game Box lets friends play tabletop games for an onchain prize pool by tapping NFC wallet badges, with no wallet app, gas, or pop-ups. A Raspberry Pi console runs games, signs results with a hardware key, and a relayer submits them to Sepolia, while ENS tracks names and titles. Live website Built from scratch Deployed onchain Project stack Protocols & networks 0G ENS Uniswap Ethereum Uniswap v4 0G Compute 0G Storage Codebase DNA TypeScript 76% Solidity 11% C++ 4% CSS 4% HTML 3% Other 2% HTML/CSS Python Contracts & Web3 Foundry viem Frameworks & UI Node.js ENSv2 Vite Durable Objects Arx HaLo NFC libhalo Raspberry Pi 5 ESP32 ESP-NOW PN532 HYP2003 OpenSC P256VERIFY Arduino AI & agents Claude Agent SDK Data & cloud Cloudflare Workers Cloudflare Containers Cloudflare R2 Cloudflare Pages Docker Testing & tooling Vitest pnpm AI tools used Claude Code Claude Description A tabletop console where friends tap NFC wallet badges to play for prizes on Ethereum. Project overview Ethereum Game Box is a tabletop console where friends tap NFC wallet badges to play games for an onchain prize pool. Nobody needs a wallet app, ETH for gas, or transaction pop-ups. Each badge holds a private key that never leaves its NFC chip. Players tap to join, claim an ENS name, and stake test USDC. The Box runs the game, signs the result with a hardware P-256 key, and submits it through a relayer that pays the gas. The contract pays the winner on Sepolia. ENS handles Box licenses, player names, and competitive titles. A win can transfer champion.stockduel.gamebox.eth and count toward a cup. Players keep their names across Boxes, and anyone can look up the titles and championship results. The Box includes Quick Draw and Stock Duel. Games from the store use an AI judge running through 0G's private inference. The judge reads the match log and decides the payout. We also built a deliberately rigged game that reports inflated scores to test whether the judge catches cheating. The hardware is a Raspberry Pi 5 with a touchscreen, wireless NFC tap stations, and a USB signing token How it’s made The project is a TypeScript pnpm monorepo with Solidity contracts built using Foundry. Each player uses a HaLo NFC wallet badge. ESP32-S3 tap stations read the badges through PN532 readers and send packets over ESP-NOW to a USB receiver on the Pi. We use libhalo to communicate with the chips. Each station has a display, light, and vibration motor for immediate tap feedback. The Box signs operations with a HYP2003 USB token. It generates its P-256 private key internally and never exports it. A Python daemon accesses the token through PKCS#11 and patched OpenSC. Ethereum's P256VERIFY precompile checks the signatures onchain. GameBoxNames registers each Box's public key, so contracts can verify which Box authorized a stake or result. A Cloudflare Worker relays signed requests and pays the gas. A Durable Object submits transactions one at a time. The relayer simulates each request before spending gas. We use ENSv2 on Sepolia for Box licenses, player identities, and expiring championship titles. GBX staking keeps a Box's license active. Signed wins transfer titles and score cups. The public site reads ENS and contract events through viem without a backend or database. For store games, a Cloudflare Worker starts an AI judge in a Cloudflare Container. The judge uses 0G's private inference to compare the game's claims with the Box's match log. Our rigged game deliberately inflates its scores to test this check. The Worker verifies each turn's enclave signature against 0G's serving contract, then submits the verdict to StorePot. Valid verdicts pay the players; failed judging returns their stakes. This flow has judged and settled real matches on Sepolia. Show more Related projects Browse all showcase projects Funcaster Make boring IRL events fun again. Play games and bet with your friends to beat them. ETHGlobal Mumbai PlayFrens Play poker with frens via ENS names. Zero gas per hand, instant settlement on Yellow Network. HackMoney 2026 Meritop Automatización on-chain de recompensas para marcas y creadores con smart wallets. ETHGlobal Buenos Aires Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "A tabletop console where friends tap NFC wallet badges to play for prizes on Ethereum.",
+  "auto_summary": "Ethereum Game Box lets friends play tabletop games for an onchain prize pool by tapping NFC wallet badges, with no wallet app, gas, or pop-ups. A Raspberry Pi console runs games, signs results with a hardware key, and a relayer submits them to Sepolia, while ENS tracks names and titles.",
+  "showcase_url": "https://ethglobal.com/showcase/ethereum-game-box-x3wr8",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

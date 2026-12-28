@@ -1,0 +1,33 @@
+{
+  "id": "6gnjc",
+  "slug": "aggy-hooks",
+  "title": "Aggy Hooks",
+  "tagline": "Agentic API for probing Uniswap v4 hooked pools with real swaps",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6gnjc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/eJgUx01mkvPfL02C1M48rGELEioMT201vCHBMcGnF01tTsM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6gnjc/screenshots/42444/default.jpg",
+    "https://cdn.ethglobal.com/projects/6gnjc/screenshots/3rsvg/default.jpg",
+    "https://cdn.ethglobal.com/projects/6gnjc/screenshots/90p2z/default.jpg",
+    "https://cdn.ethglobal.com/projects/6gnjc/screenshots/rmufe/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "Agentic Markets",
+      "placement": "Finalist ClaimCheck x402 An AI agent that fact-checks claims for other agents",
+      "title": "paid per call over x402 on Hedera. Agentic Markets Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Agentic API for probing Uniswap v4 hooked pools with real swaps",
+  "auto_summary": "Uniswap v4 quoters can be fooled by hooks that act differently on real swaps. Aggy Hooks is an agent API that gets a quote and runs a tiny real swap in the same transaction, returning match, underpaid, overpaid, or reverted. Agents pay per call in USDC via x402 or MPP, with SLA-checked refunds.",
+  "showcase_url": "https://ethglobal.com/showcase/aggy-hooks-6gnjc",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

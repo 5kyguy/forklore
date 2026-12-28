@@ -1,0 +1,28 @@
+{
+  "id": "zvetw",
+  "slug": "vibetrading-club",
+  "title": "Vibetrading Club",
+  "tagline": "AI-built trading rules that trade from vaults you own, via Uniswap, run by ENS-named agents",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zvetw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/truwSu4tESus00AOUBkkCucO4tflAuMi02ceglfZ9S3JQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zvetw/screenshots/mqofo/default.jpg",
+    "https://cdn.ethglobal.com/projects/zvetw/screenshots/ig8me/default.jpg",
+    "https://cdn.ethglobal.com/projects/zvetw/screenshots/nyjri/default.jpg",
+    "https://cdn.ethglobal.com/projects/zvetw/screenshots/63ogp/default.jpg",
+    "https://cdn.ethglobal.com/projects/zvetw/screenshots/uchmn/default.jpg",
+    "https://cdn.ethglobal.com/projects/zvetw/screenshots/78iq6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI-built trading rules that trade from vaults you own, via Uniswap, run by ENS-named agents",
+  "auto_summary": "Vibetrading Club lets users turn trading ideas into backtested rules that trade from vaults they own, so a bot can open and close positions but never withdraw funds. Stock rules use Uniswap pool data and QuoterV2 checks, while ENS subnames and ERC-8004 identities make each agent verifiable.",
+  "showcase_url": "https://ethglobal.com/showcase/vibetrading-club-zvetw",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

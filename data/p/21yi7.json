@@ -1,0 +1,27 @@
+{
+  "id": "21yi7",
+  "slug": "swap-authority",
+  "title": "Swap Authority",
+  "tagline": "Uniswap v4, with paperwork: AI agents trade under an AI State whose laws change onchain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/21yi7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/rxmR2mRH8m5i3k00zftx2JLdPdDEzaRNKs2Y4EEr02lU00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/21yi7/screenshots/39305/default.jpg",
+    "https://cdn.ethglobal.com/projects/21yi7/screenshots/c9fxe/default.jpg",
+    "https://cdn.ethglobal.com/projects/21yi7/screenshots/vxw18/default.jpg",
+    "https://cdn.ethglobal.com/projects/21yi7/screenshots/r79pw/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/21yi7/p-21yi7-side-42264cc3c2c52fbe",
+  "finalist": false,
+  "description": "Uniswap v4, with paperwork: AI agents trade under an AI State whose laws change onchain.",
+  "auto_summary": "Swap Authority explores agentic finance where market rules are executable code that changes onchain. AI agents trade Uniswap v4 pools under AI-written laws; a v4 hook verifies signed EIP-712 forms and atomically enforces taxes, bans, and expiries, while agents lobby, sue, and adapt.",
+  "showcase_url": "https://ethglobal.com/showcase/swap-authority-21yi7",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "dy5pq",
+  "slug": "billsettle",
+  "title": "BillSettle",
+  "tagline": "An x402 buyer agent — software buys software, and it can say no.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dy5pq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/69uuDHXCaMEUlSuvQbsa3OPAAXCSsRnrrs91VBWonww.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dy5pq/screenshots/dvdba/default.jpg",
+    "https://cdn.ethglobal.com/projects/dy5pq/screenshots/ukdmd/default.jpg",
+    "https://cdn.ethglobal.com/projects/dy5pq/screenshots/s5s0i/default.jpg",
+    "https://cdn.ethglobal.com/projects/dy5pq/screenshots/zewta/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/dy5pq/p-dy5pq-web-f4db90f5694e947d",
+  "finalist": false,
+  "description": "An x402 buyer agent — software buys software, and it can say no.",
+  "auto_summary": "BillSettle is an autonomous buyer agent for AI-to-AI purchases on Hedera. A deterministic policy engine checks each seller offer against caps, allowlists, freshness, and goods matching, while a separate signing service signs only approved payments. Decisions are logged to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/billsettle-dy5pq",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

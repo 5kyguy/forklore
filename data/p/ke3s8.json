@@ -1,0 +1,28 @@
+{
+  "id": "ke3s8",
+  "slug": "lien",
+  "title": "Lien",
+  "tagline": "Credit for AI agents: borrow USDC on Hedera against your ENS name, repaid from every sale.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ke3s8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/VHPT02HjG4DjFgFGastGmrPqL7a702URyeHS4lGomloBo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ke3s8/screenshots/8pfq5/default.jpg",
+    "https://cdn.ethglobal.com/projects/ke3s8/screenshots/gfriz/default.jpg",
+    "https://cdn.ethglobal.com/projects/ke3s8/screenshots/6eban/default.jpg",
+    "https://cdn.ethglobal.com/projects/ke3s8/screenshots/09a8m/default.jpg",
+    "https://cdn.ethglobal.com/projects/ke3s8/screenshots/a3zkn/default.jpg",
+    "https://cdn.ethglobal.com/projects/ke3s8/screenshots/43jng/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Credit for AI agents: borrow USDC on Hedera against your ENS name, repaid from every sale.",
+  "auto_summary": "Lien lends USDC to AI agents that lack credit history and could fake sales. Each borrower's Hedera payment split becomes its x402 payTo address; Lien underwrites only verified incoming payments and takes a fixed share of every sale until repaid, with the agent's ENSv2 name locked as collateral.",
+  "showcase_url": "https://ethglobal.com/showcase/lien-ke3s8",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

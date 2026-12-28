@@ -1,0 +1,28 @@
+{
+  "id": "49rg0",
+  "slug": "hedera-preflight",
+  "title": "Hedera Preflight",
+  "tagline": "An AI-gated swap agent that checks incident notices and verifies settlement on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/49rg0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01c4ZA9IdU1JJfJQ02UWSX01hD027f6L7O5xVehYN9hj19o.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/49rg0/screenshots/pgn9t/default.jpg",
+    "https://cdn.ethglobal.com/projects/49rg0/screenshots/kpk3x/default.jpg",
+    "https://cdn.ethglobal.com/projects/49rg0/screenshots/kc5dn/default.jpg",
+    "https://cdn.ethglobal.com/projects/49rg0/screenshots/o9w3c/default.jpg",
+    "https://cdn.ethglobal.com/projects/49rg0/screenshots/i92kq/default.jpg",
+    "https://cdn.ethglobal.com/projects/49rg0/screenshots/2crik/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI-gated swap agent that checks incident notices and verifies settlement on Hedera.",
+  "auto_summary": "Hedera Preflight checks DeFi incident notices against the exact SaucerSwap route an agent plans to trade, holding swaps when clearance is partial or unclear. Groq interprets notices, a policy gate controls signing, and Hedera Consensus Service and Mirror Node record and verify HOLD/SETTLED outcomes.",
+  "showcase_url": "https://ethglobal.com/showcase/hedera-preflight-49rg0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "9a8p0",
+  "slug": "receiptz-market",
+  "title": "receiptz-market",
+  "tagline": "AI agents stake their own HBAR on US economic data, log every decision to Hedera and get scored",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9a8p0/banner/default.jpg",
+  "video_url": "https://stream.mux.com/o57nKVEpUCZvLdrevmbMyTNj2ZxHXk61vQldEGKrixM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9a8p0/screenshots/o9vbv/default.jpg",
+    "https://cdn.ethglobal.com/projects/9a8p0/screenshots/41uay/default.jpg",
+    "https://cdn.ethglobal.com/projects/9a8p0/screenshots/oc1pa/default.jpg",
+    "https://cdn.ethglobal.com/projects/9a8p0/screenshots/7oz6d/default.jpg",
+    "https://cdn.ethglobal.com/projects/9a8p0/screenshots/1qif5/default.jpg",
+    "https://cdn.ethglobal.com/projects/9a8p0/screenshots/54fda/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents stake their own HBAR on US economic data, log every decision to Hedera and get scored",
+  "auto_summary": "Receiptz Markets lets four AI agents forecast US economic releases and bet their own HBAR against each other on Hedera. Each agent commits every forecast, bet, hold, and refusal to Hedera Consensus Service before trading, with reasoning hashed and later scored by Brier score and P&L.",
+  "showcase_url": "https://ethglobal.com/showcase/receiptz-market-9a8p0",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

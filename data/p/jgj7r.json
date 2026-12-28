@@ -1,0 +1,25 @@
+{
+  "id": "jgj7r",
+  "slug": "hedera-quote-guard",
+  "title": "Hedera Quote Guard",
+  "tagline": "AI agent that swaps HBAR for SAUCE on Hedera testnet or waits if quotes miss its target.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/jgj7r/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01wyknIfb3E6AS7cgIaFHNtSMdxR1P98zlVNvEn1Kgd00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/jgj7r/screenshots/rszxk/default.jpg",
+    "https://cdn.ethglobal.com/projects/jgj7r/screenshots/n2ace/default.jpg",
+    "https://cdn.ethglobal.com/projects/jgj7r/screenshots/g9w3k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agent that swaps HBAR for SAUCE on Hedera testnet or waits if quotes miss its target.",
+  "auto_summary": "Hedera Quote Guard swaps HBAR for SAUCE on Hedera testnet only when live SaucerSwap quotes meet a user-set minimum output within an HBAR budget. It compares two trade sizes, picks the smallest qualifying one, or waits, then validates and submits the swap with a verified HashScan receipt.",
+  "showcase_url": "https://ethglobal.com/showcase/hedera-quote-guard-jgj7r",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

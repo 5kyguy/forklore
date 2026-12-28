@@ -1,0 +1,26 @@
+{
+  "id": "i6exu",
+  "slug": "daybook",
+  "title": "Daybook",
+  "tagline": "Turn wallet history into a statement you can check against the original receipts.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/i6exu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/PmiVAVqKukX2N0168YQYPxN6Hj37a9qOrPujfS9a01ruk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/i6exu/screenshots/ti3ke/default.jpg",
+    "https://cdn.ethglobal.com/projects/i6exu/screenshots/omwhe/default.jpg",
+    "https://cdn.ethglobal.com/projects/i6exu/screenshots/dqby3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/i6exu/p-i6exu-side-e4a73740a17a1a75",
+  "finalist": false,
+  "description": "Turn wallet history into a statement you can check against the original receipts.",
+  "auto_summary": "Daybook turns an Ethereum wallet’s history into a checkable statement for people getting paid, swapping or tracking reimbursements. It rebuilds transfers from RPC receipts and Blockscout, separates similar deposits by token contract, checks Uniswap swaps against pools, and verifies EIP-712 receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/daybook-i6exu",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

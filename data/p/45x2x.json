@@ -1,0 +1,28 @@
+{
+  "id": "45x2x",
+  "slug": "runway",
+  "title": "Runway",
+  "tagline": "AI treasury agent: the board approves a crash plan on ENS, Hedera runs it even if the agent dies.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/45x2x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BL00168BjPe7HSph2dItMAC91M49SEsgTtGs5957R87o.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/45x2x/screenshots/qriqc/default.jpg",
+    "https://cdn.ethglobal.com/projects/45x2x/screenshots/netux/default.jpg",
+    "https://cdn.ethglobal.com/projects/45x2x/screenshots/k2otr/default.jpg",
+    "https://cdn.ethglobal.com/projects/45x2x/screenshots/tkuj1/default.jpg",
+    "https://cdn.ethglobal.com/projects/45x2x/screenshots/ndu0x/default.jpg",
+    "https://cdn.ethglobal.com/projects/45x2x/screenshots/n7b04/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI treasury agent: the board approves a crash plan on ENS, Hedera runs it even if the agent dies.",
+  "auto_summary": "Runway is an AI treasury agent for DAOs and startups holding volatile HBAR but paying bills in dollars. The board sets policy in ENS, while a Hedera contract can execute an approved crash plan on its own if the agent goes offline, selling HBAR in capped tranches at oracle-checked prices.",
+  "showcase_url": "https://ethglobal.com/showcase/runway-45x2x",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

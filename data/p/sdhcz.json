@@ -1,0 +1,26 @@
+{
+  "id": "sdhcz",
+  "slug": "blackbox",
+  "title": "BlackBox",
+  "tagline": "A flight recorder for AI robots: decisions proven on 0G, searchable on Arkiv, checkable by anyone.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sdhcz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/MLNpFZHDetKemslWMXtsx01ZdSywtNIBZyjOvVFmO8Fo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sdhcz/screenshots/exq4h/default.jpg",
+    "https://cdn.ethglobal.com/projects/sdhcz/screenshots/w21fm/default.jpg",
+    "https://cdn.ethglobal.com/projects/sdhcz/screenshots/iumvp/default.jpg",
+    "https://cdn.ethglobal.com/projects/sdhcz/screenshots/uc4rb/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A flight recorder for AI robots: decisions proven on 0G, searchable on Arkiv, checkable by anyone.",
+  "auto_summary": "Drones inspect infrastructure, but their decisions live in operator databases, so owners, insurers and makers must trust them. BlackBox records each robot decision as a signed hash-chained log anchored on 0G Chain and stored on 0G Storage, with findings searchable on Arkiv and browser-verifiable.",
+  "showcase_url": "https://ethglobal.com/showcase/blackbox-sdhcz",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

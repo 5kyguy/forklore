@@ -1,0 +1,27 @@
+{
+  "id": "ro8mw",
+  "slug": "resona",
+  "title": "Resona",
+  "tagline": "Resona verifies event check-ins with World ID and phone sonar, then records attendance on Arkiv.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ro8mw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kxiJC003Z57iqIwSwzFsF519DiEz2nzpMSWJmMxfCk7E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ro8mw/screenshots/qqzu3/default.jpg",
+    "https://cdn.ethglobal.com/projects/ro8mw/screenshots/06r2u/default.jpg",
+    "https://cdn.ethglobal.com/projects/ro8mw/screenshots/0s3os/default.jpg",
+    "https://cdn.ethglobal.com/projects/ro8mw/screenshots/ms9q1/default.jpg",
+    "https://cdn.ethglobal.com/projects/ro8mw/screenshots/rhrqh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Resona verifies event check-ins with World ID and phone sonar, then records attendance on Arkiv.",
+  "auto_summary": "Resona tackles event ticketing and check-in by linking tickets to verified attendees and confirming presence at the door. It combines World ID, phone-to-phone acoustic proximity checks, wallet signatures, and Arkiv attendance records to limit duplicate entry and make event history verifiable.",
+  "showcase_url": "https://ethglobal.com/showcase/resona-ro8mw",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

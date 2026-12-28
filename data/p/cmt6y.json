@@ -1,0 +1,26 @@
+{
+  "id": "cmt6y",
+  "slug": "picus",
+  "title": "Picus",
+  "tagline": "Uniswap v4 hook lets LPs enforce market-driven swap limits and dynamic fees using onchain strategies",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cmt6y/banner/default.jpg",
+  "video_url": "https://stream.mux.com/3tHOMtJyOeBGU64uYVTReYysywCwK3w1ycK4oiuxFJY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cmt6y/screenshots/jk8f8/default.jpg",
+    "https://cdn.ethglobal.com/projects/cmt6y/screenshots/a9oci/default.jpg",
+    "https://cdn.ethglobal.com/projects/cmt6y/screenshots/piuui/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/SHLOK333/Picus",
+  "finalist": false,
+  "description": "Uniswap v4 hook lets LPs enforce market-driven swap limits and dynamic fees using onchain strategies",
+  "auto_summary": "Picus is a Uniswap v4 beforeSwap hook that lets liquidity providers enforce onchain swap limits and dynamic fees based on volatility, price oracles, or custom state machines. Modular rule engine and registry contracts hold strategy logic, while a dashboard gives LPs pool control and wallet signing.",
+  "showcase_url": "https://ethglobal.com/showcase/picus-cmt6y",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

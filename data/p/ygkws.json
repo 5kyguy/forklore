@@ -1,0 +1,36 @@
+{
+  "id": "ygkws",
+  "slug": "rupeerail",
+  "title": "RupeeRail",
+  "tagline": "Bridging India’s QR Payment network (UPI) with on chain stablecoins payments for humans & AI agents.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ygkws/banner/default.jpg",
+  "video_url": "https://stream.mux.com/G9r5PNW1PiMpLretq9N9yEODEtwgaiFCP00XNpMbSjOw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ygkws/screenshots/mzewa/default.jpg",
+    "https://cdn.ethglobal.com/projects/ygkws/screenshots/73y1b/default.jpg",
+    "https://cdn.ethglobal.com/projects/ygkws/screenshots/xee8z/default.jpg",
+    "https://cdn.ethglobal.com/projects/ygkws/screenshots/rydja/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Mumbai 2 awards",
+      "placement": "Finalist"
+    },
+    {
+      "sponsor": "ETHGlobal Mumbai ETHGlobal Mumbai",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Bridging India’s QR Payment network (UPI) with on chain stablecoins payments for humans & AI agents.",
+  "auto_summary": "RupeeRail lets stablecoin holders pay any UPI merchant in India by scanning a standard QR code, with a gasless escrow vault on Arc or Whitechain releasing funds after a dispute window. The same pool supports rupee onramps via Razorpay and budgeted AI agents that complete UPI checkouts.",
+  "showcase_url": "https://ethglobal.com/showcase/rupeerail-ygkws",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

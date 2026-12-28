@@ -1,0 +1,25 @@
+{
+  "id": "wh7z9",
+  "slug": "xmarket",
+  "title": "xMarket",
+  "tagline": "Autonomous AI agent executing verified onchain bracket trades from breaking social event triggers",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wh7z9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/dW2GXfbe2EQHCl4woYDk81DiTqKe6UdAVaX4lN5PKwc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wh7z9/screenshots/s358d/default.jpg",
+    "https://cdn.ethglobal.com/projects/wh7z9/screenshots/ojy6q/default.jpg",
+    "https://cdn.ethglobal.com/projects/wh7z9/screenshots/t2w4z/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Autonomous AI agent executing verified onchain bracket trades from breaking social event triggers",
+  "auto_summary": "xMarket is an autonomous trading agent that turns breaking social posts into verified onchain bracket trades. It uses 0G TEE inference to score sentiment and confidence, then executes MEV-protected take-profit/stop-loss orders on Arbitrum via Definitive Flash, with fee rebates funding compute.",
+  "showcase_url": "https://ethglobal.com/showcase/xmarket-wh7z9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

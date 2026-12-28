@@ -1,0 +1,25 @@
+{
+  "id": "nuj0a",
+  "slug": "invoiceguard",
+  "title": "InvoiceGuard",
+  "tagline": "Governed invoice payments with ENS identities, spending limits and independent human review.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/nuj0a/banner/default.jpg",
+  "video_url": "https://stream.mux.com/mQsDEm1KMVfPMNc026yTVMD6RpMcCNdJ0001YwwyLiPiHA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/nuj0a/screenshots/gmp07/default.jpg",
+    "https://cdn.ethglobal.com/projects/nuj0a/screenshots/451ia/default.jpg",
+    "https://cdn.ethglobal.com/projects/nuj0a/screenshots/qb5i7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Governed invoice payments with ENS identities, spending limits and independent human review.",
+  "auto_summary": "InvoiceGuard helps small teams pay invoices under on-chain controls: ENSv2 resolves vendors, and a governed Bloxchain account enforces allowlists, spending limits, duplicate-ID checks, and invoice-specific reviewer approval for larger payments. Separate wallets sign, broadcast, and review.",
+  "showcase_url": "https://ethglobal.com/showcase/invoiceguard-nuj0a",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

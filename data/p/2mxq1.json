@@ -1,0 +1,25 @@
+{
+  "id": "2mxq1",
+  "slug": "kiroshi",
+  "title": "kiroshi",
+  "tagline": "Private x402 for AI agents on Hedera: hidden payments and DeFi, with ZK-proven spending rules",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2mxq1/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Qih1vX1DYCYnv1tUlunAFG00mMjBOa6luU00CAu7DlfoM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2mxq1/screenshots/qt130/default.jpg",
+    "https://cdn.ethglobal.com/projects/2mxq1/screenshots/2f27p/default.jpg",
+    "https://cdn.ethglobal.com/projects/2mxq1/screenshots/5rawc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private x402 for AI agents on Hedera: hidden payments and DeFi, with ZK-proven spending rules",
+  "auto_summary": "AI agents paying for x402 services on Hedera expose every payment, while a private pool lets anyone with the agent key spend freely. Kiroshi enforces owner-set rules—max per payment, allowed sellers, owner-only withdrawals—in a ZK proof, with a relayer submitting payments and paying gas for a fee.",
+  "showcase_url": "https://ethglobal.com/showcase/kiroshi-2mxq1",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

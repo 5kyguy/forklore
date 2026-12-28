@@ -1,0 +1,34 @@
+{
+  "id": "ukp9z",
+  "slug": "cringe-court",
+  "title": "cringe-court",
+  "tagline": "A comedy courtroom where AI lawyers argue your case and a World-verified human jury rules onchain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ukp9z/banner/default.jpg",
+  "video_url": "https://stream.mux.com/n4t7cdwUqyOVBAk7GteFsvEeFJc6tqCEEyBjWZR02aDE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ukp9z/screenshots/g0fy2/default.jpg",
+    "https://cdn.ethglobal.com/projects/ukp9z/screenshots/1g5b5/default.jpg",
+    "https://cdn.ethglobal.com/projects/ukp9z/screenshots/rhzgq/default.jpg",
+    "https://cdn.ethglobal.com/projects/ukp9z/screenshots/rqhyn/default.jpg",
+    "https://cdn.ethglobal.com/projects/ukp9z/screenshots/ke22u/default.jpg",
+    "https://cdn.ethglobal.com/projects/ukp9z/screenshots/0vsaq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Cannes 2026",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "A comedy courtroom where AI lawyers argue your case and a World-verified human jury rules onchain.",
+  "auto_summary": "A comedy courtroom game where AI lawyers argue petty disputes and confessions while World ID-verified humans vote onchain. AI dialogue runs on 0G open models and never affects payouts; jurors commit and reveal votes, with USDC fees and bonds settled by smart contracts on Arc testnet.",
+  "showcase_url": "https://ethglobal.com/showcase/cringe-court-ukp9z",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

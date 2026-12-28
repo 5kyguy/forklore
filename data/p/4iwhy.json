@@ -1,0 +1,25 @@
+{
+  "id": "4iwhy",
+  "slug": "readmit",
+  "title": "Readmit",
+  "tagline": "Explains why an EIP-8141 transaction was rejected or failed, and fixes it before you send.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4iwhy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DWH2y7poA7RAQjQ02Kg02xUwujPhS00SzPHqqPVimkpR2c.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4iwhy/screenshots/1v48q/default.jpg",
+    "https://cdn.ethglobal.com/projects/4iwhy/screenshots/d9y61/default.jpg",
+    "https://cdn.ethglobal.com/projects/4iwhy/screenshots/3d3z1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Explains why an EIP-8141 transaction was rejected or failed, and fixes it before you send.",
+  "auto_summary": "EIP-8141 frame transactions can fail with only a terse mempool rule ID or bare revert. Readmit diagnoses them frame by frame, showing gas, payer, rule and fix, dry-runs before sending, and applies machine-readable patches for fixable issues. It also flags validation that reads mutable storage.",
+  "showcase_url": "https://ethglobal.com/showcase/readmit-4iwhy",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "kqohk",
+  "slug": "darwindesk",
+  "title": "DarwinDesk",
+  "tagline": "Self-funding DeFi agents: x402 revenue on Hedera, Uniswap v4 risk hooks, ENSv2 survival pruning.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/kqohk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/s9ZBtA2etE55fgYp1k02WVdkDJAuPvKjt2sbYXoyJquc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/kqohk/screenshots/rumug/default.jpg",
+    "https://cdn.ethglobal.com/projects/kqohk/screenshots/f7cdb/default.jpg",
+    "https://cdn.ethglobal.com/projects/kqohk/screenshots/3os5e/default.jpg",
+    "https://cdn.ethglobal.com/projects/kqohk/screenshots/mbory/default.jpg",
+    "https://cdn.ethglobal.com/projects/kqohk/screenshots/jty8s/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Self-funding DeFi agents: x402 revenue on Hedera, Uniswap v4 risk hooks, ENSv2 survival pruning.",
+  "auto_summary": "DarwinDesk tackles autonomous DeFi agents that become cost centers with opaque payments and risky swaps. Agents sell x402 quotes on Hedera, log revenue, gas and decisions to HCS; deterministic replay prunes unprofitable agents via ENSv2 while Uniswap v4 hooks enforce swap caps and volatility limits.",
+  "showcase_url": "https://ethglobal.com/showcase/darwindesk-kqohk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

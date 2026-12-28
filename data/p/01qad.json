@@ -1,0 +1,28 @@
+{
+  "id": "01qad",
+  "slug": "wader-agent",
+  "title": "wader-agent",
+  "tagline": "Gives honest token pools an ENS name, and takes it back if the pool gets drained",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/01qad/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01BOvrcB01kVCwJyKrq02vR2hLfsM00A3WiKVvJ1l9QV7QI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/01qad/screenshots/nod7u/default.jpg",
+    "https://cdn.ethglobal.com/projects/01qad/screenshots/v70eo/default.jpg",
+    "https://cdn.ethglobal.com/projects/01qad/screenshots/zt424/default.jpg",
+    "https://cdn.ethglobal.com/projects/01qad/screenshots/89h6a/default.jpg",
+    "https://cdn.ethglobal.com/projects/01qad/screenshots/ojw9h/default.jpg",
+    "https://cdn.ethglobal.com/projects/01qad/screenshots/y9ni1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Gives honest token pools an ENS name, and takes it back if the pool gets drained",
+  "auto_summary": "wader-agent gives honest token pools an ENS name showing a live health signal from a Uniswap v4 hook that counts trades and liquidity. If the pool is drained, the agent revokes the name. It also manages a SaucerSwap pool on Hedera, adding liquidity within limits and logging decisions.",
+  "showcase_url": "https://ethglobal.com/showcase/wader-agent-01qad",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

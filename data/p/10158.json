@@ -1,0 +1,26 @@
+{
+  "id": "10158",
+  "slug": "tenor",
+  "title": "Tenor",
+  "tagline": " Tenor is the prop firm on Circle's Arc where skilled traders get funded with real capital.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/10158/banner/default.jpg",
+  "video_url": "https://stream.mux.com/eCgrgNDtF3Hh7UI46G7ZS1a7s00tPlqV4encffzB3lOs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/10158/screenshots/7swx8/default.jpg",
+    "https://cdn.ethglobal.com/projects/10158/screenshots/qxw9k/default.jpg",
+    "https://cdn.ethglobal.com/projects/10158/screenshots/24o5m/default.jpg",
+    "https://cdn.ethglobal.com/projects/10158/screenshots/dsjji/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Tenor is the prop firm on Circle's Arc where skilled traders get funded with real capital.",
+  "auto_summary": "Tenor is a prop trading firm on Circle's Arc that funds skilled traders with real capital without trading against them. Funded trades route to onchain venues, losses are pre-funded in a RiskReserve contract, and evaluation fills simulate Extended's live order book, with transparent pricing.",
+  "showcase_url": "https://ethglobal.com/showcase/tenor-10158",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

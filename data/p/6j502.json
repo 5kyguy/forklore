@@ -1,0 +1,26 @@
+{
+  "id": "6j502",
+  "slug": "pinky-promise",
+  "title": "pinky promise",
+  "tagline": "A sensor signs the cold chain, and a proven breach freezes the tokenized warehouse receipt",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6j502/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6j502/screenshots/ekt13/default.jpg",
+    "https://cdn.ethglobal.com/projects/6j502/screenshots/dtgqm/default.jpg",
+    "https://cdn.ethglobal.com/projects/6j502/screenshots/zp4zz/default.jpg",
+    "https://cdn.ethglobal.com/projects/6j502/screenshots/10u6k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/6j502/p-6j502-web-5d18bd809c984c54",
+  "finalist": false,
+  "description": "A sensor signs the cold chain, and a proven breach freezes the tokenized warehouse receipt",
+  "auto_summary": "Pinky Promise lets buyers verify how goods were stored before purchasing a tokenized warehouse receipt. A sensor device signs temperature and humidity readings, custody handoffs are checked by a 0G model, and a device-signed breach freezes the Hedera-issued lot until an inspector releases it.",
+  "showcase_url": "https://ethglobal.com/showcase/pinky-promise-6j502",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

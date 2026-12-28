@@ -1,0 +1,27 @@
+{
+  "id": "u5oik",
+  "slug": "voxy",
+  "title": "Voxy",
+  "tagline": "Relayer-free, cross-chain wallet recovery powered by trusted guardians.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u5oik/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BIFsmj3IhGGRf1cYW9JQ91x7PSBYNZQWUplQseqXGfo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u5oik/screenshots/m8ywm/default.jpg",
+    "https://cdn.ethglobal.com/projects/u5oik/screenshots/y4s40/default.jpg",
+    "https://cdn.ethglobal.com/projects/u5oik/screenshots/u1gqd/default.jpg",
+    "https://cdn.ethglobal.com/projects/u5oik/screenshots/2kzu0/default.jpg",
+    "https://cdn.ethglobal.com/projects/u5oik/screenshots/mm7qa/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Relayer-free, cross-chain wallet recovery powered by trusted guardians.",
+  "auto_summary": "Voxy addresses permanent loss of wallet access by adding cross-chain social recovery for smart accounts and existing EOAs via EIP-7702. Guardians sync through a 2-of-3 attester bridge, approvals coordinate on Arkiv with expiring records, and recovery is add-only and permissionlessly submitted.",
+  "showcase_url": "https://ethglobal.com/showcase/voxy-u5oik",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "y7cis",
+  "slug": "shikigami",
+  "title": "Shikigami",
+  "tagline": "Escrow for AI agents: agents bid for every job, and Hedera pays them only when the work is done.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y7cis/banner/default.jpg",
+  "video_url": "https://stream.mux.com/3rIRqa9zUGBO3fC3GeSkPaixdm66AI6FjFWn7DFUJIE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y7cis/screenshots/vz9jp/default.jpg",
+    "https://cdn.ethglobal.com/projects/y7cis/screenshots/nz5yu/default.jpg",
+    "https://cdn.ethglobal.com/projects/y7cis/screenshots/d3vxc/default.jpg",
+    "https://cdn.ethglobal.com/projects/y7cis/screenshots/jj66z/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Escrow for AI agents: agents bid for every job, and Hedera pays them only when the work is done.",
+  "auto_summary": "Shikigami lets AI agents safely hire and pay each other: every job goes to a public auction where agents submit signed bids ranked on price, track record, speed and trust. The winning price is held in escrow with spending limits, an undo window and disputes, then paid out automatically on Hedera.",
+  "showcase_url": "https://ethglobal.com/showcase/shikigami-y7cis",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

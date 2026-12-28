@@ -1,0 +1,26 @@
+{
+  "id": "pan7x",
+  "slug": "boundorder",
+  "title": "BoundOrder",
+  "tagline": "ENSv2-isolated AI swap orders with Hedera HCS audit logs & capped SaucerSwap/Uniswap execution.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pan7x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/JqldetqFIeagWxeZxjB8loRfucnYU4YbqbOmuUQIBVE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pan7x/screenshots/4taoq/default.jpg",
+    "https://cdn.ethglobal.com/projects/pan7x/screenshots/4uxov/default.jpg",
+    "https://cdn.ethglobal.com/projects/pan7x/screenshots/vszqa/default.jpg",
+    "https://cdn.ethglobal.com/projects/pan7x/screenshots/2w86w/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "ENSv2-isolated AI swap orders with Hedera HCS audit logs & capped SaucerSwap/Uniswap execution.",
+  "auto_summary": "BoundOrder gives each AI DeFi swap order its own ENSv2 subname and PermissionedResolver, so a bad agent cannot alter sibling orders or exceed bounds. Gemini decisions are strictly checked in code, logged to Hedera HCS, and executed via capped SaucerSwap or Uniswap Permit2 allowances.",
+  "showcase_url": "https://ethglobal.com/showcase/boundorder-pan7x",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tuqx8",
+  "slug": "assay-protocol",
+  "title": "assay-protocol",
+  "tagline": "Uniswap v4 hooks declare their max cost to traders. Assay checks every swap and punishes breaches.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/tuqx8/banner/default.jpg",
+  "video_url": "https://stream.mux.com/uQiS7RM2qtePMdk1R4jtMNGCww7M55u800aXnrEUm3ws.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/tuqx8/screenshots/0ycti/default.jpg",
+    "https://cdn.ethglobal.com/projects/tuqx8/screenshots/4ztek/default.jpg",
+    "https://cdn.ethglobal.com/projects/tuqx8/screenshots/vjw9g/default.jpg",
+    "https://cdn.ethglobal.com/projects/tuqx8/screenshots/4ze2b/default.jpg",
+    "https://cdn.ethglobal.com/projects/tuqx8/screenshots/d220b/default.jpg",
+    "https://cdn.ethglobal.com/projects/tuqx8/screenshots/7bg9c/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Uniswap v4 hooks declare their max cost to traders. Assay checks every swap and punishes breaches.",
+  "auto_summary": "Uniswap v4 hooks can quietly charge traders more than expected. Assay lets hook operators publish a maximum fee and extra cost bound with an ETH bond; AssayRouter compares each swap against a hook-free baseline and reverts violations on-chain, suspends the hook, and freezes its bond.",
+  "showcase_url": "https://ethglobal.com/showcase/assay-protocol-tuqx8",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

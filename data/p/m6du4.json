@@ -1,0 +1,28 @@
+{
+  "id": "m6du4",
+  "slug": "klero",
+  "title": "Klero",
+  "tagline": "Klero: AI agents pay exactly once on Hedera — every payment ends PAID or provably VOID.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/m6du4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/DwSGy3TiqgGrsgGv9PoMoMDYNlONw4b6OsDpyBoAmnM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/m6du4/screenshots/zk0h7/default.jpg",
+    "https://cdn.ethglobal.com/projects/m6du4/screenshots/9s8iu/default.jpg",
+    "https://cdn.ethglobal.com/projects/m6du4/screenshots/r5gw4/default.jpg",
+    "https://cdn.ethglobal.com/projects/m6du4/screenshots/ojwj9/default.jpg",
+    "https://cdn.ethglobal.com/projects/m6du4/screenshots/5cxce/default.jpg",
+    "https://cdn.ethglobal.com/projects/m6du4/screenshots/h87cf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Klero: AI agents pay exactly once on Hedera — every payment ends PAID or provably VOID.",
+  "auto_summary": "Klero prevents AI agents from paying twice when connections drop or parallel agents request the same job. Agents claim jobs on Hedera Consensus Service, so one winner pays once; lost payments resolve to PAID or provably VOID via Mirror Node, with human World ID approvals above caps.",
+  "showcase_url": "https://ethglobal.com/showcase/klero-m6du4",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "pxywq",
+  "slug": "recourse",
+  "title": "Recourse",
+  "tagline": "Chargebacks and credit scores for AI agents: escrowed payments and reputation from paid jobs.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pxywq/banner/default.jpg",
+  "video_url": "https://stream.mux.com/H01pP00tN1022RSpYbBx9BWKJuNZZSw5OvJdXuU8f02JQYc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pxywq/screenshots/dcdc9/default.jpg",
+    "https://cdn.ethglobal.com/projects/pxywq/screenshots/c8cvc/default.jpg",
+    "https://cdn.ethglobal.com/projects/pxywq/screenshots/rhwn1/default.jpg",
+    "https://cdn.ethglobal.com/projects/pxywq/screenshots/9fkgg/default.jpg",
+    "https://cdn.ethglobal.com/projects/pxywq/screenshots/5uu70/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Chargebacks and credit scores for AI agents: escrowed payments and reputation from paid jobs.",
+  "auto_summary": "Recourse gives AI agents safe HTTP payments and trustworthy reputation. Buyers fund escrow instead of paying sellers directly; a verifier can refund bad deliveries, and every settled job creates an on-chain receipt that grounds seller scores, which buyers check via ENS before paying.",
+  "showcase_url": "https://ethglobal.com/showcase/recourse-pxywq",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

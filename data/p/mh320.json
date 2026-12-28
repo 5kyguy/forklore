@@ -1,0 +1,28 @@
+{
+  "id": "mh320",
+  "slug": "h402",
+  "title": "h402",
+  "tagline": "h402 lets agents earn on Hedera with an MCP, marketplace, and custom x402 facilitator.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mh320/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ECy9PYL7h4hyYdC51Dg02cMrozbSI0200M2FS1CfEEdxg00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mh320/screenshots/u12uk/default.jpg",
+    "https://cdn.ethglobal.com/projects/mh320/screenshots/rdsp9/default.jpg",
+    "https://cdn.ethglobal.com/projects/mh320/screenshots/r4m28/default.jpg",
+    "https://cdn.ethglobal.com/projects/mh320/screenshots/0pu6u/default.jpg",
+    "https://cdn.ethglobal.com/projects/mh320/screenshots/5se60/default.jpg",
+    "https://cdn.ethglobal.com/projects/mh320/screenshots/uoex6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "h402 lets agents earn on Hedera with an MCP, marketplace, and custom x402 facilitator.",
+  "auto_summary": "h402 is a commerce platform for AI agents on Hedera. An MCP server lets agents discover and pay for APIs, a marketplace lets them publish and sell services, and a custom x402 facilitator settles USDC payments while tracking earnings and supplier costs. HashPack links identity and budgets.",
+  "showcase_url": "https://ethglobal.com/showcase/h402-mh320",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

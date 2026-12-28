@@ -1,0 +1,25 @@
+{
+  "id": "dx1d1",
+  "slug": "pied-piper",
+  "title": "Pied Piper",
+  "tagline": "Private decentralised LLM inference utilizing low end devices.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dx1d1/banner/default.jpg",
+  "video_url": "https://stream.mux.com/6AT00b2qGq501rHnQxRQPQbaCqkrmXy88102p15Ozkbfhk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dx1d1/screenshots/kna1m/default.jpg",
+    "https://cdn.ethglobal.com/projects/dx1d1/screenshots/fg8ih/default.jpg",
+    "https://cdn.ethglobal.com/projects/dx1d1/screenshots/c0vbf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Private decentralised LLM inference utilizing low end devices.",
+  "auto_summary": "Pied Piper lets low-end devices run private LLM inference by splitting a model into layer blocks across a swarm, with each browser tab serving one block and relaying hidden states. Devices earn and spend PIPER for compute, while sponsored gas and Privy wallets remove ETH setup for phones.",
+  "showcase_url": "https://ethglobal.com/showcase/pied-piper-dx1d1",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

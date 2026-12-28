@@ -1,0 +1,24 @@
+{
+  "id": "caevf",
+  "slug": "tabs",
+  "title": "Tabs",
+  "tagline": "tabs dao tooling for token launches small and mid cap etc. tabs dao tooling for token launche",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/caevf/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/caevf/screenshots/pr4ah/default.jpg",
+    "https://cdn.ethglobal.com/projects/caevf/screenshots/eviz2/default.jpg",
+    "https://cdn.ethglobal.com/projects/caevf/screenshots/3iziu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "tabs dao tooling for token launches small and mid cap etc. tabs dao tooling for token launche",
+  "auto_summary": "Tabs provides DAO tooling for small and mid-cap token launches, addressing the need for accessible launch infrastructure. Built with Solidity, OpenZeppelin, Hardhat, Foundry, TypeScript, and React, it targets Ethereum, Arbitrum, and Base using scaffold-eth, ethers.js, and PostgreSQL.",
+  "showcase_url": "https://ethglobal.com/showcase/tabs-caevf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

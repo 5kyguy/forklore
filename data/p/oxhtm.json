@@ -1,0 +1,28 @@
+{
+  "id": "oxhtm",
+  "slug": "aethra",
+  "title": "AETHRA",
+  "tagline": "Voice AI companions that can't spend a coin without a fresh World ID approval from a real human",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/oxhtm/banner/default.jpg",
+  "video_url": "https://stream.mux.com/em2widD02yezCXHZ01qkINOiEDXZUYOA01WbE13fE3inaU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/oxhtm/screenshots/98d8c/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxhtm/screenshots/ztk88/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxhtm/screenshots/omiwb/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxhtm/screenshots/vni69/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxhtm/screenshots/dcfz6/default.jpg",
+    "https://cdn.ethglobal.com/projects/oxhtm/screenshots/oqwwv/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Voice AI companions that can't spend a coin without a fresh World ID approval from a real human",
+  "auto_summary": "AETHRA is a voice-first AI companion that can propose on-chain actions on 0G but cannot execute them without a fresh World ID Agent Pass approval from a real human. Each approval is single-use, expires in five minutes, and is bound to the exact transaction, so the AI proposes and the human decides.",
+  "showcase_url": "https://ethglobal.com/showcase/aethra-oxhtm",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

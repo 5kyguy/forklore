@@ -1,0 +1,34 @@
+{
+  "id": "0mrkk",
+  "slug": "stance",
+  "title": "Stance",
+  "tagline": "Say what you think ETH will do, in one sentence. Know your cost, payout and odds before you pay.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/0mrkk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/xOyd8k1Lz2lSaFNjeFMhTZDToXEYAM4pXhgdt302Q00x00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/0mrkk/screenshots/jbr45/default.jpg",
+    "https://cdn.ethglobal.com/projects/0mrkk/screenshots/q5t9o/default.jpg",
+    "https://cdn.ethglobal.com/projects/0mrkk/screenshots/cv1v0/default.jpg",
+    "https://cdn.ethglobal.com/projects/0mrkk/screenshots/310o9/default.jpg",
+    "https://cdn.ethglobal.com/projects/0mrkk/screenshots/6cecq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "app Loading demo Stance ETHGlobal Mumbai 1inch",
+      "placement": "3rd place",
+      "title": "Build an Aqua App Dates Nov 5–7, 2026 Format In person Category Trading & Markets Website stance.omisaur.app Source ombhojane/stance Share More projects Partner with ETHGlobal At a glance Stance turns an ETH price view into a one-sentence trade with upfront cost, payout and odds, built as fully backed call or put spreads on Base. Traders can never lose more than they paid, while vault depositors act as the house and earn the spread on each trade, settled via Chainlink feeds. Built from scratch Project stack Protocols & networks 0G 1inch Chainlink Uniswap Base 1inch Aqua Chainlink Data Feeds Chainlink CRE 0G Compute Uniswap v3 Codebase DNA TypeScript 73% Solidity 16% HTML 5% Python 3% JavaScript 1% Other 2% Tailwind CSS Contracts & Web3 ethers.js Foundry viem wagmi OpenZeppelin Solady WalletConnect Frameworks & UI Next.js React.js Framer Motion Zod Data & cloud Google Cloud Run Docker AI tools used Claude Code OpenAI Description Say what you think ETH will do, in one sentence. Know your cost, payout and odds before you pay. Project overview SEBI found that 93% of individual F&O traders in India lost money over three years, about ₹2 lakh each on average. Options are hard to read. Your loss can grow after you enter. And you can be right about the price and still lose money. Stance turns a trade into one sentence: \"I want to make $500 if ETH ends above $3,000 on Nov 27.\" Before you pay, you see three numbers: what you pay, what you get if you're right, and the chance of it happening. Under the hood, each stance is an ETH call or put spread. It is fully backed: the money to pay you is locked the moment you trade. So: You can never lose more than you paid. No margin calls, no liquidations. Only the price on your date matters. If you're right on the date, you get paid. Anyone can be the house. Deposit into a vault and earn the spread on every trade. The odds come from a pricing desk. Live market data goes into 0G's own model, running inside a TEE, and every quote shows a receipt you can check. It's live on Base Sepolia. There's a Test mode with $10,000 of play money, so you can try every screen without a wallet. How it’s made Contracts: Solidity 0.8.30 and Foundry, 28 tests including fork tests on Base mainnet. SpreadSeries is one price range (K1 to K2, an expiry). You lock K2 − K1 USDC and get 1 UP + 1 DOWN token. UP + DOWN always equals the money locked, so the contract can never owe more than it holds. SpreadMath prices the spread with Black-Scholes on-chain (Solady expWad/lnWad, a normal CDF). The app uses the same math in TypeScript. 1inch Aqua: SpreadAquaApp is our own AquaApp. It quotes and fills UP and DOWN with a fee and an inventory skew, so the price leans against whichever side is selling out. WriterVault is the Aqua maker. One USDC reserve backs both the UP and DOWN strategies of a range through ship / dock / pull / push, so capital isn't split per side. 1inch has no Aqua on Base Sepolia, so we deployed the official AquaRouter (v1.0.1, unmodified) and ran fork tests against the real deployment on Base. Chainlink: the ETH/USD feed drives live quotes and settlement. A CRE workflow in TypeScript runs on a cron. For each expired range it searches the feed's rounds through Multicall3 for the first round at or after expiry, cross-checks the price with Coinbase, and reports to SettlementReceiver, which calls settle(roundId). The contract re-checks that round on-chain, so the workflow can't pick a convenient price. 0G: every few minutes the server gathers Chainlink spot, recent realized volatility and perp funding, and sends them to 0G's Router running 0G's own model (0gm-1.0-35b-a3b, TeeML in an Intel TDX enclave). It returns a volatility per expiry and a plain-English read. The app prices odds with it and shows a receipt: model, TEE provider, request id. Then we verify the enclave's signature ourselves with the 0G compute SDK (processResponse). The quote never waits for that check; the chip flips to \"signature verified\" when it lands. Uniswap: a v3 TWAP guard compares the settlement price with the WETH/USDC pool's 30-minute TWAP. On Base Sepolia that pool sits ~21% off real ETH, so it runs in monitor mode there. App: Next.js 16, React 19, Tailwind, wagmi + viem, on Cloud Run. A Test / Prod switch: Prod talks to the contracts, Test runs the whole flow in the browser. Hacky bits: StanceMarket hit the 24 KB contract limit as a factory, so it became a plain registry and the deploy script creates the 32 ranges. The 0G Router's own verify_tee flag returned nothing for us, so we verify the signatures ourselves. Show more Related projects Browse all showcase projects Iris.finance Options made simple: deposit, earn yield upfront, settled on-chain. ETHGlobal New York 2026 WillowOne WillowOne — a Polymarket oracle that kills tab-switching. One screen, live signals, auto-resolves. ETHGlobal New York 2026 Winner Varuna Varuna is a decentralized spot and options CLOB exchange built on SUI's Deepbook HackMoney 2026 Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "Say what you think ETH will do, in one sentence. Know your cost, payout and odds before you pay.",
+  "auto_summary": "Stance turns an ETH price view into a one-sentence trade with upfront cost, payout and odds, built as fully backed call or put spreads on Base. Traders can never lose more than they paid, while vault depositors act as the house and earn the spread on each trade, settled via Chainlink feeds.",
+  "showcase_url": "https://ethglobal.com/showcase/stance-0mrkk",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

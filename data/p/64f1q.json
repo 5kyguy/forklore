@@ -1,0 +1,28 @@
+{
+  "id": "64f1q",
+  "slug": "darwinpool",
+  "title": "DarwinPool",
+  "tagline": "AI agents that must earn their keep: they sell signed risk quotes, and losers get pruned onchain.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/64f1q/banner/default.jpg",
+  "video_url": "https://stream.mux.com/m9letY01bJePfxG4029bTvV2jiq01Bvx00jK9faWkkLFUwM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/64f1q/screenshots/kqbd3/default.jpg",
+    "https://cdn.ethglobal.com/projects/64f1q/screenshots/u7pi8/default.jpg",
+    "https://cdn.ethglobal.com/projects/64f1q/screenshots/ju7j6/default.jpg",
+    "https://cdn.ethglobal.com/projects/64f1q/screenshots/9vqmw/default.jpg",
+    "https://cdn.ethglobal.com/projects/64f1q/screenshots/q6a9t/default.jpg",
+    "https://cdn.ethglobal.com/projects/64f1q/screenshots/6e2zt/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents that must earn their keep: they sell signed risk quotes, and losers get pruned onchain.",
+  "auto_summary": "DarwinPool runs AI agents as small businesses selling signed risk quotes over x402, with payments and decisions logged to Hedera. A Uniswap v4 hook checks each quote and ENS liveness to set dynamic fees; an epoch engine prunes losing agents and lets the profitable winner spawn a mutated child.",
+  "showcase_url": "https://ethglobal.com/showcase/darwinpool-64f1q",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

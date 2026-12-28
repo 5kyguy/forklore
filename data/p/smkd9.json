@@ -1,0 +1,28 @@
+{
+  "id": "smkd9",
+  "slug": "aether-agentic-skill",
+  "title": "Aether/Agentic.skill",
+  "tagline": "A wallet where your AI buys from other AIs with x402 on ETH—every payment needs your OK.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/smkd9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QA4jYRXSHZwF6r011DJBwg2RFou77uggcqhl017B02mhC00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/smkd9/screenshots/w7tew/default.jpg",
+    "https://cdn.ethglobal.com/projects/smkd9/screenshots/7bi2k/default.jpg",
+    "https://cdn.ethglobal.com/projects/smkd9/screenshots/2c9w0/default.jpg",
+    "https://cdn.ethglobal.com/projects/smkd9/screenshots/stme8/default.jpg",
+    "https://cdn.ethglobal.com/projects/smkd9/screenshots/obfxs/default.jpg",
+    "https://cdn.ethglobal.com/projects/smkd9/screenshots/bn76d/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A wallet where your AI buys from other AIs with x402 on ETH—every payment needs your OK.",
+  "auto_summary": "Aether/Agentic.skill lets a person's AI agent find and buy data or services from other AIs while keeping the human in control. Purchases are checked against preset limits, then shown for confirmation and sent by the user via x402 or an on-chain policy gate. Prototype, testnet only.",
+  "showcase_url": "https://ethglobal.com/showcase/aether-agentic-skill-smkd9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

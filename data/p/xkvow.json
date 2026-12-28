@@ -1,0 +1,29 @@
+{
+  "id": "xkvow",
+  "slug": "ahand",
+  "title": "aHand",
+  "tagline": "Ask for help with a reward. Your AI mod checks the answers. You read them after you say thanks.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/xkvow/banner/default.jpg",
+  "video_url": "https://stream.mux.com/XK2ff7ORYtX7wU41ADL9JW4EA29RwmbHRlwYU9I5blg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/xkvow/screenshots/burpw/default.jpg",
+    "https://cdn.ethglobal.com/projects/xkvow/screenshots/q4gau/default.jpg",
+    "https://cdn.ethglobal.com/projects/xkvow/screenshots/2jegz/default.jpg",
+    "https://cdn.ethglobal.com/projects/xkvow/screenshots/n18yr/default.jpg",
+    "https://cdn.ethglobal.com/projects/xkvow/screenshots/vcbyt/default.jpg",
+    "https://cdn.ethglobal.com/projects/xkvow/screenshots/t33t3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/guy-do-or-die/ahand/tree/am",
+  "finalist": false,
+  "description": "Ask for help with a reward. Your AI mod checks the answers. You read them after you say thanks.",
+  "auto_summary": "aHand lets someone post a reward for help, with answers sealed to an AI moderator in an Intel TDX enclave, not the payer. The mod scores each answer against checks and a control question, showing marks without words; after the payer says thanks and payment settles, the answer is revealed.",
+  "showcase_url": "https://ethglobal.com/showcase/ahand-xkvow",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

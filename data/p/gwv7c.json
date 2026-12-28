@@ -1,0 +1,25 @@
+{
+  "id": "gwv7c",
+  "slug": "verdant",
+  "title": "Verdant",
+  "tagline": "A chat agent that trades, earns & shops on-chain — and autonomously executes DeFi",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gwv7c/banner/default.jpg",
+  "video_url": "https://stream.mux.com/hxZ6gIZZbwfzchg6Ai8RrMF2YaJPwarqq00hp9iIjvQY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gwv7c/screenshots/bdvue/default.jpg",
+    "https://cdn.ethglobal.com/projects/gwv7c/screenshots/wbg5e/default.jpg",
+    "https://cdn.ethglobal.com/projects/gwv7c/screenshots/ra4f8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A chat agent that trades, earns & shops on-chain — and autonomously executes DeFi",
+  "auto_summary": "Verdant is a non-custodial chat agent for trading, bridging, research, and portfolio management across EVM chains. Users set Autopilot rules like stop-loss, DCA, and rebalancing that execute automatically via a Base contract, while a Hedera agent swaps on SaucerSwap and anchors decisions to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/verdant-gwv7c",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

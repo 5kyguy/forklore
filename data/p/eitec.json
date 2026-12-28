@@ -1,0 +1,28 @@
+{
+  "id": "eitec",
+  "slug": "convexa",
+  "title": "Convexa",
+  "tagline": "Convexa: a Uniswap v4 hook that sells LPs volatility insurance, priced from the pool's own swaps.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/eitec/banner/default.jpg",
+  "video_url": "https://stream.mux.com/qnlDUIJC6NB01oaRb9NFmhfqJMBxkkHJfvntix7xSN6g.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/eitec/screenshots/zs9fq/default.jpg",
+    "https://cdn.ethglobal.com/projects/eitec/screenshots/viz55/default.jpg",
+    "https://cdn.ethglobal.com/projects/eitec/screenshots/dg8o6/default.jpg",
+    "https://cdn.ethglobal.com/projects/eitec/screenshots/6xo3x/default.jpg",
+    "https://cdn.ethglobal.com/projects/eitec/screenshots/huc0s/default.jpg",
+    "https://cdn.ethglobal.com/projects/eitec/screenshots/eihn2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Convexa: a Uniswap v4 hook that sells LPs volatility insurance, priced from the pool's own swaps.",
+  "auto_summary": "Convexa is a Uniswap v4 hook that lets liquidity providers opt into volatility insurance against arbitrage losses when prices jump. It estimates realised variance from pool tick movement without an oracle, charges a streamed premium, and pays opted-in LPs from a collateralised seller vault.",
+  "showcase_url": "https://ethglobal.com/showcase/convexa-eitec",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

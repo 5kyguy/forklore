@@ -1,0 +1,28 @@
+{
+  "id": "z1s0e",
+  "slug": "yourflow",
+  "title": "YourFlow",
+  "tagline": "A treasury agent that reserves funds, swaps on Hedera, and pays verified bills.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/z1s0e/banner/default.jpg",
+  "video_url": "https://stream.mux.com/2vv5Jywd02YrsKp925w01eEljOk00o1RIE7TbI12P6hIWs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/z1s0e/screenshots/96rqd/default.jpg",
+    "https://cdn.ethglobal.com/projects/z1s0e/screenshots/6p0dz/default.jpg",
+    "https://cdn.ethglobal.com/projects/z1s0e/screenshots/hidut/default.jpg",
+    "https://cdn.ethglobal.com/projects/z1s0e/screenshots/z91dx/default.jpg",
+    "https://cdn.ethglobal.com/projects/z1s0e/screenshots/tgjxn/default.jpg",
+    "https://cdn.ethglobal.com/projects/z1s0e/screenshots/3gvhu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A treasury agent that reserves funds, swaps on Hedera, and pays verified bills.",
+  "auto_summary": "YourFlow helps small teams pay incoming bills under owner-defined policy. It reads a Gmail Bills label, extracts invoice details, verifies sender, amount, due date and payee, reserves stablecoin, and swaps HBAR via SaucerSwap to cover shortfalls before paying vendors on Hedera testnet.",
+  "showcase_url": "https://ethglobal.com/showcase/yourflow-z1s0e",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

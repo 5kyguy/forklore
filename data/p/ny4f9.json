@@ -1,0 +1,25 @@
+{
+  "id": "ny4f9",
+  "slug": "coach-x402-on-hedera",
+  "title": "Coach x402 on Hedera",
+  "tagline": "A pay-per-call AI endpoint where agents pay in HBAR on Hedera testnet using HTTP 402.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ny4f9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/WmJtLy3gKzd18sp2qpUEHs2hcDf02Zis02b2zrgUw5bKk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ny4f9/screenshots/vh54i/default.jpg",
+    "https://cdn.ethglobal.com/projects/ny4f9/screenshots/45scu/default.jpg",
+    "https://cdn.ethglobal.com/projects/ny4f9/screenshots/hybx5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A pay-per-call AI endpoint where agents pay in HBAR on Hedera testnet using HTTP 402.",
+  "auto_summary": "Coach x402 enables pay-per-call AI endpoints for agents: a Node server returns HTTP 402 with payment terms, then the client pays HBAR on Hedera testnet and retries with the transaction ID. The server verifies the payment via Hedera's public mirror node for success, recipient, amount, and single use.",
+  "showcase_url": "https://ethglobal.com/showcase/coach-x402-on-hedera-ny4f9",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

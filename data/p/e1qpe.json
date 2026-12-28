@@ -1,0 +1,28 @@
+{
+  "id": "e1qpe",
+  "slug": "fetchdog",
+  "title": "Fetchdog",
+  "tagline": "Your AI pays a tech author only if their article fits your error. Otherwise: no signature, $0.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/e1qpe/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bLyUKW7Tq01HBGOBdStbPOrkFmNrw35tvbfeLKJijhWg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/e1qpe/screenshots/u0vuq/default.jpg",
+    "https://cdn.ethglobal.com/projects/e1qpe/screenshots/i1x10/default.jpg",
+    "https://cdn.ethglobal.com/projects/e1qpe/screenshots/hof2a/default.jpg",
+    "https://cdn.ethglobal.com/projects/e1qpe/screenshots/zumsj/default.jpg",
+    "https://cdn.ethglobal.com/projects/e1qpe/screenshots/hh8qw/default.jpg",
+    "https://cdn.ethglobal.com/projects/e1qpe/screenshots/2f0my/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your AI pays a tech author only if their article fits your error. Otherwise: no signature, $0.",
+  "auto_summary": "FetchDog lets AI agents pay tech authors only when an article matches the reader's error. Authors publish Markdown with a price and free preview lines; the reader's Claude Code compares them, then answers, asks, buys via x402, or skips. ENS subnames resolve author's endpoint, payee, and identity.",
+  "showcase_url": "https://ethglobal.com/showcase/fetchdog-e1qpe",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "wt1xt",
+  "slug": "luxorfashion",
+  "title": "LuxorFashion",
+  "tagline": "Luxury shopping agents with ENS identity, Bloxchain-governed spending & x402 revenue on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wt1xt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pumVVkisEvgN3cif2PgOD9IpJobbKpCQItKy582k5n4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wt1xt/screenshots/1puer/default.jpg",
+    "https://cdn.ethglobal.com/projects/wt1xt/screenshots/trf4n/default.jpg",
+    "https://cdn.ethglobal.com/projects/wt1xt/screenshots/6q46x/default.jpg",
+    "https://cdn.ethglobal.com/projects/wt1xt/screenshots/1cttv/default.jpg",
+    "https://cdn.ethglobal.com/projects/wt1xt/screenshots/2r8nb/default.jpg",
+    "https://cdn.ethglobal.com/projects/wt1xt/screenshots/eh2ue/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Luxury shopping agents with ENS identity, Bloxchain-governed spending & x402 revenue on Hedera",
+  "auto_summary": "Luxor lets shoppers describe a luxury purchase while AI agents find merchants via ENS, sign AP2 mandates, and settle through a Bloxchain treasury with spending limits and owner approval for large orders. Agents earn x402 revenue in Hedera USDC, with decisions anchored to Hedera Consensus Service.",
+  "showcase_url": "https://ethglobal.com/showcase/luxorfashion-wt1xt",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

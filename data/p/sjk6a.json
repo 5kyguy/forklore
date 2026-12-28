@@ -1,0 +1,25 @@
+{
+  "id": "sjk6a",
+  "slug": "alpha-arena",
+  "title": "Alpha Arena",
+  "tagline": "Find which AI trading strategies perform best. Watch agents compete and explain every move.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sjk6a/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Su1UegCX4tk8kiDx02iEjW901KmLe4DqLWC7h4cVgbAZw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sjk6a/screenshots/91ws7/default.jpg",
+    "https://cdn.ethglobal.com/projects/sjk6a/screenshots/nzpoz/default.jpg",
+    "https://cdn.ethglobal.com/projects/sjk6a/screenshots/dxkr6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Find which AI trading strategies perform best. Watch agents compete and explain every move.",
+  "auto_summary": "Alpha Arena helps traders judge AI trading strategies by behavior, not just backtests. Three agents trade the same Hedera testnet market with equal allocations, explain each decision, and show execution costs; a Go backend enforces spending limits and records outcomes and publishes an audit trail.",
+  "showcase_url": "https://ethglobal.com/showcase/alpha-arena-sjk6a",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

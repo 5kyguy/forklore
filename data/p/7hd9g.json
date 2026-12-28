@@ -1,0 +1,26 @@
+{
+  "id": "7hd9g",
+  "slug": "stockpilot-markets",
+  "title": "StockPilot Markets",
+  "tagline": "An autonomous research-to-portfolio agent for onchain markets",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7hd9g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/pBybEvq02szmebdz02Zy8WYKkthqIzNJEh701A1XCIsAcM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7hd9g/screenshots/2yy7x/default.jpg",
+    "https://cdn.ethglobal.com/projects/7hd9g/screenshots/tgf59/default.jpg",
+    "https://cdn.ethglobal.com/projects/7hd9g/screenshots/r44dg/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://sadiomonro-boop.github.io/stockpilot-markets/",
+  "finalist": false,
+  "description": "An autonomous research-to-portfolio agent for onchain markets",
+  "auto_summary": "StockPilot Markets is an autonomous agent that researches live market data, applies a deterministic rules-based strategy, and executes swaps via Uniswap on Base Sepolia. Trades are logged on-chain in a Solidity TradeJournal and mirrored to Hedera Consensus Service for independent auditing.",
+  "showcase_url": "https://ethglobal.com/showcase/stockpilot-markets-7hd9g",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

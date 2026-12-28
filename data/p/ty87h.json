@@ -1,0 +1,25 @@
+{
+  "id": "ty87h",
+  "slug": "oscillon-auction",
+  "title": "oscillon-auction",
+  "tagline": "Uniswap v4 hook that auctions the first trade at stock-market reopen and pays the bid to LPs",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ty87h/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ty87h/screenshots/rxpm1/default.jpg",
+    "https://cdn.ethglobal.com/projects/ty87h/screenshots/gn41d/default.jpg",
+    "https://cdn.ethglobal.com/projects/ty87h/screenshots/q5jes/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/sammed-21",
+  "finalist": false,
+  "description": "Uniswap v4 hook that auctions the first trade at stock-market reopen and pays the bid to LPs",
+  "auto_summary": "Tokenized stocks trade 24/7, so at market reopen a stale pool price lets the first arbitrageur capture the gap from LPs. This Uniswap v4 hook pauses swaps and auctions the first trade via a Dutch price; the winner pays and swaps atomically, with the bid donated to LPs and a timeout fallback.",
+  "showcase_url": "https://ethglobal.com/showcase/oscillon-auction-ty87h",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

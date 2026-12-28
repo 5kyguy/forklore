@@ -1,0 +1,28 @@
+{
+  "id": "rw2e3",
+  "slug": "silent",
+  "title": "Silent.",
+  "tagline": "Your assets. Your people. Your rules. Built for the people you leave behind.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rw2e3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kOiZ74xm7PUVxVv154btCFKDLOZz4Qii01Q4dV02lPgac.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rw2e3/screenshots/9p9um/default.jpg",
+    "https://cdn.ethglobal.com/projects/rw2e3/screenshots/0vzww/default.jpg",
+    "https://cdn.ethglobal.com/projects/rw2e3/screenshots/9q7da/default.jpg",
+    "https://cdn.ethglobal.com/projects/rw2e3/screenshots/jz195/default.jpg",
+    "https://cdn.ethglobal.com/projects/rw2e3/screenshots/grrk5/default.jpg",
+    "https://cdn.ethglobal.com/projects/rw2e3/screenshots/gq81q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Your assets. Your people. Your rules. Built for the people you leave behind.",
+  "auto_summary": "Silent is a programmable crypto inheritance platform: users build a smart-contract vault on Ethereum, assign beneficiaries and guardians, and set release schedules. If a check-in deadline is missed, guardian approval and a challenge period gate recovery before beneficiaries claim their shares.",
+  "showcase_url": "https://ethglobal.com/showcase/silent-rw2e3",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

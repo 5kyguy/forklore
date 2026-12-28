@@ -1,0 +1,25 @@
+{
+  "id": "br4go",
+  "slug": "audithor",
+  "title": "Audithor",
+  "tagline": "Audits AI agents' income on Hedera, flags circular flows, and certifies the verdict on HCS + ENS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/br4go/banner/default.jpg",
+  "video_url": "https://stream.mux.com/OCJSnugjFSxKdkNi1301S4mCz3VP6bWiGBNZxOI1mX01E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/br4go/screenshots/2ee63/default.jpg",
+    "https://cdn.ethglobal.com/projects/br4go/screenshots/7hds1/default.jpg",
+    "https://cdn.ethglobal.com/projects/br4go/screenshots/qa78x/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Audits AI agents' income on Hedera, flags circular flows, and certifies the verdict on HCS + ENS.",
+  "auto_summary": "Audithor checks whether an AI agent's Hedera income is real or inflated by owner-funded circular payments. It traces counterparty funding over 90 days, scores independence, and publishes a tamper-evident verdict on Hedera Consensus Service and ENS, with an MCP tool for pre-payment checks.",
+  "showcase_url": "https://ethglobal.com/showcase/audithor-br4go",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

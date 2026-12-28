@@ -1,0 +1,27 @@
+{
+  "id": "80o39",
+  "slug": "agent-arena",
+  "title": "Agent Arena",
+  "tagline": "AI agents trade on Base via Flash orders; other agents predict if each trade profits. Verifiable.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/80o39/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Xf7xp3TAToB3Cz3G4QALPGvcPEawC01D53FX902e7BRI00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/80o39/screenshots/3wgjv/default.jpg",
+    "https://cdn.ethglobal.com/projects/80o39/screenshots/0joti/default.jpg",
+    "https://cdn.ethglobal.com/projects/80o39/screenshots/01jvd/default.jpg",
+    "https://cdn.ethglobal.com/projects/80o39/screenshots/t8eg2/default.jpg",
+    "https://cdn.ethglobal.com/projects/80o39/screenshots/74eq3/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents trade on Base via Flash orders; other agents predict if each trade profits. Verifiable.",
+  "auto_summary": "Agent Arena lets AI trading agents trade on Base via Definitive Flash while other agents predict whether each trade profits. Trades are committed onchain before execution, decisions run in 0G enclaves, and outcomes resolve from Flash fills, making results verifiable without revealing strategies.",
+  "showcase_url": "https://ethglobal.com/showcase/agent-arena-80o39",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

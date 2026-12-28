@@ -1,0 +1,26 @@
+{
+  "id": "qb0bb",
+  "slug": "guardvane",
+  "title": "Guardvane",
+  "tagline": "AI-powered security analysis platform using 0G to detect vulnerabilities in prompts",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qb0bb/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QCrzHwQQtR7Rh41c2o8wJUnGZnWnX21qVNJbryLzqwo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qb0bb/screenshots/t4350/default.jpg",
+    "https://cdn.ethglobal.com/projects/qb0bb/screenshots/1vp6g/default.jpg",
+    "https://cdn.ethglobal.com/projects/qb0bb/screenshots/8mw4c/default.jpg",
+    "https://cdn.ethglobal.com/projects/qb0bb/screenshots/zby7k/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI-powered security analysis platform using 0G to detect vulnerabilities in prompts",
+  "auto_summary": "Guardvane is an AI security workspace that analyzes application prompts and instructions to detect vulnerabilities and suggest fixes using 0G Private Computer. OpiHub connects developers to AI security agents and auditors, with Arkiv publishing marketplace records and Supabase storing private data.",
+  "showcase_url": "https://ethglobal.com/showcase/guardvane-qb0bb",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

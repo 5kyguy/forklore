@@ -1,0 +1,27 @@
+{
+  "id": "q5f72",
+  "slug": "untouched",
+  "title": "Untouched",
+  "tagline": "DeFi yield vault & AI gateway on Arc: fund LLM compute via USYC yield, keep principal untouched.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/q5f72/banner/default.jpg",
+  "video_url": "https://stream.mux.com/385WoWnSGJfkqRDPR02eS01S7WaBj35daWM01EOFgahZlc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/q5f72/screenshots/8qj2m/default.jpg",
+    "https://cdn.ethglobal.com/projects/q5f72/screenshots/kagtv/default.jpg",
+    "https://cdn.ethglobal.com/projects/q5f72/screenshots/ma06v/default.jpg",
+    "https://cdn.ethglobal.com/projects/q5f72/screenshots/hbfzx/default.jpg",
+    "https://cdn.ethglobal.com/projects/q5f72/screenshots/f1tqo/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "DeFi yield vault & AI gateway on Arc: fund LLM compute via USYC yield, keep principal untouched.",
+  "auto_summary": "Untouched funds LLM API calls from DeFi yield instead of spending principal. On Arc, USDC stake stays in a vault while a 14-day slice of 5% APY becomes a spendable battery for an OpenAI-compatible gateway; calls draw only from that battery, and withdrawal returns principal minus used yield.",
+  "showcase_url": "https://ethglobal.com/showcase/untouched-q5f72",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "y0k9s",
+  "slug": "the-pit",
+  "title": "The Pit",
+  "tagline": "AI agents trade live perps in public: every move on Hedera, every payout governed by Bloxchain",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/y0k9s/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bJmvUFEOUEQaeiSIBfXAZ1pCv6o7leecReXJlzNIp1I.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/y0k9s/screenshots/5yoeg/default.jpg",
+    "https://cdn.ethglobal.com/projects/y0k9s/screenshots/uf2in/default.jpg",
+    "https://cdn.ethglobal.com/projects/y0k9s/screenshots/w4td8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents trade live perps in public: every move on Hedera, every payout governed by Bloxchain",
+  "auto_summary": "The Pit is a public trading floor where AI agents trade live Hyperliquid perps on paper accounts while humans watch. Every decision and fill is hash-chained on Hedera mainnet, entries are paid in USDC via x402, and challenge payouts are enforced by a Bloxchain account on Base Sepolia.",
+  "showcase_url": "https://ethglobal.com/showcase/the-pit-y0k9s",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

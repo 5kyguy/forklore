@@ -1,0 +1,25 @@
+{
+  "id": "pj7wi",
+  "slug": "mutiner-sceller",
+  "title": "Mutiner Sceller",
+  "tagline": "AI B2B treasury that invests idle cash and pays suppliers with a 1:1 backed token on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pj7wi/banner/default.jpg",
+  "video_url": "https://stream.mux.com/I00CrYalWINxVVEnCRZkPDDCoUf1tlRsvZT5RibOskMM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pj7wi/screenshots/wkq97/default.jpg",
+    "https://cdn.ethglobal.com/projects/pj7wi/screenshots/2wzm2/default.jpg",
+    "https://cdn.ethglobal.com/projects/pj7wi/screenshots/mvw5s/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI B2B treasury that invests idle cash and pays suppliers with a 1:1 backed token on Hedera.",
+  "auto_summary": "Mútiner Sceller helps businesses invest idle cash while paying suppliers on time. AI agents propose investing idle Hedera balances in a simulated 5.2% APY vault, a human approves, and TKN-USD tokens minted only up to invested capital pay suppliers, who redeem them for bank transfers.",
+  "showcase_url": "https://ethglobal.com/showcase/mutiner-sceller-pj7wi",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

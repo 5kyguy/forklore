@@ -1,0 +1,25 @@
+{
+  "id": "bdyi3",
+  "slug": "veto402",
+  "title": "veto402",
+  "tagline": "An Autonomous Transaction-Risk and Compliance Broker application",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/bdyi3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/o7uQvs2HQH9WGKMPAVLH4FEaMaMCX2gxIx02nJUPUkkc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/bdyi3/screenshots/h2s68/default.jpg",
+    "https://cdn.ethglobal.com/projects/bdyi3/screenshots/u56af/default.jpg",
+    "https://cdn.ethglobal.com/projects/bdyi3/screenshots/46uhp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An Autonomous Transaction-Risk and Compliance Broker application",
+  "auto_summary": "veto402 lets an operations agent pay suppliers under team rules. It buys a payment check in HBAR via x402, the broker evaluates the Base Sepolia transaction, and evidence goes to Hedera Consensus Service. Bloxchain enforces who can act and where funds go, with owner approval for larger payouts.",
+  "showcase_url": "https://ethglobal.com/showcase/veto402-bdyi3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

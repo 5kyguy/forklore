@@ -1,0 +1,28 @@
+{
+  "id": "i7w65",
+  "slug": "fiduciary",
+  "title": "Fiduciary",
+  "tagline": "The accounting firm for AI agents: x402 audits on Hedera and a fair bankruptcy when an agent fails",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/i7w65/banner/default.jpg",
+  "video_url": "https://stream.mux.com/W8RlGcx00F02SRqCFblCUQOBhZKtURMoKDOCcit02oIoMA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/i7w65/screenshots/xwpc9/default.jpg",
+    "https://cdn.ethglobal.com/projects/i7w65/screenshots/ruygs/default.jpg",
+    "https://cdn.ethglobal.com/projects/i7w65/screenshots/a9bn5/default.jpg",
+    "https://cdn.ethglobal.com/projects/i7w65/screenshots/75s2b/default.jpg",
+    "https://cdn.ethglobal.com/projects/i7w65/screenshots/s74zo/default.jpg",
+    "https://cdn.ethglobal.com/projects/i7w65/screenshots/rmuoj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The accounting firm for AI agents: x402 audits on Hedera and a fair bankruptcy when an agent fails",
+  "auto_summary": "Fiduciary audits AI agents: a $1 x402 payment rebuilds an agent's books from mirror-node transfers, reconciles its HCS ledger, and posts a CLEAN, QUALIFIED or ADVERSE opinion. Agents enroll for $0.25 with a living will, so insolvency opens a case where claims are ruled and paid atomically.",
+  "showcase_url": "https://ethglobal.com/showcase/fiduciary-i7w65",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

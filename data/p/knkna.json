@@ -1,0 +1,28 @@
+{
+  "id": "knkna",
+  "slug": "kashf",
+  "title": "Kashf",
+  "tagline": "Kashf keeps an AI agent's books on Hedera and shows which revenue came from someone else.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/knkna/banner/default.jpg",
+  "video_url": "https://stream.mux.com/P5GJrusEX6R9O2H3bDCKgzw1mnPylRKqj00rQ94MXTiA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/knkna/screenshots/z9779/default.jpg",
+    "https://cdn.ethglobal.com/projects/knkna/screenshots/6j5i3/default.jpg",
+    "https://cdn.ethglobal.com/projects/knkna/screenshots/cxiqc/default.jpg",
+    "https://cdn.ethglobal.com/projects/knkna/screenshots/wzxrz/default.jpg",
+    "https://cdn.ethglobal.com/projects/knkna/screenshots/o0ypc/default.jpg",
+    "https://cdn.ethglobal.com/projects/knkna/screenshots/rfvz2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Kashf keeps an AI agent's books on Hedera and shows which revenue came from someone else.",
+  "auto_summary": "Kashf is a paid x402 service that separates an AI agent's real external revenue from related-party or self-payments. It reads the agent's Hedera account history from the mirror node, classifies receipts and costs, and publishes a statement hash on HCS so anyone can recompute and verify it.",
+  "showcase_url": "https://ethglobal.com/showcase/kashf-knkna",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

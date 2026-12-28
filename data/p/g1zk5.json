@@ -1,0 +1,25 @@
+{
+  "id": "g1zk5",
+  "slug": "d-accord",
+  "title": "D/Accord",
+  "tagline": "Evidence-based ranking and safety guards for AI agents and their tools.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/g1zk5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/AF6NK6c32OANpoFNQZxCuzr2nN1fI8QehA02SQOACNNI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/g1zk5/screenshots/stu06/default.jpg",
+    "https://cdn.ethglobal.com/projects/g1zk5/screenshots/42cd9/default.jpg",
+    "https://cdn.ethglobal.com/projects/g1zk5/screenshots/q2fb4/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Evidence-based ranking and safety guards for AI agents and their tools.",
+  "auto_summary": "D/Accord is a Hermes Agent plugin that ranks AI tools and A2A agents by evidence like task fit, reliability, rarity, and restraint, with opt-in guards against call loops and failure streaks. It verifies agent ENS names against Ethereum addresses on-chain via ENSv1 on mainnet and ENSv2 on Sepolia.",
+  "showcase_url": "https://ethglobal.com/showcase/d-accord-g1zk5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

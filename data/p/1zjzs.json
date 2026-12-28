@@ -1,0 +1,28 @@
+{
+  "id": "1zjzs",
+  "slug": "hederaedge",
+  "title": "HederaEdge",
+  "tagline": " DePIN edge AI gateway verifying zero-data-egress inference on Hedera via HCS, HTS & x402.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1zjzs/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kBZq00yEPX8hWa5D79DKpErfHnTVuqgzpqNYt47gjOgY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1zjzs/screenshots/z20j0/default.jpg",
+    "https://cdn.ethglobal.com/projects/1zjzs/screenshots/o3h9e/default.jpg",
+    "https://cdn.ethglobal.com/projects/1zjzs/screenshots/s0i4q/default.jpg",
+    "https://cdn.ethglobal.com/projects/1zjzs/screenshots/hgsji/default.jpg",
+    "https://cdn.ethglobal.com/projects/1zjzs/screenshots/p29qt/default.jpg",
+    "https://cdn.ethglobal.com/projects/1zjzs/screenshots/f9g9o/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "DePIN edge AI gateway verifying zero-data-egress inference on Hedera via HCS, HTS & x402.",
+  "auto_summary": "HederaEdge is a DePIN AI gateway that keeps sensitive prompts on local edge devices, avoiding cloud data leaks and opaque execution. It anchors SHA-256 proof-of-inference hashes to Hedera HCS, uses HTS staking and HSCS slashing for node SLAs, and settles per-query HBAR payments via x402.",
+  "showcase_url": "https://ethglobal.com/showcase/hederaedge-1zjzs",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

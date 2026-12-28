@@ -1,0 +1,29 @@
+{
+  "id": "cgowf",
+  "slug": "nidhi",
+  "title": "Nidhi",
+  "tagline": "Pay contributors on any chain, only once their work is verified. Uniswap v4 hook, CCIP 2.0, ENSv2",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/cgowf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/p6gXu6Xm78YPLeneOfpDq8wjybp1C2K2AnsRR02qFiws.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/cgowf/screenshots/9cgkx/default.jpg",
+    "https://cdn.ethglobal.com/projects/cgowf/screenshots/n1zye/default.jpg",
+    "https://cdn.ethglobal.com/projects/cgowf/screenshots/a2rne/default.jpg",
+    "https://cdn.ethglobal.com/projects/cgowf/screenshots/gz8cs/default.jpg",
+    "https://cdn.ethglobal.com/projects/cgowf/screenshots/xvnhw/default.jpg",
+    "https://cdn.ethglobal.com/projects/cgowf/screenshots/qhu70/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/cgowf/p-cgowf-side-de482638ac263e90",
+  "finalist": false,
+  "description": "Pay contributors on any chain, only once their work is verified. Uniswap v4 hook, CCIP 2.0, ENSv2",
+  "auto_summary": "DAOs still pay grants and bounties on trust, often bridging manually across chains. Nidhi uses a Uniswap v4 hook to enforce approver and auditor signatures, live ENSv2 roles and payee resolution, daily caps, and price guards before swapping treasury WETH and sending payout tokens via Chainlink CCIP.",
+  "showcase_url": "https://ethglobal.com/showcase/nidhi-cgowf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

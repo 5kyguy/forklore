@@ -1,0 +1,25 @@
+{
+  "id": "znrdg",
+  "slug": "redvault",
+  "title": "RedVault",
+  "tagline": "Red-teaming suite testing prompt-injected AI agents against Bloxchain on-chain guardrails",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/znrdg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/kpaQKiY400023gYw2UsyKu38EXs5cuvFyAjRwjZu01GePU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/znrdg/screenshots/acdt2/default.jpg",
+    "https://cdn.ethglobal.com/projects/znrdg/screenshots/6vfc5/default.jpg",
+    "https://cdn.ethglobal.com/projects/znrdg/screenshots/0h3up/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Red-teaming suite testing prompt-injected AI agents against Bloxchain on-chain guardrails",
+  "auto_summary": "RedVault is a red-teaming suite that tests prompt-injected AI agents against on-chain guardrails. It runs the same indirect injection against an unprotected EOA agent and a Bloxchain governed account, showing how deny-by-default rules, allowlists, and role separation block malicious calldata.",
+  "showcase_url": "https://ethglobal.com/showcase/redvault-znrdg",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

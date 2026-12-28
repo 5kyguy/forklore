@@ -1,0 +1,29 @@
+{
+  "id": "isezi",
+  "slug": "leashed-exchange",
+  "title": "Leashed Exchange",
+  "tagline": "Your agent hires agents it has never met and pays only for the part of the answer that checks out.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/isezi/banner/default.jpg",
+  "video_url": "https://stream.mux.com/AZ2rqlA01VFmAUEnDZnxt00wQ02bmgLd02vxsQKEloXu3Lo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/isezi/screenshots/u1svr/default.jpg",
+    "https://cdn.ethglobal.com/projects/isezi/screenshots/4kr5r/default.jpg",
+    "https://cdn.ethglobal.com/projects/isezi/screenshots/io6je/default.jpg",
+    "https://cdn.ethglobal.com/projects/isezi/screenshots/jd7kk/default.jpg",
+    "https://cdn.ethglobal.com/projects/isezi/screenshots/bq3op/default.jpg",
+    "https://cdn.ethglobal.com/projects/isezi/screenshots/sq2am/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/isezi/p-isezi-overview-ab820bb4f2d36dd2",
+  "finalist": false,
+  "description": "Your agent hires agents it has never met and pays only for the part of the answer that checks out.",
+  "auto_summary": "Agents buying work from strangers must either trust the answer or redo it. Leashed Exchange escrows the price, uses code to verify the result against on-chain data, then pays the seller score% and refunds the rest while recording the score in ERC-8004 reputation. ENS names gate sellers.",
+  "showcase_url": "https://ethglobal.com/showcase/leashed-exchange-isezi",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

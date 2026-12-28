@@ -1,0 +1,28 @@
+{
+  "id": "7crcj",
+  "slug": "if-i-go-silent",
+  "title": "If I Go Silent",
+  "tagline": "The envelope that opens if you go silent. Nobody holds it, nobody can stop it.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/7crcj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/tYgWQbjbh4sXQzb6BuEsHRbBriDloLrQ5ZqQZtiTqkE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/7crcj/screenshots/ardif/default.jpg",
+    "https://cdn.ethglobal.com/projects/7crcj/screenshots/p37ia/default.jpg",
+    "https://cdn.ethglobal.com/projects/7crcj/screenshots/7wn3i/default.jpg",
+    "https://cdn.ethglobal.com/projects/7crcj/screenshots/4b1nz/default.jpg",
+    "https://cdn.ethglobal.com/projects/7crcj/screenshots/dkepx/default.jpg",
+    "https://cdn.ethglobal.com/projects/7crcj/screenshots/zqcg1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "The envelope that opens if you go silent. Nobody holds it, nobody can stop it.",
+  "auto_summary": "If I Go Silent lets people seal encrypted files or messages that release automatically if they stop checking in or a timer expires, without any person or company holding the envelope. World ID gates actions, Chainlink CRE triggers on-chain release, and readers decrypt in their browser.",
+  "showcase_url": "https://ethglobal.com/showcase/if-i-go-silent-7crcj",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

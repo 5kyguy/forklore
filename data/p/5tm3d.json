@@ -1,0 +1,28 @@
+{
+  "id": "5tm3d",
+  "slug": "kept",
+  "title": "Kept",
+  "tagline": "Crypto calls with a real stop. Pull it, and the group sees it, on Base, Arkiv and ENS.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5tm3d/banner/default.jpg",
+  "video_url": "https://stream.mux.com/GMpdWM1ACQ4sljmYmU00Fw8FTBGSDUoQdYpr7qS6DCTg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5tm3d/screenshots/vrvfn/default.jpg",
+    "https://cdn.ethglobal.com/projects/5tm3d/screenshots/zycyg/default.jpg",
+    "https://cdn.ethglobal.com/projects/5tm3d/screenshots/hxvsf/default.jpg",
+    "https://cdn.ethglobal.com/projects/5tm3d/screenshots/gq6na/default.jpg",
+    "https://cdn.ethglobal.com/projects/5tm3d/screenshots/thr00/default.jpg",
+    "https://cdn.ethglobal.com/projects/5tm3d/screenshots/v0yxu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Crypto calls with a real stop. Pull it, and the group sees it, on Base, Arkiv and ENS.",
+  "auto_summary": "Kept makes Telegram crypto calls accountable: each call executes on Base via Definitive Flash with a live stop-loss and take-profit bracket, and followers copy from their own wallets. It monitors cancellations or dumps, marks KEPT or PULLED, and records outcomes and reputation on Arkiv and ENS.",
+  "showcase_url": "https://ethglobal.com/showcase/kept-5tm3d",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

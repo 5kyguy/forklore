@@ -1,0 +1,25 @@
+{
+  "id": "v5qf4",
+  "slug": "tabby",
+  "title": "Tabby",
+  "tagline": "An AI purchasing agent that checks every invoice before paying from a governed on-chain account.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/v5qf4/banner/default.jpg",
+  "video_url": "https://stream.mux.com/itDC1CvdyClMU7jfJn01iG3r1zy9rszs2Ta6xxCHksH4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/v5qf4/screenshots/rhgki/default.jpg",
+    "https://cdn.ethglobal.com/projects/v5qf4/screenshots/2zqgf/default.jpg",
+    "https://cdn.ethglobal.com/projects/v5qf4/screenshots/s99w5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An AI purchasing agent that checks every invoice before paying from a governed on-chain account.",
+  "auto_summary": "Tabby lets an AI purchasing agent buy from a governed Ethereum account without letting the model overspend. Fireworks interprets requests, ENS finds the seller, and code checks payee, token, budget, expiry and balance before payment; capped Uniswap swaps cover shortfalls and Bloxchain settles.",
+  "showcase_url": "https://ethglobal.com/showcase/tabby-v5qf4",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

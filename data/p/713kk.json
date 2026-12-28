@@ -1,0 +1,29 @@
+{
+  "id": "713kk",
+  "slug": "warrantine",
+  "title": "Warrantine",
+  "tagline": "An on-chain licence for AI agents that manage money. Anyone can revoke it on proof of a breach.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/713kk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/JroX2qYj6OW89PorLGliLjPNhT3ZbL37B75kARzAPE00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/713kk/screenshots/st6rc/default.jpg",
+    "https://cdn.ethglobal.com/projects/713kk/screenshots/vcvf8/default.jpg",
+    "https://cdn.ethglobal.com/projects/713kk/screenshots/tysg3/default.jpg",
+    "https://cdn.ethglobal.com/projects/713kk/screenshots/mbh14/default.jpg",
+    "https://cdn.ethglobal.com/projects/713kk/screenshots/hkx9c/default.jpg",
+    "https://cdn.ethglobal.com/projects/713kk/screenshots/w757q/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/713kk/p-713kk-overview-0d026d629ca679f0",
+  "finalist": false,
+  "description": "An on-chain licence for AI agents that manage money. Anyone can revoke it on proof of a breach.",
+  "auto_summary": "AI agents managing money rely on owner promises, not verifiable rule-following. Warrantine gives each agent an ENS-linked on-chain licence computed from vault measurements; anyone can quarantine it on a recorded breach, writing a zero ERC-8004 validation and blocking fund payments.",
+  "showcase_url": "https://ethglobal.com/showcase/warrantine-713kk",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

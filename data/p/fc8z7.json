@@ -1,0 +1,37 @@
+{
+  "id": "fc8z7",
+  "slug": "deski",
+  "title": "Deski",
+  "tagline": "A small desk robot that help you focus, with ur stake on line. It's Tamagotchi style desk companion",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/fc8z7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/oJxH01XtGgE4HibjNKS8cQtl2NRr00K4xidmjctKmpwjc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/fc8z7/screenshots/w8d4w/default.jpg",
+    "https://cdn.ethglobal.com/projects/fc8z7/screenshots/gcphe/default.jpg",
+    "https://cdn.ethglobal.com/projects/fc8z7/screenshots/8g3pt/default.jpg",
+    "https://cdn.ethglobal.com/projects/fc8z7/screenshots/z8psf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "com Loading demo Deski ETHGlobal Mumbai Hedera",
+      "placement": "1st place",
+      "title": "Tokenize Anything with Hedera Studios Dates Nov 5–7, 2026 Format In person Category Social & Communities Website deski.bluntbrain.com Source bluntbrain/deski-eth-mumbai Share More projects Partner with ETHGlobal At a glance Deski is a Tamagotchi-style desk robot that helps users focus by staking an ATTN token on Hedera during sessions. It chats via 0G speech and language models, checks camera photos every 10 seconds to judge focus, warns once with a neck exercise, then slashes the stake on repeated distraction. Live website Built from scratch Project stack Protocols & networks 0G ENS Hedera The Graph Codebase DNA C++ 44% HTML 31% TypeScript 23% Python 2% Contracts & Web3 Hedera SDK ethers.js Frameworks & UI Express AI & agents OpenAI AI tools used Claude Code Description A small desk robot that help you focus, with ur stake on line. It's Tamagotchi style desk companion Project overview Deski is a Tamagotchi style desk robot that keeps you focused with your own stake on the line. Talk to it. Hold the button and chat with Deski like a friend. It talks back, and its face changes with its mood: happy, sad, thinking or listening. Start a focus session. Say \"start a new focus session\" and Deski locks up a small stake for as long as the session runs. Stay focused and you keep it. It watches you work. Every 10 seconds Deski takes a photo. 0G vision describes what you're doing, and a second 0G call decides whether you're focused. Warn, then slash. The first time you lose focus, Deski warns you and asks you to exercise. The second time, it slashes your stake and invest. Win it back. if you keep the attention for the time selected, your stake comes back. Look up ENS names. Ask about any .eth name. Deski looks it up on the ENS. How it’s made Hardware. Deski runs on an ESP32-S3 camera board (N16R8, 16 MB flash, 8 MB PSRAM). It has a 1.8\" ST7735 screen, an INMP441 I2S mic, a MAX98357A amp with a small speaker, the onboard camera, and a push-to-talk button. Right now it's all wired on two breadboards. Firmware. It's written in Arduino C++ with ArduinoJson. The pixel face is drawn on a 48×32 grid and runs on its own CPU core, so it keeps animating while the board waits on network calls. Push to talk records audio into PSRAM. The device then calls the 0G compute router directly: whisper-large-v3 for speech to text 0G's own 0gm-1.0-35b-a3b model for the reply. Each reply starts with a mood tag ([happy], [sad], …), which picks the face. The same model with image input for vision. During a focus session the camera takes a photo every 10 seconds, and 0G describes what the user is doing. For debugging, the device also serves a live camera view to a laptop on the same Wi-Fi. Backend. The backend is a NestJS app with one endpoint, POST /tool. The device sends what was said and how Deski replied, or the vision description for camera turns. The backend then makes its own 0G call with tool calling and verify_tee. The model picks one tool: stake, unstake, ens or attention. Camera turns are only given the attention tool, so a photo can never trigger a stake or unstake. The backend keeps a little state, so the first lost focus gets a neck-exercise warning and the second one slashes the stake. Hedera. The stake is an ATTN token on Hedera testnet, built with Stablecoin Studio (@hashgraph/stablecoin-npm-sdk). Stake mints ATTN to the user and freezes it. Unstake and slash both unfreeze and wipe it. ENS. The ens tool looks the name up on the ENS subgraph and returns an https://name.eth.limo link. A failed lookup is reported separately from a name that doesn't exist. 0G Storage. Every /tool call is uploaded to 0G Storage in the background with the 0G TS SDK. One upload runs at a time, which avoids nonce clashes on the single wallet. Each entry stores the user text, the AI reply, the decision and two 0G request ids: the device's call and the backend's decision. That way each logged decision can be checked against 0G's own records. Show more Related projects Browse all showcase projects Pomodoki Pomodoki combines the Pomodoro technique with gamification and a Tamagotchi-style virtual pet ETHGlobal Prague Finalist DoomTax Focus app where you stake on your intention,AI judges the outcome and slips fund a your charity. ETHGlobal Lisbon 2026 Body doubling App A cooperative focus app that uses staking & reputation to incentivize helping others focus/learning ETHGlobal Buenos Aires Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    },
+    {
+      "sponsor": "ETHGlobal Prague",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "A small desk robot that help you focus, with ur stake on line. It's Tamagotchi style desk companion",
+  "auto_summary": "Deski is a Tamagotchi-style desk robot that helps users focus by staking an ATTN token on Hedera during sessions. It chats via 0G speech and language models, checks camera photos every 10 seconds to judge focus, warns once with a neck exercise, then slashes the stake on repeated distraction.",
+  "showcase_url": "https://ethglobal.com/showcase/deski-fc8z7",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

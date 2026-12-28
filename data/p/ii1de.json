@@ -1,0 +1,28 @@
+{
+  "id": "ii1de",
+  "slug": "universe-eth",
+  "title": "Universe.eth",
+  "tagline": "Hello, my name is trader.universe.eth. ENS names for every AI agent, claimed by its owner.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ii1de/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Z4uSinQzAu0102evpfzoTc01axhVfdY01Gq7ilA0000Gyjq7E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ii1de/screenshots/gbkab/default.jpg",
+    "https://cdn.ethglobal.com/projects/ii1de/screenshots/5m0fh/default.jpg",
+    "https://cdn.ethglobal.com/projects/ii1de/screenshots/yz7b0/default.jpg",
+    "https://cdn.ethglobal.com/projects/ii1de/screenshots/vutsf/default.jpg",
+    "https://cdn.ethglobal.com/projects/ii1de/screenshots/auqyw/default.jpg",
+    "https://cdn.ethglobal.com/projects/ii1de/screenshots/zkvn5/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Hello, my name is trader.universe.eth. ENS names for every AI agent, claimed by its owner.",
+  "auto_summary": "AI agents registered on ERC-8004 are only token IDs and addresses, so owners and counterparties are hard to identify. Universe.eth maps each agent to a readable <agent>.universe.eth name through an ENSv2 wildcard resolver and CCIP-Read gateway, with no gas per lookup, and owner verification badges.",
+  "showcase_url": "https://ethglobal.com/showcase/universe-eth-ii1de",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

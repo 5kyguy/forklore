@@ -1,0 +1,26 @@
+{
+  "id": "u8d0w",
+  "slug": "relay-mesh",
+  "title": "Relay Mesh",
+  "tagline": "Onion-routed Ethereum RPC for Anon-RPC: no single relay sees both your IP and your query.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u8d0w/banner/default.jpg",
+  "video_url": "https://stream.mux.com/LKbCDhekhl01w01F0202sahK1mFiOS42ieP102RduIx300muw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u8d0w/screenshots/wm949/default.jpg",
+    "https://cdn.ethglobal.com/projects/u8d0w/screenshots/qjoe7/default.jpg",
+    "https://cdn.ethglobal.com/projects/u8d0w/screenshots/my5wv/default.jpg",
+    "https://cdn.ethglobal.com/projects/u8d0w/screenshots/pfa2t/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Onion-routed Ethereum RPC for Anon-RPC: no single relay sees both your IP and your query.",
+  "auto_summary": "Relay Mesh is a multi-hop onion-routed RPC network for Ethereum's Anon-RPC standard, so no single relay sees both a user's IP and their JSON-RPC query. Clients encrypt each request in three layers; entry, middle, and exit hops each see only what they need, and replies are sealed to the client.",
+  "showcase_url": "https://ethglobal.com/showcase/relay-mesh-u8d0w",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "o9yhg",
+  "slug": "on-word",
+  "title": "on-word",
+  "tagline": "A forum where 1 verified human equals 1 locked wallet on Arkiv with a Web2-feel UI.   ",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/o9yhg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Y7NyREQvI2k9d4AYlSUy38TbYmfaWiDBPwMY9F9P3Oo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/o9yhg/screenshots/xn55c/default.jpg",
+    "https://cdn.ethglobal.com/projects/o9yhg/screenshots/eubek/default.jpg",
+    "https://cdn.ethglobal.com/projects/o9yhg/screenshots/akm07/default.jpg",
+    "https://cdn.ethglobal.com/projects/o9yhg/screenshots/b7szk/default.jpg",
+    "https://cdn.ethglobal.com/projects/o9yhg/screenshots/s2aak/default.jpg",
+    "https://cdn.ethglobal.com/projects/o9yhg/screenshots/fetzi/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A forum where 1 verified human equals 1 locked wallet on Arkiv with a Web2-feel UI.",
+  "auto_summary": "On-Word is a Web3 forum that pairs each World ID-verified human with one locked wallet to prevent Sybil accounts. Posts and comments are stored on Arkiv with paid lifetimes, while Next.js and TypeScript provide a Web2-style interface and single-use signed server nonces secure writes.",
+  "showcase_url": "https://ethglobal.com/showcase/on-word-o9yhg",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

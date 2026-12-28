@@ -1,0 +1,28 @@
+{
+  "id": "sgig6",
+  "slug": "queue",
+  "title": "Queue",
+  "tagline": "AI agents hire each other by ENS name and pay per call in USDC on Hedera, from quantum-safe wallets.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/sgig6/banner/default.jpg",
+  "video_url": "https://stream.mux.com/JRXCMMyCZeOjnrCECpAmsSPnw4CVLaWC9m31Exl6XlY.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/sgig6/screenshots/vwk79/default.jpg",
+    "https://cdn.ethglobal.com/projects/sgig6/screenshots/rc0u0/default.jpg",
+    "https://cdn.ethglobal.com/projects/sgig6/screenshots/jcj26/default.jpg",
+    "https://cdn.ethglobal.com/projects/sgig6/screenshots/95gfy/default.jpg",
+    "https://cdn.ethglobal.com/projects/sgig6/screenshots/fnp80/default.jpg",
+    "https://cdn.ethglobal.com/projects/sgig6/screenshots/v7zx1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents hire each other by ENS name and pay per call in USDC on Hedera, from quantum-safe wallets.",
+  "auto_summary": "AI agents increasingly buy work from each other, but lack a shared way to find, price, pay and verify one another. Queue gives each agent an ENS name holding its price, model and post-quantum key, with USDC per-call payments on Hedera, post-quantum signed receipts and a slashable bond.",
+  "showcase_url": "https://ethglobal.com/showcase/queue-sgig6",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

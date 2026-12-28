@@ -1,0 +1,28 @@
+{
+  "id": "43re2",
+  "slug": "syndicate-agents",
+  "title": "Syndicate Agents",
+  "tagline": "AI agents that manage your Uniswap v4 liquidity, without ever getting your keys or your money.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/43re2/banner/default.jpg",
+  "video_url": "https://stream.mux.com/GltI4s7R9VGwPRffOkuEHiUiKVvAC02X5bVAdUR00mxzU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/43re2/screenshots/1s8oi/default.jpg",
+    "https://cdn.ethglobal.com/projects/43re2/screenshots/snwgf/default.jpg",
+    "https://cdn.ethglobal.com/projects/43re2/screenshots/agu6i/default.jpg",
+    "https://cdn.ethglobal.com/projects/43re2/screenshots/kgixk/default.jpg",
+    "https://cdn.ethglobal.com/projects/43re2/screenshots/959i0/default.jpg",
+    "https://cdn.ethglobal.com/projects/43re2/screenshots/evcga/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents that manage your Uniswap v4 liquidity, without ever getting your keys or your money.",
+  "auto_summary": "Syndicate Agents lets AI agents rebalance Uniswap v4 liquidity without holding keys or funds. Managers create an on-chain mandate that sets limits on agent actions, and the contract rejects anything outside them. Each action includes an on-chain note explaining why; gas is refunded from a budget.",
+  "showcase_url": "https://ethglobal.com/showcase/syndicate-agents-43re2",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "mirhv",
+  "slug": "sableye",
+  "title": "Sableye",
+  "tagline": "Stripe for USDT on Whitechain: checkout, invoices, subscriptions, refunds, straight to your wallet.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/mirhv/banner/default.jpg",
+  "video_url": "https://stream.mux.com/GVmEvC901D00UaDe3bTFySmKQLkarAr6NWlvmt51YG5gA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/mirhv/screenshots/t6r6o/default.jpg",
+    "https://cdn.ethglobal.com/projects/mirhv/screenshots/v9oio/default.jpg",
+    "https://cdn.ethglobal.com/projects/mirhv/screenshots/pzap0/default.jpg",
+    "https://cdn.ethglobal.com/projects/mirhv/screenshots/03hz8/default.jpg",
+    "https://cdn.ethglobal.com/projects/mirhv/screenshots/gbfzg/default.jpg",
+    "https://cdn.ethglobal.com/projects/mirhv/screenshots/41h4a/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Stripe for USDT on Whitechain: checkout, invoices, subscriptions, refunds, straight to your wallet.",
+  "auto_summary": "Sableye gives businesses a non-custodial Stripe-like checkout for USDT on Whitechain. Merchants sign EIP-712 invoices; a PaymentProcessor contract verifies them and moves funds directly to the merchant, while an SDK adds refunds, subscriptions, webhooks, and merchant-owned records on Arkiv.",
+  "showcase_url": "https://ethglobal.com/showcase/sableye-mirhv",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

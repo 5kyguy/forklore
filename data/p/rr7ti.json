@@ -1,0 +1,28 @@
+{
+  "id": "rr7ti",
+  "slug": "invoka",
+  "title": "Invoka",
+  "tagline": "Agents that find, pay for and verify data analysis — each service is an ENS name",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rr7ti/banner/default.jpg",
+  "video_url": "https://stream.mux.com/IzpJKd7lY00JFgCx01aWYxz9ZYvPqzI5GDpUPDqu027HI8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rr7ti/screenshots/yok10/default.jpg",
+    "https://cdn.ethglobal.com/projects/rr7ti/screenshots/70v5s/default.jpg",
+    "https://cdn.ethglobal.com/projects/rr7ti/screenshots/88egp/default.jpg",
+    "https://cdn.ethglobal.com/projects/rr7ti/screenshots/0g6a6/default.jpg",
+    "https://cdn.ethglobal.com/projects/rr7ti/screenshots/37ca2/default.jpg",
+    "https://cdn.ethglobal.com/projects/rr7ti/screenshots/42fg6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agents that find, pay for and verify data analysis — each service is an ENS name",
+  "auto_summary": "Invoka lets an agent buy data analysis only after checking the service's ENS listing, price, payee, and code fingerprint. It pays via x402 on Base Sepolia after matching the request to ENS, then returns a report with input, code, and result fingerprints. If code changes, it refuses the same price.",
+  "showcase_url": "https://ethglobal.com/showcase/invoka-rr7ti",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

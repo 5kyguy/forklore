@@ -1,0 +1,27 @@
+{
+  "id": "2u2re",
+  "slug": "phlux",
+  "title": "phlux",
+  "tagline": "One AI fund manager for tokenized stocks: buys on the cheapest chain, arbitrages the gaps.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2u2re/banner/default.jpg",
+  "video_url": "https://stream.mux.com/IRxToCKM802pWiDVU62GzPrkFX2tpJM00qAYBVyf1bwho.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2u2re/screenshots/vixb0/default.jpg",
+    "https://cdn.ethglobal.com/projects/2u2re/screenshots/1bvd3/default.jpg",
+    "https://cdn.ethglobal.com/projects/2u2re/screenshots/147k8/default.jpg",
+    "https://cdn.ethglobal.com/projects/2u2re/screenshots/cf0st/default.jpg",
+    "https://cdn.ethglobal.com/projects/2u2re/screenshots/y2xjh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "One AI fund manager for tokenized stocks: buys on the cheapest chain, arbitrages the gaps.",
+  "auto_summary": "Tokenized stocks trade at different prices across chains, so buyers overpay. Phlux prices each order across Ethereum, Base, Arbitrum and Hedera, buys on the cheapest chain, and arbitrages gaps every 15 minutes. Users keep funds in their own per-user vaults opened with one EIP-3009 signature.",
+  "showcase_url": "https://ethglobal.com/showcase/phlux-2u2re",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

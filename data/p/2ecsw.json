@@ -1,0 +1,26 @@
+{
+  "id": "2ecsw",
+  "slug": "ammora-swap-agent",
+  "title": "Ammora Swap Agent",
+  "tagline": "Rule-based trading agent on a testnet DEX, with Uniswap v4 reference price and decision log.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/2ecsw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/2oWkrQ5tkRIK3YsRnplHNzseQCcR1y2g7RFhzqHIZiA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/2ecsw/screenshots/7wejg/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ecsw/screenshots/dnwpt/default.jpg",
+    "https://cdn.ethglobal.com/projects/2ecsw/screenshots/a1x4t/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/2ecsw/p-2ecsw-side-179c40e59ab4dbad",
+  "finalist": false,
+  "description": "Rule-based trading agent on a testnet DEX, with Uniswap v4 reference price and decision log.",
+  "auto_summary": "Ammora Swap Agent adds a rule-based trading agent to a testnet DEX, watching a market's implied price and buying dips or selling rallies against a session anchor. Probes and decisions are logged for audit, with Uniswap v4 as independent reference price and guardrails: buy cap and kill switch.",
+  "showcase_url": "https://ethglobal.com/showcase/ammora-swap-agent-2ecsw",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

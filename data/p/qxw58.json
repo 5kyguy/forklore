@@ -1,0 +1,27 @@
+{
+  "id": "qxw58",
+  "slug": "juicebox-agents",
+  "title": "juicebox-agents",
+  "tagline": "Signed weekly receipts for what your AI agents spend, anchored on Hedera, found by ENS",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qxw58/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ehTe1QMdpxmO29Kn01ObKx5yOFiY2KJT2nbsHFo3Bzj00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qxw58/screenshots/dc019/default.jpg",
+    "https://cdn.ethglobal.com/projects/qxw58/screenshots/rntdo/default.jpg",
+    "https://cdn.ethglobal.com/projects/qxw58/screenshots/uk2rz/default.jpg",
+    "https://cdn.ethglobal.com/projects/qxw58/screenshots/u0vmb/default.jpg",
+    "https://cdn.ethglobal.com/projects/qxw58/screenshots/55822/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Signed weekly receipts for what your AI agents spend, anchored on Hedera, found by ENS",
+  "auto_summary": "AI agents spend money autonomously, but owners only see transfers and cannot tell what was bought, used, or wasted. Juicebox for Agents logs each task and payment, sorts spend into useful or wasted, signs a weekly receipt with a Merkle root, anchors it on Hedera, and links it to an ENS subname.",
+  "showcase_url": "https://ethglobal.com/showcase/juicebox-agents-qxw58",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

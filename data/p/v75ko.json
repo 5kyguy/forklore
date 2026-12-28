@@ -1,0 +1,26 @@
+{
+  "id": "v75ko",
+  "slug": "ghostproof",
+  "title": "GhostProof",
+  "tagline": "Bug bounties that pay on proof: exploits replayed on a chain fork, base reward paid on-chain",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/v75ko/banner/default.jpg",
+  "video_url": "https://stream.mux.com/jAwJWd2quBy023c3wIQxrnmfMmUzWeUCPgmYKZKav2hc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/v75ko/screenshots/pr6gh/default.jpg",
+    "https://cdn.ethglobal.com/projects/v75ko/screenshots/7d729/default.jpg",
+    "https://cdn.ethglobal.com/projects/v75ko/screenshots/sjm9v/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://github.com/ananya-dhiman/ghostproof",
+  "finalist": false,
+  "description": "Bug bounties that pay on proof: exploits replayed on a chain fork, base reward paid on-chain",
+  "auto_summary": "GhostProof is a bug-bounty platform that pays researchers when an exploit is proven, not when a company replies. Hackers submit a runnable test; after World ID, safety and duplicate checks, it is replayed on a chain fork, and a smart contract pays a capped base reward if it breaks pre-written rules.",
+  "showcase_url": "https://ethglobal.com/showcase/ghostproof-v75ko",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

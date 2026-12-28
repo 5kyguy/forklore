@@ -1,0 +1,27 @@
+{
+  "id": "40oby",
+  "slug": "veil",
+  "title": "Veil",
+  "tagline": "Wallets for AI agents and traders: named by ENS, limited onchain, with a ZK track record.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/40oby/banner/default.jpg",
+  "video_url": "https://stream.mux.com/E4cwKxG5LhsLzxVK5kd8QuXNXgAaXn01zETVpoIuDhyw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/40oby/screenshots/xc0uk/default.jpg",
+    "https://cdn.ethglobal.com/projects/40oby/screenshots/fspb4/default.jpg",
+    "https://cdn.ethglobal.com/projects/40oby/screenshots/qa862/default.jpg",
+    "https://cdn.ethglobal.com/projects/40oby/screenshots/pdn0e/default.jpg",
+    "https://cdn.ethglobal.com/projects/40oby/screenshots/c0vyn/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Wallets for AI agents and traders: named by ENS, limited onchain, with a ZK track record.",
+  "auto_summary": "Veil provides ENS-named wallets for AI agents and traders. Agent wallets enforce public per-call and daily limits and allowed contracts onchain on Sepolia, while burner wallets use Semaphore zero-knowledge proofs to open unlinkable wallets that keep a shared pseudonymous track record.",
+  "showcase_url": "https://ethglobal.com/showcase/veil-40oby",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "6qjf5",
+  "slug": "circuit",
+  "title": "Circuit",
+  "tagline": "A governed agent network with on-chain permissions and human-approved execution.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6qjf5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/1m1pOh5W3G1G4GUKuxRUDskAM2AmWZ1eLOAAVdkn7xM.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6qjf5/screenshots/xgz1t/default.jpg",
+    "https://cdn.ethglobal.com/projects/6qjf5/screenshots/6gdcr/default.jpg",
+    "https://cdn.ethglobal.com/projects/6qjf5/screenshots/3mozf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A governed agent network with on-chain permissions and human-approved execution.",
+  "auto_summary": "Circuit lets AI agents act on funds with split authority: an owner approves actions via EIP-712 signatures, while a broadcaster submits meta-transactions under on-chain role and target permissions. A risk-policy layer checks allowlists, exposure, and slippage before on-chain execution.",
+  "showcase_url": "https://ethglobal.com/showcase/circuit-6qjf5",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

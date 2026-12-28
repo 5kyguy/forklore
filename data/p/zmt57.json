@@ -1,0 +1,28 @@
+{
+  "id": "zmt57",
+  "slug": "automate",
+  "title": "AUTOMATE",
+  "tagline": "AI workflows that move money only after a World ID human says yes: USDC on Arc, proof on 0G",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zmt57/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Rsg7NTb2KLAsNSeqH736NiURbteXlQLcAaqSrKoKqy4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zmt57/screenshots/jtrwo/default.jpg",
+    "https://cdn.ethglobal.com/projects/zmt57/screenshots/5oghk/default.jpg",
+    "https://cdn.ethglobal.com/projects/zmt57/screenshots/de774/default.jpg",
+    "https://cdn.ethglobal.com/projects/zmt57/screenshots/ahwpo/default.jpg",
+    "https://cdn.ethglobal.com/projects/zmt57/screenshots/tdjtd/default.jpg",
+    "https://cdn.ethglobal.com/projects/zmt57/screenshots/3jrt9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI workflows that move money only after a World ID human says yes: USDC on Arc, proof on 0G",
+  "auto_summary": "Automate adds a trust layer to an AI workflow builder for small businesses: money moves only after a fresh World ID human approval, with USDC escrowed on Arc and refunds or releases tied to one approval. Each run is sealed on 0G so anyone can verify what happened, including AI answers.",
+  "showcase_url": "https://ethglobal.com/showcase/automate-zmt57",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

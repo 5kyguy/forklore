@@ -1,0 +1,28 @@
+{
+  "id": "dg9cy",
+  "slug": "ezpc",
+  "title": "EzPC",
+  "tagline": "AI agent shops for your gaming PC on capped USDC; shop reviews only from World ID-verified buyers",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dg9cy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/GH4pN2JAi3mOIkfd4qnJscUcjp4jNmLrIKwfnIeAnoU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dg9cy/screenshots/7nv1w/default.jpg",
+    "https://cdn.ethglobal.com/projects/dg9cy/screenshots/3yaj4/default.jpg",
+    "https://cdn.ethglobal.com/projects/dg9cy/screenshots/4bdmj/default.jpg",
+    "https://cdn.ethglobal.com/projects/dg9cy/screenshots/m9sdh/default.jpg",
+    "https://cdn.ethglobal.com/projects/dg9cy/screenshots/0rxs6/default.jpg",
+    "https://cdn.ethglobal.com/projects/dg9cy/screenshots/7ruy8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agent shops for your gaming PC on capped USDC; shop reviews only from World ID-verified buyers",
+  "auto_summary": "EzPC is an AI shopping agent for gaming PCs that works within a capped USDC allowance on Hedera, so it never holds your keys. It discovers shops and reviews on Arkiv, pays via x402, negotiates prices with shop agents, and requires World ID checks for high fees and verified reviews.",
+  "showcase_url": "https://ethglobal.com/showcase/ezpc-dg9cy",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

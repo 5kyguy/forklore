@@ -1,0 +1,27 @@
+{
+  "id": "j3fzf",
+  "slug": "stockguard-swapcheck",
+  "title": "StockGuard SwapCheck",
+  "tagline": "Pre-swap check for tokenized stocks: agents and Uniswap v4 pools refuse depegged trades",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/j3fzf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BSNWHBVlTBaj7WpTh019n3dVx7tKdIUV6f3LS9i5ZNrI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/j3fzf/screenshots/dswhh/default.jpg",
+    "https://cdn.ethglobal.com/projects/j3fzf/screenshots/f9i9d/default.jpg",
+    "https://cdn.ethglobal.com/projects/j3fzf/screenshots/h64ef/default.jpg",
+    "https://cdn.ethglobal.com/projects/j3fzf/screenshots/ib7qa/default.jpg",
+    "https://cdn.ethglobal.com/projects/j3fzf/screenshots/2robj/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Pre-swap check for tokenized stocks: agents and Uniswap v4 pools refuse depegged trades",
+  "auto_summary": "Tokenized stocks trade 24/7 on DEXs while real shares trade only in US market hours, so prices can drift from NAV. SwapCheck uses an on-chain breaker, a Uniswap v4 beforeSwap hook blocking unknown, stale or depegged assets, and ENS records plus x402 checks so agents verify status before trading.",
+  "showcase_url": "https://ethglobal.com/showcase/stockguard-swapcheck-j3fzf",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

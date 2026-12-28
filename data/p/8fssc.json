@@ -1,0 +1,28 @@
+{
+  "id": "8fssc",
+  "slug": "paidx",
+  "title": "PaidX",
+  "tagline": "Tap-to-pay contactless crypto POS & AI agent payments with instant USDC settlement.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/8fssc/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HKxgudwAHz4vRlLj275Z7wvckenS01TaSKvWYi7YLDd4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/8fssc/screenshots/u3gjc/default.jpg",
+    "https://cdn.ethglobal.com/projects/8fssc/screenshots/n7o7x/default.jpg",
+    "https://cdn.ethglobal.com/projects/8fssc/screenshots/1eg4m/default.jpg",
+    "https://cdn.ethglobal.com/projects/8fssc/screenshots/iybce/default.jpg",
+    "https://cdn.ethglobal.com/projects/8fssc/screenshots/8kbap/default.jpg",
+    "https://cdn.ethglobal.com/projects/8fssc/screenshots/4buvi/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Tap-to-pay contactless crypto POS & AI agent payments with instant USDC settlement.",
+  "auto_summary": "PaidX is a non-custodial crypto point-of-sale protocol for retail counters and AI agents. Customers tap NFC cards or QR codes to pay USDC on Base, secured by smart accounts and spending limits, while an MCP server lets AI agents make budgeted Hedera payments with MPC signing and audit logs.",
+  "showcase_url": "https://ethglobal.com/showcase/paidx-8fssc",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

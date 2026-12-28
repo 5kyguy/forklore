@@ -1,0 +1,28 @@
+{
+  "id": "pw0cy",
+  "slug": "uniform",
+  "title": "Uniform",
+  "tagline": "Checkout where customers pay from any chain and merchants always get USDT on Whitechain.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/pw0cy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01Msd02TZiBkKTXw00jJGXmn4oFy8eCIZHo4fyqgQV01K7s.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/pw0cy/screenshots/bridq/default.jpg",
+    "https://cdn.ethglobal.com/projects/pw0cy/screenshots/8m4ug/default.jpg",
+    "https://cdn.ethglobal.com/projects/pw0cy/screenshots/6uoyy/default.jpg",
+    "https://cdn.ethglobal.com/projects/pw0cy/screenshots/v6ubc/default.jpg",
+    "https://cdn.ethglobal.com/projects/pw0cy/screenshots/x6khg/default.jpg",
+    "https://cdn.ethglobal.com/projects/pw0cy/screenshots/e92tk/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Checkout where customers pay from any chain and merchants always get USDT on Whitechain.",
+  "auto_summary": "Uniform is a stablecoin checkout that lets merchants on Whitechain receive USDT while customers pay with tokens they hold on other chains. Direct payments use gasless EIP-3009 authorizations; cross-chain and split payments use hashlocked atomic swaps filled by fee-competing liquidity providers.",
+  "showcase_url": "https://ethglobal.com/showcase/uniform-pw0cy",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

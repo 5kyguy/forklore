@@ -1,0 +1,27 @@
+{
+  "id": "phb62",
+  "slug": "houseful",
+  "title": "Houseful",
+  "tagline": "One human, one ticket, face value only: pick a seat, pay in dollars, hand it back to resell",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/phb62/banner/default.jpg",
+  "video_url": "https://stream.mux.com/i7Zzxf02ep9qEdcmENZmCozD92M2RNh802bS1K2Cr2Kdg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/phb62/screenshots/m7oza/default.jpg",
+    "https://cdn.ethglobal.com/projects/phb62/screenshots/6x0bq/default.jpg",
+    "https://cdn.ethglobal.com/projects/phb62/screenshots/m84cp/default.jpg",
+    "https://cdn.ethglobal.com/projects/phb62/screenshots/kghi2/default.jpg",
+    "https://cdn.ethglobal.com/projects/phb62/screenshots/ktx4f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "One human, one ticket, face value only: pick a seat, pay in dollars, hand it back to resell",
+  "auto_summary": "Houseful is a ticketing app where each ticket is tied to one World ID-verified person and resells only at face value. Fans pay in dollars or ETH swapped via Uniswap, and unused tickets return to a public waitlist at the same price, with a refund and offline-checkable rotating door codes.",
+  "showcase_url": "https://ethglobal.com/showcase/houseful-phb62",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

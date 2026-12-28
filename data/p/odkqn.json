@@ -1,0 +1,27 @@
+{
+  "id": "odkqn",
+  "slug": "probono",
+  "title": "Probono",
+  "tagline": "Donors fund AI compute for research labs; agents on both sides spend it under on-chain limits",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/odkqn/banner/default.jpg",
+  "video_url": "https://stream.mux.com/zlH2G23y3LuaFaRoHKUjuO6q8aC7t2EVmE1WYP2N4P4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/odkqn/screenshots/w3sjc/default.jpg",
+    "https://cdn.ethglobal.com/projects/odkqn/screenshots/a93kq/default.jpg",
+    "https://cdn.ethglobal.com/projects/odkqn/screenshots/h3f1h/default.jpg",
+    "https://cdn.ethglobal.com/projects/odkqn/screenshots/j5cv0/default.jpg",
+    "https://cdn.ethglobal.com/projects/odkqn/screenshots/s5s6s/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Donors fund AI compute for research labs; agents on both sides spend it under on-chain limits",
+  "auto_summary": "Probono lets donors fund AI compute for small research labs without handing over cash. Lab and donor agents negotiate grants on Hedera, where policy signers enforce spending limits, ENS verifies providers, and x402 pays model calls per use. Grants are all-or-nothing and publish receipts.",
+  "showcase_url": "https://ethglobal.com/showcase/probono-odkqn",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "rj2z7",
+  "slug": "akta",
+  "title": "AKTA",
+  "tagline": "AKTA — the public trust record for AI agents. Verdicts bound to the code version an agent runs.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/rj2z7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/00wYIgKn00AHyV8p7wfYbGDBglVg2IJQqN9Ha7dOPtjcg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/rj2z7/screenshots/xz25d/default.jpg",
+    "https://cdn.ethglobal.com/projects/rj2z7/screenshots/zkgsx/default.jpg",
+    "https://cdn.ethglobal.com/projects/rj2z7/screenshots/u7221/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AKTA — the public trust record for AI agents. Verdicts bound to the code version an agent runs.",
+  "auto_summary": "AKTA binds AI agent reputation to the exact code version it runs, not its name. Publishers write versioned code, config and rulebook hashes to ENS; assessors issue verdicts against name, version and hash. A reader policy accepts, refuses or flags unproven versions before a Uniswap quote.",
+  "showcase_url": "https://ethglobal.com/showcase/akta-rj2z7",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "5nh35",
+  "slug": "esperanto",
+  "title": "Esperanto",
+  "tagline": "A Monero-to-Ethereum bridge using ERC-7984, helping users keep their balances private across chains.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5nh35/banner/default.jpg",
+  "video_url": "https://stream.mux.com/SOAWdMpO9Gc1cErH3ocKKUKSv2BmSiyaGsm6e98TNB8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5nh35/screenshots/6u0cc/default.jpg",
+    "https://cdn.ethglobal.com/projects/5nh35/screenshots/418zw/default.jpg",
+    "https://cdn.ethglobal.com/projects/5nh35/screenshots/1f3t8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A Monero-to-Ethereum bridge using ERC-7984, helping users keep their balances private across chains.",
+  "auto_summary": "Esperanto bridges Monero and Ethereum by minting cwXMR, a confidential wrapped XMR token whose balances and transfer amounts stay encrypted via ERC-7984 and Zama FHE. Users deposit XMR into Nitro TEE vaults with on-chain attestation, then redeem cwXMR using an encrypted Monero address.",
+  "showcase_url": "https://ethglobal.com/showcase/esperanto-5nh35",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

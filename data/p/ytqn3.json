@@ -1,0 +1,28 @@
+{
+  "id": "ytqn3",
+  "slug": "chainpe",
+  "title": "ChainPe",
+  "tagline": "Payment infrastructure for autonomous AI agents,API Developers or service providers with nanopayment",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ytqn3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/PYU02onLRlLRL4uX01kzYUAH5RU9ZfnlW1Chedr9XnBC4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ytqn3/screenshots/wq3p9/default.jpg",
+    "https://cdn.ethglobal.com/projects/ytqn3/screenshots/r3onn/default.jpg",
+    "https://cdn.ethglobal.com/projects/ytqn3/screenshots/vj3x1/default.jpg",
+    "https://cdn.ethglobal.com/projects/ytqn3/screenshots/13r17/default.jpg",
+    "https://cdn.ethglobal.com/projects/ytqn3/screenshots/xq0am/default.jpg",
+    "https://cdn.ethglobal.com/projects/ytqn3/screenshots/sqzto/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Payment infrastructure for autonomous AI agents,API Developers or service providers with nanopayment",
+  "auto_summary": "AI agents can browse and code but cannot pay for APIs that require keys or monthly plans. ChainPe lets developers price any API with one command: unpaid requests get a 402, agents pay USDC on Arc via direct payment or Circle Gateway nanopayments, and the API runs after settlement.",
+  "showcase_url": "https://ethglobal.com/showcase/chainpe-ytqn3",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

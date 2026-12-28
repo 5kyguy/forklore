@@ -1,0 +1,25 @@
+{
+  "id": "x04qu",
+  "slug": "netted",
+  "title": "Netted",
+  "tagline": "Netted cancels debt loops between AI agents, letting them buy on credit and settle with less cash.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x04qu/banner/default.jpg",
+  "video_url": "https://stream.mux.com/iOrey2Hl7202T4m2nmHR1tfrBkeHAHTvrHcIwup4WPf8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x04qu/screenshots/1v8rk/default.jpg",
+    "https://cdn.ethglobal.com/projects/x04qu/screenshots/zwbpx/default.jpg",
+    "https://cdn.ethglobal.com/projects/x04qu/screenshots/qkhxe/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Netted cancels debt loops between AI agents, letting them buy on credit and settle with less cash.",
+  "auto_summary": "Netted is a collateral-backed credit and clearing network for autonomous AI agents that need to buy services before payment arrives. Agents discover counterparties via ENS, post collateral and issue IOUs on Hedera, and a solver cancels circular debts so only net balances settle in cash.",
+  "showcase_url": "https://ethglobal.com/showcase/netted-x04qu",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

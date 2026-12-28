@@ -1,0 +1,27 @@
+{
+  "id": "royux",
+  "slug": "spotcheck",
+  "title": "Spotcheck",
+  "tagline": "Live crowding, traffic and blockages at real places, from live cameras agents pay per answer.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/royux/banner/default.jpg",
+  "video_url": "https://stream.mux.com/M00PP7GU8qmARHDe01MIqlWiP2Qx8JPhurWgF02026J01PMI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/royux/screenshots/ambnq/default.jpg",
+    "https://cdn.ethglobal.com/projects/royux/screenshots/jtu6n/default.jpg",
+    "https://cdn.ethglobal.com/projects/royux/screenshots/q2fd8/default.jpg",
+    "https://cdn.ethglobal.com/projects/royux/screenshots/n5ebg/default.jpg",
+    "https://cdn.ethglobal.com/projects/royux/screenshots/1f2xf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Live crowding, traffic and blockages at real places, from live cameras agents pay per answer.",
+  "auto_summary": "Spotcheck lets AI agents pay per answer for live crowding, traffic and blockages from opt-in phones and public cameras. Each camera has an ENS name and Hedera account; a router discovers cameras via ENS, pays them over x402, and logs signed answers to a Hedera Consensus Service topic.",
+  "showcase_url": "https://ethglobal.com/showcase/spotcheck-royux",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

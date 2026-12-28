@@ -1,0 +1,28 @@
+{
+  "id": "5i6jt",
+  "slug": "hubx",
+  "title": "HubX",
+  "tagline": "Agent market desk: x402-paid DeFi verdicts on Hedera with HCS books, ENS identity, guarded trades.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/5i6jt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/BoVwnp2noXbNxrL6XQUfqwmg4ZZM502GXLW01cE8LbSp8.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/5i6jt/screenshots/ckm36/default.jpg",
+    "https://cdn.ethglobal.com/projects/5i6jt/screenshots/ubwrk/default.jpg",
+    "https://cdn.ethglobal.com/projects/5i6jt/screenshots/9ixt9/default.jpg",
+    "https://cdn.ethglobal.com/projects/5i6jt/screenshots/j6j82/default.jpg",
+    "https://cdn.ethglobal.com/projects/5i6jt/screenshots/f9r3t/default.jpg",
+    "https://cdn.ethglobal.com/projects/5i6jt/screenshots/bhzhw/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Agent market desk: x402-paid DeFi verdicts on Hedera with HCS books, ENS identity, guarded trades.",
+  "auto_summary": "Trading agents need pool and token verdicts without hardcoding judgement. HubX scores pools across five lanes and sells verdicts for 0.01 USDC via x402 on Hedera, with free summaries and ENS discovery. A demo trader buys verdicts and trades only if guardrails pass; actions logged to HCS.",
+  "showcase_url": "https://ethglobal.com/showcase/hubx-5i6jt",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

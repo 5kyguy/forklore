@@ -1,0 +1,28 @@
+{
+  "id": "r5ejg",
+  "slug": "mivo",
+  "title": "Mivo",
+  "tagline": "MIVO uses a Raspberry Pi and camera to scan products, negotiate prices with AI, and pay using crypto",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/r5ejg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Wq8Kp5sQJ32tis6NksSdH00eEXiTqWnHsljUVyv71IMk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/r5ejg/screenshots/xamad/default.jpg",
+    "https://cdn.ethglobal.com/projects/r5ejg/screenshots/wt325/default.jpg",
+    "https://cdn.ethglobal.com/projects/r5ejg/screenshots/b8469/default.jpg",
+    "https://cdn.ethglobal.com/projects/r5ejg/screenshots/c548i/default.jpg",
+    "https://cdn.ethglobal.com/projects/r5ejg/screenshots/ov04r/default.jpg",
+    "https://cdn.ethglobal.com/projects/r5ejg/screenshots/cqg7f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "MIVO uses a Raspberry Pi and camera to scan products, negotiate prices with AI, and pay using crypto",
+  "auto_summary": "Mivo lets shoppers scan products with a Raspberry Pi camera, have AI agents negotiate buyer-to-merchant prices, and pay in crypto. A Python backend handles discovery and negotiation, while Arc USDC payments, 0G AI inference, 1inch swaps, and MetaMask authorization provide verifiable settlement.",
+  "showcase_url": "https://ethglobal.com/showcase/mivo-r5ejg",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

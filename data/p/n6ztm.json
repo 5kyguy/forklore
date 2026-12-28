@@ -1,0 +1,28 @@
+{
+  "id": "n6ztm",
+  "slug": "kosha",
+  "title": "Kosha",
+  "tagline": "AI agents pay APIs over x402 on Hedera, and Kosha withholds tax in the same transaction.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/n6ztm/banner/default.jpg",
+  "video_url": "https://stream.mux.com/c01Ybu92LzgjDhKh3E1E2CJl1IDaoy7pD46ihGE5OMoU.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/n6ztm/screenshots/sebhu/default.jpg",
+    "https://cdn.ethglobal.com/projects/n6ztm/screenshots/har9r/default.jpg",
+    "https://cdn.ethglobal.com/projects/n6ztm/screenshots/fh4oq/default.jpg",
+    "https://cdn.ethglobal.com/projects/n6ztm/screenshots/en7h9/default.jpg",
+    "https://cdn.ethglobal.com/projects/n6ztm/screenshots/5tyas/default.jpg",
+    "https://cdn.ethglobal.com/projects/n6ztm/screenshots/keus8/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents pay APIs over x402 on Hedera, and Kosha withholds tax in the same transaction.",
+  "auto_summary": "Kosha is a tax-native x402 gateway on Hedera that withholds Indian TDS when AI agents pay APIs in USDC. Middleware, facilitator, and agent client split payments atomically via native HTS transfers, log decisions to HCS, and hold tax in a 2-of-2 reserve released by scheduled transaction.",
+  "showcase_url": "https://ethglobal.com/showcase/kosha-n6ztm",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

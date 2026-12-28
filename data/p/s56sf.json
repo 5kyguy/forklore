@@ -1,0 +1,27 @@
+{
+  "id": "s56sf",
+  "slug": "framecash",
+  "title": "FrameCash",
+  "tagline": " Private eCash on EIP-8141: the pool sends your payment and pays its gas.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/s56sf/banner/default.jpg",
+  "video_url": "https://stream.mux.com/01FLOKZ01FOQZHnbHDi01j1udoUgoF1ozpPt5b697HBExs.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/s56sf/screenshots/79rmc/default.jpg",
+    "https://cdn.ethglobal.com/projects/s56sf/screenshots/cinbh/default.jpg",
+    "https://cdn.ethglobal.com/projects/s56sf/screenshots/f890u/default.jpg",
+    "https://cdn.ethglobal.com/projects/s56sf/screenshots/sq7h9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://ivananishchuk.github.io/framecash/",
+  "finalist": false,
+  "description": "Private eCash on EIP-8141: the pool sends your payment and pays its gas.",
+  "auto_summary": "FrameCash is a Chaumian eCash wallet where the pool contract, not the user, sends each payment. Deposits become unlinkable blind-signed notes; spending uses an EIP-8141 frame transaction that verifies the mint's BLS signature and pays gas from the note, with traffic routed via Anon-RPC over Nox.",
+  "showcase_url": "https://ethglobal.com/showcase/framecash-s56sf",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "p0a1g",
+  "slug": "swaptoretire",
+  "title": "SwapToRetire",
+  "tagline": "Every Uniswap v4 swap saves a little into a target-date pension fund.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/p0a1g/banner/default.jpg",
+  "video_url": "https://stream.mux.com/fvTxw016w5balb02ZLctFO01H11rmgMXNkna5p802C501eD00.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/p0a1g/screenshots/m1d5w/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0a1g/screenshots/of91k/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0a1g/screenshots/cj7bg/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0a1g/screenshots/ig3de/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0a1g/screenshots/jgnqa/default.jpg",
+    "https://cdn.ethglobal.com/projects/p0a1g/screenshots/oipuz/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Prague",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "Every Uniswap v4 swap saves a little into a target-date pension fund.",
+  "auto_summary": "SwapToRetire is a Uniswap v4 hook that turns everyday swaps into retirement savings: users choose up to 5% of input to deposit in the same transaction into a target-date fund. Funds hold tokenized S&P 500 and Nasdaq ETFs plus cash, following a glide path, with fee cashback and early-exit penalties.",
+  "showcase_url": "https://ethglobal.com/showcase/swaptoretire-p0a1g",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

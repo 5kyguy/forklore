@@ -1,0 +1,28 @@
+{
+  "id": "u7suz",
+  "slug": "fixpoint",
+  "title": "Fixpoint",
+  "tagline": "Fixed HBAR funding rates with AI agents, risk controls, and on-chain audit trails on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/u7suz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Cv1LaXQAHW4Ft9Dtqg3Mj3j9e9kTZrSRlujlQCKbzE4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/u7suz/screenshots/6s3os/default.jpg",
+    "https://cdn.ethglobal.com/projects/u7suz/screenshots/rfm6y/default.jpg",
+    "https://cdn.ethglobal.com/projects/u7suz/screenshots/5ju51/default.jpg",
+    "https://cdn.ethglobal.com/projects/u7suz/screenshots/ft8av/default.jpg",
+    "https://cdn.ethglobal.com/projects/u7suz/screenshots/ei3nj/default.jpg",
+    "https://cdn.ethglobal.com/projects/u7suz/screenshots/axyjr/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Fixed HBAR funding rates with AI agents, risk controls, and on-chain audit trails on Hedera.",
+  "auto_summary": "HBAR perpetual funding rates can swing sharply, and Hedera lacks a native way to lock them in. Fixpoint is a fixed-for-floating funding-rate swap desk: deterministic models price and settle swaps every eight hours, while AI agents only tighten risk and log decisions to HCS for auditability.",
+  "showcase_url": "https://ethglobal.com/showcase/fixpoint-u7suz",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

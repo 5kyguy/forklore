@@ -1,0 +1,27 @@
+{
+  "id": "k8hkb",
+  "slug": "callledger",
+  "title": "CallLedger",
+  "tagline": "Tamper-proof track records for crypto callers on X, plus one-signature copy trading",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/k8hkb/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/k8hkb/screenshots/wfinr/default.jpg",
+    "https://cdn.ethglobal.com/projects/k8hkb/screenshots/3w0wp/default.jpg",
+    "https://cdn.ethglobal.com/projects/k8hkb/screenshots/tofyt/default.jpg",
+    "https://cdn.ethglobal.com/projects/k8hkb/screenshots/tg7xn/default.jpg",
+    "https://cdn.ethglobal.com/projects/k8hkb/screenshots/gmn94/default.jpg",
+    "https://cdn.ethglobal.com/projects/k8hkb/screenshots/p9xm7/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Tamper-proof track records for crypto callers on X, plus one-signature copy trading",
+  "auto_summary": "Crypto callers on X can delete bad posts, so track records are easy to fake. CallLedger detects trade calls, archives records on-chain via Arkiv, and surfaces them in a dashboard and Chrome extension; users can build a trade draft, get a Definitive Flash quote, and sign with their own wallet.",
+  "showcase_url": "https://ethglobal.com/showcase/callledger-k8hkb",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

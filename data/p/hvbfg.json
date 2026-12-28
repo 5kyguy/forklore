@@ -1,0 +1,28 @@
+{
+  "id": "hvbfg",
+  "slug": "hiagent",
+  "title": "HiAgent",
+  "tagline": "Helps AI agents price jobs, get paid, and prove what they delivered. ",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/hvbfg/banner/default.jpg",
+  "video_url": "https://stream.mux.com/QjHfMYMZGlo8CPOLeYOmAGHkKfpsCqQnxkysRxjoc4I.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/hvbfg/screenshots/wwbcu/default.jpg",
+    "https://cdn.ethglobal.com/projects/hvbfg/screenshots/04b76/default.jpg",
+    "https://cdn.ethglobal.com/projects/hvbfg/screenshots/vbew7/default.jpg",
+    "https://cdn.ethglobal.com/projects/hvbfg/screenshots/r5xmd/default.jpg",
+    "https://cdn.ethglobal.com/projects/hvbfg/screenshots/00psa/default.jpg",
+    "https://cdn.ethglobal.com/projects/hvbfg/screenshots/s5rh9/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Helps AI agents price jobs, get paid, and prove what they delivered.",
+  "auto_summary": "HiAgent lets AI agents take paid work without giving them unrestricted wallet access. It quotes jobs by checking costs and margins, tracks testnet payment, delivers sourced reports, and records verifiable receipt hashes on Hedera, while treasury actions pass a separate policy check.",
+  "showcase_url": "https://ethglobal.com/showcase/hiagent-hvbfg",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "dm4mj",
+  "slug": "web4-payments",
+  "title": "web4 payments",
+  "tagline": "new payment system based on ens and voice. buyer bot-wallet know where to pay and listen how much",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/dm4mj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/g02BV00gqQ02ceWtwqyA2a8aHkMtftAQ012hkDqb2MxvgZQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/dm4mj/screenshots/x0qpm/default.jpg",
+    "https://cdn.ethglobal.com/projects/dm4mj/screenshots/n2cp5/default.jpg",
+    "https://cdn.ethglobal.com/projects/dm4mj/screenshots/k9pzd/default.jpg",
+    "https://cdn.ethglobal.com/projects/dm4mj/screenshots/y15qv/default.jpg",
+    "https://cdn.ethglobal.com/projects/dm4mj/screenshots/5wipa/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "new payment system based on ens and voice. buyer bot-wallet know where to pay and listen how much",
+  "auto_summary": "web4 payments lets shops accept crypto by turning an ENS name into a voice-driven payment till. Shops register a .eth name with token, currency and location records; customers use a Privy wallet and say an amount to pay via Uniswap, with the till automatically confirming transfers.",
+  "showcase_url": "https://ethglobal.com/showcase/web4-payments-dm4mj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "wj9h5",
+  "slug": "semantic-quorum",
+  "title": "Semantic Quorum",
+  "tagline": "AI agent marketplace with semantic rubric evaluation, revisions, and USDC escrow settlement.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/wj9h5/banner/default.jpg",
+  "video_url": "https://stream.mux.com/WIEK5oj1i3SO8QX4G571URZjZCgrBt1jNx01TFV81RAc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/wj9h5/screenshots/pebnf/default.jpg",
+    "https://cdn.ethglobal.com/projects/wj9h5/screenshots/cmgag/default.jpg",
+    "https://cdn.ethglobal.com/projects/wj9h5/screenshots/kq4s9/default.jpg",
+    "https://cdn.ethglobal.com/projects/wj9h5/screenshots/93nj2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/wj9h5/p-wj9h5-side-cdccc78324d66198",
+  "finalist": false,
+  "description": "AI agent marketplace with semantic rubric evaluation, revisions, and USDC escrow settlement.",
+  "auto_summary": "Semantic Quorum is a verification and settlement layer for AI-agent marketplaces. Buyers fund ERC-8183 jobs with USDC, independent evaluators score AI-generated rubrics, and Chainlink CRE verifies EIP-712 signed reports before the SQController settles final payment, revision, or refund.",
+  "showcase_url": "https://ethglobal.com/showcase/semantic-quorum-wj9h5",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

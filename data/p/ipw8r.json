@@ -1,0 +1,37 @@
+{
+  "id": "ipw8r",
+  "slug": "kalash",
+  "title": "kalash",
+  "tagline": "kalash connects temple donations in cash and USDC with digital stamp rallies and dedicated ATMs.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ipw8r/banner/default.jpg",
+  "video_url": "https://stream.mux.com/7p5HJgaEsCj5u009foW8avkSPFTMcqZS01ObPk01xDk1tE.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ipw8r/screenshots/e23cf/default.jpg",
+    "https://cdn.ethglobal.com/projects/ipw8r/screenshots/eo6a5/default.jpg",
+    "https://cdn.ethglobal.com/projects/ipw8r/screenshots/569ew/default.jpg",
+    "https://cdn.ethglobal.com/projects/ipw8r/screenshots/rhfxt/default.jpg",
+    "https://cdn.ethglobal.com/projects/ipw8r/screenshots/1tf5a/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "ETHGlobal Mumbai 1 award",
+      "placement": "Finalist"
+    },
+    {
+      "sponsor": "ETHGlobal Mumbai ETHGlobal Mumbai",
+      "placement": "Finalist"
+    }
+  ],
+  "finalist": true,
+  "description": "kalash connects temple donations in cash and USDC with digital stamp rallies and dedicated ATMs.",
+  "auto_summary": "kalash turns temple visits in India into a digital stamp rally, letting visitors donate cash via dedicated ATMs or USDC from their own wallets and earn stamps, history, and leaderboard points. Temples track cash and USDC in a dashboard, while blockchain confirmation prevents duplicate stamps.",
+  "showcase_url": "https://ethglobal.com/showcase/kalash-ipw8r",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

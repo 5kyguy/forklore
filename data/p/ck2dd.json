@@ -1,0 +1,28 @@
+{
+  "id": "ck2dd",
+  "slug": "leash",
+  "title": "Leash",
+  "tagline": "An AI DeFi agent on a leash: onchain rules let it act, hold big moves for you, and block the rest.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ck2dd/banner/default.jpg",
+  "video_url": "https://stream.mux.com/8wuqwWjrkDxyAj9tAVixIA6U00Skl5JVs02s01R7hVNsNA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ck2dd/screenshots/qo1ej/default.jpg",
+    "https://cdn.ethglobal.com/projects/ck2dd/screenshots/5igf6/default.jpg",
+    "https://cdn.ethglobal.com/projects/ck2dd/screenshots/kpnqa/default.jpg",
+    "https://cdn.ethglobal.com/projects/ck2dd/screenshots/e2s8w/default.jpg",
+    "https://cdn.ethglobal.com/projects/ck2dd/screenshots/vqy5f/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://emart29.github.io/leash/",
+  "finalist": false,
+  "description": "An AI DeFi agent on a leash: onchain rules let it act, hold big moves for you, and block the rest.",
+  "auto_summary": "Leash lets an AI trading agent act autonomously while a Solidity vault enforces owner rules onchain: small trades run automatically, larger ones queue for approval, and disallowed pools, budgets or slippage are refused. Each decision is logged to Hedera Consensus Service and linked to its trade.",
+  "showcase_url": "https://ethglobal.com/showcase/leash-ck2dd",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

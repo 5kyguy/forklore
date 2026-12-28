@@ -1,0 +1,28 @@
+{
+  "id": "ds1yy",
+  "slug": "animo",
+  "title": "Animo",
+  "tagline": "Animo: Turn text prompts into AI-generated videos with interactive, audience-driven storytelling.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/ds1yy/banner/default.jpg",
+  "video_url": "https://stream.mux.com/bjE41JqNlT00s02CPXpJu00fFrqajhkJyFJ3z7Gla026sVI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/ds1yy/screenshots/txyof/default.jpg",
+    "https://cdn.ethglobal.com/projects/ds1yy/screenshots/4tpof/default.jpg",
+    "https://cdn.ethglobal.com/projects/ds1yy/screenshots/jywkg/default.jpg",
+    "https://cdn.ethglobal.com/projects/ds1yy/screenshots/t4vn4/default.jpg",
+    "https://cdn.ethglobal.com/projects/ds1yy/screenshots/csarf/default.jpg",
+    "https://cdn.ethglobal.com/projects/ds1yy/screenshots/aatp2/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Animo: Turn text prompts into AI-generated videos with interactive, audience-driven storytelling.",
+  "auto_summary": "Animo turns text prompts into narrated videos by generating storyboards, private 0G scene images, Edge-TTS voiceover, and Remotion-rendered MP4s. Users edit scenes with natural-language patches that preserve versions, while comment-based A/B voting drives audience-chosen episodes.",
+  "showcase_url": "https://ethglobal.com/showcase/animo-ds1yy",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

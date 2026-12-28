@@ -1,0 +1,29 @@
+{
+  "id": "4og3x",
+  "slug": "privacy-x-ray",
+  "title": "Privacy X-Ray",
+  "tagline": "Catch dApps sending your wallet address to trackers, with proof. Block it in one click. On-device.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4og3x/banner/default.jpg",
+  "video_url": "https://stream.mux.com/PzkqDsrad5c9QWxpOoSu1cftf71ND004ooAsE2syWUpo.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4og3x/screenshots/r23e4/default.jpg",
+    "https://cdn.ethglobal.com/projects/4og3x/screenshots/0vba3/default.jpg",
+    "https://cdn.ethglobal.com/projects/4og3x/screenshots/rvy8c/default.jpg",
+    "https://cdn.ethglobal.com/projects/4og3x/screenshots/x6tdr/default.jpg",
+    "https://cdn.ethglobal.com/projects/4og3x/screenshots/qhrda/default.jpg",
+    "https://cdn.ethglobal.com/projects/4og3x/screenshots/tk182/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://arun5768.github.io/privacy-xray/",
+  "finalist": false,
+  "description": "Catch dApps sending your wallet address to trackers, with proof. Block it in one click. On-device.",
+  "auto_summary": "Privacy X-Ray is a browser extension that detects when dApps send your wallet address to analytics, ad and marketing trackers, including hashed or encoded forms. It proves each leak on-device, blocks address-carrying requests in one click, and can audit sites with decoy addresses.",
+  "showcase_url": "https://ethglobal.com/showcase/privacy-x-ray-4og3x",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

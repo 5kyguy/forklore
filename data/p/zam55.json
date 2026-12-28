@@ -1,0 +1,25 @@
+{
+  "id": "zam55",
+  "slug": "kizashi",
+  "title": "Kizashi",
+  "tagline": "Bet on the whole curve, not just yes or no, and lock only the collateral you can actually lose.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/zam55/banner/default.jpg",
+  "video_url": "https://stream.mux.com/qkw2wNf85IZfHDXIRGF00HLBmexFbzGk0201sSexwIhfKA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/zam55/screenshots/285bm/default.jpg",
+    "https://cdn.ethglobal.com/projects/zam55/screenshots/cdevv/default.jpg",
+    "https://cdn.ethglobal.com/projects/zam55/screenshots/od73i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Bet on the whole curve, not just yes or no, and lock only the collateral you can actually lose.",
+  "auto_summary": "Prediction markets reduce outcomes to yes/no and lock full worst-case collateral per position. Kizashi lets users bet payout curves over ranges, prices all bets with one shared cost function, and nets offsetting positions so only actual possible loss is locked. An engine converts rules into trades.",
+  "showcase_url": "https://ethglobal.com/showcase/kizashi-zam55",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

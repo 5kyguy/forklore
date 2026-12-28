@@ -1,0 +1,25 @@
+{
+  "id": "omumz",
+  "slug": "vigil",
+  "title": "Vigil",
+  "tagline": "A named, guarded AI treasury agent on Hedera: trades on SaucerSwap, logs to HCS, verified via ENS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/omumz/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HoGVuWiPjVK4jT00YHuXSfgzufUOyaM02FftXHs01K8bLQ.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/omumz/screenshots/jbhr1/default.jpg",
+    "https://cdn.ethglobal.com/projects/omumz/screenshots/mcpo1/default.jpg",
+    "https://cdn.ethglobal.com/projects/omumz/screenshots/jbj5e/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "A named, guarded AI treasury agent on Hedera: trades on SaucerSwap, logs to HCS, verified via ENS.",
+  "auto_summary": "Vigil is an AI treasury agent on Hedera that rebalances HBAR/USDC using Chainlink prices and SaucerSwap. An LLM proposes trades, while deterministic guardrails auto-execute small swaps, hold larger ones for approval, and log decisions to HCS. ENS records publish its identity and limits.",
+  "showcase_url": "https://ethglobal.com/showcase/vigil-omumz",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "x3h39",
+  "slug": "nomen",
+  "title": "Nomen",
+  "tagline": "Find a trading agent by its ENS name, and see which wallet swaps on Uniswap v4. Sepolia only.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/x3h39/banner/default.jpg",
+  "video_url": "https://stream.mux.com/HOGeWhwWqIF02Y1nLp2SdGJ02WBIa00bMV00x7QTnDMDkUA.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/x3h39/screenshots/ay96h/default.jpg",
+    "https://cdn.ethglobal.com/projects/x3h39/screenshots/ncnop/default.jpg",
+    "https://cdn.ethglobal.com/projects/x3h39/screenshots/gmwpi/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://dongzhiran39-bit.github.io/nomen-agent/",
+  "finalist": false,
+  "description": "Find a trading agent by its ENS name, and see which wallet swaps on Uniswap v4. Sepolia only.",
+  "auto_summary": "Nomen lets users find a trading agent by its ENS name instead of pasting an address or URL. On Sepolia, it resolves the name to the agent's wallet and metadata, quotes a Uniswap v4 swap, and plans or broadcasts a test ETH-to-USDC trade from that resolved address. Only Sepolia is enabled.",
+  "showcase_url": "https://ethglobal.com/showcase/nomen-x3h39",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

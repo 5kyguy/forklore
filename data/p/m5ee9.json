@@ -1,0 +1,35 @@
+{
+  "id": "m5ee9",
+  "slug": "facevisa",
+  "title": "FaceVisa",
+  "tagline": "License your face to AI ads: you approve every ad, get paid in USDT, anyone can verify it.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/m5ee9/banner/default.jpg",
+  "video_url": "https://stream.mux.com/rVK4qo9UvDSK51K3U4ALyzC1aXryhy01ThYa00ori2I00Y.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/m5ee9/screenshots/ss6ew/default.jpg",
+    "https://cdn.ethglobal.com/projects/m5ee9/screenshots/8hspr/default.jpg",
+    "https://cdn.ethglobal.com/projects/m5ee9/screenshots/fona7/default.jpg",
+    "https://cdn.ethglobal.com/projects/m5ee9/screenshots/atm8d/default.jpg",
+    "https://cdn.ethglobal.com/projects/m5ee9/screenshots/cevgx/default.jpg",
+    "https://cdn.ethglobal.com/projects/m5ee9/screenshots/p6uwp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "Loading demo FaceVisa ETHGlobal Mumbai Whitechain",
+      "placement": "3rd place",
+      "title": "Scale · Payments Nobody Notices Dates Nov 5–7, 2026 Format In person Category Consumer Apps Website facevisa.site Source rohitshukla11/FaceVisa Share More projects Partner with ETHGlobal At a glance FaceVisa lets people license their face for AI ads with consent and payment. Creators verify identity via live capture and World ID, approve each finished ad, and get paid USDT on Whitechain; licences and revocations are recorded on Arkiv so anyone can verify an ad without trusting FaceVisa. Live website Built from scratch MIT open source Project stack Protocols & networks 0G Arkiv Whitechain World Ethereum Codebase DNA TypeScript 89% JavaScript 6% Shell 2% CSS 1% HTML 1% Other 1% Contracts & Web3 Foundry x402 Viem Frameworks & UI Figma Next.js Node.js React Tailwind CSS Testing & tooling pnpm Vitest Description License your face to AI ads: you approve every ad, get paid in USDT, anyone can verify it. Project overview AI can put anyone's face into an ad in seconds, usually without their knowledge or pay. FaceVisa flips that: a creator's face can only appear in an AI ad they have personally approved, and they're paid for every one. Creators sign up, do a live camera capture (blink and turn, no photo uploads, so nobody can list someone else's face) and pass a World ID check before they can be listed, so every listed face belongs to a real, unique human. Brands write a brief; an agent shortlists creators whose rules fit (price, licence length, refused categories) and generates the ad with AI. A face-match gate rejects any output that doesn't look like the creator. Nothing is released until the creator reviews the exact finished ad and approves it. The approval is bound to that file's hash, the brand, usage, duration and price. Only then does the brand pay: USDT settles on Whitechain directly to the creator, gasless for the brand. Spends above a limit need the brand's own approval. Every licence, receipt and revocation is written to Arkiv, owned by the right key, with real expiry. Anyone can drop an ad file into our standalone verifier, which reads only Arkiv and Whitechain (no FaceVisa server), and see whether it's licensed, revoked or expired, who approved it, what model made it, and that the creator was paid. Each creator also has a public \"where is my face used\" page with their track record. How it’s made Web: Next.js + TypeScript. Backend: Node/TypeScript with SQLite as the source of truth, deployed on a GCP VM behind Caddy (HTTPS), with Google sign-in (OpenID Connect, server-side, scope openid profile). World ID (IDKit 4.6): requests are signed server-side with our RP key and verified with World's v4 verify API before a creator can list. We store the nullifier (one World ID = one listed creator). Production asks for Selfie Check or Proof of Human; Selfie Check's sybil score above a limit means \"held for review\", not refusal. In the sandbox, Selfie Check is \"coming soon\", so we request Proof of Human there, labelled everywhere. Our debrief documents the friction. AI: images on 0G Private Computer (Seedream 5.0 Flash) using the creator's live capture as reference, with a wardrobe rule so no logos or accessories leak in. On the same capture, 0G scored 0.81–0.91 face similarity vs 0.51–0.57 for our previous model. Video: 0G's Seedance refuses realistic human faces even with consent (we logged the exact error), so videos animate the 0G still with Google Veo. A local face gate (YuNet + AuraFace on ONNX) checks every output against the capture. Whitechain: a FaceVisaSettlement contract (Foundry, verified on Blockscout). The brand's custodial key signs an EIP-3009 authorization; our relayer calls receiveWithAuthorization (only the payee can submit it, so no front-running), forwards USDT to the creator and emits LicensePaid. The authorization nonce is a hash of licence, file, creator and amount, so a signature can't be reused for another deal. Per-payment and per-day caps live in the contract, and the relayer holds only gas. Arkiv: listings, requests, licences, receipts, revocations and creator/brand stats entities, each owned by the right key (creator owns their licences; receipts come from a published receipt key) with real expiry. An outbox saves the transaction hash before broadcasting and never resends after an uncertain write, so retries never duplicate entities. Hacky bits: the verifier is a static page that hashes the file in the browser and reads Arkiv and Whitechain RPCs directly, so you don't have to trust our server. Revocations get their own long-lived entity, so a revoked licence still reads \"Revoked on \" after the licence entity expires. Show more Related projects Browse all showcase projects WondrPay UPI for digital dollars: pay anyone's name in USDT on Whitechain with a PIN. No gas, ~3 s to settle. ETHGlobal Mumbai PaperAi Voice-first form filling for people who can’t read, with tamper-proof records on Arkiv. ETHGlobal Mumbai Myranda Consent User-owned consent and encrypted storage for personal data. Your keys, your data, your record. ETHGlobal New York 2026 Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "License your face to AI ads: you approve every ad, get paid in USDT, anyone can verify it.",
+  "auto_summary": "FaceVisa lets people license their face for AI ads with consent and payment. Creators verify identity via live capture and World ID, approve each finished ad, and get paid USDT on Whitechain; licences and revocations are recorded on Arkiv so anyone can verify an ad without trusting FaceVisa.",
+  "showcase_url": "https://ethglobal.com/showcase/facevisa-m5ee9",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

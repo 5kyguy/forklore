@@ -1,0 +1,29 @@
+{
+  "id": "51n2a",
+  "slug": "capyguard",
+  "title": "CapyGuard",
+  "tagline": "Markets panic. Capybaras don't. An AI liquidation-guardian crew that can only help you.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/51n2a/banner/default.jpg",
+  "video_url": "https://stream.mux.com/Poi4NgqOhPt6hYyvvjxx2Xaq2EVgkd5i1lK8JHJtzi4.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/51n2a/screenshots/kxy8w/default.jpg",
+    "https://cdn.ethglobal.com/projects/51n2a/screenshots/vztdp/default.jpg",
+    "https://cdn.ethglobal.com/projects/51n2a/screenshots/ad1q2/default.jpg",
+    "https://cdn.ethglobal.com/projects/51n2a/screenshots/s8nuc/default.jpg",
+    "https://cdn.ethglobal.com/projects/51n2a/screenshots/tmwvb/default.jpg",
+    "https://cdn.ethglobal.com/projects/51n2a/screenshots/bkneu/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://chinesepowered.github.io/hack-ethagent/",
+  "finalist": false,
+  "description": "Markets panic. Capybaras don't. An AI liquidation-guardian crew that can only help you.",
+  "auto_summary": "CapyGuard protects DeFi borrowers from liquidation using three AI agents that monitor positions, plan rescues, and execute them on Hedera. The guardian key can only repay debt or add collateral to the user's own position, with every decision logged on-chain and large rescues requiring user approval.",
+  "showcase_url": "https://ethglobal.com/showcase/capyguard-51n2a",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

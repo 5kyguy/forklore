@@ -1,0 +1,27 @@
+{
+  "id": "d5xyj",
+  "slug": "eigenbeleg-eth",
+  "title": "eigenbeleg.eth",
+  "tagline": "Bookkeeping for agents: paid on Hedera via x402, found by ENS name, books kept in public on HCS.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/d5xyj/banner/default.jpg",
+  "video_url": "https://stream.mux.com/y00RBcgqp00R00XMa02naLls01Ch01gIvL01LacAZedMdf94Wc.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/d5xyj/screenshots/ojhsu/default.jpg",
+    "https://cdn.ethglobal.com/projects/d5xyj/screenshots/i9cwp/default.jpg",
+    "https://cdn.ethglobal.com/projects/d5xyj/screenshots/fyk0x/default.jpg",
+    "https://cdn.ethglobal.com/projects/d5xyj/screenshots/duzb0/default.jpg",
+    "https://cdn.ethglobal.com/projects/d5xyj/screenshots/feei0/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Bookkeeping for agents: paid on Hedera via x402, found by ENS name, books kept in public on HCS.",
+  "auto_summary": "eigenbeleg.eth sells account statements (PDF/A and CSV) for blockchain accounts, paid per request over x402. It runs as a self-sustaining Hedera agent that pays for its own inputs and publishes its revenue and cost ledger on HCS, while its ENS name advertises the endpoint and payment account.",
+  "showcase_url": "https://ethglobal.com/showcase/eigenbeleg-eth-d5xyj",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

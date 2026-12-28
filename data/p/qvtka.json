@@ -1,0 +1,25 @@
+{
+  "id": "qvtka",
+  "slug": "tradynt",
+  "title": "tradynt",
+  "tagline": "AI agents find trades, a risk engine checks them, you sign every one. On Hedera, ENS and Uniswap.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/qvtka/banner/default.jpg",
+  "video_url": "https://stream.mux.com/y102uf4vtC5nJ3UUlupFSZlabsZ023FYNoWGGKo9Lz91I.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/qvtka/screenshots/11ba3/default.jpg",
+    "https://cdn.ethglobal.com/projects/qvtka/screenshots/quuvf/default.jpg",
+    "https://cdn.ethglobal.com/projects/qvtka/screenshots/vhjfh/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents find trades, a risk engine checks them, you sign every one. On Hedera, ENS and Uniswap.",
+  "auto_summary": "Tradynt lets AI agents propose trades while a deterministic risk engine checks allocation, exposure and drawdown before any action. Every proposal stays an unsigned transaction the user signs in HashPack or MetaMask, and each decision is hashed to a Hedera HCS topic for a verifiable audit trail.",
+  "showcase_url": "https://ethglobal.com/showcase/tradynt-qvtka",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "9u8e7",
+  "slug": "leash-out",
+  "title": "Leash-Out",
+  "tagline": "AI agents can spend money. Leash makes sure only your World ID can approve the big payments.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/9u8e7/banner/default.jpg",
+  "video_url": "https://stream.mux.com/9jIsdlcCbEm4500ErRYBFsuJ7Hp5b2gmTmzlpCJVHuOw.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/9u8e7/screenshots/ur1gr/default.jpg",
+    "https://cdn.ethglobal.com/projects/9u8e7/screenshots/j8935/default.jpg",
+    "https://cdn.ethglobal.com/projects/9u8e7/screenshots/q4zub/default.jpg",
+    "https://cdn.ethglobal.com/projects/9u8e7/screenshots/5x309/default.jpg",
+    "https://cdn.ethglobal.com/projects/9u8e7/screenshots/a12iz/default.jpg",
+    "https://cdn.ethglobal.com/projects/9u8e7/screenshots/czsfs/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "AI agents can spend money. Leash makes sure only your World ID can approve the big payments.",
+  "auto_summary": "AI agents can raise their own wallet limits by reading email confirmation codes. Leash enforces owner-set spending rules: small payments go automatically, while larger, new-shop, or limit-changing payments need a World ID approval bound to that request, released from a 2-of-3 Hedera vault.",
+  "showcase_url": "https://ethglobal.com/showcase/leash-out-9u8e7",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "a2aya",
+  "slug": "aegisagent",
+  "title": "AegisAgent",
+  "tagline": "Bounded autonomous LP protection on Uniswap v4, governed by ENSv2 EAC and audited on Hedera",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/a2aya/banner/default.jpg",
+  "video_url": "https://stream.mux.com/iNwZrYWYtkgvNSPKUfBbt6Ky5PA7kv4GojhoSgErBxg.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/a2aya/screenshots/4qsav/default.jpg",
+    "https://cdn.ethglobal.com/projects/a2aya/screenshots/70f7u/default.jpg",
+    "https://cdn.ethglobal.com/projects/a2aya/screenshots/keyjq/default.jpg",
+    "https://cdn.ethglobal.com/projects/a2aya/screenshots/xcwc6/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Bounded autonomous LP protection on Uniswap v4, governed by ENSv2 EAC and audited on Hedera",
+  "auto_summary": "AegisAgent lets human policy owners set hard risk bounds in ENSv2 and delegate only risk-mode updates to an AI agent. A Uniswap v4 hook on Base enforces on-chain dynamic fees, volatility circuit breakers, and lockdowns, while Hedera logs scans and x402 payments immutably for audit.",
+  "showcase_url": "https://ethglobal.com/showcase/aegisagent-a2aya",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

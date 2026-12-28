@@ -1,0 +1,28 @@
+{
+  "id": "gdukt",
+  "slug": "agentdesk",
+  "title": "AgentDesk",
+  "tagline": "AgentDesk: an AI scout that sells BTC signals on Hedera via x402 micropayments.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/gdukt/banner/default.jpg",
+  "video_url": "https://stream.mux.com/ZHmxnq5z3IayqQBirlfIm1u3aLXYezrAN4JM3vjYB1k.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/gdukt/screenshots/7jnzk/default.jpg",
+    "https://cdn.ethglobal.com/projects/gdukt/screenshots/vh5ht/default.jpg",
+    "https://cdn.ethglobal.com/projects/gdukt/screenshots/gfhs2/default.jpg",
+    "https://cdn.ethglobal.com/projects/gdukt/screenshots/t1y9v/default.jpg",
+    "https://cdn.ethglobal.com/projects/gdukt/screenshots/e35cp/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/gdukt/p-gdukt-side-082a3bf6545e719a",
+  "finalist": false,
+  "description": "AgentDesk: an AI scout that sells BTC signals on Hedera via x402 micropayments.",
+  "auto_summary": "AgentDesk lets an AI trading scout sell BTC signals on Hedera via x402 micropayments. A buyer pays 0.001 HBAR per call, the agent receives settlement, and it can pay data costs and execute SaucerSwap trades autonomously via Hedera Agent Kit. All settlements are verifiable on HashScan.",
+  "showcase_url": "https://ethglobal.com/showcase/agentdesk-gdukt",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

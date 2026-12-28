@@ -1,0 +1,28 @@
+{
+  "id": "4usyk",
+  "slug": "leash",
+  "title": "Leash",
+  "tagline": "Leash is a payment guard for agents that evaluates merchants using a shared merchant registry.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/4usyk/banner/default.jpg",
+  "video_url": "https://stream.mux.com/aOiVuXC802aeL7NZlKPSVfmDfvEMBRub8vt02c7eSdn8o.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/4usyk/screenshots/brqqb/default.jpg",
+    "https://cdn.ethglobal.com/projects/4usyk/screenshots/6t0ed/default.jpg",
+    "https://cdn.ethglobal.com/projects/4usyk/screenshots/4gz2p/default.jpg",
+    "https://cdn.ethglobal.com/projects/4usyk/screenshots/kid6s/default.jpg",
+    "https://cdn.ethglobal.com/projects/4usyk/screenshots/pd2am/default.jpg",
+    "https://cdn.ethglobal.com/projects/4usyk/screenshots/m70dq/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Leash is a payment guard for agents that evaluates merchants using a shared merchant registry.",
+  "auto_summary": "Leash guards autonomous x402 payments by checking a merchant's ENSv2 policy, verified signed reports from other agents, and owner limits before an agent signs. It returns allow, escalate, or deny, logs decisions to a Hedera audit trail, and stores shared merchant evidence in Arkiv.",
+  "showcase_url": "https://ethglobal.com/showcase/leash-4usyk",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

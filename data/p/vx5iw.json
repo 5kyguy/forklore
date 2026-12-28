@@ -1,0 +1,26 @@
+{
+  "id": "vx5iw",
+  "slug": "claimcheck-x402",
+  "title": "ClaimCheck x402",
+  "tagline": "An AI agent that fact-checks claims for other agents — paid per call over x402 on Hedera.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/vx5iw/banner/default.jpg",
+  "video_url": "https://stream.mux.com/RB02PwosWzAKv7006ZVQavgf02TTs00QLdMCG602N00EvT3hk.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/vx5iw/screenshots/3kekp/default.jpg",
+    "https://cdn.ethglobal.com/projects/vx5iw/screenshots/t2e02/default.jpg",
+    "https://cdn.ethglobal.com/projects/vx5iw/screenshots/o1fv1/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "source_url": "https://api.ethglobal.com/go/vx5iw/p-vx5iw-side-b8bfb9753099f193",
+  "finalist": false,
+  "description": "An AI agent that fact-checks claims for other agents — paid per call over x402 on Hedera.",
+  "auto_summary": "ClaimCheck x402 is a verification agent that fact-checks claims from other agents, returning a structured verdict with verbatim evidence quotes and a searched-and-not-found list. Clients pay 0.5 HBAR per call over x402 on Hedera testnet via the Blocky402 facilitator, with no API key or account.",
+  "showcase_url": "https://ethglobal.com/showcase/claimcheck-x402-vx5iw",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "uxooj",
+  "slug": "pint-protocols",
+  "title": "PINT PROTOCOLS",
+  "tagline": "An SDK for DeFi wallet developers to optimize trades, enforce safeguards, and verify outcomes.",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/uxooj/banner/default.jpg",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/uxooj/screenshots/89d9g/default.jpg",
+    "https://cdn.ethglobal.com/projects/uxooj/screenshots/rkjjt/default.jpg",
+    "https://cdn.ethglobal.com/projects/uxooj/screenshots/35gqs/default.jpg",
+    "https://cdn.ethglobal.com/projects/uxooj/screenshots/ffm5g/default.jpg",
+    "https://cdn.ethglobal.com/projects/uxooj/screenshots/y24mm/default.jpg",
+    "https://cdn.ethglobal.com/projects/uxooj/screenshots/3xebc/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "An SDK for DeFi wallet developers to optimize trades, enforce safeguards, and verify outcomes.",
+  "auto_summary": "DeFi swaps face fragmented liquidity, slippage, fees, and unclear execution choices. PINT PROTOCOLS is an embeddable TypeScript SDK for wallets to analyze Uniswap/1inch quotes, model execution risk, enforce non-custodial safeguards, and verify decisions with hashed records and receipt checks.",
+  "showcase_url": "https://ethglobal.com/showcase/pint-protocols-uxooj",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

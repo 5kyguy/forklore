@@ -1,0 +1,26 @@
+{
+  "id": "6w8w3",
+  "slug": "keel",
+  "title": "Keel",
+  "tagline": "Uniswap v4 hook that charges arbitrageurs more on tokenized-stock pools, priced by Chainlink CRE",
+  "event": {
+    "slug": "mumbai",
+    "name": "ETHGlobal Mumbai",
+    "start_time": "2026-11-05T00:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/6w8w3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/wP2vengS00Y02nP01cFGwVoKA4cfVF00bCOO7oxPHbC2v6E.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/6w8w3/screenshots/hrrnd/default.jpg",
+    "https://cdn.ethglobal.com/projects/6w8w3/screenshots/bck3f/default.jpg",
+    "https://cdn.ethglobal.com/projects/6w8w3/screenshots/ismek/default.jpg",
+    "https://cdn.ethglobal.com/projects/6w8w3/screenshots/s535i/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "finalist": false,
+  "description": "Uniswap v4 hook that charges arbitrageurs more on tokenized-stock pools, priced by Chainlink CRE",
+  "auto_summary": "Keel is a Uniswap v4 hook for tokenized-stock/USDC pools that uses Chainlink CRE to publish a reference stock price on-chain. On swaps that arbitrage the pool toward that price, it raises the fee up to 2%; other swaps pay the base fee. A 60-day Ondo backtest improved LP P&L by about 5.5%.",
+  "showcase_url": "https://ethglobal.com/showcase/keel-6w8w3",
+  "scraped_at": "2026-12-28T15:19:55.581633648+00:00",
+  "detail_scraped": true
+}

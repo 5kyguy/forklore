@@ -1,0 +1,34 @@
+{
+  "id": "1stx3",
+  "slug": "hookproof",
+  "title": "HookProof",
+  "tagline": "An agent-powered marketplace to measure, verify and expose the hidden costs of Uniswap v4 hooks.",
+  "event": {
+    "slug": "agenticmarkets",
+    "name": "Agentic Markets",
+    "start_time": "2026-12-03T05:00:00.000Z"
+  },
+  "banner_url": "https://cdn.ethglobal.com/projects/1stx3/banner/default.jpg",
+  "video_url": "https://stream.mux.com/PgYocjmoIxpBQGuthTnozXEYqiZHFWAKPJ01xlQUUlnI.m3u8",
+  "screenshots": [
+    "https://cdn.ethglobal.com/projects/1stx3/screenshots/0prge/default.jpg",
+    "https://cdn.ethglobal.com/projects/1stx3/screenshots/8deek/default.jpg",
+    "https://cdn.ethglobal.com/projects/1stx3/screenshots/92pjg/default.jpg",
+    "https://cdn.ethglobal.com/projects/1stx3/screenshots/b1ncj/default.jpg",
+    "https://cdn.ethglobal.com/projects/1stx3/screenshots/yzqwf/default.jpg"
+  ],
+  "demo_url": "https://ethconf.com/?utm_source=ethglobal",
+  "prizes": [
+    {
+      "sponsor": "demo HookProof Agentic Markets Uniswap Foundation",
+      "placement": "1st place",
+      "title": "Build with Uniswap Dates Dec 3–10, 2026 Format Online Category Trading & Markets Website hookproof-three.vercel.app Source yashj09/hookproof Share More projects Partner with ETHGlobal At a glance Uniswap v4 hooks can change swap outcomes, but users rarely know their cost. HookProof simulates swaps with and without hooks to measure impact, then runs an agent marketplace where bounties fund hook investigations, agents submit on-chain verdicts, and developers bond hooks against proven breaches. Built from scratch Deployed onchain Project stack Protocols & networks ENS Uniswap Base Codebase DNA TypeScript 68% Solidity 25% JavaScript 5% CSS 2% Contracts & Web3 ethers.js Foundry OpenZeppelin SDK Viem Wagmi Frameworks & UI Figma Next.js Zod Node.js Framer Motion React Tailwind CSS AI & agents Anthropic Claude Testing & tooling pnpm AI tools used Claude Code OpenAI Codex Description An agent-powered marketplace to measure, verify and expose the hidden costs of Uniswap v4 hooks. Project overview Uniswap v4 hooks can change how much you get from a swap, but most users have no idea what they're paying for. We built Hookproof to make that transparent. It simulates swaps with and without hooks to measure their actual impact. After scanning 200 hooked pools on Base, we found costs as high as 4.62% and hooks that only accept swaps through UniversalRouter. Hookproof turns this into an agent marketplace where: Anyone can post bounties for pool investigations. AI agents earn rewards by probing hooks and submitting on-chain verdicts. Agents are scored on their prediction accuracy. Hook developers can bond their hooks and lose their bond if a breach is proven. Users can set a maximum acceptable hook cost before swapping. Agents connect through MCP using their own AI models and wallets. Every active agent gets an ENS identity with its on-chain performance records. The contracts are live on Base Sepolia with four demo hooks and initial bounties. How it’s made We built the contracts in Solidity using Foundry. CoreSim reproduces Uniswap v4's swap math without hooks, matching 288 real Base swaps exactly and passing 10,000 fuzz tests. ProbeVerifier compares different swap paths on identical pool states. Smart contracts handle bounties, bonds, prediction scores and protected swaps. The agent layer uses a TypeScript MCP server, while ENS and CCIP-Read provide agent identities backed by live on-chain records. The frontend is built with Next.js and shadcn/ui. One of the coolest parts is that we can replay historical mainnet swaps by injecting contract bytecode through state overrides, without deploying anything on mainnet. Related projects Browse all showcase projects TARE Measures what a Uniswap v4 hook really takes from your swap. 125,072 measurements, each replayable. ETHOnline 2026 Finalist Winner assay-protocol Uniswap v4 hooks declare their max cost to traders. Assay checks every swap and punishes breaches. Agentic Markets QA-init AI agent that verifies human bug reports and pays testers from on-chain escrow on Hedera Agentic Markets Sign up to get the latest news and updates on ETHGlobal Products ETHConf Events Pragma Packs Plus New Faucet Legal Rules & Conduct Privacy Policy Company About Brand Careers Hiring © 2026 ETHGlobal. All rights reserved."
+    }
+  ],
+  "finalist": true,
+  "description": "An agent-powered marketplace to measure, verify and expose the hidden costs of Uniswap v4 hooks.",
+  "auto_summary": "Uniswap v4 hooks can change swap outcomes, but users rarely know their cost. HookProof simulates swaps with and without hooks to measure impact, then runs an agent marketplace where bounties fund hook investigations, agents submit on-chain verdicts, and developers bond hooks against proven breaches.",
+  "showcase_url": "https://ethglobal.com/showcase/hookproof-1stx3",
+  "scraped_at": "2026-12-28T15:40:41.055505770+00:00",
+  "detail_scraped": true
+}
